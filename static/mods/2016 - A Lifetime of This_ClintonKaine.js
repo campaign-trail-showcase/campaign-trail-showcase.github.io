@@ -17604,9 +17604,9 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 		defense: {
 			hawk: { name: "Michèle Flournoy", img: "https://i.dailymail.co.uk/i/pix/2013/01/04/article-2257216-16C0DB90000005DC-894_634x411.jpg", formerRole: "Under Secretary of Defense", state: "California" },
 			dove: { name: "Adam Smith", img: "https://upload.wikimedia.org/wikipedia/commons/1/17/Adam_Smith_WA-9.jpg", formerRole: "Ranking Member, HASC", state: "Washington" },
-			unity: { name: "Susan Collins", img: "https://www.nndb.com/people/210/000032114/susan-collins.jpg", formerRole: "U.S. Senator (R)", state: "Maine" },
+			unity: { name: "Susan Collins", img: "https://cdn.britannica.com/92/132792-050-82842A26/Susan-Collins-2009.jpg", formerRole: "U.S. Senator (R)", state: "Maine" },
 			establishment: { name: "Ash Carter", img: "https://www.nextgov.com/media/ps360/GIG/FCWNow/People/C/Carter_Ashton.png", formerRole: "Secretary of Defense", state: "Pennsylvania" },
-			biden_vp_loyalist: { name: "Gen. Lloyd Austin", img: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Lloyd_J._Austin.jpg", formerRole: "Commander, U.S. Central Command", state: "Georgia" }
+			biden_vp_loyalist: { name: "Gen. Lloyd Austin", img: " https://live.staticflickr.com/1479/26683652522_75b39f4600_3k.jpg", formerRole: "Commander, U.S. Central Command", state: "Georgia" }
 		},
 		attorneyGeneral: {
 			progressive: { name: "Xavier Becerra", img: "https://upload.wikimedia.org/wikipedia/commons/6/61/Xavier_Becerra%2C_Official_Portrait.JPG", formerRole: "U.S. Representative", state: "California" },
@@ -17678,7 +17678,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			progressive: { name: "Patty Murray", img: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Patty_Murray_official_portrait.jpg", formerRole: "U.S. Senator", state: "Washington" }
 		},
 		homeland: {
-			establishment: { name: "Jeh Johnson", img: "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Jeh_Johnson_official_portrait.jpg", formerRole: "Secretary of Homeland Security", state: "New Jersey" },
+			establishment: { name: "Jeh Johnson", img: "https://www.dhs.gov/sites/default/files/images/s1-official-bio-web.jpg", formerRole: "Secretary of Homeland Security", state: "New Jersey" },
 			centrist: { name: "Alejandro Mayorkas", img: "https://i.dailymail.co.uk/i/pix/2013/07/23/article-2375290-1AF571D6000005DC-143_306x423.jpg", formerRole: "Deputy Secretary of DHS", state: "California" },
 			counter_terror: { name: "Lisa Monaco", img: "https://images.axios.com/V43dgt0tHYh2gvGY9Mx0zOZqeMk=/723x0:4191x3468/1024x1024/2021/04/20/1618924706388.jpg", formerRole: "Homeland Security Advisor", state: "Massachusetts" },
 			unity: { name: "Michael Chertoff", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Michael_Chertoff%2C_official_DHS_photo_portrait%2C_2007.jpg/250px-Michael_Chertoff%2C_official_DHS_photo_portrait%2C_2007.jpg", formerRole: "Former Secretary of DHS (R)", state: "New Jersey" }

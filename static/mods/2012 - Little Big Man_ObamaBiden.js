@@ -24331,7 +24331,8 @@ function endingPickerCONT() {
   window.contingentSafetyObserver.observe(targetNode, { childList: true, subtree: true });
 }
 
-// This function generates the HTML for the congressional results slide and injects it into the ending sequence.
+// This function generates the HTML for the congressional results slide
+// and injects it into the ending sequence.
 function generateAndPushCongressSlide() {
   const E = campaignTrail_temp;
   if (!E.__congress2012 && typeof E.calculateCongressResults === 'function') {
@@ -24356,579 +24357,1361 @@ function generateAndPushCongressSlide() {
   };
 
   const INCUMBENTS_2012 = {
-    "AZ": null, "CA": "Dianne Feinstein", "CT": null, "DE": "Tom Carper", "FL": "Bill Nelson", "HI": null, "IN": null, "ME": null, "MD": "Ben Cardin", "MA": "Scott Brown", "MI": "Debbie Stabenow", "MN": "Amy Klobuchar", "MS": "Roger Wicker", "MO": "Claire McCaskill", "MT": "Jon Tester", "NE": null, "NV": "Dean Heller", "NJ": "Bob Menendez", "NM": null, "NY": "Kirsten Gillibrand", "ND": null, "OH": "Sherrod Brown", "PA": "Bob Casey Jr.", "RI": "Sheldon Whitehouse", "TN": "Bob Corker", "TX": null, "UT": "Orrin Hatch", "VT": "Bernie Sanders", "VA": null, "WA": "Maria Cantwell", "WV": "Joe Manchin", "WI": null, "WY": "John Barrasso"
+    "AZ": null, "CA": "Dianne Feinstein", "CT": null, "DE": "Tom Carper", "FL": "Bill Nelson",
+    "HI": null, "IN": null, "ME": null, "MD": "Ben Cardin", "MA": "Scott Brown",
+    "MI": "Debbie Stabenow", "MN": "Amy Klobuchar", "MS": "Roger Wicker", "MO": "Claire McCaskill",
+    "MT": "Jon Tester", "NE": null, "NV": "Dean Heller", "NJ": "Bob Menendez",
+    "NM": null, "NY": "Kirsten Gillibrand", "ND": null, "OH": "Sherrod Brown",
+    "PA": "Bob Casey Jr.", "RI": "Sheldon Whitehouse", "TN": "Bob Corker", "TX": null,
+    "UT": "Orrin Hatch", "VT": "Bernie Sanders", "VA": null, "WA": "Maria Cantwell",
+    "WV": "Joe Manchin", "WI": null, "WY": "John Barrasso"
   };
 
-  const fmtDelta = (n) => n > 0 ? `+${n}` : n < 0 ? `${n}` : `NC`;
-
-  const getPartyColor = (party) => {
-    if (party.includes('Dem')) return '#004a80';
-    if (party.includes('Rep')) return '#aa0000';
-    if (party.includes('Ind')) return '#4a804a';
-    return '#666666';
+  const STATE_FIPS = {
+    "01": { abbr: "AL", name: "Alabama", ap: "Ala." },
+    "02": { abbr: "AK", name: "Alaska", ap: "Alaska" },
+    "04": { abbr: "AZ", name: "Arizona", ap: "Ariz." },
+    "05": { abbr: "AR", name: "Arkansas", ap: "Ark." },
+    "06": { abbr: "CA", name: "California", ap: "Calif." },
+    "08": { abbr: "CO", name: "Colorado", ap: "Colo." },
+    "09": { abbr: "CT", name: "Connecticut", ap: "Conn." },
+    "10": { abbr: "DE", name: "Delaware", ap: "Del." },
+    "12": { abbr: "FL", name: "Florida", ap: "Fla." },
+    "13": { abbr: "GA", name: "Georgia", ap: "Ga." },
+    "15": { abbr: "HI", name: "Hawaii", ap: "Hawaii" },
+    "16": { abbr: "ID", name: "Idaho", ap: "Idaho" },
+    "17": { abbr: "IL", name: "Illinois", ap: "Ill." },
+    "18": { abbr: "IN", name: "Indiana", ap: "Ind." },
+    "19": { abbr: "IA", name: "Iowa", ap: "Iowa" },
+    "20": { abbr: "KS", name: "Kansas", ap: "Kan." },
+    "21": { abbr: "KY", name: "Kentucky", ap: "Ky." },
+    "22": { abbr: "LA", name: "Louisiana", ap: "La." },
+    "23": { abbr: "ME", name: "Maine", ap: "Me." },
+    "24": { abbr: "MD", name: "Maryland", ap: "Md." },
+    "25": { abbr: "MA", name: "Massachusetts", ap: "Mass." },
+    "26": { abbr: "MI", name: "Michigan", ap: "Mich." },
+    "27": { abbr: "MN", name: "Minnesota", ap: "Minn." },
+    "28": { abbr: "MS", name: "Mississippi", ap: "Miss." },
+    "29": { abbr: "MO", name: "Missouri", ap: "Mo." },
+    "30": { abbr: "MT", name: "Montana", ap: "Mont." },
+    "31": { abbr: "NE", name: "Nebraska", ap: "Neb." },
+    "32": { abbr: "NV", name: "Nevada", ap: "Nev." },
+    "33": { abbr: "NH", name: "New Hampshire", ap: "N.H." },
+    "34": { abbr: "NJ", name: "New Jersey", ap: "N.J." },
+    "35": { abbr: "NM", name: "New Mexico", ap: "N.M." },
+    "36": { abbr: "NY", name: "New York", ap: "N.Y." },
+    "37": { abbr: "NC", name: "North Carolina", ap: "N.C." },
+    "38": { abbr: "ND", name: "North Dakota", ap: "N.D." },
+    "39": { abbr: "OH", name: "Ohio", ap: "Ohio" },
+    "40": { abbr: "OK", name: "Oklahoma", ap: "Okla." },
+    "41": { abbr: "OR", name: "Oregon", ap: "Ore." },
+    "42": { abbr: "PA", name: "Pennsylvania", ap: "Pa." },
+    "44": { abbr: "RI", name: "Rhode Island", ap: "R.I." },
+    "45": { abbr: "SC", name: "South Carolina", ap: "S.C." },
+    "46": { abbr: "SD", name: "South Dakota", ap: "S.D." },
+    "47": { abbr: "TN", name: "Tennessee", ap: "Tenn." },
+    "48": { abbr: "TX", name: "Texas", ap: "Tex." },
+    "49": { abbr: "UT", name: "Utah", ap: "Utah" },
+    "50": { abbr: "VT", name: "Vermont", ap: "Vt." },
+    "51": { abbr: "VA", name: "Virginia", ap: "Va." },
+    "53": { abbr: "WA", name: "Washington", ap: "Wash." },
+    "54": { abbr: "WV", name: "West Virginia", ap: "W.Va." },
+    "55": { abbr: "WI", name: "Wisconsin", ap: "Wis." },
+    "56": { abbr: "WY", name: "Wyoming", ap: "Wyo." }
   };
 
-  const getPartyInitial = (party) => {
-    if (party.includes('Dem')) return 'D';
-    if (party.includes('Rep')) return 'R';
-    if (party.includes('Ind')) return 'I';
-    return 'O';
+  const STATE_NAME_TO_FIPS = {};
+  Object.entries(STATE_FIPS).forEach(([fips, info]) => {
+    STATE_NAME_TO_FIPS[info.name] = fips;
+  });
+
+  // NYT 2012 pre-election ratings
+  const SENATE_RATINGS_2012 = {
+    solid_dem: {
+      label: "Solid Dem", hdrClass: "hdr-d",
+      states: ["California", "Delaware", "Maryland", "Minnesota", "New Jersey", "New York", "Rhode Island", "Vermont", "Washington", "West Virginia"]
+    },
+    lean_dem: {
+      label: "Lean Dem", hdrClass: "hdr-ld",
+      states: ["Connecticut", "Florida", "Hawaii", "Michigan", "New Mexico", "Ohio", "Pennsylvania"]
+    },
+    tossup: {
+      label: "Toss-up", hdrClass: "hdr-t",
+      states: ["Indiana", "Maine", "Massachusetts", "Missouri", "Montana", "Nevada", "Virginia", "Wisconsin"]
+    },
+    lean_rep: {
+      label: "Lean Rep", hdrClass: "hdr-lr",
+      states: ["Arizona", "Nebraska", "North Dakota"]
+    },
+    solid_rep: {
+      label: "Solid Rep", hdrClass: "hdr-r",
+      states: ["Mississippi", "Tennessee", "Texas", "Utah", "Wyoming"]
+    }
+  };
+  const RATING_ORDER = ["solid_dem", "lean_dem", "tossup", "lean_rep", "solid_rep"];
+
+  // for flip checks
+  const SENATE_BASELINE_COUNTIES_2012 = {
+    "Arizona": { realMargin: -3.92, counties: [["04013", "Maricopa", -6.61, 58.4], ["04019", "Pima", 13.56, 17.0], ["04021", "Pinal", -9.52, 4.9], ["04025", "Yavapai", -23.68, 4.6], ["04005", "Coconino", 17.97, 2.3]] },
+    "California": { realMargin: 23.14, counties: [["06037", "Los Angeles", 41.18, 23.6], ["06059", "Orange", -6.86, 9.4], ["06073", "San Diego", 6.89, 8.9], ["06065", "Riverside", 2.04, 5.3], ["06001", "Alameda", 63.52, 5.2], ["06085", "Santa Clara", 45.11, 4.5]] },
+    "Connecticut": { realMargin: 11.99, counties: [["09003", "Hartford", 19.49, 25.4], ["09001", "Fairfield", 7.73, 25.4], ["09009", "New Haven", 16.86, 22.9], ["09011", "New London", 13.25, 7.4], ["09005", "Litchfield", -10.61, 6.0]] },
+    "Delaware": { realMargin: 37.46, counties: [["10003", "New Castle", 49.65, 60.8], ["10005", "Sussex", 12.10, 22.6], ["10001", "Kent", 27.43, 16.6]] },
+    "Florida": { realMargin: 13.00, counties: [["12086", "Miami-Dade", 27.87, 10.1], ["12011", "Broward", 40.62, 9.0], ["12099", "Palm Beach", 28.87, 6.9], ["12057", "Hillsborough", 20.05, 6.4], ["12095", "Orange", 28.96, 5.4], ["12103", "Pinellas", 21.56, 5.4], ["12031", "Duval", 8.35, 4.9], ["12071", "Lee", -6.16, 3.2]] },
+    "Hawaii": { realMargin: 25.25, counties: [["15003", "Honolulu", 18.94, 68.2], ["15001", "Hawaii", 38.03, 14.6], ["15009", "Maui", 37.44, 11.3], ["15007", "Kauai", 43.17, 5.9]] },
+    "Indiana": { realMargin: 5.57, counties: [["18097", "Marion", 33.98, 13.9], ["18089", "Lake", 40.82, 7.2], ["18003", "Allen", -4.64, 5.6], ["18057", "Hamilton", -14.66, 5.3], ["18141", "St. Joseph", 22.95, 4.3], ["18105", "Monroe", 30.13, 1.6]] },
+    "Maine": { realMargin: 22.18, counties: [["23005", "Cumberland", 32.42, 23.1], ["23031", "York", 23.32, 15.2], ["23019", "Penobscot", 10.91, 11.1], ["23011", "Kennebec", 22.63, 9.0], ["23001", "Androscoggin", 21.64, 7.3]] },
+    "Maryland": { realMargin: 28.68, counties: [["24031", "Montgomery", 44.29, 16.3], ["24005", "Baltimore Co.", 26.58, 14.4], ["24033", "Prince George's", 74.76, 14.2], ["24003", "Anne Arundel", 4.97, 9.7], ["24510", "Baltimore City", 69.96, 9.2]] },
+    "Massachusetts": { realMargin: 7.33, counties: [["25017", "Middlesex", 11.57, 23.8], ["25027", "Worcester", -8.68, 11.6], ["25009", "Essex", -1.06, 11.6], ["25021", "Norfolk", -2.15, 11.3], ["25025", "Suffolk", 45.24, 9.0], ["25023", "Plymouth", -12.72, 8.1]] },
+    "Michigan": { realMargin: 20.81, counties: [["26163", "Wayne", 54.26, 17.3], ["26125", "Oakland", 18.01, 13.7], ["26099", "Macomb", 22.77, 8.5], ["26081", "Kent", -3.58, 6.3], ["26049", "Genesee", 40.47, 4.3], ["26161", "Washtenaw", 41.65, 3.8], ["26139", "Ottawa", -30.50, 2.8]] },
+    "Minnesota": { realMargin: 34.72, counties: [["27053", "Hennepin", 46.12, 23.1], ["27123", "Ramsey", 51.63, 9.4], ["27037", "Dakota", 27.70, 7.9], ["27003", "Anoka", 29.59, 6.4], ["27163", "Washington", 31.40, 4.9], ["27137", "St. Louis", 50.66, 4.0]] },
+    "Mississippi": { realMargin: -17.07, counties: [["28049", "Hinds", 37.55, 7.8], ["28033", "DeSoto", -32.02, 5.3], ["28121", "Rankin", -55.11, 5.2], ["28047", "Harrison", -32.18, 5.2], ["28059", "Jackson", -37.50, 4.1]] },
+    "Missouri": { realMargin: 15.52, counties: [["29189", "St. Louis Co.", 32.83, 19.1], ["29095", "Jackson", 37.77, 11.2], ["29183", "St. Charles", 4.21, 6.8], ["29510", "St. Louis City", 75.48, 5.2], ["29077", "Greene", 3.73, 4.6], ["29019", "Boone", 26.78, 2.9]] },
+    "Montana": { realMargin: 3.90, counties: [["30111", "Yellowstone", 0.50, 14.3], ["30063", "Missoula", 32.54, 12.4], ["30031", "Gallatin", 8.83, 9.8], ["30029", "Flathead", -18.35, 8.9], ["30013", "Cascade", 10.45, 7.1], ["30049", "Lewis & Clark", 14.12, 6.9]] },
+    "Nebraska": { realMargin: -16.43, counties: [["31055", "Douglas", 2.28, 27.4], ["31109", "Lancaster", 7.07, 16.1], ["31153", "Sarpy", -15.42, 8.6], ["31079", "Hall", -23.02, 2.6], ["31019", "Buffalo", -40.27, 2.5]] },
+    "Nevada": { realMargin: -1.22, counties: [["32003", "Clark", 8.98, 67.9], ["32031", "Washoe", -11.16, 18.6], ["32005", "Douglas", -37.57, 2.6], ["32510", "Carson City", -25.85, 2.3], ["32019", "Lyon", -39.01, 2.1]] },
+    "New Jersey": { realMargin: 18.67, counties: [["34003", "Bergen", 15.57, 10.2], ["34023", "Middlesex", 28.00, 8.5], ["34025", "Monmouth", -9.33, 8.1], ["34013", "Essex", 58.17, 8.0], ["34029", "Ocean", -14.08, 7.1], ["34017", "Hudson", 60.25, 5.0]] },
+    "New Mexico": { realMargin: 5.54, counties: [["35001", "Bernalillo", 10.74, 34.4], ["35049", "Santa Fe", 46.42, 8.8], ["35013", "Doña Ana", 17.68, 8.4], ["35043", "Sandoval", -0.80, 6.9], ["35045", "San Juan", -32.67, 6.0]] },
+    "New York": { realMargin: 45.24, counties: [["36047", "Kings", 74.75, 9.9], ["36103", "Suffolk", 27.90, 8.7], ["36081", "Queens", 68.87, 8.2], ["36061", "New York", 75.75, 8.0], ["36059", "Nassau", 28.15, 7.5], ["36029", "Erie", 37.94, 6.2]] },
+    "North Dakota": { realMargin: 0.94, counties: [["38017", "Cass", 13.56, 22.9], ["38015", "Burleigh", -9.91, 13.4], ["38035", "Grand Forks", 11.57, 9.3], ["38101", "Ward", -10.55, 7.9], ["38059", "Morton", -5.97, 4.2], ["38089", "Stark", -28.61, 3.6]] },
+    "Ohio": { realMargin: 5.22, counties: [["39035", "Cuyahoga", 41.51, 11.1], ["39049", "Franklin", 24.16, 10.1], ["39061", "Hamilton", 9.36, 7.5], ["39153", "Summit", 19.40, 4.8], ["39113", "Montgomery", 6.02, 4.7], ["39095", "Lucas", 31.51, 3.7], ["39099", "Mahoning", 36.74, 2.1], ["39041", "Delaware", -18.87, 1.8]] },
+    "Pennsylvania": { realMargin: 8.92, counties: [["42101", "Philadelphia", 73.45, 11.3], ["42003", "Allegheny", 20.50, 11.0], ["42091", "Montgomery", 17.83, 7.2], ["42017", "Bucks", 4.62, 5.7], ["42045", "Delaware", 24.64, 4.8], ["42029", "Chester", 2.33, 4.5], ["42071", "Lancaster", -17.63, 4.0]] },
+    "Rhode Island": { realMargin: 29.51, counties: [["44007", "Providence", 37.86, 53.2], ["44003", "Kent", 19.18, 17.8], ["44009", "Washington", 18.22, 14.1], ["44005", "Newport", 20.14, 9.3], ["44001", "Bristol", 26.83, 5.6]] },
+    "Tennessee": { realMargin: -34.54, counties: [["47157", "Shelby", 8.23, 15.1], ["47037", "Davidson", -2.19, 9.8], ["47093", "Knox", -46.52, 6.9], ["47065", "Hamilton", -36.30, 6.0], ["47149", "Rutherford", -36.20, 4.1], ["47187", "Williamson", -59.51, 4.0]] },
+    "Texas": { realMargin: -16.18, counties: [["48201", "Harris", -1.56, 14.9], ["48113", "Dallas", 14.01, 8.8], ["48439", "Tarrant", -16.33, 7.7], ["48029", "Bexar", 4.07, 6.4], ["48453", "Travis", 23.90, 4.8], ["48085", "Collin", -31.42, 3.7], ["48141", "El Paso", 25.40, 2.1]] },
+    "Utah": { realMargin: -35.02, counties: [["49035", "Salt Lake", -8.74, 37.1], ["49049", "Utah", -63.09, 17.4], ["49011", "Davis", -47.84, 12.2], ["49057", "Weber", -32.91, 7.4], ["49053", "Washington", -52.33, 5.3]] },
+    "Vermont": { realMargin: 46.33, counties: [["50007", "Chittenden", 50.80, 25.4], ["50023", "Washington", 52.01, 9.9], ["50027", "Windsor", 45.12, 9.6], ["50021", "Rutland", 34.57, 9.6], ["50025", "Windham", 55.44, 7.3]] },
+    "Virginia": { realMargin: 5.03, counties: [["51059", "Fairfax", 21.88, 11.7], ["51810", "Virginia Beach", 0.57, 5.2], ["51153", "Prince William", 15.69, 4.8], ["51041", "Chesterfield", -3.60, 4.6], ["51087", "Henrico", 16.17, 4.3], ["51107", "Loudoun", 5.70, 4.2], ["51760", "Richmond City", 59.09, 2.4], ["51510", "Alexandria", 45.86, 1.9]] },
+    "Washington": { realMargin: 20.31, counties: [["53033", "King", 44.06, 30.2], ["53053", "Pierce", 19.46, 11.8], ["53061", "Snohomish", 20.51, 10.5], ["53063", "Spokane", -0.36, 7.3], ["53011", "Clark", 6.07, 6.3]] },
+    "West Virginia": { realMargin: 24.05, counties: [["54039", "Kanawha", 28.80, 11.3], ["54003", "Berkeley", 9.03, 5.5], ["54107", "Wood", 27.93, 5.0], ["54011", "Cabell", 40.14, 4.9], ["54061", "Monongalia", 7.53, 4.7]] },
+    "Wisconsin": { realMargin: 5.57, counties: [["55079", "Milwaukee", 32.97, 16.3], ["55025", "Dane", 39.42, 10.2], ["55133", "Waukesha", -35.07, 8.1], ["55009", "Brown", -1.13, 4.3], ["55101", "Racine", 4.61, 3.5], ["55139", "Winnebago", 1.43, 3.0], ["55059", "Kenosha", 12.12, 2.7]] },
+    "Wyoming": { realMargin: -54.24, counties: [["56021", "Laramie", -41.32, 15.4], ["56025", "Natrona", -56.24, 13.1], ["56005", "Campbell", -77.47, 7.1], ["56037", "Sweetwater", -51.91, 6.8], ["56001", "Albany", -16.52, 6.5]] }
   };
 
-  const getLastName = (fullName) => {
-    const nameParts = fullName.replace(/,?\s+(Jr\.|Sr\.|[IVX]+)$/i, '').split(' ');
-    return nameParts[nameParts.length - 1];
+  const clampVal = (x, lo, hi) => (x < lo ? lo : x > hi ? hi : x);
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];
+  const fmtDelta = (n) => (n > 0 ? `+${n}` : n < 0 ? `${n}` : `0`);
+  const escAttr = (str) => String(str).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+  const getPartyInitial = (party = "") => {
+    if (party.includes("Dem")) return "D";
+    if (party.includes("Rep")) return "R";
+    if (party.includes("Ind")) return "I";
+    return "O";
   };
 
-  // helper to format lists grammatically: "A, B, and C" instead of "A, B, C"
+  const getPartyWord = (init) => (init === "D" ? "Dem." : init === "R" ? "Rep." : init === "I" ? "Ind." : "Oth.");
+
+  const getLastName = (fullName = "") => {
+    const nameParts = fullName.replace(/,?\s+(Jr\.|Sr\.|[IVX]+)$/i, "").trim().split(/\s+/);
+    return nameParts[nameParts.length - 1] || fullName;
+  };
+
   const formatList = (list) => {
     if (!list || list.length === 0) return "";
     if (list.length === 1) return list[0];
     if (list.length === 2) return `${list[0]} and ${list[1]}`;
-    return `${list.slice(0, -1).join(', ')}, and ${list[list.length - 1]}`;
+    return `${list.slice(0, -1).join(", ")}, and ${list[list.length - 1]}`;
   };
 
-  function generateDynamicNarratives() {
-    const playerWonPresidency = E.final_overall_results.find(r => r.candidate === E.candidate_id)?.electoral_votes >= 270;
-    const demCaucus = senate.dem + senate.ind;
-    const houseMargin = Math.abs(house.dem - house.rep);
-    const demHouseGain = houseG.dem;
-
-    // gather flip and hold data
-    const flips = []; const holds = [];
-    senateDetails.order.forEach(stateName => {
-      const race = senateDetails.byState[stateName];
-      const originalHolderParty = PRE_ELECTION_SENATE_HOLDERS[stateName];
-      const winnerParty = getPartyInitial(race.winner);
-      const stateAbbr = E.states_json.find(s => s.fields.name === stateName)?.fields.abbr;
-      const incumbent = INCUMBENTS_2012[stateAbbr];
-      const isCaucusChange = (originalHolderParty === 'I' && winnerParty === 'D') || (originalHolderParty === 'D' && winnerParty === 'I');
-      const raceData = {
-        state: stateName,
-        margin: race.margin * 100,
-        winner: race.results[0].name,
-        loser: race.results[1]?.name || "Other",
-        winnerParty,
-        loserParty: getPartyInitial(race.results[1]?.party || ""),
-        originalHolder: originalHolderParty,
-        incumbent
-      };
-      if (winnerParty !== originalHolderParty && !isCaucusChange) flips.push(raceData);
-      else holds.push(raceData);
-    });
-
-    const demFlips = flips.filter(f => f.winnerParty === 'D' || f.winnerParty === 'I').sort((a, b) => a.margin - b.margin);
-    const repFlips = flips.filter(f => f.winnerParty === 'R').sort((a, b) => a.margin - b.margin);
-    const closeHolds = holds.filter(h => h.margin < 5).sort((a, b) => a.margin - b.margin);
-    const closestFlip = [...flips].sort((a, b) => a.margin - b.margin)[0];
-
-    // specifically check Nebraska
-    const nebraskaFlip = repFlips.find(f => f.state === "Nebraska");
-    const nebraskaHold = holds.find(h => h.state === "Nebraska" && (h.winnerParty === 'D' || h.winnerParty === 'I'));
-
-    let houseNarratives = [];
-
-    if (house.dem >= 218) {
-      // DEMOCRATS WON HOUSE
-      if (playerWonPresidency) {
-        houseNarratives = [
-          `The House of Representatives is yours! Riding your coattails, Democrats have reclaimed the majority with ${house.dem} seats, with a ${houseMargin}-seat advantage. Your strength in suburban battlegrounds proved decisive, and pundits are calling this a complete vindication of your governing vision. With unified control of Congress and the White House, your second-term agenda has a clear runway. Hell yeah.`,
-          `A resounding victory: Democrats have won back the House with ${house.dem} seats, delivering you the trifecta. It looks like Boehner’s two-year reign is over. Your performance in key swing districts, particularly in states like Pennsylvania, Illinois, and New York, drove a wave that analysts say was directly tied to your presidential margins. The path to your legislative accomplishments just got a whole lot easier.`,
-          `Not only did you win reelection, but Democrats also flipped ${Math.abs(demHouseGain)} seats to reclaim the House majority. From California’s competitive districts to suburban Philadelphia, it appears your campaign’s message resonated down-ballot. Nancy Pelosi is poised to reclaim the Speaker’s gavel, and Republicans are already pointing fingers over their stunning losses.`,
-          `Democrats have seized control of the House of Representatives with ${house.dem} seats, a ${houseMargin}-seat cushion that gives you real governing power. Generally speaking, most political strategists credit your robust ground game and message discipline, particularly on healthcare and the economy, with driving turnout that lifted vulnerable Democratic challengers across the map. The Republican majority of 2010, well, is now history.`,
-          `It’s a clean sweep: your presidential victory came with a Democratic House takeover. With ${house.dem} seats now in the Democratic column (a net gain of ${Math.abs(demHouseGain)}), it appears progressive priorities suddenly look achievable. If that’s what you prefer to focus on, of course…`,
-          `The House has flipped blue. Democrats secured ${house.dem} seats, powered by your strong suburban performance and a mobilized base. From Orange County to Long Island, districts that seemed safe for Republicans suddenly crumbled under the weight of your presidential campaign’s momentum. With Nancy Pelosi returning as Speaker, your second term begins with real legislative muscle.`,
-          `Democrats won the House by ${houseMargin} seats, notching critical victories in swing districts across Pennsylvania, Illinois, California, and New York. Your campaign’s organizing infrastructure translated directly into House gains. Not only that, but political scientists are already calling this one of the most effective presidential coattail performances in decades.`,
-          `The map turned blue in the House, with Democrats claiming ${house.dem} seats and a working majority. Your presidential margins in key metros, including Philadelphia, Chicago, and Denver, translated into House pickups that pollsters didn’t see coming. Boehner is out, and your party controls the legislative agenda for the first time since 2010. Perhaps this is the mandate you needed.`
-        ];
-      } else {
-        houseNarratives = [
-          `In a remarkable display of ticket-splitting, Democrats have won control of the House with ${house.dem} seats despite your loss to ${window.opName}. Voters seem to have delivered a divided verdict: a Republican president checked by a Democratic House. Well, at least your party has a foothold to resist the incoming administration’s agenda.`,
-          `Here’s a silver lining: Democrats flipped the House, securing ${house.dem} seats even as you fell short in the presidential race. The incoming ${window.opName} administration will immediately face a Democratic firewall in the lower chamber, ready to block any legislative overreach. It’s not really much, but it’s something.`,
-          `While you lost the presidency, Democrats won back the House with a ${houseMargin}-seat majority. Political analysts are quite stunned by these results, pointing to local factors and strong Democratic recruits who outperformed your presidential margins. Speaker Pelosi will serve as the chief opposition to President-elect ${window.opName}.`,
-          `Democrats reclaimed the House of Representatives with ${house.dem} seats, even as your presidential campaign came up short. It’s a bittersweet, honestly; your party has a platform to resist ${window.opName}’s agenda, but divided government also means limited opportunities for major legislation. It’s not easy.`,
-          `Significant ticket-splitting delivered a Democratic House (${house.dem} seats) alongside a ${window.opName} presidency. Voters in suburban districts, particularly in California, Illinois, and New York, backed Republicans for president but Democrats for Congress. Your party at least has the power to obstruct, investigate, and set the terms of debate for the next two years.`,
-          `Against the odds, Democrats captured the House with ${house.dem} seats despite losing the White House. It’s a consolation prize after a brutal presidential defeat, but Speaker Pelosi will wield the gavel as a check on ${window.opName}. Political observers are calling this one of the stranger electoral outcomes in modern memory.`
-        ];
-      }
-    } else {
-      // REPUBLICANS KEPT/WON HOUSE
-      if (playerWonPresidency) {
-        houseNarratives = [
-          `As expected, Republicans successfully defended their House majority, holding ${house.rep} seats despite your presidential victory. Speaker Boehner’s ${houseMargin}-seat advantage means your second term begins under divided government. Expect some battles in the future.`,
-          `The House remains in Republican hands with ${house.rep} seats, a frustrating ${houseMargin}-seat majority that will constrain your second-term ambitions. Despite winning the presidency, it seems your coattails weren’t enough to overcome gerrymandered maps and Republican strength in rural districts. Divided government is your reality for at least two more years.`,
-          `Republicans held the House with ${house.rep} seats, limiting your ability to advance major legislation despite your presidential mandate. Speaker Boehner has already promised aggressive oversight and opposition to your priorities. Looks like the next two years will test your skills at executive action and strategic negotiation.`,
-          `It appears Republicans kept their House majority at ${house.rep} seats. While you won the national popular vote by a comfortable margin, gerrymandering and geographic sorting left Democrats short of the 218 seats needed for control. It’s going to be a long, long second term.`,
-          `Despite your reelection, the House stayed red, with ${house.rep} Republican seats to ${house.dem} Democratic. Boehner’s majority is narrower than before, but it’s enough to block your legislative agenda and force you to govern through executive orders and a lot of, erm, creative dealmaking, if we can call it that way.`,
-          `Republican have secured ${house.rep} House seats, maintaining their majority even as you won a second term. Although you dominated in urban and diverse districts, most rural and exurban seats stayed stubbornly red, which contributed to the results here. It seems your legislative options are limited.`,
-          `Republicans defended their House majority with ${house.rep} seats, a ${houseMargin}-seat edge that will define the limits of your second term. While you carried the presidency with room to spare, down-ballot races told a different story. It’s not gonna be a fun two years.`
-        ];
-      } else {
-        houseNarratives = [
-          `Riding a national wave that also delivered the presidency to ${window.opName}, Republicans have strengthened their grip on the House with ${house.rep} seats. Not a good sign for you.`,
-          `The Republican wave was real, after all. They’ve held the House with a commanding ${house.rep}-seat majority, complementing ${window.opName}’s presidential victory. This unified GOP government will move aggressively on healthcare, taxes, and regulation. For your party, it’s a bad period that could last years.`,
-          `Republicans defended their House majority with ${house.rep} seats, part of a broader electoral victory that included the presidency. ${window.opName} will take office with a much cooperative Congress, as Democrats are left to regroup and rebuild.`,
-          `The House stayed in Republican hands, with ${house.rep} seats, as part of a GOP sweep that included your defeat in the presidential race. Speaker Boehner and President-elect ${window.opName} will have the wind at their backs, and Democrats will be relegated to symbolic opposition. It’s a dark night, but morning will eventually come.`,
-          `Republicans kept their ${house.rep}-seat House majority while also winning the White House. It’s a complete rejection of your vision, and the incoming administration has a clear path to enact its agenda. For congressional Democrats, the task now is to minimize damage and prepare for the midterms.`,
-          `Republicans held ${house.rep} House seats and won the presidency. With that being said, it seems ${window.opName} will waste no time pushing through conservative legislation. This is not what you were hoping for.`
-        ];
+  const getRatingForState = (stateName) => {
+    for (const key of RATING_ORDER) {
+      if (SENATE_RATINGS_2012[key].states.includes(stateName)) {
+        return { key, label: SENATE_RATINGS_2012[key].label };
       }
     }
+    return { key: "tossup", label: "Competitive" };
+  };
 
-    let senateNarratives = [];
+  // context
+  const playerResult = E.final_overall_results.find(r => r.candidate === E.candidate_id) || { electoral_votes: 0, popular_votes: 0 };
+  const oppResult = E.final_overall_results.find(r => r.candidate !== E.candidate_id) || { electoral_votes: 0, popular_votes: 0 };
+  const totalEV = playerResult.electoral_votes || 0;
+  const totalVotes = E.final_overall_results.reduce((acc, r) => acc + (r.popular_votes || 0), 0) || 1;
+  const pvMargin = ((playerResult.popular_votes - oppResult.popular_votes) / totalVotes) * 100;
+  const playerWonPresidency = totalEV >= 270;
 
-    const controlPhrase = demCaucus >= 50 ? "defended their majority" : "lost control";
-    const controlDetail = demCaucus >= 50 ? `securing ${demCaucus} seats in their caucus` : `reduced to just ${demCaucus} seats as Republicans seized control`;
+  const oppFullName = (typeof window.opName === "string" && window.opName.trim()) ? window.opName.trim() : "Mitt Romney";
+  const oppLastName = (typeof window.opName === "string" && window.opName.trim())
+    ? window.opName.trim().split(/\s+/).pop()
+    : (E.global_parameter_opponent_name || "Romney");
 
-    // build independent mention
-    let indMention = "";
-    if (senate.ind > 0) {
-      const indNames = senateDetails.order
-        .filter(sn => getPartyInitial(senateDetails.byState[sn].winner) === 'I')
-        .map(sn => getLastName(senateDetails.byState[sn].results[0].name));
-      indMention = `Independent${indNames.length > 1 ? 's' : ''} ${formatList(indNames)} will caucus with the Democrats, as expected. `;
-    }
+  const wonState = (abbr) => E.final_state_results?.find(s => s.abbr === abbr)?.result?.[0]?.candidate === E.candidate_id;
+  const wonOhio = wonState("OH");
+  const wonFlorida = wonState("FL");
+  const wonPenn = wonState("PA");
+  const wonVirginia = wonState("VA");
+  const wonColorado = wonState("CO");
+  const wonWisconsin = wonState("WI");
 
-    // flip narratives with many variants
-    let flipNarrative = "";
-    if (demFlips.length === 0 && repFlips.length === 0) {
-      flipNarrative = "Curiously, it seems no seats changed hands between the parties this cycle; the first time since 1996 that every Senate race maintained the partisan status quo. ";
-    } else {
-      const demFlipList = formatList(demFlips.map(f => f.state));
-      const repFlipList = formatList(repFlips.map(f => f.state));
+  const demCaucus = senate.dem + senate.ind;
+  const senateControlThreshold = playerWonPresidency ? 50 : 51;
+  const demsKeepSenate = demCaucus >= senateControlThreshold;
+  const isFiftyFiftyTie = demCaucus === 50 && senate.rep === 50;
 
-      let flipVariants = [];
+  // collect senate races
+  const raceRecords = [];
+  const raceByAbbr = {};
+  const raceByStateFips = {};
+  const flips = [];
+  const holds = [];
 
-      if (demFlips.length > 0 && repFlips.length > 0) {
-        // both parties flipped seats
-        flipVariants = [
-          `Democrats flipped ${demFlipList}, while Republicans picked up ${repFlipList}. `,
-          `The Senate map saw action on both sides: Democrats seized ${demFlipList}, but Republicans countered with wins in ${repFlipList}. `,
-          `Flips went both ways, as Democrats captured ${demFlipList}, though Republicans notched their own victories in ${repFlipList}. `,
-          `It was a mixed night: ${demFlipList} flipped to Democrats, while Republicans claimed ${repFlipList}. `,
-        ];
-      } else if (demFlips.length > 0) {
-        // only Dem flips
-        flipVariants = [
-          `Democrats successfully flipped Republican-held seats in ${demFlipList}, expanding their map in key states. `,
-          `The blue wave reached the Senate: Democrats picked up ${demFlipList}, all previously held by Republicans. `,
-          `Democrats notched critical victories in ${demFlipList}, flipping seats that had been in Republican hands. `,
-          `In a strong showing, Democrats captured ${demFlipList} from the GOP. `,
-        ];
-      } else if (repFlips.length > 0) {
-        // only GOP flips
-        flipVariants = [
-          `Republicans flipped ${repFlipList}, previously held by Democrats, in a strong performance that reshaped the Senate map. `,
-          `The GOP seized Democratic seats in ${repFlipList}, marking significant pickups in their quest for control. `,
-          `Democrats suffered losses in ${repFlipList}, all of which flipped to Republican control. `,
-          `A tough night for Senate Democrats: they lost ${repFlipList} to Republican challengers. `,
-        ];
-      }
-
-      flipNarrative = flipVariants[Math.floor(Math.random() * flipVariants.length)];
-    }
-
-    // Nebraska-specific mention
-    let nebraskaMention = "";
-    if (nebraskaFlip) {
-      const neMentions = [
-        `Nebraska, long expected to flip after Ben Nelson's retirement, did exactly that, with ${getLastName(nebraskaFlip.winner)} winning by ${nebraskaFlip.margin.toFixed(1)}%. `,
-        `As anticipated, Nebraska's open seat went Republican; ${getLastName(nebraskaFlip.winner)} cruised to victory by ${nebraskaFlip.margin.toFixed(1)}% in the deep-red state. `,
-        `The widely predicted Nebraska flip materialized: ${getLastName(nebraskaFlip.winner)} (R) won Ben Nelson's old seat by ${nebraskaFlip.margin.toFixed(1)}%, a foregone conclusion in retrospect. `,
-        `Nebraska was always going to flip, and it did, with ${getLastName(nebraskaFlip.winner)} winning by ${nebraskaFlip.margin.toFixed(1)}% in a race that never quite got competitive. `,
-        `Unsurprisingly, Nebraska returned to Republican hands after Democrat Ben Nelson's retirement, with ${getLastName(nebraskaFlip.winner)} prevailing by ${nebraskaFlip.margin.toFixed(1)}%. `,
-      ];
-      nebraskaMention = neMentions[Math.floor(Math.random() * neMentions.length)];
-    } else if (nebraskaHold) {
-      // Nebraska FAILED to flip
-      const neMentions = [
-        `In a stunning upset that perhaps best illustrates the depth of the Democratic wave, the party managed to hold the open seat in Nebraska. ${getLastName(nebraskaHold.winner)} defied gravity in the deep-red state, winning by ${nebraskaHold.margin.toFixed(1)}%. `,
-        `Defying all polls and conventional wisdom, Democrats retained Ben Nelson's seat in Nebraska. This result is being cited by analysts as evidence of a total Republican collapse; ${getLastName(nebraskaHold.winner)}'s victory here was simply not supposed to happen. `,
-        `Perhaps the biggest shock of the night came from Nebraska, where Democrats held onto the open Senate seat against all odds. If Democrats can win here, they can win anywhere. `,
-        `In a result that will likely cost several GOP strategists their jobs, the open seat in Nebraska stayed blue. ${getLastName(nebraskaHold.winner)} defeated their Republican challenger by ${nebraskaHold.margin.toFixed(1)}% in what was expected to be an easy pickup for the GOP. `,
-      ];
-      nebraskaMention = neMentions[Math.floor(Math.random() * neMentions.length)];
-    }
-
-    // close holds mention
-    let closeHoldsMention = "";
-    if (closeHolds.length > 0) {
-      const numToMention = Math.min(closeHolds.length, 3);
-      const mentionedHolds = closeHolds.slice(0, numToMention);
-
-      const holdDescriptions = mentionedHolds.map(hold => {
-        const winnerLast = getLastName(hold.winner);
-        const loserLast = getLastName(hold.loser);
-        const variants = [
-          `${winnerLast}'s (${hold.winnerParty}) narrow hold in ${hold.state} against ${loserLast} (+${hold.margin.toFixed(1)}%)`,
-          `${hold.state}, where ${winnerLast} retained the seat by a razor-thin ${hold.margin.toFixed(1)}%`,
-          `${winnerLast}'s ${hold.margin.toFixed(1)}% squeaker over ${loserLast} in ${hold.state}`,
-          `the ${hold.state} nail-biter, which ${winnerLast} (${hold.winnerParty}) won by ${hold.margin.toFixed(1)}%`,
-        ];
-        return variants[Math.floor(Math.random() * variants.length)];
-      });
-
-      const introVariants = [
-        `Several incumbents dodged bullets in close races: `,
-        `A number of seats stayed in their party's column despite single-digit margins: `,
-        `Not every competitive race flipped, that is. Close holds included `,
-        `Some of the night's closest races didn't change hands: `,
-      ];
-
-      closeHoldsMention = introVariants[Math.floor(Math.random() * introVariants.length)] +
-        formatList(holdDescriptions) + '. ';
-    }
-
-    // closest flip mention
-    let closestFlipMention = "";
-    if (closestFlip && closestFlip.margin < 3) {
-      const cfVariants = [
-        `The closest flip of the night came in ${closestFlip.state}, where ${getLastName(closestFlip.winner)} (${closestFlip.winnerParty}) edged out ${getLastName(closestFlip.loser)} by a mere ${closestFlip.margin.toFixed(2)}%; a margin of just a few thousand votes. `,
-        `${closestFlip.state} provided the evening's tightest result: ${getLastName(closestFlip.winner)}'s ${closestFlip.margin.toFixed(2)}% victory represents a true squeaker that will likely face a recount. `,
-        `In ${closestFlip.state}, ${getLastName(closestFlip.winner)} (${closestFlip.winnerParty}) won by an almost impossibly narrow ${closestFlip.margin.toFixed(2)}%, making it the night's most nail-biting flip. `,
-      ];
-      closestFlipMention = cfVariants[Math.floor(Math.random() * cfVariants.length)];
-    }
-
-    // assemble full Senate narrative
-    const baseNarrative = `Democrats have ${controlPhrase} in the Senate, ${controlDetail}. ${indMention}`;
-    const fullSenateNarrative = baseNarrative + flipNarrative + nebraskaMention + closestFlipMention + closeHoldsMention;
-
-    return {
-      houseNarrative: houseNarratives[Math.floor(Math.random() * houseNarratives.length)],
-      senateNarrative: fullSenateNarrative.trim(),
-      playerWonPresidency // needed for analyst logic
-    };
-  }
-
-  const { houseNarrative, senateNarrative, playerWonPresidency } = generateDynamicNarratives();
-
-  // analyst commentary generator
-  function getAnalystCommentary() {
-    const demsWonHouse = house.dem >= 218;
-
-    // fetch detailed results
-    const playerResult = E.final_overall_results.find(r => r.candidate === E.candidate_id);
-    const totalEV = playerResult ? playerResult.electoral_votes : 0;
-    const totalPV = playerResult ? playerResult.popular_votes : 0;
-
-    // calculate popular vote margin
-    const opponentResult = E.final_overall_results.find(r => r.candidate !== E.candidate_id);
-    const oppPV = opponentResult ? opponentResult.popular_votes : 0;
-    const totalVotes = E.final_overall_results.reduce((acc, r) => acc + r.popular_votes, 0);
-    const pvMargin = ((totalPV - oppPV) / totalVotes) * 100;
-
-    // check key states
-    const getStateResult = (abbr) => {
-      const state = E.states_json.find(s => s.fields.abbr === abbr);
-      if (!state) return null;
-      return E.final_state_results ? E.final_state_results[state.pk] : null;
-    };
-    const wonOhio = E.final_state_results.find(s => s.abbr === "OH").result[0].candidate === E.candidate_id;
-    const wonFlorida = E.final_state_results.find(s => s.abbr === "FL").result[0].candidate === E.candidate_id;
-    const wonPenn = E.final_state_results.find(s => s.abbr === "PA").result[0].candidate === E.candidate_id;
-
-    let opponentLast = "Romney";
-    if (typeof window.opName === 'string') {
-      opponentLast = window.opName.split(" ").pop();
-    } else if (E.global_parameter_opponent_name) {
-      opponentLast = E.global_parameter_opponent_name;
-    }
-
-    let nateOptions = [];
-    let harryOptions = [];
-    let benOptions = [];
-
-    // --- NATE SILVER ---
-    if (playerWonPresidency) {
-      if (totalEV > 350) {
-        nateOptions.push("Our model clearly underestimated the elasticity of the map. This is more than a win; one could argue it’s structural realignment. The ‘tipping point’ state wasn’t even close!");
-        nateOptions.push("A landslide of this magnitude usually indicates a systemic polling error. We saw a 3-point break toward Obama in the final 48 hours that the aggregators simply didn’t catch.");
-      } else if (totalEV > 300) {
-        nateOptions.push("It appears our model nailed this. We gave the President a 90% chance of winning if he won the popular vote by more than 2 points, and the map followed suit perfectly.");
-        nateOptions.push("The ‘Blue Wall’ held firm. Our tipping-point state probability chart correctly identified that if Pennsylvania went blue, the election was effectively over.");
-      } else if (totalEV >= 270) {
-        nateOptions.push("This was a squeaker. A shift of just 1% in three states would have flipped the outcome. It’s a win, but it defies the broader trend of incumbents winning big or losing big.");
-        nateOptions.push("Efficiency gap analysis suggests the President’s coalition was incredibly efficient — winning close states while losing deep red states by larger margins.");
-      }
-
-      if (demsWonHouse) {
-        nateOptions.push("The correlation between the presidential vote and House seats has hit a historic high. The concept of ‘ticket splitting’ is effectively dead in modern American politics, for better or worse.");
-      } else {
-        nateOptions.push("We got ourselves a split veredict here. The structural disadvantage for Democrats in the House due to redistricting is about 5 points, which explains the divergence between the Electoral College and the House results.");
-      }
-    } else {
-      // player lost
-      nateOptions.push("The fundamentals eventually caught up. Economic indicators are the strongest predictor of incumbent performance, and our ‘Now-cast’ has been flashing warning signs for weeks.");
-      nateOptions.push("This is a statistical outlier; ticket-splitting has been declining, yet we see deviations in key Senate races. The model will need recalibrating.");
-      nateOptions.push(`A generic Republican was favored by 1.2 points in our June forecast. ${opponentLast} underperformed that baseline slightly, but it was enough.`);
-    }
-
-    // --- HARRY ENTEN ---
-    if (playerWonPresidency) {
-      if (wonOhio) {
-        harryOptions.push(`History tells us no Republican has won the White House without Ohio, and that streak continues. The strength in the Rust Belt was the firewall that ${opponentLast} couldn’t breach.`);
-      }
-      if (wonFlorida) {
-        harryOptions.push(`Look at the I-4 corridor in Florida. The margins there were decisive. The demographic shifts in the Sun Belt are moving faster than anyone predicted.`);
-      }
-      if (wonPenn && wonOhio) {
-        harryOptions.push("The Rust Belt held. We heard so much about white working-class voters abandoning the Democrats, but looking at the county data in places like Mahoning and Lackawanna, the floor just didn’t drop out.");
-      }
-      harryOptions.push(`Whatever the exit polls say, this was about the strength of the coalition. Obama held the line with minority voters and actually improved his margins with college-educated whites in the suburbs.`);
-    } else {
-      harryOptions.push(`One thing we should look at is the margins in the suburbs. ${opponentLast} performed about 4 points better than McCain did in the collar counties around Philly and Detroit. Generally speaking, you can’t lose the suburbs and expect to win.`);
-      harryOptions.push(`Turnout was the story. It looks like the youth vote dropped by about 3% compared to 2008. When the base stays home, the math just doesn’t work for a Democrat in the Electoral College.`);
-    }
-
-    // --- BEN CASSELMAN ---
-    if (playerWonPresidency) {
-      benOptions.push("The ‘economic headwinds’ narrative was overstated. Voters clearly differentiated between the slow recovery and the President’s effort. Consumer confidence ticked up just enough in October.");
-      if (pvMargin < 2) {
-        benOptions.push("This victory comes despite the fundamentals, not because of them. Winning with unemployment near 8% is historically unprecedented, suggesting voters graded the administration on a curve.");
-      } else {
-        benOptions.push("It seems the auto bailout paid dividends. The economic data in Ohio and Michigan outperformed the national average, and that regional economic reality drove the political outcome.");
-      }
-      benOptions.push(`Wall Street might not like the regulatory outlook, but Main Street voted for stability. The exit polls show ‘Who cares about people like me’ was probably a more important metric than GDP growth.`);
-    } else {
-      benOptions.push(`It’s the economy, plain and simple. Unemployment hovering near 8% was a hurdle no incumbent has cleared since FDR. Voters were desperate for a change in management.`);
-      benOptions.push(`The Misery Index — that’s inflation plus unemployment — was just too high. Historically, when that number crosses 10, the incumbent party loses the White House 80% of the time.`);
-    }
-
-    // fallback checks
-    if (nateOptions.length === 0) nateOptions.push("The results defy our standard models. We’re seeing a realignment in real-time.");
-    if (harryOptions.length === 0) harryOptions.push("The demographic crosstabs are fascinating; we’re seeing shifts in the electorate that will define the next decade.");
-    if (benOptions.length === 0) benOptions.push("The economic data sent mixed signals all year, and the voters gave a mixed response today.");
-
-    // random selection
-    const nateText = nateOptions[Math.floor(Math.random() * nateOptions.length)];
-    const harryText = harryOptions[Math.floor(Math.random() * harryOptions.length)];
-    const benText = benOptions[Math.floor(Math.random() * benOptions.length)];
-
-    return [
-      {
-        name: "Nate Silver",
-        role: "Editor-in-Chief",
-        img: "https://fivethirtyeight.com/wp-content/uploads/2015/07/natesilver2_light.jpg?w=100",
-        text: nateText,
-        time: "2:32 AM"
-      },
-      {
-        name: "Ben Casselman",
-        role: "Chief Economics Writer",
-        img: "https://fivethirtyeight.com/wp-content/uploads/2015/07/bencasselman2_light.jpg?w=100",
-        text: benText,
-        time: "2:45 AM"
-      },
-      {
-        name: "Harry Enten",
-        role: "Senior Political Analyst",
-        img: "https://fivethirtyeight.com/wp-content/uploads/2015/07/harryenten_light1.jpg?w=100",
-        text: harryText,
-        time: "3:01 AM"
-      }
-    ];
-  }
-
-  const analysts = getAnalystCommentary();
-
-  // bar chart
-  const houseDemPct = (house.dem / 435) * 100;
-  const houseRepPct = (house.rep / 435) * 100;
-  const senateDemPct = ((senate.dem + senate.ind) / 100) * 100;
-  const senateRepPct = (senate.rep / 100) * 100;
-
-  // senate table logic
-  let senateRacesHtml = `<table class="results-table"><thead><tr><th>State</th><th class="right-align">Winner</th><th class="right-align">Margin</th></tr></thead><tbody>`;
-  senateDetails.order.forEach((stateName, index) => {
+  senateDetails.order.forEach(stateName => {
     const race = senateDetails.byState[stateName];
     if (!race || !race.results || race.results.length < 2) return;
 
     const winner = race.results[0];
-    const partyInitial = getPartyInitial(winner.party);
-    const marginPct = (winner.pct - race.results[1].pct) * 100;
-    const lastName = getLastName(winner.name);
-
-    // determine flip
+    const runnerUp = race.results[1];
     const originalHolder = PRE_ELECTION_SENATE_HOLDERS[stateName];
-    const isCaucusChange = (originalHolder === 'I' && partyInitial === 'D') || (originalHolder === 'D' && partyInitial === 'I');
-    const isFlip = partyInitial !== originalHolder && !isCaucusChange;
+    const winnerParty = getPartyInitial(winner.party);
+    const loserParty = getPartyInitial(runnerUp.party);
+    const stateFips = STATE_NAME_TO_FIPS[stateName] || "";
+    const stateInfo = STATE_FIPS[stateFips];
+    const stateObj = E.states_json.find(s => s.fields.name === stateName);
+    const abbr = stateInfo ? stateInfo.abbr : (stateObj ? stateObj.fields.abbr : stateName.slice(0, 2).toUpperCase());
+    const apLabel = stateInfo ? stateInfo.ap : abbr;
+    const incumbent = INCUMBENTS_2012[abbr] || null;
+    const rating = getRatingForState(stateName);
+    const isCaucusSame = (originalHolder === "I" && winnerParty === "D") || (originalHolder === "D" && winnerParty === "I");
+    const isFlip = winnerParty !== originalHolder && !isCaucusSame;
+    const margin = (winner.pct - runnerUp.pct) * 100;
 
-    const winnerClass = partyInitial === 'D' || partyInitial === 'I' ? 'dem-text' : 'rep-text';
-    const rowClass = index % 2 === 0 ? 'even' : 'odd';
+    // fallback key counties list
+    const fbBase = SENATE_BASELINE_COUNTIES_2012[stateName];
+    const simSignedMargin = winnerParty === "R" ? -margin : margin;
+    const fallbackSwing = fbBase ? (simSignedMargin - fbBase.realMargin) : 0;
+    const fallbackCounties = fbBase
+      ? fbBase.counties.map(([fips, name, realCMargin, sharePct]) => {
+          const baseP = clampVal((realCMargin + 100) / 200, 0.02, 0.98);
+          const odds = baseP / (1 - baseP);
+          const newOdds = odds * Math.exp(2.2 * clampVal(fallbackSwing / 100, -1.5, 1.5));
+          const demShare = clampVal(newOdds / (1 + newOdds), 0.01, 0.99);
+          const simCMargin = (demShare - (1 - demShare)) * 100;
+          return {
+            fips,
+            name,
+            sharePct,
+            simMargin: simCMargin,
+            leadParty: simCMargin >= 0 ? (winnerParty === "I" && (stateName === "Maine" || stateName === "Vermont") ? "I" : "D") : "R",
+            totalVotes: null,
+            flippedFrom2012Senate: (realCMargin >= 0) !== (simCMargin >= 0)
+          };
+        })
+      : [];
 
-    senateRacesHtml += `
-            <tr class="${rowClass}">
-                <td class="state-cell">${stateName}${isFlip ? '<span class="flip-tag">FLIP</span>' : ''}</td>
-                <td class="winner-cell right-align ${winnerClass}">
-                    <span class="party-block ${partyInitial}"></span>${lastName}
-                </td>
-                <td class="margin-cell right-align">+${marginPct.toFixed(1)}%</td>
-            </tr>`;
+    const rec = {
+      state: stateName,
+      stateFips,
+      abbr,
+      apLabel,
+      ratingKey: rating.key,
+      ratingLabel: rating.label,
+      winner: winner.name,
+      winnerLast: getLastName(winner.name),
+      winnerPct: winner.pct * 100,
+      winnerParty,
+      loser: runnerUp.name,
+      loserLast: getLastName(runnerUp.name),
+      loserPct: runnerUp.pct * 100,
+      loserParty,
+      otherPct: Math.max(0, 100 - (winner.pct + runnerUp.pct) * 100),
+      margin,
+      originalHolder,
+      incumbent,
+      isFlip,
+      topCounties: fallbackCounties
+    };
+
+    raceRecords.push(rec);
+    raceByAbbr[abbr] = rec;
+    if (stateFips) raceByStateFips[stateFips] = rec;
+    if (isFlip) flips.push(rec);
+    else holds.push(rec);
   });
-  senateRacesHtml += '</tbody></table>';
 
-  let blogHtml = `<div class="blog-section">`;
-  analysts.forEach(analyst => {
-    blogHtml += `
-            <div class="blog-post">
-                <div class="blog-meta">
-                    <div class="blog-time">${analyst.time}</div>
-                </div>
-                <div class="blog-content-wrapper">
-                    <img src="${analyst.img}" class="blog-avatar" alt="${analyst.name}">
-                    <div class="blog-text">
-                        <div class="blog-author">${analyst.name} <span class="blog-role">/ ${analyst.role}</span></div>
-                        <p>${analyst.text}</p>
-                    </div>
-                </div>
+  const closeHolds = holds.filter(h => h.margin < 5).sort((a, b) => a.margin - b.margin);
+  const closestOverall = [...raceRecords].sort((a, b) => a.margin - b.margin)[0];
+  const defaultFocusRace = [...flips].sort((a, b) => a.margin - b.margin)[0] || closestOverall || raceRecords[0];
+  const findRace = (stateName) => raceRecords.find(r => r.state === stateName);
+
+  // statewide raking engine
+  function computeFullCountySimulation(rawCounties) {
+    const byStatePo = {};
+    rawCounties.forEach(c => {
+      if (c.year && String(c.year) !== "2012") return;
+      const fips = String(c.fips).padStart(5, "0");
+      const st = c.state_po;
+      if (!st) return;
+      if (!byStatePo[st]) byStatePo[st] = [];
+      byStatePo[st].push({
+        fips,
+        name: c.county_name || "County",
+        state_po: st,
+        votes_dem: Number(c.votes_dem) || 0,
+        votes_rep: Number(c.votes_rep) || 0,
+        votes_other: Number(c.votes_other) || 0,
+        votes_all: Math.max(1, Number(c.votes_all) || ((Number(c.votes_dem) || 0) + (Number(c.votes_rep) || 0) + (Number(c.votes_other) || 0) || 1))
+      });
+    });
+
+    const countySimByFips = {};
+
+    raceRecords.forEach(rec => {
+      const list = byStatePo[rec.abbr];
+      if (!list || list.length === 0) return;
+
+      // baseline statewide totals from 2012 county dataset
+      let stDem = 0, stRep = 0, stOth = 0, stAll = 0;
+      list.forEach(c => {
+        stDem += c.votes_dem;
+        stRep += c.votes_rep;
+        stOth += c.votes_other;
+        stAll += c.votes_all;
+      });
+
+      const baseTwoParty = stDem + stRep;
+      const baseStateDem2p = baseTwoParty > 0 ? stDem / baseTwoParty : 0.5;
+      const baseStateOthShare = stAll > 0 ? stOth / stAll : 0.02;
+
+      // target Senate percentages
+      let targetDemPct = 0;
+      let targetRepPct = 0;
+      if (rec.winnerParty === "D" || rec.winnerParty === "I") {
+        targetDemPct = rec.winnerPct / 100;
+        targetRepPct = rec.loserParty === "R" ? (rec.loserPct / 100) : Math.max(0, 1 - targetDemPct - rec.otherPct / 100);
+      } else {
+        targetRepPct = rec.winnerPct / 100;
+        targetDemPct = (rec.loserParty === "D" || rec.loserParty === "I") ? (rec.loserPct / 100) : Math.max(0, 1 - targetRepPct - rec.otherPct / 100);
+      }
+      const targetOthPct = Math.max(0, 1 - targetDemPct - targetRepPct);
+      const tgtStateDem2p = (targetDemPct + targetRepPct) > 0 ? targetDemPct / (targetDemPct + targetRepPct) : 0.5;
+      const stateDelta2p = tgtStateDem2p - baseStateDem2p;
+
+      // odds-ratio (logit) swing per county
+      const simRows = list.map(c => {
+        const cTwo = c.votes_dem + c.votes_rep;
+        const cDem2p = cTwo > 0 ? clampVal(c.votes_dem / cTwo, 0.008, 0.992) : 0.5;
+        const baseOdds = cDem2p / (1 - cDem2p);
+        const newOdds = baseOdds * Math.exp(2.2 * clampVal(stateDelta2p, -1.5, 1.5));
+        const dem2pNew = clampVal(newOdds / (1 + newOdds), 0.004, 0.996);
+
+        const cOthShare = c.votes_other / c.votes_all;
+        const othRatio = baseStateOthShare > 0 ? clampVal(targetOthPct / baseStateOthShare, 0.2, 4.0) : 1;
+        const tpShare = targetOthPct > 0
+          ? clampVal(cOthShare * othRatio, 0, Math.min(0.45, Math.max(targetOthPct * 2.2 + 0.02, 0.04)))
+          : 0;
+        const twoShare = Math.max(0.1, 1 - tpShare);
+
+        return {
+          c,
+          total: c.votes_all,
+          vDem: c.votes_all * twoShare * dem2pNew,
+          vRep: c.votes_all * twoShare * (1 - dem2pNew),
+          vOth: c.votes_all * tpShare
+        };
+      });
+
+      // 2-pass statewide raking so county sums match the simulated state Senate outcome
+      const grandTotal = simRows.reduce((s, r) => s + r.total, 0) || 1;
+      const wantDem = targetDemPct * grandTotal;
+      const wantRep = targetRepPct * grandTotal;
+      const wantOth = targetOthPct * grandTotal;
+
+      for (let pass = 0; pass < 2; pass++) {
+        let haveDem = 0, haveRep = 0, haveOth = 0;
+        simRows.forEach(r => { haveDem += r.vDem; haveRep += r.vRep; haveOth += r.vOth; });
+        const fDem = haveDem > 0 ? wantDem / haveDem : 1;
+        const fRep = haveRep > 0 ? wantRep / haveRep : 1;
+        const fOth = haveOth > 0 ? wantOth / haveOth : 1;
+
+        simRows.forEach(r => {
+          r.vDem *= fDem;
+          r.vRep *= fRep;
+          r.vOth *= fOth;
+          const sum = r.vDem + r.vRep + r.vOth;
+          if (sum > 0) {
+            const scale = r.total / sum;
+            r.vDem *= scale;
+            r.vRep *= scale;
+            r.vOth *= scale;
+          }
+        });
+      }
+
+      const senate2012Lookup = {};
+      if (SENATE_BASELINE_COUNTIES_2012[rec.state]) {
+        SENATE_BASELINE_COUNTIES_2012[rec.state].counties.forEach(([fips, , realM]) => {
+          senate2012Lookup[fips] = realM;
+        });
+      }
+
+      const leadPartyLabel = (rec.winnerParty === "I" && (rec.state === "Maine" || rec.state === "Vermont")) ? "I" : "D";
+
+      simRows.forEach(r => {
+        const demPct = (r.vDem / r.total) * 100;
+        const repPct = (r.vRep / r.total) * 100;
+        const margin = demPct - repPct;
+        const party = margin >= 0 ? leadPartyLabel : "R";
+        const realSenM = senate2012Lookup[r.c.fips];
+        const flippedFrom2012Senate = realSenM !== undefined ? ((realSenM >= 0) !== (margin >= 0)) : false;
+
+        r.sim = {
+          fips: r.c.fips,
+          name: r.c.name,
+          stateAp: rec.apLabel,
+          abbr: rec.abbr,
+          totalVotes: r.total,
+          demVotes: Math.round(r.vDem),
+          repVotes: Math.round(r.vRep),
+          demPct,
+          repPct,
+          margin,
+          party,
+          sharePct: (r.total / grandTotal) * 100,
+          flippedFrom2012Senate
+        };
+        countySimByFips[r.c.fips] = r.sim;
+      });
+
+      // populate top 8 largest counties for the State Info panel
+      simRows.sort((a, b) => b.total - a.total);
+      rec.topCounties = simRows.slice(0, 8).map(r => ({
+        fips: r.sim.fips,
+        name: r.sim.name,
+        sharePct: r.sim.sharePct,
+        simMargin: r.sim.margin,
+        leadParty: r.sim.party,
+        totalVotes: r.sim.totalVotes,
+        flippedFrom2012Senate: r.sim.flippedFrom2012Senate
+      }));
+    });
+
+    return countySimByFips;
+  }
+
+  // narrative engine
+  function generateDynamicNarratives() {
+    const houseMargin = Math.abs(house.dem - house.rep);
+    const demHouseGain = Math.abs(houseG.dem);
+    const isBigDemHouse = house.dem >= 230;
+    const isNarrowHouse = houseMargin <= 14;
+    const isPresLandslide = totalEV >= 332 || pvMargin >= 4.5;
+    const isPresSqueaker = playerWonPresidency && totalEV < 290;
+
+    const carriedMetros = [];
+    if (wonPenn) carriedMetros.push("southeastern Pennsylvania");
+    if (wonOhio) carriedMetros.push("Ohio’s industrial corridor");
+    if (wonColorado) carriedMetros.push("suburban Denver");
+    if (wonVirginia) carriedMetros.push("Northern Virginia");
+    if (wonFlorida) carriedMetros.push("central Florida");
+    const metroPhrase = carriedMetros.length > 0
+      ? formatList(carriedMetros.slice(0, 3))
+      : "key Northern and Western metropolitan corridors";
+
+    // House analysis
+    let housePara1 = "";
+    let housePara2 = "";
+
+    if (house.dem >= 218) {
+      if (playerWonPresidency) {
+        if (isBigDemHouse || isPresLandslide) {
+          housePara1 = `Voters did not merely renew your lease on the White House, but in fact, they dismantled the post-2010 congressional firewall meant to contain your second term. By flipping ${demHouseGain} seats to reach ${house.dem} members, Democrats ended Speaker John Boehner’s two-year tenure and handed Nancy Pelosi back the gavel with a comfortable ${houseMargin}-seat cushion. For months, House Republicans insisted that favorable redistricting lines drawn after the 2010 census would insulate their majority against almost any national wave, but instead, it appears your ${totalEV}-electoral-vote coalition overwhelmed those maps.`;
+          housePara2 = `Down-ballot strength flowed directly out of ${metroPhrase}, among other places, where high turnout among minority voters, younger households, and college-educated suburbanites turned once-safe Republican seats competitive overnight. Even districts in California’s newly redrawn top-two landscape and upstate New York broke blue. With unified control of both chambers and the presidency, the question on Capitol Hill shifts from whether the fiscal cliff can be averted to how ambitiously your administration will push on immigration, climate, and tax reform.`;
+        } else if (isNarrowHouse) {
+          housePara1 = `Democrats needed ${demHouseGain} pickups to claw their way past 218, and after a night of agonizingly tight tallies from coast to coast, they barely cleared the bar with ${house.dem} seats. That leaves Nancy Pelosi poised to return as Speaker, though a ${houseMargin}-seat overall margin offers almost no room for defections once the 113th Congress convenes in January.`;
+          housePara2 = `The map shows that, generally speaking, gains in ${metroPhrase} offset Republican holds across the rural South and Appalachia, proving that your ground operation squeezed every last drop of down-ballot leverage out of a rather tight national electorate. Passing major second-term legislation will still require some delicate coalition management between progressive urban caucuses and moderate Democrats elected from swing districts, yet compared with another two years of Boehner, unified control changes the math entirely.`;
+        } else {
+          housePara1 = `Your reelection came paired with a prize that eluded Democrats throughout last two years: a reclaimed House majority. Picking up ${demHouseGain} seats to finish at ${house.dem}, a ${houseMargin}-seat advantage over Republicans, means John Boehner’s majority enters the history books after a single term, as Pelosi steps back to the rostrum.`;
+          housePara2 = `Strategists in both parties pointed to the same dynamic: impressive field organizing and late persuasion in ${metroPhrase}, among similar areas, carried down-ballot challengers across thresholds that most pre-election models thought were out of reach under Republican-drawn maps. Republicans are already facing an internal reckoning over whether further association with the Tea Party cost them winnable suburban seats in places like California, Illinois, and New York. For your White House, the victory turns the looming year-end tax and spending showdown into a quite profitable governing opportunity, if you think about it.`;
+        }
+      } else {
+        housePara1 = `In an interesting display of split-ticket voting, one that defied months of commentary about hyper-partisanship, voters ousted you from the White House while simultaneously handing control of the House of Representatives back to Democrats. With ${house.dem} seats, a net gain of ${demHouseGain}, Nancy Pelosi will return as Speaker at the exact moment ${oppFullName} prepares to take the oath of office.`;
+        housePara2 = `Ticket-splitting proved sharpest in ${metroPhrase} and across California and New York, where suburban moderates who grew weary of the economy still balked at giving ${oppLastName} and House Republicans unchecked power in Washington. While losing the presidency is an undeniable blow to your party’s long-term vision, and to you as well, capturing a ${houseMargin}-seat House majority guarantees a firewall of sorts for them. Either way, any effort by the incoming ${oppLastName} administration to repeal the Affordable Care Act or overhaul Medicare will hit a brick wall on the House floor before it ever reaches the Senate.`;
+      }
+    } else {
+      if (playerWonPresidency) {
+        if (isNarrowHouse) {
+          housePara1 = `Democrats chipped noticeably into the Republican majority from 2010, to your relief, yet fell agonizingly short of the 218 threshold. Republicans survived with ${house.rep} seats, so a ${houseMargin}-seat advantage, keeping Boehner in the Speaker’s chair even as you secured a second term at the White House.`;
+          housePara2 = `Nowhere was the power of the 2010 redistricting cycle clearer than in battlegrounds like ${metroPhrase}: Democrats carried statewide majorities and chipped away at a handful of suburban seats, only to see rural and exurban districts lock down a narrow Republican firewall. Boehner returns with a smaller, potentially even more fractious conference, meaning your second term opens under divided government... and an eventual standoff over expiring tax cuts and mandatory spending cuts waiting right around the corner.`;
+        } else if (isPresSqueaker) {
+          housePara1 = `You survived a tense night in the Electoral College, yet your coattails largely stopped at the Capitol steps. Republicans comfortably defended their House majority with ${house.rep} seats, handing Speaker Boehner a ${houseMargin}-seat cushion. Voters surely gave you four more years, there is no denying that, but it was clear that it was not a blank check.`;
+          housePara2 = `Even in states where your campaign eked out wins,${wonOhio || wonVirginia || wonWisconsin ? "including hard-fought battlegrounds across the Midwest and Mid-Atlantic" : "across competitive metro corridors"}, ticket-splitting and entrenched Republican strength outside urban centers kept dozens of incumbents safe. Facing an emboldened House majority with a clear conservative mandate of its own, your second-term playbook will likely lean heavily on executive decisions, a dozen or so vetoes, and many negotiations over budgets and confirmations.`;
+        } else {
+          housePara1 = `Despite winning a decisive second term at the top of the ticket, the House of Representatives stayed red. Republicans retained ${house.rep} seats to Democrats’ ${house.dem}, preserving a ${houseMargin}-seat majority that ensures divided government will define at least the next two years in Washington.`;
+          housePara2 = `The contrast between the national popular vote and the House tally underscored just how effectively state legislatures reshaped congressional boundaries after 2010. While your coalition rolled up impressive margins in big cities and inner-ring suburbs across ${metroPhrase}, for example, Republican candidates racked up lopsided majorities across rural counties and exurban corridors. Speaker Boehner has already signaled he intends to hold the line on taxes and launch fresh oversight investigations against some of your cabinet members.`;
+        }
+      } else {
+        housePara1 = `There was no down-ballot rescue this time for you. Riding the same national current that carried ${oppFullName} to the presidency, Republicans ${houseG.rep >= 0 ? "expanded" : "solidly defended"} their House majority at ${house.rep} seats (${fmtDelta(houseG.rep)}), locking in unified Republican control of the executive branch and the lower chamber.`;
+        housePara2 = `Outside a handful of more resilient Democratic strongholds, conservative turnout surged across exurban rings and small-town Midwest districts, turning what Democrats hoped would be a stalemate into a ${houseMargin}-seat Republican advantage. With Speaker Boehner and President-elect ${oppLastName} aligned on tax overhaul, deregulation, and rolling back your signature domestic policies, House Democrats face a grim winter. Now reduced to doing floor protests, they are hoping new Senate rules or the 2014 midterms will slow the incoming administration down.`;
+      }
+    }
+
+    // Senate analysis
+    let senatePara1 = "";
+    let senatePara2 = "";
+
+    if (isFiftyFiftyTie) {
+      senatePara1 = playerWonPresidency
+        ? `After billions of dollars in television spending across 33 races, the United States Senate ended in a literal tie... one that was broken by your victory. At 50 seats apiece (including independents caucusing with your party), your Vice President’s tie-breaking vote keeps Harry Reid in the Majority Leader’s chair by thin margins.`
+        : `Rarely has a single chamber balanced so precariously on the presidential result. Democrats finished the night with 50 seats in their caucus, deadlocking the Senate 50–50. However, because ${oppFullName} captured the White House, the incoming Republican Vice President will wield the tie-breaking gavel and hand effective Senate control to Mitch McConnell.`;
+    } else if (demsKeepSenate) {
+      senatePara1 = `Heading into 2012, almost every pundit agreed Senate Democrats were staring down a buzzsaw of their own: defending 23 seats of their own, several in states Mitt Romney carried comfortably, while Republicans only had to protect 10. Yet when the counting finished, Democrats actually managed to hold their majority, with ${demCaucus} seats to Republicans’ ${senate.rep}. Retaining control spares your party from the usual hostile committee gavels and, fortunately, preserves a confirmation lane for judicial and cabinet nominees.`;
+    } else {
+      senatePara1 = `It appears the arithmetic of Class I Senate map finally caught up with Democrats. It was hard to get a good win here; forced to defend more than twice as many seats as Republicans across red and purple terrain, the Democratic caucus slipped to ${demCaucus} seats while Republicans surged to ${senate.rep}, snapping six years of Democratic control and putting Mitch McConnell in position to set the Senate floor agenda.`;
+    }
+
+    const storyClauses = [];
+    const maRace = findRace("Massachusetts");
+    const inRace = findRace("Indiana");
+    const meRace = findRace("Maine");
+    const neRace = findRace("Nebraska");
+    const vaRace = findRace("Virginia");
+    const ohRace = findRace("Ohio");
+    const moRace = findRace("Missouri");
+    const ndRace = findRace("North Dakota");
+    const mtRace = findRace("Montana");
+
+    if (maRace && maRace.isFlip) {
+      storyClauses.push(
+        `In Massachusetts, ${maRace.winnerLast} unseated Republican incumbent Scott Brown by ${maRace.margin.toFixed(1)}%, powered by overwhelming urban margins in Suffolk County and more decisive suburban swings across Middlesex and Essex.`
+      );
+    }
+    if (inRace && inRace.isFlip) {
+      storyClauses.push(
+        `Indiana provided one of the cycle’s most interesting turnarounds, as ${inRace.winnerLast} captured Richard Lugar’s former seat (+${inRace.margin.toFixed(1)}%), running up strong totals in Marion and Lake counties while keeping Republican margins manageable in the Indianapolis suburbs.`
+      );
+    }
+    if (meRace && meRace.winnerParty === "I") {
+      storyClauses.push(
+        `Up in Maine, independent ${meRace.winnerLast} swept retiring Republican moderate Olympia Snowe’s open seat by ${meRace.margin.toFixed(1)}%, carrying Cumberland and York counties with ease, before pledging to caucus with Democrats alongside Vermont’s Bernie Sanders.`
+      );
+    }
+
+    const bellwetherRace = (vaRace && vaRace.margin < 10) ? vaRace : ohRace;
+    if (bellwetherRace && bellwetherRace.topCounties && bellwetherRace.topCounties.length >= 2) {
+      const topMetro = bellwetherRace.topCounties[0];
+      const swingCounty = bellwetherRace.topCounties[1];
+      storyClauses.push(
+        `In battleground ${bellwetherRace.state}, ${bellwetherRace.winnerLast}’s +${bellwetherRace.margin.toFixed(1)}% victory rested on anchoring ${topMetro.name} (${topMetro.simMargin >= 0 ? "D+" : "R+"}${Math.abs(topMetro.simMargin).toFixed(1)}%) and staying competitive in ${swingCounty.name}.`
+      );
+    }
+
+    if (neRace) {
+      if (neRace.isFlip) {
+        storyClauses.push(
+          `Nebraska unsurprisingly played to script after Ben Nelson’s retirement, flipping to Republican ${neRace.winnerLast} (+${neRace.margin.toFixed(1)}%) despite some competitive pockets in Omaha’s Douglas County and Lincoln.`
+        );
+      } else {
+        storyClauses.push(
+          `Yet the evening’s true jaw-dropper unfolded in Nebraska: against almost every single forecast, ${neRace.winnerLast} actually held Ben Nelson’s seat for Democrats by ${neRace.margin.toFixed(1)}%, running up unbelievable margins in Douglas and Lancaster counties.`
+        );
+      }
+    }
+
+    const spotlighted = new Set(["Massachusetts", "Indiana", "Maine", "Nebraska", bellwetherRace?.state]);
+    const otherFlips = flips.filter(f => !spotlighted.has(f.state));
+    const otherClose = closeHolds.filter(h => !spotlighted.has(h.state));
+
+    if (otherFlips.length > 0) {
+      storyClauses.push(
+        `Elsewhere on the map, seats changed hands in ${formatList(otherFlips.map(f => `${f.state} (${f.winnerParty} +${f.margin.toFixed(1)}%)`))}.`
+      );
+    } else if (otherClose.length > 0) {
+      const sample = otherClose.slice(0, 2).map(h => `${h.state} (${h.winnerLast} held by +${h.margin.toFixed(1)}%)`);
+      storyClauses.push(
+        `Meanwhile, some tension lindered in ${formatList(sample)}, where narrow county swings contributed to a few interesting state-level flips.`
+      );
+    } else if (moRace && ndRace && mtRace && !moRace.isFlip && !ndRace.isFlip && !mtRace.isFlip) {
+      storyClauses.push(
+        `Red-state Democrats also showed unexpected resilience across the heartland, with ${moRace.winnerLast} in Missouri, ${mtRace.winnerLast} in Montana, and ${ndRace.winnerLast} in North Dakota all turning back Republican challenges.`
+      );
+    }
+
+    senatePara2 = storyClauses.join(" ");
+
+    return {
+      houseHtml: `<p>${housePara1}</p><p>${housePara2}</p>`,
+      senateHtml: `<p>${senatePara1}</p><p>${senatePara2}</p>`
+    };
+  }
+
+  // 538 engine
+  function getAnalystCommentary() {
+    const demsWonHouse = house.dem >= 218;
+    const isPresLandslide = totalEV >= 332 || pvMargin >= 4.5;
+    const isPresSqueaker = playerWonPresidency && totalEV < 290;
+    const neRace = findRace("Nebraska");
+
+    let nateOptions = [];
+    let benOptions = [];
+    let harryOptions = [];
+
+    if (playerWonPresidency) {
+      if (isPresLandslide) {
+        nateOptions.push(
+          `Our final model gave Obama north of a 90% chance to win, so the winner isn’t really the surprise here, but the almost uniform 2-to-3 point break toward the incumbent across late-deciding swing states is. At ${totalEV} electoral votes, the public polling averages actually *underestimated* Democratic turnout.`
+        );
+      } else if (isPresSqueaker) {
+        nateOptions.push(
+          `At ${totalEV} electoral votes, this fell right on the knife’s edge of our simulation cone. Once again, the Electoral College tipping point proved slightly friendlier to the incumbent than the national popular vote, that is, a razor-thin map still held.`
+        );
+      } else {
+        nateOptions.push(
+          `Pretty much textbook model calibration, this is. Once national tracking settled near a ${pvMargin >= 0 ? "+" : ""}${pvMargin.toFixed(1)}% popular-vote environment, our tipping-point states broke right down the expected distribution.`
+        );
+      }
+
+      if (demsWonHouse) {
+        nateOptions.push(
+          `Overcoming a roughly 5-point structural Republican redistricting bias to reach ${house.dem} House seats is statistically harder than winning ${totalEV} electoral votes. Ticket-splitting is shrinking fast, as we have seen in the 2010 midterms, and when a national wave crosses 4 to 5 points, gerrymandered maps can snap all at once. Dummymanders, we call them.`
+        );
+      } else {
+        nateOptions.push(
+          `The split between ${demCaucus} Senate seats and ${house.dem} House seats is partially a result of redistricting. Under the post-2010 lines, Democrats needed roughly a 5-point national popular-vote margin just to flip 218, and fell short of that bar.`
+        );
+      }
+    } else {
+      nateOptions.push(
+        `When a probabilistic forecast puts an opponent at 15% or 20%, that isn’t zero—it means an upset happens via correlated state polling misses across the industrial Midwest. ${oppLastName} caught that tail-end break tonight.`
+      );
+      if (demsWonHouse || demsKeepSenate) {
+        nateOptions.push(
+          `From a modeling standpoint, the split ticket between ${oppLastName} winning the presidency and Democrats holding ${demsWonHouse ? "the House" : "the Senate"} is a genuine outlier—reminiscent of 1988 or 1996 rather than 2008.`
+        );
+      }
+    }
+
+    if (playerWonPresidency) {
+      if (wonOhio && pvMargin >= 1.5) {
+        benOptions.push(
+          `Macro headlines spent all year focused on 7.9% unemployment, yet county economic realities mattered more. Falling joblessness in Ohio and Michigan—aided by the auto-sector rebound—gave voters enough confidence in the trajectory to reelect the incumbent.`
+        );
+      } else {
+        benOptions.push(
+          `Exit polls tell the economics story better than GDP does: most voters still called the recovery uneven, but a working majority blamed the 2008 crash rather than the current White House—and preferred steady stewardship over an abrupt fiscal pivot.`
+        );
+      }
+      if (!demsWonHouse) {
+        benOptions.push(
+          `With ${house.rep} House Republicans returning opposite a second-term Democrat, markets are waking up tomorrow to one immediate worry: the December fiscal cliff, where automatic spending cuts and expiring tax rates collide.`
+        );
+      }
+    } else {
+      benOptions.push(
+        `In the end, economic gravity caught up. No modern president since FDR had won reelection with unemployment hovering near 8%, and sluggish household income growth left voters ready for a change in management.`
+      );
+      benOptions.push(
+        `Hiring stayed positive all year, just never fast enough to erase anxiety over long-term stagnation. Voters who rated current economic conditions negatively broke decisively for ${oppLastName}—and they outnumbered the optimists.`
+      );
+    }
+
+    if (neRace && !neRace.isFlip) {
+      harryOptions.push(
+        `Pause and look at Nebraska’s county numbers: Democrats holding an open Senate seat by riding Douglas and Lancaster counties against a steep statewide headwind is the sort of local candidate effect pollsters almost always miss.`
+      );
+    }
+    if (playerWonPresidency) {
+      if (wonOhio && wonPenn) {
+        harryOptions.push(
+          `We heard for months that blue-collar counties in Ohio and western Pennsylvania were ready to collapse for Democrats. Instead, places like Mahoning and Allegheny held steady while suburban collar counties outside Philadelphia edged slightly bluer.`
+        );
+      }
+      if (wonFlorida && wonVirginia) {
+        harryOptions.push(
+          `Look at Northern Virginia and Florida’s I-4 corridor. Demographic growth in fast-expanding metro counties is shifting these longtime battlegrounds faster than older precinct baselines capture.`
+        );
+      }
+      harryOptions.push(
+        `Down-ballot, Senate Democrats outperformed the top of the ticket across rural and farm-belt counties, salvaging ${demCaucus} seats in a cycle once written off as a guaranteed Republican pickup.`
+      );
+    } else {
+      harryOptions.push(
+        `Check the suburban collar counties around Philadelphia, Detroit, and Northern Virginia. ${oppLastName} ran 3 to 4 points stronger there than John McCain did in 2008—and that suburban swing decided both the White House and key down-ballot margins.`
+      );
+    }
+
+    return [
+      {
+        name: "Nate Silver",
+        initials: "NS",
+        role: "Editor-in-Chief",
+        img: "https://fivethirtyeight.com/wp-content/uploads/2015/07/natesilver2_light.jpg?w=100",
+        text: pick(nateOptions),
+        time: "2:32 a.m."
+      },
+      {
+        name: "Ben Casselman",
+        initials: "BC",
+        role: "Chief Economics Writer",
+        img: "https://fivethirtyeight.com/wp-content/uploads/2015/07/bencasselman2_light.jpg?w=100",
+        text: pick(benOptions),
+        time: "2:45 a.m."
+      },
+      {
+        name: "Harry Enten",
+        initials: "HE",
+        role: "Senior Political Analyst",
+        img: "https://fivethirtyeight.com/wp-content/uploads/2015/07/harryenten_light1.jpg?w=100",
+        text: pick(harryOptions),
+        time: "3:01 a.m."
+      }
+    ];
+  }
+
+  const { houseHtml, senateHtml } = generateDynamicNarratives();
+  const analysts = getAnalystCommentary();
+
+  // balance of power math
+  const houseDemPct = (house.dem / 435) * 100;
+  const houseRepPct = (house.rep / 435) * 100;
+  const dHoldovers = Math.min(30, senate.dem);
+  const rHoldovers = Math.min(37, senate.rep);
+  const dWonTonight = Math.max(0, senate.dem - dHoldovers);
+  const iWonTonight = senate.ind;
+  const rWonTonight = Math.max(0, senate.rep - rHoldovers);
+
+  // state & county info panel
+  function renderStatePanelHtml(rec) {
+    if (!rec) return `<div class="nyt-panel-empty">Select a state on the map to inspect results.</div>`;
+    const winBadgeClass = rec.winnerParty === "R" ? "ctrl-r" : rec.winnerParty === "I" ? "ctrl-i" : "ctrl-d";
+    const rowsHtml = (rec.topCounties || []).map(c => {
+      const isDem = c.simMargin >= 0;
+      const barW = Math.min(100, Math.max(8, Math.abs(c.simMargin) * 1.15));
+      const votesText = c.totalVotes ? `${c.totalVotes.toLocaleString()} votes` : `${c.sharePct.toFixed(1)}% of state`;
+      return `
+        <div class="county-row ${c.flippedFrom2012Senate ? "county-flipped" : ""}">
+          <div class="county-name-col">
+            <span class="county-title">${c.name}</span>
+            <span class="county-share">(${votesText})</span>
+            ${c.flippedFrom2012Senate ? `<span class="flip-tag">Flipped</span>` : ""}
+          </div>
+          <div class="county-bar-col">
+            <div class="county-bar-track">
+              <div class="county-bar-fill ${isDem ? "fill-d" : "fill-r"}" style="width:${barW.toFixed(0)}%;"></div>
             </div>
-        `;
-  });
-  blogHtml += `</div>`;
+          </div>
+          <div class="county-margin-col ${isDem ? "dem-text" : "rep-text"}">
+            ${c.leadParty} +${Math.abs(c.simMargin).toFixed(1)}%
+          </div>
+        </div>`;
+    }).join("");
 
+    return `
+      <div class="nytg-panel-below-grid">
+        <div class="nytg-panel-left">
+          <div class="county-panel-hdr">
+            <div>
+              <div class="nytg-panel-title">${rec.state}</div>
+              <div class="nytg-panel-note">${rec.ratingLabel}${rec.incumbent ? ` · Incumbent: ${rec.incumbent}` : " · Open seat"}</div>
+            </div>
+            <span class="control-pill ${winBadgeClass}">
+              ${rec.isFlip ? `${rec.winnerParty} gain` : `${rec.winnerParty} hold`}
+            </span>
+          </div>
 
+          <table class="nytg-panel-winner" cellpadding="0" cellspacing="0">
+            <thead>
+              <tr>
+                <th class="nytg-panel-candidate">Candidate</th>
+                <th class="nytg-panel-party">Party</th>
+                <th class="nytg-panel-votepct">Pct.</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="nytg-panel-candidate ${rec.winnerParty === "R" ? "nytg-panel-rep-winner" : rec.winnerParty === "I" ? "nytg-panel-ind-winner" : "nytg-panel-dem-winner"}">
+                  ✓ ${rec.winner}
+                </td>
+                <td class="nytg-panel-party">${getPartyWord(rec.winnerParty)}</td>
+                <td class="nytg-panel-votepct"><strong>${rec.winnerPct.toFixed(1)}%</strong></td>
+              </tr>
+              <tr class="nytg-panel-lower-row">
+                <td class="nytg-panel-candidate">${rec.loser}</td>
+                <td class="nytg-panel-party">${getPartyWord(rec.loserParty)}</td>
+                <td class="nytg-panel-votepct">${rec.loserPct.toFixed(1)}%</td>
+              </tr>
+              ${rec.otherPct >= 0.2 ? `
+              <tr class="nytg-panel-lower-row">
+                <td class="nytg-panel-candidate">Others</td>
+                <td class="nytg-panel-party"></td>
+                <td class="nytg-panel-votepct">${rec.otherPct.toFixed(1)}%</td>
+              </tr>` : ""}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="nytg-panel-right">
+          <div class="county-list-hdr">Largest counties</div>
+          <div class="county-list">${rowsHtml}</div>
+        </div>
+      </div>`;
+  }
+
+  // NYT big board
+  const bigBoardHtml = `
+    <div class="nyt-bigboard">
+      ${RATING_ORDER.map(key => {
+        const bucket = SENATE_RATINGS_2012[key];
+        const cards = bucket.states.map(stateName => {
+          const r = findRace(stateName);
+          if (!r) return "";
+          const partyClass = r.winnerParty === "R" ? "bb-rep" : r.winnerParty === "I" ? "bb-ind" : "bb-dem";
+          return `
+            <div class="bb-card ${partyClass} ${r.isFlip ? "bb-flip" : ""}"
+                 tabindex="0"
+                 data-abbr="${r.abbr}"
+                 data-fips="${r.stateFips}">
+              <div class="bb-top">
+                <span class="bb-state">${r.apLabel}${r.incumbent ? `<sup title="Incumbent">*</sup>` : ""}</span>
+                ${r.isFlip
+                  ? `<span class="bb-flip-badge">${r.winnerParty} gain</span>`
+                  : `<span class="bb-check ${partyClass}-text">✓</span>`}
+              </div>
+              <div class="bb-bottom">
+                <span class="bb-name">${r.winnerLast}</span>
+                <span class="bb-margin">+${r.margin.toFixed(1)}%</span>
+              </div>
+            </div>`;
+        }).join("");
+
+        return `
+          <div class="bb-col">
+            <div class="bb-col-hdr ${bucket.hdrClass}">${bucket.label}</div>
+            <div class="bb-col-body">${cards}</div>
+          </div>`;
+      }).join("")}
+    </div>
+    <div class="bb-footnote">* Incumbent running · Click any state to inspect results and counties below.</div>
+  `;
+
+  // senate table
+  const senateTableRows = [...raceRecords]
+    .sort((a, b) => a.state.localeCompare(b.state))
+    .map((r, idx) => {
+      const winnerClass = r.winnerParty === "R" ? "rep-text" : r.winnerParty === "I" ? "ind-text" : "dem-text";
+      const rowClass = idx % 2 === 0 ? "even" : "odd";
+      return `
+        <tr class="${rowClass}" data-abbr="${r.abbr}" data-fips="${r.stateFips}" data-flip="${r.isFlip ? "1" : "0"}" data-margin="${r.margin.toFixed(2)}" data-state="${escAttr(r.state)}">
+          <td class="state-cell">
+            <strong>${r.state}</strong>${r.incumbent ? `<span class="inc-dot" title="Incumbent: ${escAttr(r.incumbent)}">*</span>` : ""}
+            ${r.isFlip ? `<span class="flip-tag">${r.winnerParty} gain</span>` : ""}
+          </td>
+          <td class="rating-cell">${r.ratingLabel}</td>
+          <td class="winner-cell right-align ${winnerClass}">
+            <span class="party-block ${r.winnerParty}"></span>${r.winnerLast} <span class="pct-sub">(${r.winnerPct.toFixed(1)}%)</span>
+          </td>
+          <td class="margin-cell right-align">+${r.margin.toFixed(1)}%</td>
+        </tr>`;
+    }).join("");
+
+  const fullTableHtml = `
+    <div class="table-controls">
+      <div class="filter-group">
+        <button type="button" class="nyt-pill-btn active" data-filter="all">All 33 races</button>
+        <button type="button" class="nyt-pill-btn" data-filter="flips">Flips only (${flips.length})</button>
+        <button type="button" class="nyt-pill-btn" data-filter="close">Close (&lt;5%)</button>
+      </div>
+      <div class="filter-group">
+        <button type="button" class="nyt-pill-btn active" data-sort="state">Sort A–Z</button>
+        <button type="button" class="nyt-pill-btn" data-sort="margin">Closest first</button>
+      </div>
+    </div>
+    <div class="table-wrapper">
+      <table class="results-table" id="nyt_senate_full_table">
+        <thead>
+          <tr>
+            <th>State</th>
+            <th>Pre-election</th>
+            <th class="right-align">Winner</th>
+            <th class="right-align">Margin</th>
+          </tr>
+        </thead>
+        <tbody>${senateTableRows}</tbody>
+      </table>
+    </div>
+  `;
+
+  // 538 live blog
+  const blogHtml = `
+    <div class="blog-section">
+      <div class="fte-masthead">
+        <div class="fte-brand-wrap">
+          <img src="https://static01.nyt.com/images/blogs_v3/thecaucus/thecaucus75.gif"
+               alt="The New York Times Politics" class="nyt-caucus-badge"
+               onerror="this.style.display='none';">
+          <div>
+            <span class="fte-brand">FiveThirtyEight</span>
+            <span class="fte-sub">Nate Silver’s Political Calculus</span>
+          </div>
+        </div>
+        <span class="fte-live-dot">Post-election dispatch</span>
+      </div>
+      ${analysts.map(a => `
+        <div class="blog-post">
+          <div class="blog-meta">
+            <div class="blog-time">${a.time}</div>
+          </div>
+          <div class="blog-content-wrapper">
+            <div class="avatar-wrap">
+              <img src="${a.img}" class="blog-avatar" alt="${a.name}"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="avatar-fallback" style="display:none;">${a.initials}</div>
+            </div>
+            <div class="blog-text">
+              <div class="blog-author">${a.name} <span class="blog-role">· ${a.role}</span></div>
+              <p>${a.text}</p>
+            </div>
+          </div>
+        </div>
+      `).join("")}
+    </div>
+  `;
+
+  // slide HTML
   const slideHtml = `
     <style>
-        #congress_results_slide {
-            padding: 20px 30px;
-            color: #333;
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: #fff;
-            line-height: 1.5;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
+      #congress_results_slide {
+        padding: 20px 30px;
+        color: #222;
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #fff;
+        line-height: 1.48;
+        max-width: 1000px;
+        width: 100%;
+        box-sizing: border-box;
+        margin: 0 auto;
+        text-align: left;
+      }
+      #congress_results_slide *, #congress_results_slide *::before, #congress_results_slide *::after {
+        box-sizing: border-box;
+      }
 
-        #congress_results_slide h2 {
-            font-family: 'Georgia', serif;
-            font-size: 2.2rem;
-            font-weight: 700;
-            margin: 0 0 1rem 0;
-            color: #000;
-            border-bottom: 1px solid #ddd;
-            padding-bottom: 10px;
-        }
+      .nyt-masthead {
+        display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+        border-bottom: 1px solid #d5d5d0; padding-bottom: 8px; margin-bottom: 10px;
+      }
+      .nyt-masthead-left { display: flex; align-items: center; gap: 12px; }
+      .nyt-wordmark { height: 21px; width: auto; display: block; }
+      .nyt-election-badge { height: 22px; width: auto; display: block; border-left: 1px solid #ccc; padding-left: 10px; }
+      .nyt-wordmark-fallback { font-family: 'Georgia', serif; font-weight: bold; font-size: 1.05rem; color: #111; }
+      .nyt-dateline { font-size: 0.76rem; color: #666; }
 
-        /* --- BIG BOARD BARS --- */
-        .chamber-section { margin-bottom: 1.5rem; }
-        .chamber-header {
-            display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 5px;
-        }
-        .chamber-title { font-family: Arial, sans-serif; font-size: 1.4rem; font-weight: bold; }
-        .big-number-row {
-            display: flex; justify-content: space-between;
-            font-family: Arial, sans-serif; font-weight: bold; font-size: 2.5rem; line-height: 1;
-        }
-        .dem-score { color: #004a80; }
-        .rep-score { color: #aa0000; }
-        .delta-sup { font-size: 0.9rem; vertical-align: super; opacity: 0.7; font-family: Arial; }
+      #congress_results_slide h2 {
+        font-family: 'Georgia', serif;
+        font-size: 1.9rem; font-weight: 700;
+        margin: 0 0 14px 0; color: #000; line-height: 1.15;
+      }
 
-        .visual-bar {
-            height: 20px; width: 100%; background: #eee; display: flex; position: relative; border: 1px solid #ccc;
-        }
-        .bar-dem { background-color: #004a80; height: 100%; }
-        .bar-rep { background-color: #aa0000; height: 100%; margin-left: auto;}
-        .threshold-marker { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: #000; z-index: 5; }
+      .bop-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 18px; }
+      .chamber-section { background: #fafaf8; border: 1px solid #e2e2dd; padding: 12px 14px; min-width: 0; }
+      .chamber-header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 4px; gap: 6px; }
+      .chamber-title { font-size: 1.06rem; font-weight: bold; color: #111; }
+      .big-number-row {
+        display: flex; justify-content: space-between; align-items: baseline;
+        font-weight: bold; font-size: 2.15rem; line-height: 1; margin-bottom: 6px;
+      }
+      .dem-score { color: #1f6699; }
+      .rep-score { color: #c4322d; }
+      .delta-sup { font-size: 0.8rem; vertical-align: super; opacity: 0.85; margin-left: 3px; }
+      .control-pill {
+        font-size: 0.7rem; font-weight: bold; padding: 2px 7px; border-radius: 2px; white-space: nowrap;
+      }
+      .ctrl-d { background: #e4eff7; color: #1f6699; border: 1px solid #b8d3e6; }
+      .ctrl-r { background: #fae8e8; color: #c4322d; border: 1px solid #e7b8b6; }
+      .ctrl-i { background: #eaf2e4; color: #4f7339; border: 1px solid #bfd4b2; }
 
-        /* --- GRID --- */
-        .congress_grid { display: grid; grid-template-columns: 1.8fr 1fr; gap: 2rem; margin-top: 1rem; }
+      .threshold-pointer { position: relative; height: 15px; font-size: 0.68rem; color: #444; font-weight: bold; }
+      .threshold-pointer span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
 
-        .narrative-box {
-            font-family: 'Georgia', serif; font-size: 1.05rem; color: #333; margin-bottom: 1.5rem;
-        }
-        .narrative-header {
-            font-family: Arial, sans-serif; font-weight: bold; text-transform: uppercase;
-            font-size: 0.8rem; color: #888; margin-bottom: 0.5rem; border-bottom: 2px solid #333; display: inline-block;
-        }
+      .visual-bar-nyt {
+        height: 20px; width: 100%; background: #eeeeea;
+        display: flex; position: relative; border: 1px solid #c8c8c4;
+      }
+      .bar-dem { background-color: #1f6699; height: 100%; }
+      .bar-rep { background-color: #c4322d; height: 100%; margin-left: auto; }
+      .seg-d-hold { background: #9bbcd4; height: 100%; border-right: 1px solid #fff; }
+      .seg-d-won  { background: #1f6699; height: 100%; }
+      .seg-i-won  { background: #6b9352; height: 100%; border-left: 1px solid #fff; }
+      .seg-r-won  { background: #c4322d; height: 100%; margin-left: auto; }
+      .seg-r-hold { background: #dc9997; height: 100%; border-left: 1px solid #fff; }
+      .threshold-marker { position: absolute; top: -4px; bottom: -4px; width: 2px; background: #111; z-index: 5; }
+      .bar-legend {
+        display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+        font-size: 0.7rem; color: #666; margin-top: 6px;
+      }
+      .legend-swatch { display: inline-block; width: 8px; height: 8px; margin-right: 4px; vertical-align: middle; }
 
-        /* --- TABLE --- */
-        .table-wrapper { border: 1px solid #ddd; background: #fff; }
-        .table-header-st { background: #333; color: white; padding: 5px 10px; font-weight: bold; font-size: 0.85rem; text-transform: uppercase; }
-        .results-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-        .results-table th { text-align: left; padding: 4px 8px; background: #f4f4f4; border-bottom: 1px solid #ccc; font-size: 0.7rem; text-transform: uppercase; color: #666; position: sticky; top: 0; }
-        .results-table td { padding: 4px 8px; border-bottom: 1px solid #eee; }
-        .party-block { display: inline-block; width: 8px; height: 8px; margin-right: 4px; }
-        .party-block.D, .party-block.I { background: #004a80; }
-        .party-block.R { background: #aa0000; }
-        .dem-text { color: #004a80; font-weight: bold; }
-        .rep-text { color: #aa0000; font-weight: bold; }
-        .flip-tag { background: #ffcc00; color: black; font-size: 0.6rem; padding: 0 3px; border-radius: 2px; font-weight: bold; margin-left: 4px; }
-        .right-align { text-align: right; }
+      .board-section { margin: 16px 0 20px 0; }
+      .nyt-subnav-bar {
+        display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+        border-bottom: 2px solid #222; padding-bottom: 6px; margin-bottom: 12px;
+      }
+      .section-bar-title { font-family: 'Georgia', serif; font-size: 1.2rem; font-weight: bold; color: #111; }
+      .view-tabs { display: flex; gap: 4px; flex-wrap: wrap; }
+      .nyt-tab-btn, .nyt-pill-btn {
+        background: #f2f2ef; border: 1px solid #ccc; color: #333;
+        font-family: Arial, sans-serif; font-size: 0.74rem; font-weight: bold;
+        padding: 4px 10px; cursor: pointer; border-radius: 2px;
+      }
+      .nyt-tab-btn.active, .nyt-pill-btn.active {
+        background: #222; color: #fff; border-color: #222;
+      }
 
-        /* --- BLOG SECTION --- */
-        .blog-section { margin-top: 2rem; border-top: 4px solid #000; padding-top: 1rem; }
-        .blog-post { display: flex; margin-bottom: 1.5rem; }
-        .blog-meta { width: 80px; flex-shrink: 0; border-right: 1px solid #eee; margin-right: 15px; }
-        .blog-time { color: #990000; font-weight: bold; font-size: 0.85rem; font-family: Arial, sans-serif; }
+      .nytg-map-box {
+        border: 1px solid #dcdcd7; background: #fff; padding: 10px; position: relative; width: 100%;
+      }
+      .nytg-map-toolbar {
+        display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+        margin-bottom: 8px; padding-bottom: 7px; border-bottom: 1px solid #eaeae5;
+      }
+      .nytg-mode-buttons { display: flex; gap: 4px; }
+      .nytg-mode-btn {
+        background: #f5f5f2; border: 1px solid #ccc; color: #333;
+        font-size: 0.73rem; font-weight: bold; padding: 4px 10px; cursor: pointer; border-radius: 2px;
+      }
+      .nytg-mode-btn.active { background: #222; color: #fff; border-color: #222; }
+      .nytg-zoom-btn {
+        background: #fff; border: 1px solid #bbb; color: #222;
+        font-size: 0.72rem; font-weight: bold; padding: 4px 9px; cursor: pointer; border-radius: 2px;
+      }
+      .nytg-zoom-btn:hover { background: #f2f2ef; }
 
-        .blog-content-wrapper { display: flex; flex-grow: 1; }
-        .blog-avatar { width: 50px; height: 50px; border-radius: 50%; margin-right: 15px; object-fit: cover; border: 1px solid #ccc; }
-        .blog-text { flex-grow: 1; font-family: 'Georgia', serif; font-size: 0.95rem; }
-        .blog-author { font-weight: bold; font-family: Arial, sans-serif; font-size: 0.9rem; color: #333; margin-bottom: 4px; }
-        .blog-role { color: #888; font-weight: normal; font-size: 0.8rem; text-transform: uppercase; }
-        .blog-text p { margin: 0; line-height: 1.4; }
+      .nytg-svg-wrap { position: relative; width: 100%; background: #fff; }
+      #nyt_albers_svg {
+        width: 100%; height: auto; max-height: 520px; display: block; user-select: none;
+      }
+      .map-loading-note { padding: 48px 16px; text-align: center; font-size: 0.84rem; color: #666; }
+      .map-tooltip {
+        position: absolute; pointer-events: none; z-index: 25;
+        background: rgba(255, 255, 255, 0.96); border: 1px solid #888;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.18); padding: 5px 8px;
+        font-size: 0.74rem; color: #111; border-radius: 2px; display: none;
+        white-space: nowrap;
+      }
+      .map-key-strip {
+        display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+        margin-top: 8px; padding-top: 7px; border-top: 1px solid #eaeae5; font-size: 0.7rem; color: #555;
+      }
+      .nyt-key-img { max-height: 28px; width: auto; display: block; }
 
-        @media (max-width: 800px) {
-            .congress_grid { grid-template-columns: 1fr; }
-            .blog-post { flex-direction: column; }
-            .blog-meta { width: 100%; border-right: none; margin-bottom: 5px; border-bottom: 1px solid #eee; }
-        }
+      .county-panel-card {
+        border: 1px solid #d8d8d3; background: #fafaf8; padding: 12px 14px; margin-top: 10px; width: 100%;
+      }
+      .nytg-panel-below-grid {
+        display: grid; grid-template-columns: 1fr 1.35fr; gap: 18px; align-items: start;
+      }
+      .nytg-panel-left, .nytg-panel-right { min-width: 0; }
+      .county-panel-hdr {
+        display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;
+        border-bottom: 1px solid #e0e0da; padding-bottom: 7px; margin-bottom: 8px;
+      }
+      .nytg-panel-title { font-family: 'Georgia', serif; font-size: 1.2rem; font-weight: bold; color: #000; }
+      .nytg-panel-note { font-size: 0.74rem; color: #666; margin-top: 1px; }
+
+      .nytg-panel-winner {
+        width: 100%; border-collapse: collapse; font-size: 0.82rem; background: #fff; border: 1px solid #e4e4df;
+      }
+      .nytg-panel-winner th {
+        text-align: left; font-size: 0.7rem; color: #555; font-weight: bold;
+        border-bottom: 1px solid #ccc; padding: 5px 8px; background: #f4f4f1;
+      }
+      .nytg-panel-winner td { padding: 5px 8px; border-bottom: 1px solid #f0f0ec; }
+      .nytg-panel-votepct { text-align: right; }
+      .nytg-panel-dem-winner { color: #1f6699; font-weight: bold; }
+      .nytg-panel-rep-winner { color: #c4322d; font-weight: bold; }
+      .nytg-panel-ind-winner { color: #537a3d; font-weight: bold; }
+      .nytg-panel-lower-row { color: #555; }
+
+      .county-list-hdr {
+        font-size: 0.76rem; font-weight: bold; color: #333; margin-bottom: 6px;
+        border-bottom: 1px solid #e0e0da; padding-bottom: 4px;
+      }
+      .county-list { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 14px; }
+      .county-row {
+        display: grid; grid-template-columns: 1.45fr 0.7fr 0.65fr; gap: 6px; align-items: center;
+        font-size: 0.74rem; padding: 3px 4px; border-bottom: 1px solid #eaeae5; background: #fff;
+      }
+      .county-flipped { background: #fffbe6; }
+      .county-name-col { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .county-title { font-weight: bold; color: #222; }
+      .county-share { font-weight: normal; color: #777; font-size: 0.67rem; margin-left: 2px; }
+      .county-bar-track { height: 7px; background: #eeeeea; border-radius: 1px; overflow: hidden; }
+      .county-bar-fill { height: 100%; }
+      .fill-d { background: #1f6699; }
+      .fill-r { background: #c4322d; }
+      .county-margin-col { text-align: right; font-weight: bold; font-size: 0.72rem; white-space: nowrap; }
+
+      .nyt-bigboard { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+      .bb-col { min-width: 0; }
+      .bb-col-hdr {
+        font-size: 0.74rem; font-weight: bold;
+        padding: 5px 6px; border-bottom: 2px solid #333;
+        background: #f4f4f1; color: #222; text-align: center;
+      }
+      .hdr-d  { border-bottom-color: #1f6699; }
+      .hdr-ld { border-bottom-color: #7ca8c9; }
+      .hdr-t  { border-bottom-color: #777; background: #eaeae6; }
+      .hdr-lr { border-bottom-color: #d68582; }
+      .hdr-r  { border-bottom-color: #c4322d; }
+      .bb-col-body { display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+      .bb-card {
+        padding: 4px 6px; border: 1px solid #e2e2de; border-left-width: 3px;
+        background: #fff; font-size: 0.75rem; line-height: 1.25; cursor: pointer;
+      }
+      .bb-card:hover { background: #f3f6f9; }
+      .bb-dem { border-left-color: #1f6699; }
+      .bb-rep { border-left-color: #c4322d; }
+      .bb-ind { border-left-color: #6b9352; }
+      .bb-flip { background: #fff9db; border-color: #e6cf73; }
+      .bb-top, .bb-bottom { display: flex; justify-content: space-between; align-items: center; }
+      .bb-state { font-weight: bold; color: #111; font-size: 0.74rem; }
+      .bb-name { color: #333; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 66%; }
+      .bb-margin { color: #666; font-size: 0.68rem; }
+      .bb-check { font-weight: bold; font-size: 0.72rem; }
+      .bb-dem-text { color: #1f6699; }
+      .bb-rep-text { color: #c4322d; }
+      .bb-ind-text { color: #6b9352; }
+      .bb-flip-badge {
+        background: #f5d142; color: #000; font-size: 0.62rem;
+        font-weight: bold; padding: 1px 4px; border-radius: 2px;
+      }
+      .bb-footnote { font-size: 0.72rem; color: #666; margin-top: 6px; }
+
+      .table-controls { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+      .filter-group { display: flex; gap: 4px; flex-wrap: wrap; }
+      .table-wrapper { border: 1px solid #d8d8d4; background: #fff; max-height: 360px; overflow-y: auto; }
+      .results-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+      .results-table th {
+        text-align: left; padding: 6px 10px; background: #f4f4f1;
+        border-bottom: 1px solid #ccc; font-size: 0.72rem;
+        color: #444; position: sticky; top: 0; z-index: 2;
+      }
+      .results-table td { padding: 5px 10px; border-bottom: 1px solid #eee; cursor: pointer; }
+      .results-table tr:hover td { background: #f2f5f8; }
+      .results-table tr.odd { background: #fbfbfa; }
+      .rating-cell { color: #666; font-size: 0.75rem; }
+      .pct-sub { color: #666; font-weight: normal; font-size: 0.74rem; }
+      .inc-dot { color: #555; font-weight: bold; margin-left: 2px; }
+      .party-block { display: inline-block; width: 8px; height: 8px; margin-right: 5px; }
+      .party-block.D { background: #1f6699; }
+      .party-block.I { background: #6b9352; }
+      .party-block.R { background: #c4322d; }
+      .dem-text { color: #1f6699; font-weight: bold; }
+      .rep-text { color: #c4322d; font-weight: bold; }
+      .ind-text { color: #537a3d; font-weight: bold; }
+      .flip-tag {
+        background: #f5d142; color: #000; font-size: 0.62rem;
+        padding: 1px 4px; border-radius: 2px; font-weight: bold; margin-left: 4px;
+      }
+      .right-align { text-align: right; }
+
+      .narrative-rows {
+        display: flex; flex-direction: column; gap: 18px;
+        margin-top: 20px; border-top: 2px solid #222; padding-top: 16px;
+      }
+      .narrative-row {
+        font-family: 'Georgia', serif; font-size: 1rem; color: #262626;
+        padding-bottom: 14px; border-bottom: 1px solid #e4e4df;
+      }
+      .narrative-row:last-child { border-bottom: none; padding-bottom: 0; }
+      .narrative-row p { margin: 0 0 10px 0; line-height: 1.56; }
+      .narrative-row p:last-child { margin-bottom: 0; }
+      .narrative-header {
+        font-family: Arial, sans-serif; font-weight: bold;
+        font-size: 0.88rem; color: #111;
+        margin-bottom: 8px; border-left: 3px solid #1f6699; padding-left: 8px;
+      }
+      .narrative-header.senate-hdr { border-left-color: #c4322d; }
+
+      .blog-section { margin-top: 18px; border-top: 4px solid #000; padding-top: 10px; }
+      .fte-masthead {
+        display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+        margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px solid #ddd;
+      }
+      .fte-brand-wrap { display: flex; align-items: center; gap: 10px; }
+      .nyt-caucus-badge { width: 34px; height: 34px; border: 1px solid #ddd; object-fit: cover; }
+      .fte-brand { font-weight: bold; font-size: 1.05rem; color: #111; margin-right: 6px; }
+      .fte-sub { font-family: 'Georgia', serif; font-style: italic; font-size: 0.85rem; color: #666; }
+      .fte-live-dot { font-size: 0.74rem; font-weight: bold; color: #990000; }
+
+      .blog-post { display: flex; margin-bottom: 16px; }
+      .blog-meta { width: 76px; flex-shrink: 0; border-right: 1px solid #e6e6e2; margin-right: 14px; }
+      .blog-time { color: #990000; font-weight: bold; font-size: 0.8rem; }
+      .blog-content-wrapper { display: flex; flex-grow: 1; }
+      .avatar-wrap { width: 46px; height: 46px; margin-right: 14px; flex-shrink: 0; }
+      .blog-avatar { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 1px solid #ccc; display: block; }
+      .avatar-fallback {
+        width: 46px; height: 46px; border-radius: 50%; background: #2c4a63; color: #fff;
+        font-weight: bold; font-size: 0.85rem; align-items: center; justify-content: center;
+      }
+      .blog-text { flex-grow: 1; font-family: 'Georgia', serif; font-size: 0.94rem; }
+      .blog-author { font-weight: bold; font-family: Arial, sans-serif; font-size: 0.88rem; color: #222; margin-bottom: 3px; }
+      .blog-role { color: #777; font-weight: normal; font-size: 0.78rem; }
+      .blog-text p { margin: 0; line-height: 1.46; }
+
+      @media (max-width: 800px) {
+        .bop-grid, .nytg-panel-below-grid, .county-list { grid-template-columns: 1fr; }
+        .nyt-bigboard { grid-template-columns: repeat(2, 1fr); }
+        .blog-post { flex-direction: column; }
+        .blog-meta { width: 100%; border-right: none; margin-bottom: 4px; border-bottom: 1px solid #eee; padding-bottom: 2px; }
+      }
     </style>
 
     <div id="congress_results_slide">
-        <h2>In other news...</h2>
+      <div class="nyt-masthead">
+        <div class="nyt-masthead-left">
+          <img src="https://static01.nyt.com/images/misc/nytlogo152x23.gif"
+               alt="The New York Times" class="nyt-wordmark"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+          <span class="nyt-wordmark-fallback" style="display:none;">The New York Times</span>
+          <img src="https://static01.nyt.com/projects/assets/election_2012/images/updated-election.png?1352168476"
+               alt="Election 2012" class="nyt-election-badge"
+               onerror="this.style.display='none';">
+        </div>
+        <span class="nyt-dateline">NYTIMES.COM</span>
+      </div>
 
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
-            <div class="chamber-section">
-                <div class="chamber-header"><span class="chamber-title">House</span> <span style="font-size:0.8rem; color:#666;">218 to win</span></div>
-                <div class="big-number-row">
-                    <span class="dem-score">${house.dem}<span class="delta-sup">${fmtDelta(houseG.dem)}</span></span>
-                    <span class="rep-score">${house.rep}<span class="delta-sup">${fmtDelta(houseG.rep)}</span></span>
-                </div>
-                <div class="visual-bar">
-                    <div class="bar-dem" style="width: ${houseDemPct}%"></div>
-                    <div class="threshold-marker"></div>
-                    <div class="bar-rep" style="width: ${houseRepPct}%"></div>
-                </div>
-            </div>
-            <div class="chamber-section">
-                <div class="chamber-header"><span class="chamber-title">Senate</span> <span style="font-size:0.8rem; color:#666;">50 to control</span></div>
-                <div class="big-number-row">
-                    <span class="dem-score">${senate.dem + senate.ind}<span class="delta-sup">${fmtDelta(senateG.dem_caucus)}</span></span>
-                    <span class="rep-score">${senate.rep}<span class="delta-sup">${fmtDelta(senateG.rep)}</span></span>
-                </div>
-                <div class="visual-bar">
-                    <div class="bar-dem" style="width: ${senateDemPct}%"></div>
-                    <div class="threshold-marker"></div>
-                    <div class="bar-rep" style="width: ${senateRepPct}%"></div>
-                </div>
-            </div>
+      <h2>In other news...</h2>
+
+      <div class="bop-grid">
+        <div class="chamber-section">
+          <div class="chamber-header">
+            <span class="chamber-title">House of Representatives</span>
+            <span class="control-pill ${house.dem >= 218 ? "ctrl-d" : "ctrl-r"}">
+              ${house.dem >= 218 ? "Democrats win control" : "Republicans hold"}
+            </span>
+          </div>
+          <div class="big-number-row">
+            <span class="dem-score">${house.dem}<span class="delta-sup">${fmtDelta(houseG.dem)}</span></span>
+            <span class="rep-score">${house.rep}<span class="delta-sup">${fmtDelta(houseG.rep)}</span></span>
+          </div>
+          <div class="threshold-pointer"><span style="left: 50.1%;">▼ 218 to win</span></div>
+          <div class="visual-bar-nyt">
+            <div class="bar-dem" style="width: ${houseDemPct.toFixed(2)}%"></div>
+            <div class="threshold-marker" style="left: 50.1%;"></div>
+            <div class="bar-rep" style="width: ${houseRepPct.toFixed(2)}%"></div>
+          </div>
+          <div class="bar-legend">
+            <span><span class="legend-swatch" style="background:#1f6699;"></span>Democrats (${house.dem})</span>
+            <span>435 total seats</span>
+            <span><span class="legend-swatch" style="background:#c4322d;"></span>Republicans (${house.rep})</span>
+          </div>
         </div>
 
-        <div class="congress_grid">
-            <div>
-                <div class="narrative-box">
-                    <div class="narrative-header">House Analysis</div>
-                    <div>${houseNarrative}</div>
-                </div>
-                <div class="narrative-box">
-                    <div class="narrative-header">Senate Analysis</div>
-                    <div>${senateNarrative}</div>
-                </div>
-            </div>
+        <div class="chamber-section">
+          <div class="chamber-header">
+            <span class="chamber-title">United States Senate</span>
+            <span class="control-pill ${demsKeepSenate ? "ctrl-d" : "ctrl-r"}">
+              ${isFiftyFiftyTie
+                ? (playerWonPresidency ? "Dem. hold (VP tiebreak)" : "Rep. control (VP tiebreak)")
+                : (demsKeepSenate ? "Democrats hold" : "Republicans win control")}
+            </span>
+          </div>
+          <div class="big-number-row">
+            <span class="dem-score">${demCaucus}<span class="delta-sup">${fmtDelta(senateG.dem_caucus)}</span></span>
+            <span class="rep-score">${senate.rep}<span class="delta-sup">${fmtDelta(senateG.rep)}</span></span>
+          </div>
+          <div class="threshold-pointer">
+            <span style="left: ${senateControlThreshold}%;">▼ ${senateControlThreshold} for Dem. control</span>
+          </div>
+          <div class="visual-bar-nyt">
+            <div class="seg-d-hold" style="width: ${dHoldovers}%" title="30 Democrats not up for election"></div>
+            <div class="seg-d-won"  style="width: ${dWonTonight}%" title="${dWonTonight} Democratic seats won tonight"></div>
+            <div class="seg-i-won"  style="width: ${iWonTonight}%" title="${iWonTonight} Independent(s) caucusing Democratic"></div>
+            <div class="threshold-marker" style="left: ${senateControlThreshold}%;"></div>
+            <div class="seg-r-won"  style="width: ${rWonTonight}%" title="${rWonTonight} Republican seats won tonight"></div>
+            <div class="seg-r-hold" style="width: ${rHoldovers}%" title="37 Republicans not up for election"></div>
+          </div>
+          <div class="bar-legend">
+            <span><span class="legend-swatch" style="background:#9bbcd4;"></span>Not up (${dHoldovers}D / ${rHoldovers}R)</span>
+            <span><span class="legend-swatch" style="background:#1f6699;"></span>Won (${dWonTonight}D)</span>
+            ${iWonTonight > 0 ? `<span><span class="legend-swatch" style="background:#6b9352;"></span>Ind. (${iWonTonight})</span>` : ""}
+            <span><span class="legend-swatch" style="background:#c4322d;"></span>Won (${rWonTonight}R)</span>
+          </div>
+        </div>
+      </div>
 
-            <div class="table-wrapper">
-                <div class="table-header-st">Key Senate Races</div>
-                ${senateRacesHtml}
-            </div>
+      <div class="board-section">
+        <div class="nyt-subnav-bar">
+          <div class="section-bar-title">Senate map &amp; The Big Board</div>
+          <div class="view-tabs">
+            <button type="button" class="nyt-tab-btn active" data-view="map">Map</button>
+            <button type="button" class="nyt-tab-btn" data-view="board">Big Board</button>
+            <button type="button" class="nyt-tab-btn" data-view="table">Full table</button>
+          </div>
         </div>
 
-        <div style="font-family: Arial; font-weight: bold; font-size: 1.1rem; margin-top: 2rem; margin-bottom: 0.5rem;">
-            FiveThirtyEight Live Analysis
+        <div id="nyt_view_map">
+          <div class="nytg-map-box">
+            <div class="nytg-map-toolbar">
+              <div class="nytg-mode-buttons">
+                <button type="button" class="nytg-mode-btn active" data-mapmode="states">States</button>
+                <button type="button" class="nytg-mode-btn" data-mapmode="counties">Counties</button>
+                <button type="button" class="nytg-mode-btn" data-mapmode="bubbles">Size of lead</button>
+              </div>
+              <button type="button" class="nytg-zoom-btn" id="nyt_zoom_reset" style="display:none;">Zoom to U.S.</button>
+            </div>
+
+            <div class="nytg-svg-wrap" id="nyt_svg_wrap">
+              <div class="map-loading-note" id="nyt_map_loading">Loading U.S. state &amp; county map…</div>
+              <svg id="nyt_albers_svg" viewBox="0 0 975 610" style="display:none;" aria-label="United States Senate results map">
+                <g id="nyt_states_layer"></g>
+                <g id="nyt_counties_layer" style="display:none;"></g>
+                <g id="nyt_state_outlines_layer" pointer-events="none"></g>
+                <g id="nyt_bubbles_layer" style="display:none;"></g>
+                <g id="nyt_labels_layer" pointer-events="none"></g>
+              </svg>
+              <div class="map-tooltip" id="nyt_map_tooltip"></div>
+            </div>
+
+            <div class="map-key-strip">
+              <img src="https://static01.nyt.com/newsgraphics/2012/elections/map-keys/senate-511-key.png"
+                   alt="Senate margin key" class="nyt-key-img"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div style="display:none; gap:10px; flex-wrap:wrap; align-items:center;">
+                <span><span class="legend-swatch" style="background:#1d6396;"></span>Dem. &ge;15%</span>
+                <span><span class="legend-swatch" style="background:#5290b9;"></span>5–15%</span>
+                <span><span class="legend-swatch" style="background:#9dc1d9;"></span>&lt;5%</span>
+                <span><span class="legend-swatch" style="background:#e69e9c;"></span>Rep. &lt;5%</span>
+                <span><span class="legend-swatch" style="background:#d45b57;"></span>5–15%</span>
+                <span><span class="legend-swatch" style="background:#b82622;"></span>&ge;15%</span>
+                <span><span class="legend-swatch" style="background:#6b9352;"></span>Ind.</span>
+              </div>
+              <span>Click any contested state to zoom in</span>
+            </div>
+          </div>
+
+          <!-- STATE INFO PANEL BELOW THIS MAP -->
+          <div class="county-panel-card" id="nyt_county_panel">
+            ${renderStatePanelHtml(defaultFocusRace)}
+          </div>
         </div>
-        ${blogHtml}
-    </div>`;
+
+        <div id="nyt_view_board" style="display:none;">
+          ${bigBoardHtml}
+          <div class="county-panel-card" id="nyt_board_county_panel">
+            ${renderStatePanelHtml(defaultFocusRace)}
+          </div>
+        </div>
+
+        <div id="nyt_view_table" style="display:none;">
+          ${fullTableHtml}
+        </div>
+      </div>
+
+      <div class="narrative-rows">
+        <div class="narrative-row">
+          <div class="narrative-header">House analysis</div>
+          ${houseHtml}
+        </div>
+        <div class="narrative-row">
+          <div class="narrative-header senate-hdr">Senate analysis</div>
+          ${senateHtml}
+        </div>
+      </div>
+
+      ${blogHtml}
+    </div>
+  `;
 
   const insertionIndex = 1;
   E.pages.splice(insertionIndex, 0, slideHtml);
@@ -24940,14 +25723,479 @@ function generateAndPushCongressSlide() {
       delete E.executable[idx];
     }
   }
-  E.executable[insertionIndex] = () => {
-    E.image = 'https://static01.nyt.com/images/2008/03/08/us/09obama.2-650.jpg?quality=100&auto=webp&disable=upscale';
 
-    if (typeof setImage === 'function') {
+  E.executable[insertionIndex] = () => {
+    E.image = "https://static01.nyt.com/images/2008/03/08/us/09obama.2-650.jpg?quality=100&auto=webp&disable=upscale";
+
+    if (typeof setImage === "function") {
       setImage(E.image);
     } else {
       const img = document.querySelector(".person_image");
       if (img) img.src = E.image;
+    }
+
+    const root = document.getElementById("congress_results_slide");
+    if (!root || root.dataset.nytBound === "1") return;
+    root.dataset.nytBound = "1";
+
+    const viewMap = root.querySelector("#nyt_view_map");
+    const viewBoard = root.querySelector("#nyt_view_board");
+    const viewTable = root.querySelector("#nyt_view_table");
+    const mapCountyPanel = root.querySelector("#nyt_county_panel");
+    const boardCountyPanel = root.querySelector("#nyt_board_county_panel");
+
+    const svgEl = root.querySelector("#nyt_albers_svg");
+    const statesLayer = root.querySelector("#nyt_states_layer");
+    const countiesLayer = root.querySelector("#nyt_counties_layer");
+    const outlinesLayer = root.querySelector("#nyt_state_outlines_layer");
+    const bubblesLayer = root.querySelector("#nyt_bubbles_layer");
+    const labelsLayer = root.querySelector("#nyt_labels_layer");
+    const loadingNote = root.querySelector("#nyt_map_loading");
+    const zoomResetBtn = root.querySelector("#nyt_zoom_reset");
+    const tooltipEl = root.querySelector("#nyt_map_tooltip");
+
+    let currentMode = "states";
+    let zoomedStateFips = null;
+    let activeAbbr = defaultFocusRace ? defaultFocusRace.abbr : null;
+    const stateGeoMeta = {};
+
+    function getMarginFill(party, absMargin) {
+      if (party === "I") return absMargin >= 15 ? "#5f8c47" : "#88ac71";
+      if (party === "R") {
+        if (absMargin >= 15) return "#b82622";
+        if (absMargin >= 5) return "#d45b57";
+        return "#e69e9c";
+      }
+      if (absMargin >= 15) return "#1d6396";
+      if (absMargin >= 5) return "#5290b9";
+      return "#9dc1d9";
+    }
+
+    const refreshStatePanels = (abbr) => {
+      const rec = raceByAbbr[abbr];
+      if (!rec) return;
+      const html = renderStatePanelHtml(rec);
+      if (mapCountyPanel) mapCountyPanel.innerHTML = html;
+      if (boardCountyPanel) boardCountyPanel.innerHTML = html;
+    };
+
+    const switchView = (target) => {
+      root.querySelectorAll(".nyt-tab-btn").forEach(b => b.classList.toggle("active", b.dataset.view === target));
+      if (viewMap) viewMap.style.display = target === "map" ? "block" : "none";
+      if (viewBoard) viewBoard.style.display = target === "board" ? "block" : "none";
+      if (viewTable) viewTable.style.display = target === "table" ? "block" : "none";
+    };
+
+    const setMapMode = (mode) => {
+      currentMode = mode;
+      root.querySelectorAll(".nytg-mode-btn").forEach(b => b.classList.toggle("active", b.dataset.mapmode === mode));
+      if (!statesLayer || !countiesLayer || !bubblesLayer) return;
+
+      if (mode === "counties") {
+        statesLayer.style.display = "none";
+        countiesLayer.style.display = "block";
+        bubblesLayer.style.display = "none";
+      } else if (mode === "bubbles") {
+        statesLayer.style.display = "block";
+        countiesLayer.style.display = "none";
+        bubblesLayer.style.display = "block";
+        statesLayer.querySelectorAll("path").forEach(p => {
+          p.setAttribute("fill", p.dataset.contested === "1" ? "#f3f3ef" : "#e5e5e2");
+        });
+      } else {
+        statesLayer.style.display = "block";
+        countiesLayer.style.display = "none";
+        bubblesLayer.style.display = "none";
+        statesLayer.querySelectorAll("path").forEach(p => {
+          p.setAttribute("fill", p.dataset.baseFill || "#e5e5e2");
+        });
+      }
+    };
+
+    const zoomToState = (stateFips) => {
+      if (!svgEl || !stateFips || !stateGeoMeta[stateFips]) {
+        zoomedStateFips = null;
+        if (svgEl) svgEl.setAttribute("viewBox", "0 0 975 610");
+        if (zoomResetBtn) zoomResetBtn.style.display = "none";
+        return;
+      }
+      zoomedStateFips = stateFips;
+      const { minX, minY, maxX, maxY } = stateGeoMeta[stateFips];
+      const pad = 18;
+      let w = Math.max(85, (maxX - minX) + pad * 2);
+      let h = Math.max(55, (maxY - minY) + pad * 2);
+      const targetRatio = 975 / 610;
+      if (w / h > targetRatio) h = w / targetRatio;
+      else w = h * targetRatio;
+      const cx = (minX + maxX) / 2;
+      const cy = (minY + maxY) / 2;
+      svgEl.setAttribute("viewBox", `${(cx - w / 2).toFixed(1)} ${(cy - h / 2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`);
+      if (zoomResetBtn) zoomResetBtn.style.display = "inline-block";
+    };
+
+    const selectStateByAbbr = (abbr, shouldZoom = false) => {
+      const rec = raceByAbbr[abbr];
+      if (!rec) return;
+      activeAbbr = abbr;
+      refreshStatePanels(abbr);
+
+      if (outlinesLayer) {
+        outlinesLayer.querySelectorAll("path").forEach(p => {
+          const active = p.dataset.fips === rec.stateFips;
+          p.setAttribute("stroke", active ? "#111" : "#fff");
+          p.setAttribute("stroke-width", active ? "2" : "0.9");
+        });
+      }
+      if (shouldZoom && rec.stateFips) {
+        zoomToState(rec.stateFips);
+        if (currentMode === "states") setMapMode("counties");
+      }
+    };
+
+    function decodeTopoJson(topo) {
+      const sx = topo.transform ? topo.transform.scale[0] : 1;
+      const sy = topo.transform ? topo.transform.scale[1] : 1;
+      const tx = topo.transform ? topo.transform.translate[0] : 0;
+      const ty = topo.transform ? topo.transform.translate[1] : 0;
+
+      const decodedArcs = topo.arcs.map(arc => {
+        let x = 0, y = 0;
+        return arc.map(pt => {
+          x += pt[0];
+          y += pt[1];
+          return [x * sx + tx, y * sy + ty];
+        });
+      });
+
+      const stitchRing = (arcIdxs) => {
+        const coords = [];
+        for (let i = 0; i < arcIdxs.length; i++) {
+          const idx = arcIdxs[i];
+          const arc = idx < 0 ? decodedArcs[~idx].slice().reverse() : decodedArcs[idx];
+          for (let j = i === 0 ? 0 : 1; j < arc.length; j++) {
+            coords.push(arc[j]);
+          }
+        }
+        return coords;
+      };
+
+      const ringMetrics = (pts) => {
+        let area = 0, cx = 0, cy = 0;
+        let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+        for (let i = 0; i < pts.length; i++) {
+          const [x0, y0] = pts[i];
+          const [x1, y1] = pts[(i + 1) % pts.length];
+          if (x0 < minX) minX = x0;
+          if (y0 < minY) minY = y0;
+          if (x0 > maxX) maxX = x0;
+          if (y0 > maxY) maxY = y0;
+          const cross = x0 * y1 - x1 * y0;
+          area += cross;
+          cx += (x0 + x1) * cross;
+          cy += (y0 + y1) * cross;
+        }
+        area *= 0.5;
+        if (Math.abs(area) < 1e-4) {
+          return { area: 0, cx: (minX + maxX) / 2, cy: (minY + maxY) / 2, minX, minY, maxX, maxY };
+        }
+        return { area: Math.abs(area), cx: cx / (6 * area), cy: cy / (6 * area), minX, minY, maxX, maxY };
+      };
+
+      const geomToPathAndBox = (geom) => {
+        const polygons = geom.type === "Polygon" ? [geom.arcs] : geom.type === "MultiPolygon" ? geom.arcs : [];
+        let d = "";
+        let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+        let bestArea = -1, bestCx = 0, bestCy = 0;
+
+        polygons.forEach(polyArcs => {
+          polyArcs.forEach((ringIdxs, rIdx) => {
+            const pts = stitchRing(ringIdxs);
+            if (!pts.length) return;
+            d += `M${pts[0][0].toFixed(1)},${pts[0][1].toFixed(1)}`;
+            for (let i = 1; i < pts.length; i++) {
+              d += `L${pts[i][0].toFixed(1)},${pts[i][1].toFixed(1)}`;
+            }
+            d += "Z";
+
+            if (rIdx === 0) {
+              const m = ringMetrics(pts);
+              if (m.minX < minX) minX = m.minX;
+              if (m.minY < minY) minY = m.minY;
+              if (m.maxX > maxX) maxX = m.maxX;
+              if (m.maxY > maxY) maxY = m.maxY;
+              if (m.area > bestArea) {
+                bestArea = m.area;
+                bestCx = m.cx;
+                bestCy = m.cy;
+              }
+            }
+          });
+        });
+        return { d, minX, minY, maxX, maxY, cx: bestCx, cy: bestCy };
+      };
+
+      return { geomToPathAndBox };
+    }
+
+    function showTooltip(ev, html) {
+      if (!tooltipEl || !svgEl) return;
+      const wrapRect = svgEl.parentElement.getBoundingClientRect();
+      tooltipEl.innerHTML = html;
+      tooltipEl.style.display = "block";
+      const left = Math.min(wrapRect.width - tooltipEl.offsetWidth - 8, Math.max(6, ev.clientX - wrapRect.left + 12));
+      const top = Math.max(6, ev.clientY - wrapRect.top - 30);
+      tooltipEl.style.left = `${left}px`;
+      tooltipEl.style.top = `${top}px`;
+    }
+
+    function hideTooltip() {
+      if (tooltipEl) tooltipEl.style.display = "none";
+    }
+
+    function renderGeographicMap(topo, countySimByFips) {
+      const SVG_NS = "http://www.w3.org/2000/svg";
+      const { geomToPathAndBox } = decodeTopoJson(topo);
+
+      statesLayer.innerHTML = "";
+      countiesLayer.innerHTML = "";
+      outlinesLayer.innerHTML = "";
+      bubblesLayer.innerHTML = "";
+      labelsLayer.innerHTML = "";
+
+      const stateGeoms = topo.objects?.states?.geometries || [];
+      const countyGeoms = topo.objects?.counties?.geometries || [];
+
+      // states, outlines, lead bubbles, and AP labels
+      stateGeoms.forEach(g => {
+        const fips = String(g.id).padStart(2, "0");
+        const sInfo = STATE_FIPS[fips];
+        if (!sInfo) return;
+
+        const { d, minX, minY, maxX, maxY, cx, cy } = geomToPathAndBox(g);
+        if (!d) return;
+        stateGeoMeta[fips] = { minX, minY, maxX, maxY, cx, cy };
+
+        const rec = raceByStateFips[fips];
+        const baseFill = rec ? getMarginFill(rec.winnerParty, rec.margin) : "#e5e5e2";
+
+        const sPath = document.createElementNS(SVG_NS, "path");
+        sPath.setAttribute("d", d);
+        sPath.setAttribute("fill", baseFill);
+        sPath.setAttribute("stroke", "#fff");
+        sPath.setAttribute("stroke-width", "0.9");
+        sPath.setAttribute("vector-effect", "non-scaling-stroke");
+        sPath.dataset.fips = fips;
+        sPath.dataset.baseFill = baseFill;
+        sPath.dataset.contested = rec ? "1" : "0";
+        sPath.style.cursor = rec ? "pointer" : "default";
+
+        sPath.addEventListener("mousemove", (ev) => {
+          if (rec) {
+            showTooltip(ev, `<strong>${rec.state}</strong> · ${rec.winnerLast} (${rec.winnerParty}) +${rec.margin.toFixed(1)}%${rec.isFlip ? " · <strong>Flip</strong>" : ""}`);
+          } else {
+            showTooltip(ev, `<strong>${sInfo.name}</strong> · No 2012 Senate race`);
+          }
+        });
+        sPath.addEventListener("mouseleave", hideTooltip);
+        if (rec) {
+          sPath.addEventListener("click", () => selectStateByAbbr(rec.abbr, true));
+        }
+        statesLayer.appendChild(sPath);
+
+        const oPath = document.createElementNS(SVG_NS, "path");
+        oPath.setAttribute("d", d);
+        oPath.setAttribute("fill", "none");
+        oPath.setAttribute("stroke", rec && activeAbbr === rec.abbr ? "#111" : "#fff");
+        oPath.setAttribute("stroke-width", rec && activeAbbr === rec.abbr ? "2" : "0.9");
+        oPath.setAttribute("vector-effect", "non-scaling-stroke");
+        oPath.dataset.fips = fips;
+        outlinesLayer.appendChild(oPath);
+
+        if (rec) {
+          const r = Math.max(5, Math.min(28, 4.5 + Math.sqrt(rec.margin) * 3.1));
+          const circ = document.createElementNS(SVG_NS, "circle");
+          circ.setAttribute("cx", cx.toFixed(1));
+          circ.setAttribute("cy", cy.toFixed(1));
+          circ.setAttribute("r", r.toFixed(1));
+          circ.setAttribute("fill", rec.winnerParty === "R" ? "#c4322d" : rec.winnerParty === "I" ? "#6b9352" : "#1f6699");
+          circ.setAttribute("fill-opacity", "0.78");
+          circ.setAttribute("stroke", rec.isFlip ? "#f5d142" : "#fff");
+          circ.setAttribute("stroke-width", rec.isFlip ? "2.2" : "1.1");
+          circ.style.cursor = "pointer";
+          circ.addEventListener("mousemove", (ev) => {
+            showTooltip(ev, `<strong>${rec.state}</strong> · ${rec.winnerLast} (${rec.winnerParty}) +${rec.margin.toFixed(1)}%`);
+          });
+          circ.addEventListener("mouseleave", hideTooltip);
+          circ.addEventListener("click", () => selectStateByAbbr(rec.abbr, true));
+          bubblesLayer.appendChild(circ);
+
+          if ((maxX - minX) > 28 && (maxY - minY) > 22) {
+            const lbl = document.createElementNS(SVG_NS, "text");
+            lbl.setAttribute("x", cx.toFixed(1));
+            lbl.setAttribute("y", (cy + 3).toFixed(1));
+            lbl.setAttribute("text-anchor", "middle");
+            lbl.setAttribute("font-size", "9.5");
+            lbl.setAttribute("font-family", "Arial, sans-serif");
+            lbl.setAttribute("font-weight", "bold");
+            lbl.setAttribute("fill", "#fff");
+            lbl.setAttribute("stroke", "rgba(0,0,0,0.35)");
+            lbl.setAttribute("stroke-width", "2.2");
+            lbl.setAttribute("paint-order", "stroke");
+            lbl.textContent = rec.apLabel;
+            labelsLayer.appendChild(lbl);
+          }
+        }
+      });
+
+      // render counties using our logit swing + raking
+      const cFrag = document.createDocumentFragment();
+      countyGeoms.forEach(g => {
+        const cFips = String(g.id).padStart(5, "0");
+        const stFips = cFips.slice(0, 2);
+        const rec = raceByStateFips[stFips];
+        const { d } = geomToPathAndBox(g);
+        if (!d) return;
+
+        let cFill = "#eaeae8";
+        let cStroke = "#d8d8d4";
+        let tooltipHtml = null;
+
+        if (rec) {
+          const sim = countySimByFips ? countySimByFips[cFips] : null;
+          if (sim) {
+            cFill = getMarginFill(sim.party, Math.abs(sim.margin));
+            cStroke = "rgba(255,255,255,0.45)";
+            tooltipHtml = `<strong>${sim.name}, ${rec.apLabel}</strong> · ${sim.party} +${Math.abs(sim.margin).toFixed(1)}% (${sim.totalVotes.toLocaleString()} votes)${sim.flippedFrom2012Senate ? " · <strong>Flipped vs. 2012</strong>" : ""}`;
+          } else {
+            // fallback if offline
+            cFill = getMarginFill(rec.winnerParty, rec.margin);
+            cStroke = "rgba(255,255,255,0.45)";
+            const cName = g.properties?.name || "County";
+            tooltipHtml = `<strong>${cName}, ${rec.apLabel}</strong> · ${rec.winnerParty} +${rec.margin.toFixed(1)}%`;
+          }
+        }
+
+        const cPath = document.createElementNS(SVG_NS, "path");
+        cPath.setAttribute("d", d);
+        cPath.setAttribute("fill", cFill);
+        cPath.setAttribute("stroke", cStroke);
+        cPath.setAttribute("stroke-width", "0.35");
+        cPath.setAttribute("vector-effect", "non-scaling-stroke");
+
+        if (rec && tooltipHtml) {
+          cPath.style.cursor = "pointer";
+          cPath.addEventListener("mousemove", (ev) => showTooltip(ev, tooltipHtml));
+          cPath.addEventListener("mouseleave", hideTooltip);
+          cPath.addEventListener("click", () => selectStateByAbbr(rec.abbr, zoomedStateFips !== stFips));
+        }
+        cFrag.appendChild(cPath);
+      });
+      countiesLayer.appendChild(cFrag);
+
+      if (loadingNote) loadingNote.style.display = "none";
+      if (svgEl) svgEl.style.display = "block";
+    }
+
+    // load topology + 2012 county baselines
+    const loadTopo = window.__usAtlasAlbers10m
+      ? Promise.resolve(window.__usAtlasAlbers10m)
+      : (window.MW_COUNTIES_TOPO
+          ? Promise.resolve(window.MW_COUNTIES_TOPO)
+          : fetch("https://cdn.jsdelivr.net/npm/us-atlas@3/counties-albers-10m.json").then(r => {
+              if (!r.ok) throw new Error("Topology fetch failed");
+              return r.json();
+            })).then(t => (window.__usAtlasAlbers10m = t));
+
+    const loadCounties = window.__countyResults2012
+      ? Promise.resolve(window.__countyResults2012)
+      : fetch("https://raw.githubusercontent.com/StrawberryMaster/StrawberryMaster.github.io/refs/heads/master/scripts/county_results_2012.min.json")
+          .then(r => (r.ok ? r.json() : null))
+          .then(data => (window.__countyResults2012 = data))
+          .catch(() => null);
+
+    Promise.all([loadTopo, loadCounties])
+      .then(([topo, rawCounties]) => {
+        const countySimByFips = rawCounties ? computeFullCountySimulation(rawCounties) : null;
+        if (activeAbbr) refreshStatePanels(activeAbbr);
+        renderGeographicMap(topo, countySimByFips);
+      })
+      .catch(() => {
+        if (loadingNote) {
+          loadingNote.innerHTML = "The interactive map unavailable, for some reason. Use the <strong>Big Board</strong> or <strong>Full Table</strong> tabs above to inspect results.";
+        }
+      });
+
+    // tab clicks
+    root.querySelectorAll(".nyt-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchView(btn.dataset.view));
+    });
+
+    // map mode buttons
+    root.querySelectorAll(".nytg-mode-btn").forEach(btn => {
+      btn.addEventListener("click", () => setMapMode(btn.dataset.mapmode));
+    });
+
+    // zoom to U.S. reset button
+    if (zoomResetBtn) {
+      zoomResetBtn.addEventListener("click", () => zoomToState(null));
+    }
+
+    // Big Board card clicks/keyboard focus
+    root.querySelectorAll(".bb-card").forEach(card => {
+      card.addEventListener("click", () => selectStateByAbbr(card.dataset.abbr, false));
+      card.addEventListener("keydown", (ev) => {
+        if (ev.key === "Enter" || ev.key === " ") {
+          ev.preventDefault();
+          selectStateByAbbr(card.dataset.abbr, false);
+        }
+      });
+    });
+
+    // full table row click -> jump to Map + zoom to state counties
+    const tbody = root.querySelector("#nyt_senate_full_table tbody");
+    if (tbody) {
+      const rows = Array.from(tbody.querySelectorAll("tr"));
+      rows.forEach(tr => {
+        tr.addEventListener("click", () => {
+          switchView("map");
+          selectStateByAbbr(tr.dataset.abbr, true);
+        });
+      });
+
+      root.querySelectorAll("[data-filter]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          root.querySelectorAll("[data-filter]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          const mode = btn.dataset.filter;
+          rows.forEach(tr => {
+            const isFlip = tr.dataset.flip === "1";
+            const margin = parseFloat(tr.dataset.margin || "99");
+            const show =
+              mode === "all" ||
+              (mode === "flips" && isFlip) ||
+              (mode === "close" && margin < 5);
+            tr.style.display = show ? "" : "none";
+          });
+        });
+      });
+
+      root.querySelectorAll("[data-sort]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          root.querySelectorAll("[data-sort]").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          const sortBy = btn.dataset.sort;
+          const sorted = [...rows].sort((a, b) => {
+            if (sortBy === "margin") {
+              return parseFloat(a.dataset.margin) - parseFloat(b.dataset.margin);
+            }
+            return (a.dataset.state || "").localeCompare(b.dataset.state || "");
+          });
+          sorted.forEach((tr, i) => {
+            tr.className = i % 2 === 0 ? "even" : "odd";
+            tbody.appendChild(tr);
+          });
+        });
+      });
     }
   };
 }
@@ -25149,12 +26397,12 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
       dove: { name: "Chuck Hagel", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Chuck_Hagel_official_photo.jpg/250px-Chuck_Hagel_official_photo.jpg", formerRole: "Former Senator (R)", state: "Nebraska" },
       establishment: { name: "Ash Carter", img: "https://www.nextgov.com/media/ps360/GIG/FCWNow/People/C/Carter_Ashton.png", formerRole: "Deputy Secretary of Defense", state: "Pennsylvania" },
       hawk: { name: "Michèle Flournoy", img: "https://i.dailymail.co.uk/i/pix/2013/01/04/article-2257216-16C0DB90000005DC-894_634x411.jpg", formerRole: "Under Secretary of Defense", state: "California" },
-      continuity: { name: "Leon Panetta", img: "https://upload.wikimedia.org/wikipedia/commons/c/cc/Leon_Panetta_official_portrait_%28cropped%29.jpg", formerRole: "Secretary of Defense", state: "California" }
+      continuity: { name: "Leon Panetta", img: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Leon_Panetta%2C_official_DoD_photo_portrait%2C_2011_%28cropped%29.jpg", formerRole: "Secretary of Defense", state: "California" }
     },
     attorneyGeneral: {
       continuity: { name: "Eric Holder", img: "https://www.myblackhistory.net/Eric_Holder.jpg", formerRole: "Attorney General", state: "New York" },
       progressive: { name: "Tom Perez", img: "https://cwa-union.org/sites/default/files/migrated/cwafiles.org/national/issues/PolicyIssues/NLRB/Perez_photo2.jpg", formerRole: "Assistant AG for Civil Rights", state: "Maryland" },
-      alternative: { name: "Deval Patrick", img: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Deval_Patrick_at_the_unveiling_of_%22The_Embrace%22_52625372826_o_%283x4c%29.jpg", formerRole: "Governor of Massachusetts", state: "Massachusetts" },
+      alternative: { name: "Deval Patrick", img: "https://live.staticflickr.com/65535/5541102596_5e9e951963_q.jpg", formerRole: "Governor of Massachusetts", state: "Massachusetts" },
       centrist: { name: "Preet Bharara", img: "https://static01.nyt.com/images/2013/06/10/world/asia/10-preet-interview-IndiaInk/10-preet-interview-IndiaInk-articleInline.jpg", formerRole: "U.S. Attorney, SDNY", state: "New York" }
     },
     interior: {
@@ -25163,7 +26411,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
       progressive: { name: "Raúl Grijalva", img: "https://reproductivefreedomforall.org/wp-content/uploads/2017/11/croc-raul-grijalva.jpg", formerRole: "Representative", state: "Arizona" }
     },
     agriculture: {
-      continuity: { name: "Tom Vilsack", img: "https://www.hamilton.edu/assets/mmlibrary/images/670x/vilsack.jpg", formerRole: "Secretary of Agriculture", state: "Iowa" },
+      continuity: { name: "Tom Vilsack", img: "https://upload.wikimedia.org/wikipedia/commons/0/07/Tom_Vilsack%2C_official_USDA_portrait_%28cropped%29.jpg", formerRole: "Secretary of Agriculture", state: "Iowa" },
       alternative: { name: "Heidi Heitkamp", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Heidi_Heitkamp_official_portrait.jpg/250px-Heidi_Heitkamp_official_portrait.jpg", formerRole: "Senator", state: "North Dakota" }
     },
     commerce: {
@@ -25174,7 +26422,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
     labor: {
       progressive: { name: "Tom Perez", img: "https://cwa-union.org/sites/default/files/migrated/cwafiles.org/national/issues/PolicyIssues/NLRB/Perez_photo2.jpg", formerRole: "Assistant AG for Civil Rights", state: "Maryland" },
       continuity: { name: "Hilda Solis", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Hilda_Solis.jpg/250px-Hilda_Solis.jpg", formerRole: "Secretary of Labor", state: "California" },
-      union: { name: "Richard Trumka", img: "https://aflcio.org/sites/default/files/migrate/files/Trumka-Bad-Trade-Deals-Kill-American-Jobs.jpg", formerRole: "President, AFL-CIO", state: "Pennsylvania" }
+      union: { name: "Richard Trumka", img: "https://upload.wikimedia.org/wikipedia/commons/4/40/Richard_Trumka.jpg", formerRole: "President, AFL-CIO", state: "Pennsylvania" }
     },
     hhs: {
       continuity: { name: "Kathleen Sebelius", img: "https://cdnph.upi.com/sv/ph/og/upi/69071236036337/2009/1/65bc6a7d4d037fc5c3b1b9f9891201e2/v1.5/Personality-Spotlight-Kathleen-Sebelius.jpg", formerRole: "Secretary of HHS", state: "Kansas" },
@@ -28880,7 +30128,7 @@ const bonusSlides = [
 
 		  <p>The sweeping legislation, which senior aides say has the votes to pass both the Senate and the House thanks to the robust Democratic majorities secured in the 2012 elections, would federally legalize same-sex marriage in all 50 states, prohibit employment discrimination on the basis of sexual orientation or gender identity, expand federal hate crime protections, ban conversion therapy for minors nationwide, and establish a new Office of LGBTQ Affairs within the Department of Justice.</p>
 
-		  <p>“Now, uh, some folks are going to say, ‘Oh, he’s moving too fast,’” the President continued, adjusting the lapel flower on his purple jacket — a bright green carnation. “But, um, let me — let me be say this. The the American people spoke in November. They gave us a mandate. And we have a responsibility, I believe, to, um, to act on that mandate. That’s what elections are about.”</p>
+		  <p>“Now, uh, some folks are going to say, ‘Oh, he’s moving too fast,’” the President continued, adjusting the lapel flower on his purple jacket — a bright green carnation. “But, um, let me — let me say this. The, um, the American people spoke in November. They gave us a mandate. And we have a responsibility, I believe, to, um, to act on that mandate. That’s what elections are about.”</p>
 
 		  <div class="wp-context-box">
 			<div class="wp-context-title">What's in the Equality and Dignity Act</div>

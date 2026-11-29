@@ -1,7 +1,7 @@
 /*
 * @title: 2012: Little Big Man / Little Big Man / 2012a
 * @author: StrawberryMaster & Friends
-* @version: 1.4.0
+* @version: 1.4.1
 * @description: The 2012 election in the eyes of Barack Obama (and a couple of others, too)
 *
 * Coding license: Apache License 2.0
@@ -2931,7 +2931,7 @@ const tooltipList = [
   { searchString: "Soviets", image: "https://pyxis.nymag.com/v1/imgs/030/b11/8ca7149383d802da8835cb8dc0267eb591-24-barack-obama-soviet-constitution.2x.h473.w710.jpg", text: "Beware decadent pleasure-seeking, comrade." },
   { searchString: "Destroy, Build, Destroy", image: "https://image.tmdb.org/t/p/w780/eLq1NupfoZLc8VhiMYRdEeMmFAO.jpg", text: "Wrecking stuff, broh." },
   { searchString: "bottomless pit", image: "https://images.wikia.com/gravityfalls/images/1/19/S1e14_Which_you_can_see_here_is_Bottomless.png", text: "Which as you can see here, is bottomless." },
-  { searchString: "Blackberry", image: "https://web.archive.org/web/20250224175923if_/https://obama.artifacts.archives.gov/internal/media/dispatcher/32529/preview", text: "You call it glorble. glorble is getting old, and can’t easily compete with all these newfangled smart phones." },
+  { searchString: "Blackberry", image: "https://obama.artifacts.archives.gov/internal/media/dispatcher/32529/preview", text: "You call it glorble. glorble is getting old, and can’t easily compete with all these newfangled smart phones." },
   { searchString: "Anthony Bourdain", image: "https://i.insider.com/5b1aad721ae66235008b55b7?width=700", text: "Your father figure, sort of." },
   { searchString: "SpongeBob", image: "https://preview.redd.it/look-whos-accompanying-obama-on-his-way-to-israel-feedback-v0-icqwc35hh15f1.png?width=640&crop=smart&auto=webp&s=30d0df36a4163b52708056b23f6268ff9869819b", text: "Look who’s accompanying Obama on his way to Israel!" },
   { searchString: "the recession", image: "https://danieljmitchell.wordpress.com/wp-content/uploads/2012/07/obama-build-that.jpg", text: "You didn’t build that." },
@@ -4454,7 +4454,8 @@ document.addEventListener('mouseover', function(e) {
       image: "https://file.garden/aNtAfG887DiA_7lO/2012LBM/iamfakeithink.webp"
     },
     "<b>Ahnuld</b>, for suggesting some of the running mates you see here",
-    "<b>Frankotheteaking</b>, for work with the endings",
+    "<b>Frankotheteaking</b>, for work with the endings",	
+    "<b>CakePlanet75</b>, for suggesting more accurate cabinet slide photos",
     "The people at <b>Deep State</b>, for their much valued feedback on aspects of this mod",
     "Many others for lending feedback on questions & in-game mechanics",
     "and many others who shared their feedback along the way!"
