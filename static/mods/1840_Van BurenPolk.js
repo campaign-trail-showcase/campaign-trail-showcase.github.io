@@ -7568,8 +7568,8 @@ campaignTrail_temp.running_mate_last_name = "Polk";
 campaignTrail_temp.multiple_endings = true;
 endingPicker = (out, totv, aa, quickstats) => {
 
-if (campaignTrail_temp.player_answers.includes(4219) &&                 campaignTrail_temp.player_answers.includes(4212)) {
-ctsAchievement("Maverick");
+if (e.player_answers.includes(4219) && e.player_answers.includes(4212)) {
+    unlockAchievement("Maverick");
 }
 
     function setImage(url) {
