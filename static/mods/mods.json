@@ -3670,7 +3670,7 @@
   {
     "value": "2024AisleCrossedLovers",
     "text": "Aisle-Crossed Lovers",
-    "mode": "new",
+    "mode": "",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": "",
@@ -3681,7 +3681,7 @@
   {
     "value": "2020 - Brotherly Love",
     "text": "2020: Brotherly Love",
-    "mode": "new",
+    "mode": "",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": ""
@@ -3689,7 +3689,7 @@
   {
     "value": "1948Dawn",
     "text": "1948 Dawn",
-    "mode": "new",
+    "mode": "",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": ""
@@ -3774,6 +3774,14 @@
     "text": "1944: Settling Accounts",
     "mode": "new",
     "tags": "Althist",
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "2026 TX Senate",
+    "text": "2026 Texas Senate",
+    "mode": "new",
+    "tags": "Historical State",
     "awards": "",
     "awardimageurls": ""
   }
