@@ -346,3 +346,1363 @@ endingPicker = (out, totv, aa, quickstats) => {
         $("#final_result_button").click(finalResListener);
     };
 })();
+
+
+// The data visualizer from 2012LBM
+// many thanks to routevenus for their work here!
+(function () {
+  const VISUALIZATION_MODES = {
+    SOLID: 'solid', MARGINS: 'margins', VOTE_SHARE: 'vote_share',
+    CANDIDATE_STRENGTH: 'candidate_strength', COMPETITIVENESS: 'competitiveness',
+    TURNOUT_CHANGE: 'turnout_change',
+    ISSUE_STANCE: 'issue_stance', ISSUE_WEIGHT: 'issue_weight',
+    CANDIDATE_ISSUE_ALIGNMENT: 'candidate_issue_alignment', COALITION_BUILDER: 'coalition_builder',
+    CANDIDATE_COMBINER: 'candidate_combiner'
+  };
+
+  let currentMode = VISUALIZATION_MODES.SOLID, selectedCandidateIndex = 0, candidatePerformanceMode = 'absolute';
+  let styleCache = {}, isInitialized = false, candidateMaxPercentages = {};
+  let selectedIssueIndex = 0, selectedAlignmentCandidateIndex = 0, alignmentComparisonMode = 'single';
+  let selectedComparisonCandidates = [0, 1, 2, 3], coalitionCandidateIndex = 0, coalitionVoteShare = 0.5;
+  let coalitionMode = 'solid', coalitionResults = {}, candidates = [], coalitionTargetState = 'Statewide', coalitionStateOverrides = {};
+  let combinedCandidateIndex1 = 0, combinedCandidateIndex2 = 2, combinedCandidateIndex3 = -1, combinerResults = {};
+  let showAverageIssueStance = false, legendPosition = null, legendMoved = false;
+
+  const colorCache = {}, stateUpdateQueue = [];
+  let animationFrameRequested = false;
+
+  const dragState = { isDragging: false, currentElement: null, startX: 0, startY: 0, startLeft: 0, startTop: 0 };
+
+  function cr(tag, props = {}, style = {}, children = []) {
+    const el = document.createElement(tag);
+    Object.assign(el, props);
+    Object.assign(el.style, style);
+    children.forEach(c => {
+      if (c != null) el.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+    });
+    return el;
+  }
+
+  function makeLegendTable(items, extraRowCallback = null) {
+    const table = cr('table', {}, { width: '100%', borderCollapse: 'collapse' });
+    items.forEach(item => {
+      const tr = table.insertRow();
+      const colorCell = tr.insertCell();
+      Object.assign(colorCell.style, { width: '14px', height: '12px', backgroundColor: item.color, border: '1px solid #ddd' });
+      const labelCell = tr.insertCell();
+      labelCell.innerHTML = item.label;
+      Object.assign(labelCell.style, { paddingLeft: '6px', fontSize: '10px' });
+      if (extraRowCallback) extraRowCallback(tr, item);
+    });
+    return table;
+  }
+
+  function makeDraggable(element, handle = null) {
+    const dragHandle = handle || element;
+    dragHandle.style.cursor = 'move';
+    if (!handle) element.style.borderTop = '3px solid #007acc';
+    else {
+      handle.style.background = 'linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%)';
+      handle.style.borderBottom = '1px solid #ccc';
+    }
+
+    const drag = (e) => {
+      if (!dragState.isDragging || dragState.currentElement !== element) return;
+      e.preventDefault();
+      const deltaX = e.clientX - dragState.startX;
+      const deltaY = e.clientY - dragState.startY;
+      const newLeft = Math.max(0, Math.min(dragState.startLeft + deltaX, window.innerWidth - element.offsetWidth));
+      const newTop = Math.max(0, Math.min(dragState.startTop + deltaY, window.innerHeight - element.offsetHeight));
+      element.style.left = newLeft + 'px';
+      element.style.top = newTop + 'px';
+    };
+
+    const stopDrag = (e) => {
+      if (!dragState.isDragging || dragState.currentElement !== element) return;
+      dragState.isDragging = false;
+      dragState.currentElement = null;
+      element.style.zIndex = '1000';
+      element.style.opacity = '1';
+      document.removeEventListener('mousemove', drag);
+      document.removeEventListener('mouseup', stopDrag);
+      document.body.style.userSelect = '';
+
+      if (['map_legend', 'map_controls'].includes(element.id)) {
+        const rect = element.getBoundingClientRect();
+        const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+        if (element.id === 'map_legend') {
+          legendPosition = { left: rect.left, top: rect.top + scrollTop };
+          legendMoved = true;
+        }
+      }
+    };
+
+    const startDrag = (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      dragState.isDragging = true;
+      dragState.currentElement = element;
+      const rect = element.getBoundingClientRect();
+      dragState.startX = e.clientX;
+      dragState.startY = e.clientY;
+      dragState.startLeft = rect.left;
+      dragState.startTop = rect.top;
+
+      Object.assign(element.style, {
+        position: 'absolute', left: rect.left + 'px', top: rect.top + 'px',
+        right: 'auto', bottom: 'auto', zIndex: '10001', opacity: '0.9'
+      });
+
+      document.addEventListener('mousemove', drag);
+      document.addEventListener('mouseup', stopDrag);
+      document.body.style.userSelect = 'none';
+    };
+
+    dragHandle.addEventListener('mousedown', startDrag);
+    dragHandle.addEventListener('touchstart', e => startDrag(new MouseEvent('mousedown', { clientX: e.touches[0].clientX, clientY: e.touches[0].clientY })));
+    document.addEventListener('touchmove', e => dragState.isDragging && dragState.currentElement === element && drag(new MouseEvent('mousemove', { clientX: e.touches[0].clientX, clientY: e.touches[0].clientY })) && e.preventDefault(), { passive: false });
+    document.addEventListener('touchend', e => dragState.isDragging && dragState.currentElement === element && stopDrag(new MouseEvent('mouseup', {})));
+  }
+
+  function getActiveCandidates() {
+    if (candidates.length) return candidates;
+    const res = campaignTrail_temp.final_state_results[0]?.result || [];
+    candidates = res.map(r => campaignTrail_temp.candidate_json.find(c => c.pk === r.candidate)).filter(Boolean);
+    return candidates;
+  }
+
+  function hexToRgb(hex) {
+    const norm = hex.replace(/^#/, '');
+    if (colorCache[norm]?.rgb) return colorCache[norm].rgb;
+    const num = parseInt(norm, 16);
+    const rgb = [(num >> 16) & 0xff, (num >> 8) & 0xff, num & 0xff];
+    colorCache[norm] = { rgb };
+    return rgb;
+  }
+
+  function rgbToHex(r, g, b) {
+    r = Math.max(0, Math.min(255, Math.round(r)));
+    g = Math.max(0, Math.min(255, Math.round(g)));
+    b = Math.max(0, Math.min(255, Math.round(b)));
+    const key = `${r},${g},${b}`;
+    if (colorCache[key]?.hex) return colorCache[key].hex;
+    const hex = `#${r.toString(16).padStart(2, '0')}${g.toString(16).padStart(2, '0')}${b.toString(16).padStart(2, '0')}`;
+    colorCache[key] = { hex };
+    return hex;
+  }
+
+  function interpolateColor(c1, c2, factor = 0.5) {
+    if (factor <= 0) return c1;
+    if (factor >= 1) return c2;
+    return c1.map((v, i) => Math.round(v + factor * (c2[i] - v)));
+  }
+
+  function darkenColor(color, amount = 30) {
+    const key = `dark_${color}_${amount}`;
+    if (colorCache[key]) return colorCache[key];
+    return colorCache[key] = rgbToHex(...hexToRgb(color).map(v => Math.max(0, v - amount)));
+  }
+
+  function blendMarginColor(baseColor, margin) {
+    const key = `margin_${baseColor}_${(margin * 1000 | 0)}`;
+    if (colorCache[key]) return colorCache[key];
+    let factor = margin < 0.01 ? 0.15 :
+      margin < 0.05 ? 0.15 + (margin - 0.01) * 8 :
+        margin < 0.10 ? 0.47 + (margin - 0.05) * 5 :
+          margin < 0.15 ? 0.72 + (margin - 0.10) * 3 :
+            0.87 + Math.min((margin - 0.15) * 1.3, 0.13);
+    return colorCache[key] = rgbToHex(...interpolateColor([255, 255, 255], hexToRgb(baseColor), factor));
+  }
+
+  function blendPerformanceColor(baseColor, percent, data) {
+    const key = `perf_${baseColor}_${percent.toFixed(4)}_${data.max.toFixed(4)}`;
+    if (colorCache[key]) return colorCache[key];
+
+    const baseRGB = hexToRgb(baseColor);
+    let targetRGB, intensity;
+
+    if (data.max <= 0.15) {
+      const norm = percent / Math.max(data.max, 0.001);
+      if (norm > 0.85) { targetRGB = baseRGB; intensity = 0.9; }
+      else if (norm > 0.70) { targetRGB = baseRGB.map(c => Math.min(255, c + 15)); intensity = 0.75; }
+      else if (norm > 0.55) { targetRGB = baseRGB.map(c => Math.min(255, c + 35)); intensity = 0.60; }
+      else if (norm > 0.40) { targetRGB = baseRGB.map(c => Math.min(255, c + 60)); intensity = 0.45; }
+      else if (norm > 0.25) { targetRGB = baseRGB.map(c => Math.min(255, c + 90)); intensity = 0.35; }
+      else if (norm > 0.10) { targetRGB = baseRGB.map(c => Math.min(255, c + 120)); intensity = 0.25; }
+      else { targetRGB = baseRGB.map(c => Math.min(255, c + 150)); intensity = 0.18; }
+    } else if (data.max > 0.75 && data.max - data.p90 > 0.15) {
+      if (percent > data.p90) { targetRGB = baseRGB; intensity = 0.95; }
+      else if (percent > data.avg) { targetRGB = baseRGB.map(c => Math.min(255, c + 30)); intensity = 0.6 + ((percent - data.avg) / (data.p90 - data.avg || 1) * 0.3); }
+      else if (percent > data.p10) { targetRGB = baseRGB.map(c => Math.min(255, c + 80)); intensity = 0.3 + ((percent - data.p10) / (data.avg - data.p10 || 1) * 0.25); }
+      else { targetRGB = baseRGB.map(c => Math.min(255, c + 120)); intensity = 0.2 + (data.p10 > 0 ? (percent / data.p10) * 0.15 : 0); }
+    } else if (data.max > 0.40) {
+      const norm = Math.min(1, percent / data.max);
+      if (norm > 0.8) { targetRGB = baseRGB; intensity = 0.85 + (norm - 0.8) * 0.75; }
+      else if (norm > 0.6) { targetRGB = baseRGB.map(c => Math.min(255, c + 20)); intensity = 0.7 + (norm - 0.6) * 0.75; }
+      else if (norm > 0.4) { targetRGB = baseRGB.map(c => Math.min(255, c + 50)); intensity = 0.5 + (norm - 0.4) * 1.0; }
+      else if (norm > 0.2) { targetRGB = baseRGB.map(c => Math.min(255, c + 80)); intensity = 0.3 + (norm - 0.2) * 1.0; }
+      else { targetRGB = baseRGB.map(c => Math.min(255, c + 110)); intensity = 0.2 + norm * 0.5; }
+    } else if (data.max > 0.15) {
+      const exp = Math.pow(percent / data.max, 0.7);
+      if (exp > 0.7) { targetRGB = baseRGB.map(c => Math.min(255, c + 10)); intensity = 0.7 + (exp - 0.7) * 0.8; }
+      else if (exp > 0.4) { targetRGB = baseRGB.map(c => Math.min(255, c + 40)); intensity = 0.45 + (exp - 0.4) * 0.8; }
+      else { targetRGB = baseRGB.map(c => Math.min(255, c + 80)); intensity = 0.25 + exp * 0.5; }
+    }
+    return colorCache[key] = rgbToHex(...interpolateColor([255, 255, 255], targetRGB, intensity));
+  }
+
+  function blendRelativePerformanceColor(baseColor, relPct, avg) {
+    const key = `rel_perf_${baseColor}_${relPct.toFixed(4)}_${avg.toFixed(4)}`;
+    if (colorCache[key]) return colorCache[key];
+    const baseRGB = hexToRgb(baseColor);
+    let targetRGB, intensity;
+
+    if (avg < 0.10) {
+      const ratio = avg > 0 ? (relPct + avg) / avg : 1;
+      if (ratio > 2.0) { targetRGB = baseRGB.map(c => Math.max(0, c - 30)); intensity = 0.95; }
+      else if (ratio > 1.5) { targetRGB = baseRGB.map(c => Math.max(0, c - 20)); intensity = 0.85; }
+      else if (ratio > 1.2) { targetRGB = baseRGB; intensity = 0.75; }
+      else if (ratio > 0.8) { targetRGB = baseRGB.map(c => Math.min(255, c + 30)); intensity = 0.60; }
+      else if (ratio > 0.5) { targetRGB = baseRGB.map(c => Math.min(255, c + 60)); intensity = 0.45; }
+      else if (ratio > 0.2) { targetRGB = baseRGB.map(c => Math.min(255, c + 90)); intensity = 0.30; }
+      else { targetRGB = baseRGB.map(c => Math.min(255, c + 120)); intensity = 0.20; }
+    } else {
+      if (relPct > 0.15) { targetRGB = baseRGB.map(c => Math.max(0, c - 30)); intensity = 0.95; }
+      else if (relPct > 0.10) { targetRGB = baseRGB.map(c => Math.max(0, c - 20)); intensity = 0.90; }
+      else if (relPct > 0.05) { targetRGB = baseRGB.map(c => Math.max(0, c - 10)); intensity = 0.85; }
+      else if (relPct > 0.02) { targetRGB = baseRGB; intensity = 0.80; }
+      else if (relPct > -0.02) { targetRGB = baseRGB.map(c => Math.min(255, c + 20)); intensity = 0.65; }
+      else if (relPct > -0.05) { targetRGB = baseRGB.map(c => Math.min(255, c + 40)); intensity = 0.50; }
+      else if (relPct > -0.10) { targetRGB = baseRGB.map(c => Math.min(255, c + 70)); intensity = 0.35; }
+      else if (relPct > -0.15) { targetRGB = baseRGB.map(c => Math.min(255, c + 100)); intensity = 0.25; }
+      else { targetRGB = baseRGB.map(c => Math.min(255, c + 130)); intensity = 0.15; }
+    }
+    return colorCache[key] = rgbToHex(...interpolateColor([255, 255, 255], targetRGB, intensity));
+  }
+
+  function getCompetitivenessColor(margin) {
+    const m = margin;
+    return m < 0.01 ? "#FF0000" : m < 0.025 ? "#FF3300" : m < 0.05 ? "#FF6600" :
+      m < 0.075 ? "#FF9900" : m < 0.10 ? "#FFCC00" : m < 0.15 ? "#FFFF00" :
+        m < 0.20 ? "#AADD00" : m < 0.30 ? "#55BB00" : "#0000FF";
+  }
+
+  function getTurnoutChangeColor(c) {
+    return c <= -10 ? "#8B0000" : c <= -7.5 ? "#B22222" : c <= -5 ? "#FF0000" :
+      c <= -2.5 ? "#FF6347" : c <= -1 ? "#FFA07A" : c < 1 ? "#F5F5F5" :
+        c < 2.5 ? "#90EE90" : c < 5 ? "#3CB371" : c < 7.5 ? "#2E8B57" :
+          c < 10 ? "#228B22" : "#006400";
+  }
+
+  function getStanceNumber(val) {
+    const params = campaignTrail_temp.global_parameter_json?.[0]?.fields;
+    if (params) {
+      if (val <= params.issue_stance_1_max) return 1;
+      if (val <= params.issue_stance_2_max) return 2;
+      if (val <= params.issue_stance_3_max) return 3;
+      if (val <= params.issue_stance_4_max) return 4;
+      if (val <= params.issue_stance_5_max) return 5;
+      if (val <= params.issue_stance_6_max) return 6;
+      return 7;
+    }
+    return val <= -0.71 ? 1 : val <= -0.42 ? 2 : val <= -0.13 ? 3 : val <= 0.16 ? 4 : val <= 0.45 ? 5 : val <= 0.74 ? 6 : 7;
+  }
+
+  function getIssueStanceColor(val) {
+    return ["#8B0000", "#FF0000", "#FF8D1C", "#FFD700", "#32CD32", "#0000FF", "#000080"][getStanceNumber(val) - 1];
+  }
+
+  function getIssueWeightRange(idx) {
+    const issue = campaignTrail_temp.issues_json?.[idx];
+    if (!issue) return null;
+    let min = Infinity, max = -Infinity, has = false;
+    campaignTrail_temp.state_issue_score_json?.forEach(s => {
+      if (s.fields.issue === issue.pk) { min = Math.min(min, s.fields.weight); max = Math.max(max, s.fields.weight); has = true; }
+    });
+    return has ? { min, max } : null;
+  }
+
+  function getIssueWeightColor(weight, idx) {
+    const range = getIssueWeightRange(idx);
+    if (!range) return "#F8F8FF";
+    if (range.min === range.max) return "#C9C9C9";
+    return rgbToHex(...interpolateColor([248, 248, 255], [0, 0, 205], Math.max(0, Math.min(1, (weight - range.min) / (range.max - range.min)))));
+  }
+
+  function getCandidateIssueAlignment(sScore, cScore) {
+    const a = Math.abs(sScore - cScore);
+    return a < 0.2 ? "#006400" : a < 0.4 ? "#228B22" : a < 0.6 ? "#32CD32" :
+      a < 0.8 ? "#FFD700" : a < 1.0 ? "#FF8C00" : a < 1.2 ? "#FF4500" : "#8B0000";
+  }
+
+  function blendVoteShareColor(baseColor, voteShare) {
+    const key = `voteshare_${baseColor}_${voteShare.toFixed(4)}`;
+    if (colorCache[key]) return colorCache[key];
+    const [r, g, b] = hexToRgb(baseColor).map(c => c / 255);
+    const max = Math.max(r, g, b), min = Math.min(r, g, b), diff = max - min;
+    let h = 0, s = 0, l = (max + min) / 2;
+    if (diff !== 0) {
+      s = l > 0.5 ? diff / (2 - max - min) : diff / (max + min);
+      h = (max === r ? (g - b) / diff + (g < b ? 6 : 0) : max === g ? (b - r) / diff + 2 : (r - g) / diff + 4) / 6;
+    }
+    const h2r = (p, q, t) => {
+      if (t < 0) t += 1; if (t > 1) t -= 1;
+      if (t < 1 / 6) return p + (q - p) * 6 * t;
+      if (t < 1 / 2) return q;
+      if (t < 2 / 3) return p + (q - p) * (2 / 3 - t) * 6;
+      return p;
+    };
+    const rgbFn = (h, s, l) => {
+      if (s === 0) return [l * 255, l * 255, l * 255];
+      const q = l < 0.5 ? l * (1 + s) : l + s - l * s, p = 2 * l - q;
+      return [h2r(p, q, h + 1 / 3) * 255, h2r(p, q, h) * 255, h2r(p, q, h - 1 / 3) * 255];
+    };
+    let nL, nS;
+    if (voteShare < 0.10) { nL = 0.97; nS = Math.min(s * 0.15, 0.1); }
+    else if (voteShare < 0.20) { nL = 0.95; nS = Math.min(s * 0.25, 0.2); }
+    else if (voteShare < 0.30) { nL = 0.92; nS = Math.min(s * 0.4, 0.35); }
+    else if (voteShare < 0.40) { nL = 0.88; nS = Math.min(s * 0.6, 0.5); }
+    else if (voteShare < 0.50) { nL = 0.82; nS = Math.min(s * 0.8, 0.7); }
+    else if (voteShare < 0.60) { nL = 0.72; nS = Math.min(s * 1.0, 0.85); }
+    else if (voteShare < 0.70) { nL = 0.60; nS = Math.min(s * 1.1, 0.95); }
+    else if (voteShare < 0.80) { nL = 0.48; nS = Math.min(s * 1.15, 1.0); }
+    else if (voteShare < 0.90) { nL = 0.35; nS = Math.min(s * 1.2, 1.0); }
+    else { nL = 0.25; nS = Math.min(s * 1.25, 1.0); }
+    return colorCache[key] = rgbToHex(...rgbFn(h, nS, nL));
+  }
+
+  function calculatePercentile(values, p) {
+    if (!values?.length) return 0;
+    const s = [...values].sort((a, b) => a - b);
+    return s[Math.floor(s.length * (p / 100))];
+  }
+
+  function getTurnoutChangeData() {
+    const out = {};
+    campaignTrail_temp.states_json.forEach(state => {
+      let v = 0;
+      const res = campaignTrail_temp.final_state_results.find(r => r.state === state.pk);
+      if (res?.result) res.result.forEach(c => v += c.votes || 0);
+      else v = state.fields.popular_votes;
+      const orig = campaignTrail_temp.TurnoutSystem?.originalTurnouts?.[state.pk] || state.fields.popular_votes;
+      out[state.pk] = orig > 0 ? ((v - orig) / orig) * 100 : 0;
+    });
+    return out;
+  }
+
+  function analyzePerformanceData() {
+    candidateMaxPercentages = {};
+    getActiveCandidates().forEach(c => {
+      candidateMaxPercentages[c.pk] = { max: 0, min: 1, avg: 0, median: 0, counts: 0, percentiles: [], pk: c.pk };
+    });
+    campaignTrail_temp.final_state_results.forEach(s => {
+      if (s.abbr === "DC") return;
+      s.result.forEach(r => {
+        const d = candidateMaxPercentages[r.candidate];
+        if (d) { d.max = Math.max(d.max, r.percent); d.min = Math.min(d.min, r.percent); d.avg += r.percent; d.counts++; d.percentiles.push(r.percent); }
+      });
+    });
+    Object.values(candidateMaxPercentages).forEach(d => {
+      if (d.counts > 0) {
+        d.avg /= d.counts;
+        d.percentiles.sort((a, b) => a - b);
+        d.median = d.percentiles[Math.floor(d.percentiles.length / 2)];
+        d.p10 = calculatePercentile(d.percentiles, 10);
+        d.p90 = calculatePercentile(d.percentiles, 90);
+        d.p95 = calculatePercentile(d.percentiles, 95);
+      }
+    });
+  }
+
+  function getPerformanceThresholds(pk) {
+    const d = candidateMaxPercentages[pk];
+    if (!d || d.counts === 0) return [0.6, 0.5, 0.4, 0.3, 0.2, 0.1, 0.05];
+    let max = d.max, thresholds;
+    const dcRes = campaignTrail_temp.final_state_results.find(r => r.abbr === "DC")?.result.find(c => c.candidate === pk);
+    if (dcRes && dcRes.percent === max && max > d.p90 * 1.3 && d.p90 > 0.10) max = d.p90 * 1.1;
+
+    if (max <= 0.15) {
+      if (max > 0.08) thresholds = [max, max * 0.85, max * 0.7, max * 0.55, max * 0.4, max * 0.25, max * 0.12];
+      else if (max > 0.03) thresholds = [max, max * 0.8, max * 0.6, max * 0.4, max * 0.25, max * 0.1];
+      else { const inc = max / 5; thresholds = [max, max - inc * 0.8, max - inc * 1.8, max - inc * 2.9, max - inc * 4.1]; }
+    } else if (max > 0.50) {
+      if (max - d.p90 > 0.20) thresholds = [max, Math.max(d.p90, max * 0.88), Math.max(d.avg + (d.p90 - d.avg) * 0.6, max * 0.75), Math.max(d.avg, max * 0.62), Math.max(d.avg * 0.7, max * 0.45), Math.max(d.p10, max * 0.28), Math.max(d.min, max * 0.15)];
+      else thresholds = [max, max * 0.85, max * 0.7, max * 0.55, max * 0.4, max * 0.25, max * 0.12];
+    } else if (max > 0.25) thresholds = [max, max * 0.82, max * 0.65, max * 0.48, max * 0.32, max * 0.18, max * 0.08];
+    else { const base = Math.pow(max, 1 / 6); thresholds = [max, Math.pow(base, 5), Math.pow(base, 4.2), Math.pow(base, 3.5), Math.pow(base, 2.8), Math.pow(base, 2), Math.pow(base, 1.2)]; }
+
+    thresholds = thresholds.filter(v => v > 0).filter((v, i, a) => i === 0 || v < a[i - 1] * 0.9);
+    if (thresholds.length < 4) { const st = max / 4; thresholds = [max, max - st, max - st * 2, max - st * 3].filter(v => v > 0); }
+    return thresholds;
+  }
+
+  function getCoalitionPerformanceThresholds(d) {
+    if (!d || d.max === d.min) return [0.6, 0.5, 0.4, 0.3, 0.2, 0.1, 0.05];
+    const max = Math.max(d.max, 0.01);
+    if (max > 0.75 && max - d.p90 > 0.15) return max > d.p90 ? [max, d.p90 + (max - d.p90) * 0.5, d.p90, d.avg + (d.p90 - d.avg) * 0.5, d.avg, d.p10, d.min].filter((v, i, a) => i === 0 || v < a[i - 1] * 0.95) : [max, d.p90, d.avg, d.p10, d.min];
+    else if (max > 0.40) return [1, 0.95, 0.9, 0.8, 0.65, 0.5, 0.3].map(s => Math.max(max * s, max - (0.04 * (1 - s) * 10)));
+    else if (max > 0.10) return [max, max * 0.8, max * 0.6, max * 0.4, max * 0.25, max * 0.15];
+    else if (max > 0.03) return [max, max * 0.75, max * 0.5, max * 0.25, max * 0.1];
+    else { const st = max / 4; return [max, max - st, max - st * 2, max - st * 3, 0].filter(v => v > 0); }
+  }
+
+  function getTopCandidates(limit = 5) {
+    let tot = 0, cands = campaignTrail_temp.final_overall_results.map(r => {
+      tot += r.popular_votes;
+      return { pk: r.candidate, candidate: campaignTrail_temp.candidate_json.find(c => c.pk === r.candidate), popular_votes: r.popular_votes };
+    }).filter(c => c.candidate);
+    return cands.sort((a, b) => b.popular_votes - a.popular_votes).slice(0, limit);
+  }
+
+  function getEffectiveCandidateIssueScore(candPk, issuePk) {
+    const baseObj = campaignTrail_temp.candidate_issue_score_json?.find(
+      ci => ci.fields.candidate === candPk && ci.fields.issue === issuePk
+    );
+    if (!baseObj) return null;
+
+    const gp = campaignTrail_temp.global_parameter_json?.[0]?.fields ?? {};
+    const candWeight = gp.candidate_issue_weight ?? 1;
+    const rmWeight = gp.running_mate_issue_weight ?? 0;
+    const isPlayer = String(candPk) === String(campaignTrail_temp.candidate_id);
+
+    let rmScore = 0;
+    let activeRmWeight = 0;
+    if (isPlayer) {
+      const rmIssue = campaignTrail_temp.running_mate_issue_score_json?.find(
+        x => x.fields.issue === issuePk
+      );
+      if (rmIssue) {
+        rmScore = rmIssue.fields.issue_score;
+        activeRmWeight = rmWeight;
+      }
+    }
+
+    let g = 0, b = 0;
+    const answers = campaignTrail_temp.player_answers || [];
+    if (answers.length > 0 && campaignTrail_temp.answer_score_issue_json) {
+      const answersSet = new Set(answers.map(Number));
+      for (const answ of campaignTrail_temp.answer_score_issue_json) {
+        const f = answ.fields;
+        if (f.issue !== issuePk || !answersSet.has(Number(f.answer))) continue;
+
+        let tag = f.tag;
+        if (!tag) {
+          if (f.candidate != null && f.state == null) tag = 'CANDIDATE';
+          else if (f.state != null && f.candidate == null) tag = 'STATE';
+          else if (f.candidate == null && f.state == null) tag = 'CANDIDATE';
+        }
+
+        if (tag === 'CANDIDATE') {
+          const targetCand = f.candidate ?? campaignTrail_temp.candidate_id;
+          if (String(targetCand) === String(candPk)) {
+            g += f.issue_score * f.issue_importance;
+            b += f.issue_importance;
+          }
+        }
+      }
+    }
+
+    const denom = candWeight + activeRmWeight + b;
+    return denom > 0
+      ? (baseObj.fields.issue_score * candWeight + rmScore * activeRmWeight + g) / denom
+      : baseObj.fields.issue_score;
+  }
+
+  function prepareStyles() {
+    if (Object.keys(styleCache).length > 0) return;
+    analyzePerformanceData();
+    const tChange = getTurnoutChangeData();
+    styleCache = { solid: {}, margins: {}, candidate_strength: {}, competitiveness: {}, turnout_change: {}, vote_share: {}, issue_stance: {}, issue_weight: {}, candidate_issue_alignment: {}, coalition_builder: {}, candidate_combiner: {} };
+    if (!getActiveCandidates().length) return;
+
+    campaignTrail_temp.final_state_results.forEach(sr => {
+      const abbr = sr.abbr, id = sr.state;
+      if (sr.result.length) {
+        const winId = sr.result[0].candidate, win = getActiveCandidates().find(c => c.pk === winId);
+        if (win) {
+          const m = sr.result.length >= 2 ? sr.result[0].percent - sr.result[1].percent : 1;
+          const mc = blendMarginColor(win.fields.color_hex, m);
+          styleCache.solid[abbr] = { fill: win.fields.color_hex, hoverFill: darkenColor(win.fields.color_hex) };
+          styleCache.margins[abbr] = { fill: mc, hoverFill: darkenColor(mc) };
+          const cc = getCompetitivenessColor(m);
+          styleCache.competitiveness[abbr] = { fill: cc, hoverFill: darkenColor(cc) };
+          const tc = getTurnoutChangeColor(tChange[id] || 0);
+          styleCache.turnout_change[abbr] = { fill: tc, hoverFill: darkenColor(tc) };
+          const vc = blendVoteShareColor(win.fields.color_hex, sr.result[0].percent);
+          styleCache.vote_share[abbr] = { fill: vc, hoverFill: darkenColor(vc) };
+
+          if (campaignTrail_temp.issues_json && campaignTrail_temp.state_issue_score_json) {
+            styleCache.issue_stance[abbr] = { stanceValues: [] }; styleCache.issue_weight[abbr] = {}; styleCache.candidate_issue_alignment[abbr] = {};
+            campaignTrail_temp.issues_json.forEach((iss, iIdx) => {
+              const sid = campaignTrail_temp.state_issue_score_json.find(si => si.fields.state === id && si.fields.issue === iss.pk);
+              if (sid) {
+                const ss = sid.fields.state_issue_score, w = sid.fields.weight, sc = getIssueStanceColor(ss);
+                styleCache.issue_stance[abbr][iIdx] = { fill: sc, hoverFill: darkenColor(sc), stanceValue: ss };
+                styleCache.issue_stance[abbr].stanceValues.push(ss);
+                const wc = getIssueWeightColor(w, iIdx);
+                styleCache.issue_weight[abbr][iIdx] = { fill: wc, hoverFill: darkenColor(wc) };
+                styleCache.candidate_issue_alignment[abbr][iIdx] = {};
+                getActiveCandidates().forEach((cand, cIdx) => {
+                  const cScore = getEffectiveCandidateIssueScore(cand.pk, iss.pk);
+                  const alignC = cScore != null ? getCandidateIssueAlignment(ss, cScore) : "#C9C9C9";
+                  styleCache.candidate_issue_alignment[abbr][iIdx][cIdx] = { fill: alignC, hoverFill: darkenColor(alignC), alignment: cScore != null ? Math.abs(ss - cScore) : 999 };
+                });
+              }
+            });
+            if (styleCache.issue_stance[abbr].stanceValues.length) {
+              const avg = styleCache.issue_stance[abbr].stanceValues.reduce((a, b) => a + b, 0) / styleCache.issue_stance[abbr].stanceValues.length;
+              const ac = getIssueStanceColor(avg);
+              styleCache.issue_stance[abbr].average = { fill: ac, hoverFill: darkenColor(ac), stanceValue: avg };
+              styleCache.candidate_issue_alignment[abbr].average = {};
+              getActiveCandidates().forEach((cand, cIdx) => {
+                let t = 0, c = 0;
+                campaignTrail_temp.issues_json.forEach(iss => {
+                  const cScore = getEffectiveCandidateIssueScore(cand.pk, iss.pk);
+                  if (cScore != null) { t += cScore; c++; }
+                });
+                const cavg = c > 0 ? t / c : 0;
+                const alignC = c > 0 ? getCandidateIssueAlignment(avg, cavg) : "#C9C9C9";
+                styleCache.candidate_issue_alignment[abbr].average[cIdx] = { fill: alignC, hoverFill: darkenColor(alignC), alignment: c > 0 ? Math.abs(avg - cavg) : 999 };
+              });
+            }
+          }
+
+          styleCache.coalition_builder[abbr] = { fill: "#C9C9C9", hoverFill: "#AAAAAA" };
+          styleCache.candidate_strength[abbr] = {};
+          const tot = campaignTrail_temp.final_overall_results.reduce((s, r) => s + r.popular_votes, 0);
+          getActiveCandidates().forEach((cand, idx) => {
+            const cr = sr.result.find(r => r.candidate === cand.pk), cd = candidateMaxPercentages[cand.pk];
+            const nr = campaignTrail_temp.final_overall_results.find(r => r.candidate === cand.pk);
+            const nAvg = nr && tot > 0 ? nr.popular_votes / tot : 0;
+            if (cr) {
+              const pc = blendPerformanceColor(cand.fields.color_hex, cr.percent, cd);
+              const rpc = blendRelativePerformanceColor(cand.fields.color_hex, cr.percent - nAvg, nAvg);
+              styleCache.candidate_strength[abbr][idx] = { fill: pc, hoverFill: darkenColor(pc), relativeFill: rpc, relativeHoverFill: darkenColor(rpc) };
+            } else styleCache.candidate_strength[abbr][idx] = { fill: "#EEEEEE", hoverFill: "#DDDDDD", relativeFill: "#EEEEEE", relativeHoverFill: "#DDDDDD" };
+          });
+        }
+      } else {
+        ['solid', 'margins', 'competitiveness', 'turnout_change', 'vote_share', 'coalition_builder'].forEach(k => styleCache[k][abbr] = { fill: "#C9C9C9", hoverFill: "#AAAAAA" });
+        styleCache.candidate_strength[abbr] = {}; getActiveCandidates().forEach((_, i) => styleCache.candidate_strength[abbr][i] = { fill: "#C9C9C9", hoverFill: "#AAAAAA" });
+      }
+      styleCache.candidate_combiner[abbr] = { fill: "#C9C9C9", hoverFill: "#AAAAAA" };
+    });
+  }
+
+  function processStateUpdateQueue() {
+    if (!stateUpdateQueue.length) return;
+    if (window._isExporting) {
+      stateUpdateQueue.forEach(u => u.shape.attr('fill', u.fill));
+      stateUpdateQueue.length = 0;
+      return;
+    }
+    if (animationFrameRequested) return;
+    animationFrameRequested = true;
+    requestAnimationFrame(() => {
+      stateUpdateQueue.forEach(u => {
+        u.shape.attr('fill', u.fill);
+        if (typeof u.shape.data === 'function') { u.shape.data('originalFill', u.fill); u.shape.data('hoverFill', u.hoverFill); }
+      });
+      stateUpdateQueue.length = 0; animationFrameRequested = false;
+    });
+  }
+
+  function updateMapStyles() {
+    const map = $('#map_container').data('plugin-usmap');
+    if (!isInElectionMapView() || !map?.stateShapes) return;
+    let s = {};
+    const cands = getActiveCandidates();
+    switch (currentMode) {
+      case VISUALIZATION_MODES.MARGINS: s = styleCache.margins; break;
+      case VISUALIZATION_MODES.CANDIDATE_STRENGTH:
+        for (const a in styleCache.candidate_strength) {
+          const d = styleCache.candidate_strength[a][selectedCandidateIndex];
+          s[a] = d ? { fill: candidatePerformanceMode === 'relative' ? d.relativeFill : d.fill, hoverFill: candidatePerformanceMode === 'relative' ? d.relativeHoverFill : d.hoverFill } : { fill: "#EEEEEE", hoverFill: "#DDDDDD" };
+        } break;
+      case VISUALIZATION_MODES.COMPETITIVENESS: s = styleCache.competitiveness; break;
+      case VISUALIZATION_MODES.TURNOUT_CHANGE: s = styleCache.turnout_change; break;
+      case VISUALIZATION_MODES.VOTE_SHARE: s = styleCache.vote_share; break;
+      case VISUALIZATION_MODES.ISSUE_STANCE:
+        for (const a in styleCache.issue_stance) s[a] = styleCache.issue_stance[a][showAverageIssueStance ? 'average' : selectedIssueIndex] || { fill: "#EEEEEE", hoverFill: "#DDDDDD" }; break;
+      case VISUALIZATION_MODES.ISSUE_WEIGHT:
+        for (const a in styleCache.issue_weight) s[a] = showAverageIssueStance ? { fill: "#C9C9C9", hoverFill: "#AAAAAA" } : (styleCache.issue_weight[a][selectedIssueIndex] || { fill: "#EEEEEE", hoverFill: "#DDDDDD" }); break;
+      case VISUALIZATION_MODES.CANDIDATE_ISSUE_ALIGNMENT:
+        for (const a in styleCache.candidate_issue_alignment) {
+          if (alignmentComparisonMode === 'comparison') {
+            let bA = 999, bC = -1, bHex = "#EEEEEE";
+            selectedComparisonCandidates.forEach(i => {
+              const d = styleCache.candidate_issue_alignment[a]?.[showAverageIssueStance ? 'average' : selectedIssueIndex]?.[i];
+              if (d && d.alignment < bA) { bA = d.alignment; bC = i; bHex = cands[i].fields.color_hex; }
+            });
+            if (bC !== -1) {
+              const c = rgbToHex(...interpolateColor(hexToRgb(bHex), [255, 255, 255], 0.1 + Math.min(bA / 2.0, 1.0) * 0.8));
+              s[a] = { fill: c, hoverFill: darkenColor(c) };
+            } else s[a] = { fill: "#EEEEEE", hoverFill: "#DDDDDD" };
+          } else {
+            const d = styleCache.candidate_issue_alignment[a]?.[showAverageIssueStance ? 'average' : selectedIssueIndex]?.[selectedAlignmentCandidateIndex];
+            s[a] = d && d.alignment < 999 ? d : { fill: "#EEEEEE", hoverFill: "#DDDDDD" };
+          }
+        } break;
+      case VISUALIZATION_MODES.COALITION_BUILDER:
+        coalitionResults = calculateCoalitionResults(coalitionCandidateIndex, coalitionVoteShare);
+        const pVs = Object.values(coalitionResults.states).map(d => d.newVoteShare);
+        const cD = { max: Math.max(...pVs), min: Math.min(...pVs), avg: pVs.reduce((a, b) => a + b, 0) / pVs.length, p10: calculatePercentile(pVs, 10), p90: calculatePercentile(pVs, 90) };
+        for (const a in coalitionResults.states) {
+          const d = coalitionResults.states[a], win = cands.find(c => c.pk === d.newWinner);
+          if (win) {
+            const m = d.newResults.length >= 2 ? d.newResults[0].percent - d.newResults[1].percent : d.newResults[0].percent;
+            if (coalitionMode === 'solid') s[a] = { fill: win.fields.color_hex, hoverFill: darkenColor(win.fields.color_hex) };
+            else if (coalitionMode === 'margins') { const mc = blendMarginColor(win.fields.color_hex, m); s[a] = { fill: mc, hoverFill: darkenColor(mc) }; }
+            else { const t = cands[coalitionCandidateIndex], tr = d.newResults.find(r => r.candidate === t.pk), pc = blendPerformanceColor(t.fields.color_hex, tr ? tr.percent : 0, cD); s[a] = { fill: pc, hoverFill: darkenColor(pc) }; }
+          } else s[a] = { fill: "#E0E0E0", hoverFill: "#D0D0D0" };
+        } break;
+      case VISUALIZATION_MODES.CANDIDATE_COMBINER:
+          combinerResults = calculateCombinerResults(combinedCandidateIndex1, combinedCandidateIndex2, combinedCandidateIndex3);
+          campaignTrail_temp.final_state_results.forEach(r => {
+            const d = combinerResults.states?.[r.abbr];
+            if (d?.newWinner) { const win = cands.find(c => c.pk === d.newWinner); if (win) { const mc = blendMarginColor(win.fields.color_hex, d.projectedMargin); s[r.abbr] = { fill: mc, hoverFill: darkenColor(mc) }; } }
+            else { const win = cands.find(c => c.pk === r.result[0]?.candidate); if (win) s[r.abbr] = { fill: win.fields.color_hex, hoverFill: darkenColor(win.fields.color_hex) }; }
+          });
+        break;
+      default: s = styleCache.solid;
+    }
+
+    stateUpdateQueue.length = 0;
+    for (const a in s) if (map.stateShapes[a]) stateUpdateQueue.push({ shape: map.stateShapes[a], fill: s[a]?.fill || "#C9C9C9", hoverFill: s[a]?.hoverFill || darkenColor(s[a]?.fill || "#C9C9C9") });
+    processStateUpdateQueue();
+  }
+
+  function createSolidLegend() {
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: 'Winner' }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    const items = getTopCandidates().map(c => ({
+      color: c.candidate.fields.color_hex,
+      label: c.candidate.fields.last_name
+    }));
+    f.appendChild(makeLegendTable(items));
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createMarginLegend() {
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: 'Margin of victory' }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    const t = cr('table', {}, { width: '100%', borderCollapse: 'collapse' });
+    const ranges = [{ l: ">15% (Safe)", m: 0.20 }, { l: "10-15% (Solid)", m: 0.12 }, { l: "5-10% (Likely)", m: 0.07 }, { l: "1-5% (Lean)", m: 0.03 }, { l: "<1% (Tossup)", m: 0.005 }];
+    const tops = getTopCandidates();
+    tops.forEach(({ candidate: c, pk }, idx) => {
+      const nr = t.insertRow(), nc = nr.insertCell(); nc.colSpan = 2; nc.style.padding = '5px 3px';
+      nc.appendChild(cr('span', {}, { display: 'inline-block', width: '12px', height: '12px', backgroundColor: c.fields.color_hex, marginRight: '4px', border: '1px solid #999', verticalAlign: 'bottom' }));
+      nc.appendChild(document.createTextNode(c.fields.last_name)); nc.style.fontWeight = 'bold';
+      ranges.forEach(r => {
+        const row = t.insertRow(), cc = row.insertCell(); Object.assign(cc.style, { width: '14px', height: '12px', backgroundColor: blendMarginColor(c.fields.color_hex, r.m), border: '1px solid #ddd' });
+        const lc = row.insertCell(); lc.textContent = r.l; Object.assign(lc.style, { paddingLeft: '6px', fontSize: '10px' });
+      });
+      if (idx !== tops.length - 1) { const sr = t.insertRow(), sc = sr.insertCell(); sc.colSpan = 2; sc.style.height = '5px'; }
+    });
+    f.appendChild(t);
+    return cr('div', {}, { paddingRight: '5px' }, [f]);
+  }
+
+  function createPerformanceLegend(cIdx) {
+    const c = getActiveCandidates()[cIdx]; if (!c) return null;
+    const d = candidateMaxPercentages[c.pk]; if (!d) return null;
+    const th = getPerformanceThresholds(c.pk), f = document.createDocumentFragment(), fmt = v => v >= 0.01 ? Math.round(v * 100) + '%' : (v * 100).toFixed(1) + '%';
+    f.appendChild(cr('div', { textContent: `${c.fields.last_name} performance` }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    f.appendChild(cr('div', { textContent: `Best: ${fmt(d.max)} | Avg: ${fmt(d.avg)}` }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+    f.appendChild(cr('div', { textContent: 'Darker = higher performance | Lighter = lower performance' }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#777', fontStyle: 'italic' }));
+    const t = makeLegendTable(th.map((v, i) => ({
+      color: blendPerformanceColor(c.fields.color_hex, i === 0 ? v : i === th.length - 1 ? v * 0.5 : (v + th[i - 1]) / 2, d),
+      label: i === 0 ? `${fmt(v)}+` : i === th.length - 1 ? `Up to ${fmt(th[i - 1])}` : `${fmt(v)} - ${fmt(th[i - 1])}`
+    })));
+    f.appendChild(t);
+    const dcRes = campaignTrail_temp.final_state_results.find(r => r.abbr === "DC")?.result.find(r => r.candidate === c.pk);
+    if (dcRes) f.appendChild(cr('div', { textContent: `DC is ignored (${(dcRes.percent * 100).toFixed(1)}%)` }, { fontSize: '9px', marginTop: '5px', textAlign: 'center', color: '#777', fontStyle: 'italic' }));
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createRelativePerformanceLegend(cIdx) {
+    const c = getActiveCandidates()[cIdx]; if (!c) return null;
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: `${c.fields.last_name} vs Statewide average` }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    const nr = campaignTrail_temp.final_overall_results.find(r => r.candidate === c.pk), tot = campaignTrail_temp.final_overall_results.reduce((s, r) => s + r.popular_votes, 0);
+    const avg = nr && tot > 0 ? nr.popular_votes / tot : 0;
+    f.appendChild(cr('div', { textContent: `Statewide average: ${(avg * 100).toFixed(1)}%` }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+    let b = -1, w = 1, bS = '', wS = '';
+    campaignTrail_temp.final_state_results.forEach(r => {
+      const cr = r.result.find(x => x.candidate === c.pk);
+      if (cr) { const rel = cr.percent - avg; if (rel > b) { b = rel; bS = r.abbr; } if (rel < w) { w = rel; wS = r.abbr; } }
+    });
+    f.appendChild(cr('div', { textContent: `Best: ${bS} (+${(b * 100).toFixed(1)}%) | Worst: ${wS} (${(w * 100).toFixed(1)}%)` }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#666' }));
+    const ranges = avg < 0.10 ? [
+      { l: "2x+ statewide avg", r: avg * 2.0 }, { l: "1.5-2x statewide", r: avg * 0.75 }, { l: "1.2-1.5x statewide", r: avg * 0.35 },
+      { l: "0.8-1.2x statewide", r: 0 }, { l: "0.5-0.8x statewide", r: -avg * 0.4 }, { l: "0.2-0.5x statewide", r: -avg * 0.7 }, { l: "<0.2x statewide", r: -avg * 0.9 }
+    ] : [
+      { l: "+15%+", r: 0.18 }, { l: "+10 to +15%", r: 0.125 }, { l: "+5 to +10% ", r: 0.075 }, { l: "+2 to +5%", r: 0.035 },
+      { l: "-2 to +2%", r: 0 }, { l: "-2 to -5%", r: -0.035 }, { l: "-5 to -10%", r: -0.075 }, { l: "-10 to -15%", r: -0.125 }, { l: "-15%+", r: -0.18 }
+    ];
+    f.appendChild(makeLegendTable(ranges.map(r => ({ color: blendRelativePerformanceColor(c.fields.color_hex, r.r, avg), label: r.l }))));
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createCompetitivenessLegend() {
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: 'Race competitiveness' }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    let mC = { state: '', m: 1 }, lC = { state: '', m: 0 };
+    campaignTrail_temp.final_state_results.forEach(r => {
+      if (r.result.length >= 2) {
+        const m = r.result[0].percent - r.result[1].percent;
+        if (m < mC.m) mC = { state: r.abbr, m };
+        if (m > lC.m) lC = { state: r.abbr, m };
+      }
+    });
+    f.appendChild(cr('div', { textContent: `Most competitive: ${mC.state} | Least: ${lC.state}` }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+    f.appendChild(makeLegendTable([
+      { color: "#FF0000", label: "<1% (Tossup)" }, { color: "#FF3300", label: "1-2.5% (Very Close)" }, { color: "#FF6600", label: "2.5-5% (Close)" },
+      { color: "#FF9900", label: "5-7.5% (Lean)" }, { color: "#FFCC00", label: "7.5-10% (Likely)" }, { color: "#FFFF00", label: "10-15% (Safe)" },
+      { color: "#AADD00", label: "15-20% (Very Safe)" }, { color: "#55BB00", label: "20-30% (Solid)" }, { color: "#0000FF", label: ">30% (Landslide)" }
+    ]));
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createTurnoutChangeLegend() {
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: 'Turnout change' }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    f.appendChild(cr('div', { textContent: campaignTrail_temp.TurnoutSystem ? '(% change from baseline turnout)' : '(estimated from results)' }, { fontSize: '9px', marginBottom: '5px', color: '#777', textAlign: 'center' }));
+    f.appendChild(makeLegendTable([
+      { color: "#006400", label: ">10% (Major increase)" }, { color: "#228B22", label: "7.5-10% (Large increase)" }, { color: "#2E8B57", label: "5-7.5% (Significant)" },
+      { color: "#3CB371", label: "2.5-5% (Moderate)" }, { color: "#90EE90", label: "1-2.5% (Minor increase)" }, { color: "#F5F5F5", label: "±1% (Minimal change)" },
+      { color: "#FFA07A", label: "-1 to -2.5% (Minor drop)" }, { color: "#FF6347", label: "-2.5 to -5% (Moderate)" }, { color: "#FF0000", label: "-5 to -7.5% (Significant)" },
+      { color: "#B22222", label: "-7.5 to -10% (Large drop)" }, { color: "#8B0000", label: "<-10% (Major decrease)" }
+    ]));
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createCoalitionBuilderLegend() {
+    if (!coalitionResults?.states) return null;
+    const c = getActiveCandidates()[coalitionCandidateIndex]; if (!c) return null;
+    const f = document.createDocumentFragment();
+    const oCnt = coalitionResults.overrideCount || 0;
+    const nTxt = `Texas: ${(coalitionResults.newNatPct * 100).toFixed(1)}%${oCnt ? ` (${oCnt} override${oCnt > 1 ? 's' : ''})` : ''}`;
+    f.appendChild(cr('div', { textContent: `${c.fields.last_name} coalition - ${nTxt}` }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+
+    const tCounties = coalitionResults.totalCounties;
+    let fS = 0, lS = 0, fmt = v => v >= 0.01 ? Math.round(v * 100) + '%' : (v * 100).toFixed(1) + '%';
+    for (const a in coalitionResults.states) {
+      const d = coalitionResults.states[a], oW = campaignTrail_temp.final_state_results.find(r => r.abbr === a)?.result[0]?.candidate;
+      if (d.wouldWin && oW !== c.pk) fS++; else if (!d.wouldWin && oW === c.pk) lS++;
+    }
+    f.appendChild(cr('div', { textContent: `Counties won: ${tCounties}/${campaignTrail_temp.final_state_results.length}${fS > 0 ? ` | Flipped: ${fS}` : ''}${lS > 0 ? ` | Lost: ${lS}` : ''}` }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#333', fontWeight: 'bold' }));
+    const net = fS - lS;
+    f.appendChild(cr('div', { textContent: net > 0 ? `Net gain: ${net} counties` : net < 0 ? `Net loss: ${Math.abs(net)} counties` : 'No net change in counties won' }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+
+    if (coalitionMode === 'performance') {
+      const pVs = Object.values(coalitionResults.states).map(s => s.newVoteShare);
+      const cD = { max: Math.max(...pVs), min: Math.min(...pVs), avg: pVs.reduce((a, b) => a + b, 0) / pVs.length, p10: calculatePercentile(pVs, 10), p90: calculatePercentile(pVs, 90), percentiles: pVs.sort((a, b) => a - b) };
+      const th = getCoalitionPerformanceThresholds(cD);
+      f.appendChild(cr('div', { textContent: `Coalition best: ${fmt(cD.max)} | Avg: ${fmt(cD.avg)}` }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+      f.appendChild(makeLegendTable(th.map((v, i) => ({ color: blendPerformanceColor(c.fields.color_hex, v, cD), label: i === 0 ? `${fmt(v)}+` : i === th.length - 1 ? `Up to ${fmt(v)}` : `${fmt(v)} - ${fmt(th[i - 1])}` }))));
+    } else if (coalitionMode === 'solid') {
+      f.appendChild(makeLegendTable(getActiveCandidates().map(cand => ({ color: cand.fields.color_hex, label: `${cand.fields.last_name} wins` }))));
+    } else {
+      getActiveCandidates().forEach(cand => {
+        f.appendChild(cr('div', { textContent: cand.fields.last_name }, { fontWeight: 'bold', marginTop: '5px' }));
+        f.appendChild(makeLegendTable([{ color: blendMarginColor(cand.fields.color_hex, 0.20), label: '>15% (Safe)' }, { color: blendMarginColor(cand.fields.color_hex, 0.07), label: '5-10% (Likely)' }, { color: blendMarginColor(cand.fields.color_hex, 0.005), label: '<1% (Tossup)' }]));
+      });
+    }
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createVoteShareLegend() {
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: 'Winner vote share' }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    let tV = 0, cV = 0, wW = { s: 1.0, st: '' };
+    const cvs = {};
+    campaignTrail_temp.final_state_results.forEach(r => {
+      if (r.result.length > 0) {
+        const v = r.result[0].percent, c = r.result[0].candidate;
+        tV += v; cV++;
+        if (v < wW.s) wW = { s: v, st: r.abbr };
+        (cvs[c] = cvs[c] || []).push(v);
+      }
+    });
+    f.appendChild(cr('div', { textContent: cV > 0 ? `Average winner share: ${Math.round(tV / cV * 100)}% | Weakest win: ${wW.st} (${Math.round(wW.s * 100)}%)` : 'No results' }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+    const t = cr('table', {}, { width: '100%', borderCollapse: 'collapse' });
+    const ranges = [{ min: 0.9, max: 1, l: "90-100%", m: 0.95 }, { min: 0.8, max: 0.9, l: "80-90%", m: 0.85 }, { min: 0.7, max: 0.8, l: "70-80%", m: 0.75 }, { min: 0.6, max: 0.7, l: "60-70%", m: 0.65 }, { min: 0.5, max: 0.6, l: "50-60%", m: 0.55 }, { min: 0.4, max: 0.5, l: "40-50%", m: 0.45 }, { min: 0.3, max: 0.4, l: "30-40%", m: 0.35 }, { min: 0.2, max: 0.3, l: "20-30%", m: 0.25 }, { min: 0.1, max: 0.2, l: "10-20%", m: 0.15 }, { min: 0, max: 0.1, l: "0-10%", m: 0.05 }];
+    const tops = getTopCandidates();
+    tops.forEach(({ candidate: c, pk }, idx) => {
+      if (!cvs[pk]?.length) return;
+      const nr = t.insertRow(), nc = nr.insertCell(); nc.colSpan = 2; nc.style.padding = '4px 0 2px';
+      nc.appendChild(cr('span', {}, { display: 'inline-block', width: '12px', height: '12px', backgroundColor: c.fields.color_hex, marginRight: '4px', border: '1px solid #999', verticalAlign: 'bottom' }));
+      nc.appendChild(document.createTextNode(c.fields.last_name)); nc.style.fontWeight = 'bold';
+      ranges.filter(r => cvs[pk].some(s => r.max === 1 ? s >= r.min : s >= r.min && s < r.max)).forEach(r => {
+        const row = t.insertRow(), cc = row.insertCell(); Object.assign(cc.style, { width: '14px', height: '12px', backgroundColor: blendVoteShareColor(c.fields.color_hex, r.m), border: '1px solid #ddd' });
+        const lc = row.insertCell(); lc.textContent = r.l; Object.assign(lc.style, { paddingLeft: '6px', fontSize: '10px' });
+      });
+      if (idx !== tops.length - 1) { const sr = t.insertRow(), sc = sr.insertCell(); sc.colSpan = 2; sc.style.height = '5px'; }
+    });
+    f.appendChild(t);
+    return cr('div', {}, { paddingRight: '5px' }, [f]);
+  }
+
+  function getLegendNode(mode) {
+    const lFn = {
+      [VISUALIZATION_MODES.SOLID]: createSolidLegend,
+      [VISUALIZATION_MODES.MARGINS]: createMarginLegend,
+      [VISUALIZATION_MODES.CANDIDATE_STRENGTH]: () => candidatePerformanceMode === 'relative' ? createRelativePerformanceLegend(selectedCandidateIndex) : createPerformanceLegend(selectedCandidateIndex),
+      [VISUALIZATION_MODES.COMPETITIVENESS]: createCompetitivenessLegend,
+      [VISUALIZATION_MODES.TURNOUT_CHANGE]: createTurnoutChangeLegend,
+      [VISUALIZATION_MODES.VOTE_SHARE]: createVoteShareLegend,
+      [VISUALIZATION_MODES.ISSUE_STANCE]: () => createIssueStanceLegend(selectedIssueIndex),
+      [VISUALIZATION_MODES.ISSUE_WEIGHT]: () => createIssueWeightLegend(selectedIssueIndex),
+      [VISUALIZATION_MODES.CANDIDATE_ISSUE_ALIGNMENT]: () => alignmentComparisonMode === 'comparison' ? createComparisonAlignmentLegend(selectedIssueIndex) : createCandidateIssueAlignmentLegend(selectedIssueIndex, selectedAlignmentCandidateIndex),
+      [VISUALIZATION_MODES.COALITION_BUILDER]: createCoalitionBuilderLegend,
+      [VISUALIZATION_MODES.CANDIDATE_COMBINER]: createCandidateCombinerLegend,
+
+    }[mode];
+    return lFn ? lFn() : null;
+  }
+
+  function openExportDialog() {
+    if (document.getElementById('export_modal')) return;
+
+    const modal = cr('div', { id: 'export_modal' }, { position: 'fixed', top: '50%', left: '50%', transform: 'translate(-50%, -50%)', background: 'white', padding: '20px', borderRadius: '8px', boxShadow: '0 4px 12px rgba(0,0,0,0.3)', zIndex: '10005', width: '300px' });
+    modal.appendChild(cr('h3', { textContent: 'Export map(s)' }, { marginTop: '0', textAlign: 'center', fontFamily: 'sans-serif' }));
+    modal.appendChild(cr('p', { textContent: 'Select map modes to combine into a single image grid:' }, { fontSize: '13px', color: '#555', marginBottom: '10px', fontFamily: 'sans-serif' }));
+
+    const opts = [
+      { v: 'solid', t: 'Solid colors' }, { v: 'margins', t: 'Margin of victory' },
+      { v: 'vote_share', t: 'Winner vote share' }, { v: 'candidate_strength', t: 'Candidate performance' },
+      { v: 'competitiveness', t: 'Race competitiveness' }, { v: 'turnout_change', t: 'Turnout change' }
+    ];
+
+    const checks = [];
+    opts.forEach(o => {
+      const lbl = cr('label', {}, { display: 'block', marginBottom: '4px', fontSize: '13px', cursor: 'pointer', fontFamily: 'sans-serif' });
+      const cb = cr('input', { type: 'checkbox', value: o.v, checked: true }, { marginRight: '6px' });
+      lbl.appendChild(cb);
+      lbl.appendChild(document.createTextNode(o.t));
+      checks.push({ cb, ...o });
+      modal.appendChild(lbl);
+    });
+
+    const btnContainer = cr('div', {}, { display: 'flex', justifyContent: 'space-between', marginTop: '15px' });
+    const cancelBtn = cr('button', { textContent: 'Cancel' }, { padding: '6px 10px', cursor: 'pointer', background: '#ccc', border: 'none', borderRadius: '3px' });
+    cancelBtn.addEventListener('click', () => modal.remove());
+
+    const startBtn = cr('button', { textContent: 'Generate grid' }, { padding: '6px 10px', cursor: 'pointer', background: '#007acc', color: 'white', border: 'none', borderRadius: '3px', fontWeight: 'bold' });
+    startBtn.addEventListener('click', async () => {
+      const selected = checks.filter(c => c.cb.checked);
+      if (!selected.length) { alert('Please select at least one map mode.'); return; }
+      startBtn.textContent = 'Generating...';
+      startBtn.disabled = true;
+      cancelBtn.disabled = true;
+      try { await runExport(selected); } catch (e) { alert('Unable to export maps.'); }
+      modal.remove();
+    });
+
+    btnContainer.appendChild(cancelBtn);
+    btnContainer.appendChild(startBtn);
+    modal.appendChild(btnContainer);
+
+    document.body.appendChild(modal);
+  }
+
+  async function runExport(selectedModes) {
+    if (!window.html2canvas) {
+      await new Promise((res, reject) => {
+        const s = document.createElement('script');
+        s.src = "https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js";
+        s.onload = res; s.onerror = reject;
+        document.head.appendChild(s);
+      });
+    }
+
+    const origMode = currentMode;
+    const n = selectedModes.length;
+    let cols = 1;
+    if (n === 2 || n === 4) cols = 2;
+    else if (n >= 3) cols = 3;
+
+    const exportStage = cr('div', { id: 'export_stage' }, {
+      position: 'absolute', top: '-9999px', left: '-9999px',
+      display: 'grid', gridTemplateColumns: `repeat(${cols}, 1fr)`,
+      gap: '30px', background: '#eaeaea', padding: '30px', zIndex: -1
+    });
+    document.body.appendChild(exportStage);
+
+    window._isExporting = true;
+
+    try {
+    for (let i = 0; i < selectedModes.length; i++) {
+      const mode = selectedModes[i];
+      currentMode = mode.v;
+
+      updateMapStyles();
+      updateLegend();
+
+      const cell = cr('div', {}, {
+        background: 'white', padding: '20px', borderRadius: '8px',
+        boxShadow: '0 6px 12px rgba(0,0,0,0.15)',
+        display: 'flex', flexDirection: 'column', alignItems: 'center', fontFamily: 'sans-serif'
+      });
+
+      cell.appendChild(cr('h2', { textContent: mode.t }, { margin: '0 0 15px 0', fontSize: '22px', color: '#333' }));
+
+      const row = cr('div', {}, { display: 'flex', gap: '0px', alignItems: 'center' });
+
+      const origMap = document.getElementById('map_container');
+      const cloneMap = origMap.cloneNode(true);
+      cloneMap.id = '';
+      Object.assign(cloneMap.style, { width: '700px', height: '450px', position: 'relative', margin: '0', padding: '0' });
+      row.appendChild(cloneMap);
+
+      const legWrap = cr('div', {}, { position: 'relative', zIndex: '100', width: '200px', background: '#fcfcfc', border: '1px solid #ddd', padding: '12px', borderRadius: '4px', boxSizing: 'border-box' });
+      const spec = getLegendNode(mode.v);
+      if (spec) legWrap.appendChild(spec);
+      row.appendChild(legWrap);
+
+      cell.appendChild(row);
+      exportStage.appendChild(cell);
+    }
+
+    await new Promise(r => setTimeout(r, 100));
+
+    const canvas = await html2canvas(exportStage, { scale: 2, useCORS: true, logging: false, backgroundColor: '#eaeaea' });
+
+    const link = document.createElement('a');
+    link.download = `Election_Maps_Grid_${Date.now()}.png`;
+    link.href = canvas.toDataURL('image/png');
+    link.click();
+
+    } finally {
+    exportStage.remove();
+    window._isExporting = false;
+    currentMode = origMode;
+    const sel = document.getElementById('visualization_mode');
+    if (sel) sel.value = origMode;
+
+    updateControls();
+    updateMapStyles();
+    updateLegend();
+    }
+  }
+
+  function updateControls() {
+    if (!isInElectionMapView()) return;
+    let ctrl = document.getElementById('map_controls');
+
+    if (ctrl && !document.getElementById('grid_export_btn')) {
+      ctrl.remove();
+      ctrl = null;
+    }
+
+    if (ctrl) {
+      const t = (id, cond) => { const el = document.getElementById(id); if (el) el.style.display = cond ? 'block' : 'none'; };
+      t('candidate_selector_container', currentMode === VISUALIZATION_MODES.CANDIDATE_STRENGTH);
+      t('coalition_controls_container', currentMode === VISUALIZATION_MODES.COALITION_BUILDER);
+      t('combiner_controls_container', currentMode === VISUALIZATION_MODES.CANDIDATE_COMBINER);
+      const isIss = ['issue_stance', 'issue_weight', 'candidate_issue_alignment'].includes(currentMode);
+      t('issue_selector_container', isIss);
+      if (isIss) { t('alignment_candidate_container', currentMode === VISUALIZATION_MODES.CANDIDATE_ISSUE_ALIGNMENT); t('single_alignment_container', alignmentComparisonMode === 'single'); t('comparison_alignment_container', alignmentComparisonMode === 'comparison'); }
+      const ms = document.getElementById('visualization_mode'); if (ms && ms.value !== currentMode) ms.value = currentMode;
+      return;
+    }
+
+    ctrl = cr('div', { id: 'map_controls' }, { position: 'absolute', background: '#f8f8f8', color: '#222', border: '1px solid #aab7c9', padding: '8px', borderRadius: '4px', boxShadow: '0 1px 4px rgba(0,0,0,0.2)', zIndex: '1000', width: '180px' });
+    const cont = document.querySelector('.container'), mapC = document.getElementById('map_container');
+    const sT = document.documentElement.scrollTop || document.body.scrollTop;
+    if (cont && mapC) { const cR = cont.getBoundingClientRect(), mR = mapC.getBoundingClientRect(); ctrl.style.left = (cR.left >= 200 ? cR.left - 200 : Math.max(8, mR.right - 192)) + 'px'; ctrl.style.top = (mR.top + sT) + 'px'; }
+    else if (cont) { const cR = cont.getBoundingClientRect(); ctrl.style.left = (cR.left >= 200 ? cR.left - 200 : Math.max(8, mR.right - 192)) + 'px'; ctrl.style.top = Math.max(20, cR.top + sT + 200) + 'px'; }
+    else { ctrl.style.top = '200px'; ctrl.style.left = '20px'; }
+
+    const frag = document.createDocumentFragment();
+    const hnd = cr('div', {}, { height: '20px', marginBottom: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%)', borderBottom: '1px solid #ccc', cursor: 'move', marginLeft: '-8px', marginRight: '-8px', marginTop: '-8px', borderRadius: '4px 4px 0 0' }, [cr('span', { textContent: '⋮⋮' }, { color: '#999', fontSize: '12px', letterSpacing: '2px' })]);
+    frag.appendChild(hnd);
+    frag.appendChild(cr('div', { textContent: 'Data Visualizer' }, { fontWeight: 'bold', fontSize: '12px', textAlign: 'center', marginBottom: '6px' }));
+
+    let tO; const tU = (d = 10) => { clearTimeout(tO); tO = setTimeout(() => { updateMapStyles(); updateLegend(); }, d); };
+    const sel = (id, opts, val, cb) => {
+      const s = cr('select', { id }, { width: '100%', padding: '4px', marginBottom: '4px' });
+      opts.forEach(o => s.appendChild(cr('option', { value: o.v, textContent: o.t, selected: o.v === val })));
+      s.addEventListener('change', cb); return s;
+    };
+
+    frag.appendChild(sel('visualization_mode', [
+      { v: 'solid', t: 'Solid colors' },
+      { v: 'margins', t: 'Margin of victory' }, { v: 'vote_share', t: 'Winner vote share' }, { v: 'candidate_strength', t: 'Candidate performance' },
+      { v: 'competitiveness', t: 'Race competitiveness' }, { v: 'turnout_change', t: 'Turnout change' },
+      { v: 'issue_stance', t: 'Issue stance' }, { v: 'issue_weight', t: 'Issue importance' }, { v: 'candidate_issue_alignment', t: 'Issue alignment' },
+      { v: 'coalition_builder', t: 'Coalition builder' }, { v: 'candidate_combiner', t: 'Candidate combiner' }
+    ], currentMode, function () { currentMode = this.value; updateControls(); tU(); }));
+
+    const cands = getActiveCandidates();
+    const candOpts = cands.map((c, i) => ({ v: i, t: c.fields.last_name }));
+
+    const candDiv = cr('div', { id: 'candidate_selector_container' }, { display: 'none' });
+    candDiv.appendChild(sel('candidate_selector', candOpts, selectedCandidateIndex, function () { selectedCandidateIndex = parseInt(this.value); tU(); }));
+    const pBtn = cr('button', { textContent: candidatePerformanceMode === 'absolute' ? 'Show relative to statewide average' : 'Show absolute performance' }, { fontSize: '10px', padding: '2px 8px', cursor: 'pointer', backgroundColor: '#f0f0f0', border: '1px solid #ccc', borderRadius: '3px', width: '100%', marginTop: '4px' });
+    pBtn.addEventListener('click', function () { candidatePerformanceMode = candidatePerformanceMode === 'absolute' ? 'relative' : 'absolute'; this.textContent = candidatePerformanceMode === 'absolute' ? 'Show relative to statewide average' : 'Show absolute performance'; tU(); });
+    candDiv.appendChild(pBtn); frag.appendChild(candDiv);
+
+    const coalDiv = cr('div', { id: 'coalition_controls_container' }, { display: 'none', marginBottom: '8px' });
+    const cSel = sel('coalition_candidate_selector', candOpts, coalitionCandidateIndex, function () {
+      coalitionCandidateIndex = parseInt(this.value);
+      coalitionStateOverrides = {};
+      const nr = campaignTrail_temp.final_overall_results.find(r => r.candidate === cands[coalitionCandidateIndex]?.pk), tot = campaignTrail_temp.final_overall_results.reduce((s, r) => s + r.popular_votes, 0);
+      coalitionVoteShare = nr && tot > 0 ? nr.popular_votes / tot : 0.35;
+      uVL(); tU();
+    });
+
+    const stateOpts = [{ v: 'Statewide', t: 'Statewide Swing' }];
+    [...(campaignTrail_temp.states_json || [])].sort((a, b) => a.fields.abbr.localeCompare(b.fields.abbr)).forEach(s => stateOpts.push({ v: s.fields.abbr, t: `${s.fields.name} County` }));
+    const stSel = sel('coalition_state_selector', stateOpts, coalitionTargetState, function () {
+      coalitionTargetState = this.value; uVL();
+    });
+
+    const slLbl = cr('div', {}, { fontSize: '11px', marginBottom: '3px', textAlign: 'center' });
+    const uVL = () => {
+      const c = cands[coalitionCandidateIndex];
+      const nr = campaignTrail_temp.final_overall_results.find(r => r.candidate === c?.pk), tot = campaignTrail_temp.final_overall_results.reduce((s, r) => s + r.popular_votes, 0), actNat = nr && tot > 0 ? nr.popular_votes / tot : 0.35;
+      let curV, actV, pre = '';
+
+      if (coalitionTargetState === 'Statewide') {
+        curV = coalitionVoteShare; actV = actNat; pre = 'Statewide';
+      } else {
+        const sr = campaignTrail_temp.final_state_results.find(r => r.abbr === coalitionTargetState);
+        actV = sr ? (sr.result.find(x => x.candidate === c?.pk)?.percent || 0) : 0;
+        curV = coalitionStateOverrides[coalitionTargetState] ?? coalitionResults?.states?.[coalitionTargetState]?.newVoteShare ?? actV;
+        pre = coalitionTargetState;
+      }
+
+      if (vS) vS.value = curV;
+      slLbl.innerHTML = `${pre} vote share: `;
+      const vD = cr('span', { innerHTML: `${(curV * 100).toFixed(1)}%` }, { cursor: 'pointer', textDecoration: 'underline', color: '#0066cc' });
+
+      vD.addEventListener('click', function (e) {
+        e.stopPropagation();
+        const inp = cr('input', { type: 'number', min: '0', max: '100', step: '0.1', value: (curV * 100).toFixed(1) }, { width: '50px', fontSize: '11px', textAlign: 'center', position: 'absolute', zIndex: '1001', left: this.getBoundingClientRect().left + 'px', top: this.getBoundingClientRect().top + 'px' });
+        document.body.appendChild(inp); inp.focus(); inp.select(); this.style.visibility = 'hidden';
+        const fin = (save) => {
+          if (save) {
+            let v = parseFloat(inp.value);
+            if (!isNaN(v)) {
+              v = Math.max(0, Math.min(100, v)) / 100;
+              if (coalitionTargetState === 'Statewide') { coalitionVoteShare = v; coalitionStateOverrides = {}; }
+              else { coalitionStateOverrides[coalitionTargetState] = v; }
+              if (vS) vS.value = v;
+              uVL(); tU(50);
+            }
+          }
+          vD.style.visibility = 'visible'; if (inp.parentNode) inp.parentNode.removeChild(inp);
+        };
+        inp.addEventListener('blur', () => fin(true)); inp.addEventListener('keydown', ev => { if (ev.key === 'Enter') fin(true); if (ev.key === 'Escape') fin(false); });
+      });
+      slLbl.appendChild(vD); slLbl.appendChild(cr('span', { textContent: ` (Actual: ${(actV * 100).toFixed(1)}%)` }));
+    };
+
+    const vS = cr('input', { type: 'range', min: '0', max: '1', step: '0.001', value: coalitionVoteShare }, { width: '100%', marginBottom: '4px' });
+    vS.addEventListener('input', function () {
+      const v = parseFloat(this.value);
+      if (coalitionTargetState === 'Statewide') { coalitionVoteShare = v; coalitionStateOverrides = {}; }
+      else { coalitionStateOverrides[coalitionTargetState] = v; }
+      uVL(); tU(50);
+    });
+
+    uVL();
+    coalDiv.appendChild(cSel); coalDiv.appendChild(stSel); coalDiv.appendChild(cr('div', {}, { marginBottom: '4px' }, [slLbl])); coalDiv.appendChild(vS);
+    coalDiv.appendChild(sel('coalition_mode_selector', [{ v: 'solid', t: 'Solid colors' }, { v: 'margins', t: 'Projected margins' }, { v: 'performance', t: 'Candidate performance' }], coalitionMode, function () { coalitionMode = this.value; tU(); }));
+    frag.appendChild(coalDiv);
+
+    const cmbDiv = cr('div', { id: 'combiner_controls_container' }, { display: 'none', marginBottom: '8px' });
+    const sTDiv = cr('div', { id: 'single_team_container' }, { display: 'block' });
+    const lbl = t => cr('div', { textContent: t }, { fontSize: '11px', marginBottom: '3px' });
+    sTDiv.appendChild(lbl('Primary candidate:')); sTDiv.appendChild(sel('combiner_candidate_selector1', candOpts, combinedCandidateIndex1, function () { combinedCandidateIndex1 = parseInt(this.value); tU(); }));
+    sTDiv.appendChild(lbl('Combine with:')); sTDiv.appendChild(sel('combiner_candidate_selector2', candOpts, combinedCandidateIndex2, function () { combinedCandidateIndex2 = parseInt(this.value); tU(); }));
+    cmbDiv.appendChild(sTDiv);
+    frag.appendChild(cmbDiv);
+
+    const issDiv = cr('div', { id: 'issue_selector_container' }, { display: 'none', marginBottom: '8px' });
+    const issOpts = (campaignTrail_temp.issues_json || []).map((iss, i) => ({ v: i, t: iss.fields.name }));
+    issOpts.push({ v: 'average', t: 'Average of all issues' });
+    issDiv.appendChild(sel('issue_selector', issOpts, showAverageIssueStance ? 'average' : selectedIssueIndex, function () { if (this.value === 'average') { showAverageIssueStance = true; selectedIssueIndex = 0; } else { showAverageIssueStance = false; selectedIssueIndex = parseInt(this.value); } tU(); }));
+
+    const aCDiv = cr('div', { id: 'alignment_candidate_container' }, { display: 'none' });
+    const aBtn = cr('button', { textContent: alignmentComparisonMode === 'single' ? 'Compare multiple' : 'Single view' }, { fontSize: '10px', padding: '2px 8px', cursor: 'pointer', backgroundColor: '#f0f0f0', border: '1px solid #ccc', borderRadius: '3px' });
+    aBtn.addEventListener('click', function () { alignmentComparisonMode = alignmentComparisonMode === 'single' ? 'comparison' : 'single'; this.textContent = alignmentComparisonMode === 'single' ? 'Compare multiple' : 'Single view'; document.getElementById('single_alignment_container').style.display = alignmentComparisonMode === 'single' ? 'block' : 'none'; document.getElementById('comparison_alignment_container').style.display = alignmentComparisonMode === 'comparison' ? 'block' : 'none'; tU(); });
+    aCDiv.appendChild(cr('div', {}, { marginBottom: '4px', textAlign: 'center' }, [aBtn]));
+    aCDiv.appendChild(cr('div', { id: 'single_alignment_container' }, { display: alignmentComparisonMode === 'single' ? 'block' : 'none' }, [sel('alignment_candidate_selector', cands.map((c, i) => ({ v: i, t: c.fields.last_name + ' alignment' })), selectedAlignmentCandidateIndex, function () { selectedAlignmentCandidateIndex = parseInt(this.value); tU(); })]));
+
+    const cmpDiv = cr('div', { id: 'comparison_alignment_container' }, { display: alignmentComparisonMode === 'comparison' ? 'block' : 'none', fontSize: '10px' }, [cr('div', { textContent: `Select candidates (max ${Math.min(cands.length, 8)}):` }, { marginBottom: '3px', fontWeight: 'bold' })]);
+    selectedComparisonCandidates = selectedComparisonCandidates.filter(i => i < cands.length);
+    if (!selectedComparisonCandidates.length && cands.length > 0) selectedComparisonCandidates = [0, 1].filter(i => i < cands.length);
+    cands.forEach((c, i) => {
+      const cb = cr('input', { type: 'checkbox', id: `cand_check_${i}`, value: i, checked: selectedComparisonCandidates.includes(i) }, { marginRight: '4px' });
+      cb.addEventListener('change', function () { const max = Math.min(cands.length, 8); if (this.checked) { if (selectedComparisonCandidates.length < max) selectedComparisonCandidates.push(i); else { this.checked = false; alert(`Maximum ${max} candidates can be compared`); } } else { if (selectedComparisonCandidates.length > 1) selectedComparisonCandidates = selectedComparisonCandidates.filter(x => x !== i); else this.checked = true; } tU(); });
+      const lb = cr('label', { htmlFor: `cand_check_${i}`, textContent: c.fields.last_name }, { cursor: 'pointer' });
+      cmpDiv.appendChild(cr('div', {}, { marginBottom: '2px' }, [cb, lb]));
+    });
+    aCDiv.appendChild(cmpDiv); issDiv.appendChild(aCDiv); frag.appendChild(issDiv);
+
+    const expDiv = cr('div', {}, { marginTop: '8px', borderTop: '1px solid #ccc', paddingTop: '8px' });
+    const expBtn = cr('button', { id: 'grid_export_btn', textContent: 'Export map(s)' }, { fontSize: '11px', padding: '4px', width: '100%', cursor: 'pointer', backgroundColor: '#e6ffe6', border: '1px solid #aaa', borderRadius: '3px', fontWeight: 'bold' });
+    expBtn.addEventListener('click', openExportDialog);
+    expDiv.appendChild(expBtn);
+    frag.appendChild(expDiv);
+
+    ctrl.appendChild(frag); document.body.appendChild(ctrl);
+    makeDraggable(ctrl, hnd);
+    updateControls();
+  }
+
+  function createIssueStanceLegend(iIdx) {
+    const f = document.createDocumentFragment();
+    if (showAverageIssueStance) {
+      f.appendChild(cr('div', { textContent: 'Average issue stance' }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+      f.appendChild(cr('div', { textContent: 'Assumes 1 is most conservative and 7 is most liberal. It might not be true for some mods!' }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#666' }));
+      f.appendChild(makeLegendTable(["1: Very Conservative", "2: Conservative", "3: Somewhat Conservative", "4: Moderate", "5: Somewhat Liberal", "6: Liberal", "7: Very Liberal"].map((l, i) => ({ color: ["#8B0000", "#FF0000", "#FF8D1C", "#FFD700", "#32CD32", "#0000FF", "#000080"][i], label: l }))));
+    } else {
+      const iss = campaignTrail_temp.issues_json?.[iIdx]; if (!iss) return null;
+      f.appendChild(cr('div', { textContent: iss.fields.name + ' stance' }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+      const items = [];
+      for (let s = 1; s <= 7; s++) if (iss.fields[`stance_${s}`]) items.push({ color: ["#8B0000", "#FF0000", "#FF8D1C", "#FFD700", "#32CD32", "#0000FF", "#000080"][s - 1], label: `${s}: ${iss.fields[`stance_${s}`]}` });
+      f.appendChild(makeLegendTable(items));
+    }
+    return cr('div', {}, {}, [f]);
+  }
+
+  function calculateCombinerResults(idx1, idx2, idx3 = -1) {
+    const cands = getActiveCandidates(), vIdxs = idx3 !== -1 ? [idx1, idx2, idx3] : [idx1, idx2];
+    if (vIdxs.length >= cands.length || new Set(vIdxs).size !== vIdxs.length || vIdxs.some(i => i >= cands.length || i < 0)) return {};
+    const c1 = cands[idx1], c2 = cands[idx2], c3 = idx3 !== -1 ? cands[idx3] : null, res = {}; let tCounties = 0;
+    campaignTrail_temp.final_state_results.forEach(r => {
+      const county = 1;
+      const o1 = r.result.find(x => x.candidate === c1.pk), o2 = r.result.find(x => x.candidate === c2.pk), o3 = c3 ? r.result.find(x => x.candidate === c3.pk) : null;
+      const v1 = o1?.percent || 0, v2 = o2?.percent || 0, v3 = o3?.percent || 0, cV = v1 + v2 + v3;
+      const nRes = r.result.filter(x => ![c1.pk, c2.pk, c3?.pk].includes(x.candidate)).map(x => ({ ...x }));
+      nRes.push({ candidate: c1.pk, percent: cV, votes: (o1?.votes || 0) + (o2?.votes || 0) + (o3?.votes || 0) });
+      nRes.sort((a, b) => b.percent - a.percent);
+      const wWin = nRes[0].candidate === c1.pk && nRes[0].percent > (nRes[1]?.percent || 0);
+      res[r.abbr] = { wouldWin: wWin, counties: county, combinedVoteShare: cV, originalCandidate1Votes: v1, originalCandidate2Votes: v2, originalCandidate3Votes: v3, projectedMargin: nRes.length >= 2 ? nRes[0].percent - nRes[1].percent : nRes[0].percent, newWinner: nRes[0].candidate, newResults: nRes };
+      if (wWin) tCounties += county;
+    });
+    return { states: res, totalCounties: tCounties, candidate1Index: idx1, candidate2Index: idx2, candidate3Index: idx3, candidate1: c1, candidate2: c2, candidate3: c3 };
+  }
+
+  function calculateCoalitionResults(idx, targetV) {
+    const c = getActiveCandidates()[idx]; if (!c) return {};
+    const res = {}; let tCounties = 0, simNat = 0, totAll = 0;
+    const nV = campaignTrail_temp.final_overall_results.find(r => r.candidate === c.pk)?.popular_votes || 0;
+    const nTot = campaignTrail_temp.final_overall_results.reduce((s, r) => s + r.popular_votes, 0);
+    const actNat = nTot > 0 ? nV / nTot : 0, nSw = targetV - actNat;
+
+    campaignTrail_temp.final_state_results.forEach(r => {
+      const sD = campaignTrail_temp.states_json.find(s => s.pk === r.state);
+      const county = 1;
+      let sV = 0; r.result.forEach(x => sV += x.votes || 0);
+      if (sV === 0) sV = sD?.fields.popular_votes || 0;
+      totAll += sV;
+
+      const cV = r.result.find(x => x.candidate === c.pk)?.percent || 0;
+      let nTV = coalitionStateOverrides[r.abbr];
+
+      if (nTV === undefined) {
+        const cM = r.result.length >= 2 ? r.result[0].percent - r.result[1].percent : 1;
+        const mod = cM < 0.05 ? 1.4 : cM < 0.10 ? 1.2 : cM < 0.20 ? 1.0 : 0.7;
+        nTV = Math.max(0, Math.min(1, cV + nSw * mod));
+      }
+      simNat += nTV * sV;
+
+      const oT = r.result.filter(x => x.candidate !== c.pk).reduce((s, x) => s + x.percent, 0);
+      const rem = 1 - nTV;
+      const nRes = r.result.map(x => x.candidate === c.pk ? { ...x, percent: nTV } : { ...x, percent: rem * (oT > 0 ? x.percent / oT : 0) }).sort((a, b) => b.percent - a.percent);
+      const wW = nRes[0].candidate === c.pk && nRes[0].percent > (nRes[1]?.percent || 0), nM = nRes.length >= 2 ? nRes[0].percent - nRes[1].percent : nRes[0].percent;
+      res[r.abbr] = { wouldWin: wW, counties: county, currentVoteShare: cV, newVoteShare: nTV, projectedMargin: wW ? nM : 0, newWinner: nRes[0].candidate, newResults: nRes, swing: nTV - cV };
+      if (wW) tCounties += county;
+    });
+
+    return { states: res, totalCounties: tCounties, candidateIndex: idx, targetVoteShare: targetV, newNatPct: totAll > 0 ? simNat / totAll : targetV, overrideCount: Object.keys(coalitionStateOverrides).length };
+  }
+
+  function createIssueWeightLegend(iIdx) {
+    if (showAverageIssueStance) return cr('div', {}, {}, [cr('div', { textContent: 'No data' }, { fontWeight: 'bold', textAlign: 'center' }), cr('p', { textContent: 'The "Average of all issues" view is not applicable to Issue importance. Please select a specific issue from the dropdown.' }, { fontSize: '10px', textAlign: 'center', margin: '5px 0 0 0', color: '#555' })]);
+    const iss = campaignTrail_temp.issues_json?.[iIdx]; if (!iss) return null;
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: iss.fields.name + ' Importance' }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    let hW = -1, lW = 999, hS = '', lS = '';
+    campaignTrail_temp.final_state_results.forEach(r => {
+      const w = campaignTrail_temp.state_issue_score_json?.find(s => s.fields.state === r.state && s.fields.issue === iss.pk)?.fields.weight;
+      if (w != null) { if (w > hW) { hW = w; hS = r.abbr; } if (w < lW) { lW = w; lS = r.abbr; } }
+    });
+    f.appendChild(cr('div', { textContent: hS && lS ? (hW === lW ? `All counties uniform` : `Highest priority: ${hS} (${hW.toFixed(2)}) | Lowest: ${lS} (${lW.toFixed(2)})`) : 'No weight data available' }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+    const rng = getIssueWeightRange(iIdx);
+    if (rng && rng.min === rng.max) {
+      f.appendChild(makeLegendTable([{ color: "#C9C9C9", label: `Uniform importance (${rng.min.toFixed(2)})` }]));
+    } else if (rng) {
+      const sz = (rng.max - rng.min) / 5, items = [];
+      for (let i = 4; i >= 0; i--) {
+        const mn = rng.min + (i * sz), mx = i === 4 ? rng.max : rng.min + ((i + 1) * sz);
+        items.push({ color: getIssueWeightColor((mn + mx) / 2, iIdx), label: i === 4 ? `${mn.toFixed(2)}+ (Highest)` : i === 0 ? `${mn.toFixed(2)}-${mx.toFixed(2)} (Lowest)` : `${mn.toFixed(2)}-${mx.toFixed(2)}` });
+      }
+      f.appendChild(makeLegendTable(items));
+    } else {
+      f.appendChild(makeLegendTable([{ color: "#0000CD", label: "0.85+ (Critical)" }, { color: "#1E90FF", label: "0.70-0.85 (Very High)" }, { color: "#4682B4", label: "0.55-0.70 (High)" }, { color: "#87CEEB", label: "0.40-0.55 (Moderate)" }, { color: "#B0C4DE", label: "0.25-0.40 (Low)" }, { color: "#E6E6FA", label: "0.10-0.25 (Very Low)" }, { color: "#F8F8FF", label: "<0.10 (Minimal)" }]));
+    }
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createCandidateCombinerLegend() {
+    if (!combinerResults?.states) return cr('div', { textContent: 'Choose two different candidates.' });
+    const f = document.createDocumentFragment(), { candidate1: c1, candidate2: c2, candidate3: c3, totalCounties: tCounties } = combinerResults;
+    f.appendChild(cr('div', { textContent: `${c1.fields.last_name} + ${c2.fields.last_name}${c3 ? ` + ${c3.fields.last_name}` : ''}` }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    const total = campaignTrail_temp.final_overall_results.reduce((sum, r) => sum + r.popular_votes, 0);
+    const votes = campaignTrail_temp.final_overall_results.filter(r => [c1.pk, c2.pk, c3?.pk].includes(r.candidate)).reduce((sum, r) => sum + r.popular_votes, 0);
+    f.appendChild(cr('div', { textContent: `Statewide vote share: ${total ? (votes / total * 100).toFixed(1) : '0.0'}%` }, { fontSize: '10px', marginBottom: '5px', textAlign: 'center', fontWeight: 'bold' }));
+    f.appendChild(cr('div', { textContent: `Counties won: ${tCounties}/${campaignTrail_temp.final_state_results.length}` }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+    getActiveCandidates().filter(cand => cand.pk !== c2.pk && cand.pk !== c3?.pk).forEach(cand => {
+      f.appendChild(cr('div', { textContent: cand.pk === c1.pk ? 'Combined candidates' : cand.fields.last_name }, { fontWeight: 'bold', marginTop: '5px' }));
+      f.appendChild(makeLegendTable([{ color: blendMarginColor(cand.fields.color_hex, 0.20), label: '>15% (Safe)' }, { color: blendMarginColor(cand.fields.color_hex, 0.07), label: '5-10% (Likely)' }, { color: blendMarginColor(cand.fields.color_hex, 0.005), label: '<1% (Tossup)' }]));
+    });
+    const flips = [];
+    for (const a in combinerResults.states) {
+      const oW = campaignTrail_temp.final_state_results.find(r => r.abbr === a)?.result[0]?.candidate, nW = combinerResults.states[a].newWinner;
+      if (oW !== nW && nW === c1.pk) flips.push({ abbr: a, m: combinerResults.states[a].projectedMargin });
+    }
+    if (flips.length) {
+      const fL = flips.sort((a, b) => a.m - b.m).map(s => `${s.abbr} (+${(s.m * 100).toFixed(1)}%)`);
+      f.appendChild(cr('div', {}, { marginTop: '8px', padding: '4px', backgroundColor: '#f9f9f9', border: '1px solid #ddd', borderRadius: '3px' }, [
+        cr('div', { textContent: `Counties flipped (${flips.length})` }, { fontWeight: 'bold', fontSize: '10px', marginBottom: '3px', textAlign: 'center' }),
+        cr('div', { textContent: fL.length > 3 ? Array.from({ length: Math.ceil(fL.length / 3) }, (_, i) => fL.slice(i * 3, i * 3 + 3).join(', ')).join('\n') : fL.join(', ') }, { fontSize: '9px', textAlign: 'center', lineHeight: '1.2', whiteSpace: fL.length > 3 ? 'pre-line' : 'normal' })
+      ]));
+    } else f.appendChild(cr('div', { textContent: 'No counties flipped by combination' }, { marginTop: '8px', fontSize: '9px', textAlign: 'center', color: '#666', fontStyle: 'italic' }));
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createCandidateIssueAlignmentLegend(iIdx, cIdx) {
+    if (!campaignTrail_temp.issues_json || (iIdx >= campaignTrail_temp.issues_json.length && !showAverageIssueStance)) return null;
+    const isA = showAverageIssueStance, iss = isA ? { fields: { name: "Average of all issues" } } : campaignTrail_temp.issues_json[iIdx];
+    const c = getActiveCandidates()[cIdx]; if (!c) return null;
+    let cS = 0, cN = 1;
+    if (isA) {
+      let t = 0, ct = 0; campaignTrail_temp.issues_json.forEach(i => { const score = getEffectiveCandidateIssueScore(c.pk, i.pk); if (score != null) { t += score; ct++; } });
+      cS = ct > 0 ? t / ct : 0; cN = getStanceNumber(cS);
+    } else {
+      const score = getEffectiveCandidateIssueScore(c.pk, iss.pk);
+      if (score == null) return null; cS = score; cN = getStanceNumber(cS);
+    }
+    let bA = 2, wA = 0, bS = '', wS = '';
+    campaignTrail_temp.final_state_results.forEach(r => {
+      const a = isA
+        ? (styleCache.candidate_issue_alignment[r.abbr]?.average?.[cIdx]?.alignment ?? 999)
+        : (styleCache.candidate_issue_alignment[r.abbr]?.[iIdx]?.[cIdx]?.alignment ?? 999);
+      if (a < 999) { if (a < bA) { bA = a; bS = r.abbr; } if (a > wA) { wA = a; wS = r.abbr; } }
+    });
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: `${c.fields.last_name} - ${iss.fields.name}` }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    f.appendChild(cr('div', { innerHTML: `Candidate stance: ${isA ? `${cN}: ${["Very Conservative", "Conservative", "Somewhat Conservative", "Moderate", "Somewhat Liberal", "Liberal", "Very Liberal"][cN - 1]}` : (iss.fields[`stance_${cN}`] || `Stance ${cN}`)} (${cS.toFixed(2)})` }, { fontSize: '9px', marginBottom: '3px', textAlign: 'center', color: '#333', fontWeight: 'bold' }));
+    f.appendChild(cr('div', { textContent: `Best: ${bS} (${bA.toFixed(2)}) | Worst: ${wS} (${wA.toFixed(2)})` }, { fontSize: '9px', marginBottom: '5px', textAlign: 'center', color: '#555' }));
+    f.appendChild(makeLegendTable([{ color: "#006400", label: "Perfect Sync (0-0.2)" }, { color: "#228B22", label: "Well Aligned (0.2-0.4)" }, { color: "#32CD32", label: "Generally Aligned (0.4-0.6)" }, { color: "#FFD700", label: "Somewhat Off (0.6-0.8)" }, { color: "#FF8C00", label: "Misaligned (0.8-1.0)" }, { color: "#FF4500", label: "Very Misaligned (1.0-1.2)" }, { color: "#8B0000", label: "Completely Opposed (1.2+)" }]));
+    return cr('div', {}, {}, [f]);
+  }
+
+  function createComparisonAlignmentLegend(iIdx) {
+    if (!campaignTrail_temp.issues_json || (iIdx >= campaignTrail_temp.issues_json.length && !showAverageIssueStance)) return null;
+    const isA = showAverageIssueStance, iss = isA ? { fields: { name: "Average of all issues" } } : campaignTrail_temp.issues_json[iIdx], cands = getActiveCandidates();
+    const f = document.createDocumentFragment();
+    f.appendChild(cr('div', { textContent: `Alignment comparison - ${iss.fields.name}` }, { fontWeight: 'bold', marginBottom: '5px', textAlign: 'center' }));
+    const t = cr('table', {}, { width: '100%', borderCollapse: 'collapse', marginBottom: '8px' });
+    const hR = t.insertRow(); hR.style.backgroundColor = '#f0f0f0';
+    [{ t: 'Candidate', a: 'left' }, { t: 'Best match', a: 'center' }].forEach(h => { const c = hR.insertCell(); c.textContent = h.t; Object.assign(c.style, { fontWeight: 'bold', fontSize: '9px', padding: '3px', textAlign: h.a }); });
+    selectedComparisonCandidates.filter(i => i < cands.length).forEach(i => {
+      const c = cands[i], r = t.insertRow(); let cS = 0;
+      if (isA) { let tS = 0, ct = 0; campaignTrail_temp.issues_json.forEach(iss2 => { const score = getEffectiveCandidateIssueScore(c.pk, iss2.pk); if (score != null) { tS += score; ct++; } }); cS = ct > 0 ? tS / ct : 0; }
+      else cS = getEffectiveCandidateIssueScore(c.pk, iss.pk) ?? 0;
+      const nC = r.insertCell(); nC.style.fontSize = '9px'; nC.style.padding = '3px';
+      nC.appendChild(cr('span', {}, { display: 'inline-block', width: '10px', height: '10px', backgroundColor: c.fields.color_hex, marginRight: '4px', border: '1px solid #999' }));
+      nC.appendChild(document.createTextNode(`${c.fields.last_name} (${cS.toFixed(2)})`));
+      let bA = 999, bS = '';
+      campaignTrail_temp.final_state_results.forEach(sr => { const a = styleCache.candidate_issue_alignment[sr.abbr]?.[isA ? 'average' : iIdx]?.[i]?.alignment ?? 999; if (a < bA) { bA = a; bS = sr.abbr; } });
+      const bsC = r.insertCell(); bsC.textContent = bS ? `${bS} (${bA.toFixed(2)})` : 'N/A'; Object.assign(bsC.style, { fontSize: '9px', padding: '3px', textAlign: 'center' });
+    });
+    f.appendChild(t);
+    f.appendChild(cr('div', {}, { fontSize: '9px', marginTop: '5px' }, [cr('div', { textContent: 'Map shows best-aligned candidate per county' }, { fontWeight: 'bold', marginBottom: '3px', textAlign: 'center' })]));
+    return cr('div', {}, {}, [f]);
+  }
+
+  function updateLegend() {
+    if (!isInElectionMapView()) return;
+    let leg = document.getElementById('map_legend');
+    if (currentMode === VISUALIZATION_MODES.SOLID && !window._isExporting) { if (leg) leg.style.display = 'none'; return; }
+    let cCont;
+    if (!leg) {
+      leg = cr('div', { id: 'map_legend' }, { position: 'absolute', background: '#f8f8f8', color: '#222', border: '1px solid #aab7c9', padding: '8px', borderRadius: '4px', boxShadow: '0 1px 4px rgba(0,0,0,0.2)', zIndex: '1000', fontSize: '11px' });
+      const hnd = cr('div', {}, { height: '20px', marginBottom: '5px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%)', borderBottom: '1px solid #ccc', cursor: 'move', marginLeft: '-8px', marginRight: '-8px', marginTop: '-8px', borderRadius: '4px 4px 0 0' }, [cr('span', { textContent: '⋮⋮' }, { color: '#999', fontSize: '12px', letterSpacing: '2px' })]);
+      leg.appendChild(hnd);
+      cCont = cr('div', { id: 'map_legend_content' }); leg.appendChild(cCont);
+      if (legendMoved && legendPosition) { leg.style.left = legendPosition.left + 'px'; leg.style.top = legendPosition.top + 'px'; document.body.appendChild(leg); }
+      else {
+        const ctrl = document.getElementById('map_controls'), sT = document.documentElement.scrollTop || document.body.scrollTop;
+        if (ctrl) {
+          leg.style.visibility = 'hidden'; document.body.appendChild(leg);
+          const r = ctrl.getBoundingClientRect();
+          if ((r.bottom + 15 + leg.offsetHeight) < window.innerHeight) { leg.style.top = (r.bottom + sT + 15) + 'px'; leg.style.left = r.left + 'px'; }
+          else if ((r.right + 15 + leg.offsetWidth) < window.innerWidth) { leg.style.top = (r.top + sT) + 'px'; leg.style.left = (r.right + 15) + 'px'; }
+          else { leg.style.top = Math.max(sT + 10, r.top + sT - leg.offsetHeight - 15) + 'px'; leg.style.left = r.left + 'px'; }
+          leg.style.visibility = 'visible';
+        } else { leg.style.top = '350px'; leg.style.left = '20px'; document.body.appendChild(leg); }
+      }
+      makeDraggable(leg, hnd);
+    } else { leg.style.display = 'block'; cCont = document.getElementById('map_legend_content'); }
+    leg.style.width = '180px';
+    leg.style.maxHeight = '55vh'; leg.style.overflowY = 'auto';
+
+    const spec = getLegendNode(currentMode);
+    if (spec) cCont.replaceChildren(spec);
+    else cCont.replaceChildren();
+  }
+
+  function isInElectionMapView() {
+    return document.getElementById('map_container') && document.getElementById('final_election_map_button')?.disabled === true;
+  }
+
+  function initVisualization() {
+    if (!isInElectionMapView()) {
+      if (isInitialized) {
+        document.getElementById('map_controls')?.remove();
+        document.getElementById('map_legend')?.remove();
+        document.getElementById('export_modal')?.remove();
+        isInitialized = false; stateUpdateQueue.length = 0;
+        styleCache = {}; candidates = [];
+      }
+      return;
+    }
+    const map = $('#map_container').data('plugin-usmap');
+    if (!map?.stateShapes || !campaignTrail_temp.final_state_results?.length || !campaignTrail_temp.final_overall_results?.length) return;
+    if (isInitialized && document.getElementById('map_controls')) return;
+    if (!isInitialized) {
+      candidates = []; styleCache = {};
+      currentMode = VISUALIZATION_MODES.SOLID;
+      coalitionTargetState = 'Statewide'; coalitionStateOverrides = {}; coalitionResults = {};
+      const c = getActiveCandidates()[coalitionCandidateIndex];
+      const tot = campaignTrail_temp.final_overall_results.reduce((sum, r) => sum + r.popular_votes, 0);
+      coalitionVoteShare = tot ? (campaignTrail_temp.final_overall_results.find(r => r.candidate === c?.pk)?.popular_votes || 0) / tot : 0;
+      prepareStyles();
+      isInitialized = true;
+    }
+    updateControls(); updateMapStyles(); updateLegend();
+    if (!map._customHoverAttached) {
+      map.options.mouseover = function (e, d) { d.shape.attr({ fill: d.shape.data('hoverFill') || d.shape.attr('fill') }); if (map.options.click) map.options.click(e, d); return false; };
+      map.options.mouseout = function (e, d) { d.shape.attr({ fill: d.shape.data('originalFill') || d.shape.attr('fill') }); return false; };
+      map._customHoverAttached = true;
+    }
+  }
+
+  const targetNode = document.getElementById('game_window');
+  if (targetNode) {
+    if (window.bobert) window.bobert.disconnect();
+    document.getElementById('map_controls')?.remove();
+    document.getElementById('map_legend')?.remove();
+    window.bobert = new MutationObserver(initVisualization);
+    window.bobert.observe(targetNode, { childList: true, subtree: true, attributes: true, attributeFilter: ['disabled'] });
+    initVisualization();
+  }
+})();
