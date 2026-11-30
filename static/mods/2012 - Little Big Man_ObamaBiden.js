@@ -35065,6 +35065,8 @@ function updateOpponentQuestions() {
 // This pretty much implements multiple allocation methods, including
 // the model-based Approval/Borda/Condorcet. That's really it.
 (() => {
+  'use strict';
+
   const METHOD = {
     SAINTE_LAGUE: 4,
     DHONDT: 5,
@@ -35078,21 +35080,28 @@ function updateOpponentQuestions() {
   const CFG = (window.ALT_VOTING_CONFIG = Object.assign(
     {
       approval: { thresholdRatio: 0.85, bandAbs: null },
-      clampUtilityAtZero: true,
     },
     window.ALT_VOTING_CONFIG || {}
   ));
 
-  // helpers
+  // apportionment helpers
   function sainteLague(votes, seats) {
     const n = votes.length;
     const alloc = Array(n).fill(0);
-    if (seats <= 0) return alloc;
+    if (n === 0 || seats <= 0) return alloc;
+    if (votes.every((v) => v <= 0)) {
+      alloc[0] = seats;
+      return alloc;
+    }
     for (let s = 0; s < seats; s++) {
-      let best = -1, bestScore = -Infinity;
+      let best = 0;
+      let bestScore = -Infinity;
       for (let i = 0; i < n; i++) {
         const score = votes[i] / (2 * alloc[i] + 1);
-        if (score > bestScore) { bestScore = score; best = i; }
+        if (score > bestScore) {
+          bestScore = score;
+          best = i;
+        }
       }
       alloc[best]++;
     }
@@ -35102,12 +35111,20 @@ function updateOpponentQuestions() {
   function dHondt(votes, seats) {
     const n = votes.length;
     const alloc = Array(n).fill(0);
-    if (seats <= 0) return alloc;
+    if (n === 0 || seats <= 0) return alloc;
+    if (votes.every((v) => v <= 0)) {
+      alloc[0] = seats;
+      return alloc;
+    }
     for (let s = 0; s < seats; s++) {
-      let best = -1, bestScore = -Infinity;
+      let best = 0;
+      let bestScore = -Infinity;
       for (let i = 0; i < n; i++) {
         const score = votes[i] / (alloc[i] + 1);
-        if (score > bestScore) { bestScore = score; best = i; }
+        if (score > bestScore) {
+          bestScore = score;
+          best = i;
+        }
       }
       alloc[best]++;
     }
@@ -35117,14 +35134,23 @@ function updateOpponentQuestions() {
   function huntingtonHill(votes, seats) {
     const n = votes.length;
     const alloc = Array(n).fill(0);
-    if (seats <= 0) return alloc;
+    if (n === 0 || seats <= 0) return alloc;
+    if (votes.every((v) => v <= 0)) {
+      alloc[0] = seats;
+      return alloc;
+    }
     for (let s = 0; s < seats; s++) {
-      let best = -1, bestScore = -Infinity;
+      let best = -1;
+      let bestScore = -Infinity;
       for (let i = 0; i < n; i++) {
         const a = alloc[i];
         // ensure candidates with 0 votes don't get priority even if seats are 0
-        const priority = (votes[i] <= 0) ? -Infinity : (a === 0) ? Infinity : votes[i] / Math.sqrt(a * (a + 1));
-        if (priority > bestScore) { bestScore = priority; best = i; }
+        const priority =
+          votes[i] <= 0 ? -Infinity : a === 0 ? Infinity : votes[i] / Math.sqrt(a * (a + 1));
+        if (priority > bestScore) {
+          bestScore = priority;
+          best = i;
+        }
       }
       if (best !== -1) {
         alloc[best]++;
@@ -35138,18 +35164,18 @@ function updateOpponentQuestions() {
 
   function largestRemainderHare(votes, seats) {
     const n = votes.length;
-    if (seats <= 0) return Array(n).fill(0);
+    if (n === 0 || seats <= 0) return Array(n).fill(0);
     const total = votes.reduce((a, b) => a + b, 0);
     if (total <= 0) {
       const a = Array(n).fill(0);
-      if (n > 0) a[0] = seats;
+      a[0] = seats;
       return a;
     }
     const quota = total / seats;
     const base = votes.map((v) => Math.floor(v / quota));
     let assigned = base.reduce((a, b) => a + b, 0);
     const rem = votes.map((v, i) => ({ i, r: v / quota - base[i] }));
-    rem.sort((a, b) => (b.r - a.r) || (a.i - b.i));
+    rem.sort((a, b) => b.r - a.r || a.i - b.i);
     let idx = 0;
     while (assigned < seats) {
       base[rem[idx % n].i]++;
@@ -35159,142 +35185,14 @@ function updateOpponentQuestions() {
     return base;
   }
 
-  function allocateByMethod(method, weights, seats) {
-    switch (method) {
-      case METHOD.SAINTE_LAGUE: return sainteLague(weights, seats);
-      case METHOD.DHONDT: return dHondt(weights, seats);
-      case METHOD.HUNTINGTON_HILL: return huntingtonHill(weights, seats);
-      case METHOD.LR_HARE: return largestRemainderHare(weights, seats);
-      default: return sainteLague(weights, seats);
-    }
-  }
-
-  // context builder
-  function buildContext(e) {
-    const gp = e.global_parameter_json?.[0]?.fields || {};
-    const voteVar = gp.vote_variable ?? 1.0;
-    const cIW = gp.candidate_issue_weight ?? 1;
-    const rIW = gp.running_mate_issue_weight ?? 1;
-
-    const answers = e.player_answers || [];
-    const playerId = e.candidate_id;
-    const candidates = [playerId, ...(e.opponents_list || [])];
-
-    const rmByIssue = new Map(
-      (e.running_mate_issue_score_json || []).map((x) => [x.fields.issue, x.fields.issue_score])
-    );
-
-    const ansIssueAgg = new Map();
-    for (const it of e.answer_score_issue_json || []) {
-      const f = it.fields;
-      if (!answers.includes(f.answer)) continue;
-      const prev = ansIssueAgg.get(f.issue) || { g: 0, b: 0 };
-      prev.g += f.issue_score * f.issue_importance;
-      prev.b += f.issue_importance;
-      ansIssueAgg.set(f.issue, prev);
-    }
-
-    const candIssue = new Map();
-    for (const row of e.candidate_issue_score_json || []) {
-      const c = row.fields.candidate;
-      if (!candIssue.has(c)) candIssue.set(c, new Map());
-      candIssue.get(c).set(row.fields.issue, row.fields.issue_score);
-    }
-
-    const effCandIssue = new Map();
-    for (const cand of candidates) {
-      const base = candIssue.get(cand) || new Map();
-      if (cand !== playerId) {
-        effCandIssue.set(cand, base);
-      } else {
-        const adj = new Map();
-        for (const [issue, score] of base.entries()) {
-          const rmScore = rmByIssue.get(issue);
-          const agg = ansIssueAgg.get(issue) || { g: 0, b: 0 };
-          if (rmScore == null) {
-            adj.set(issue, score);
-          } else {
-            const num = score * cIW + rmScore * rIW + agg.g;
-            const den = cIW + rIW + agg.b;
-            adj.set(issue, num / (den || 1));
-          }
-        }
-        effCandIssue.set(cand, adj);
-      }
-    }
-
-    const asgByKey = new Map();
-    for (const it of e.answer_score_global_json || []) {
-      const f = it.fields;
-      if (f.candidate !== playerId) continue;
-      const k = `${f.answer}|${f.affected_candidate}`;
-      asgByKey.set(k, f.global_multiplier + (asgByKey.get(k) || 0));
-    }
-
-    const globalMultiplier = new Map();
-    for (const cand of candidates) {
-      let cumul = 0;
-      for (const ans of answers) {
-        cumul += asgByKey.get(`${ans}|${cand}`) || 0;
-      }
-      const base = (cand === playerId && cumul < -0.4) ? 0.6 : 1 + cumul;
-      const gm = (cand === playerId) ? base * (e.difficulty_level_multiplier || 1) : base;
-      globalMultiplier.set(cand, isNaN(gm) ? 1 : gm);
-    }
-
-    const csm = new Map();
-    for (const cand of candidates) csm.set(cand, new Map());
-    for (const row of e.candidate_state_multiplier_json || []) {
-      if (row.model !== "campaign_trail.candidate_state_multiplier") continue;
-      const cand = row.fields.candidate;
-      if (!globalMultiplier.has(cand)) continue;
-      if (!csm.has(cand)) csm.set(cand, new Map());
-      const gm = globalMultiplier.get(cand);
-      const sm = (row.fields.state_multiplier || 0) * gm;
-      csm.get(cand).set(row.fields.state, sm);
-    }
-
-    const stateIssues = new Map();
-    for (const row of e.state_issue_score_json || []) {
-      const f = row.fields;
-      if (!stateIssues.has(f.state)) stateIssues.set(f.state, []);
-      stateIssues.get(f.state).push({ issue: f.issue, s: f.state_issue_score, w: f.weight || 1 });
-    }
-
-    const stateEVByPk = new Map((e.states_json || []).map((s) => [s.pk, s.fields.electoral_votes || 0]));
-
-    return { candidates, effCandIssue, csm, stateIssues, voteVar, stateEVByPk };
-  }
-
-  function computeUtilitiesForState(ctx, statePk, orderCandIds) {
-    const { effCandIssue, csm, stateIssues, voteVar } = ctx;
-    const issues = stateIssues.get(statePk) || [];
-    const weights = [];
-
-    for (const candId of orderCandIds) {
-      const sm = csm.get(candId)?.get(statePk) ?? 0;
-      let sum = 0;
-      const issueMap = effCandIssue.get(candId) || new Map();
-      for (const { issue, s: stateScore, w } of issues) {
-        const cs = issueMap.get(issue) ?? 0;
-        const S = cs * Math.abs(cs);
-        const E = stateScore * Math.abs(stateScore);
-        sum += voteVar - Math.abs((S - E) * w);
-      }
-      let util = sum * sm;
-      if (CFG.clampUtilityAtZero) util = Math.max(0, util);
-      weights.push(util);
-    }
-    return weights;
-  }
-
+  // model-based weighting helpers
   function weightsApproval(utils) {
     const n = utils.length;
     if (n === 0) return [];
     const maxU = Math.max(...utils);
     const bandAbs = CFG.approval.bandAbs;
     const thr = CFG.approval.thresholdRatio ?? 0.85;
-    const cutoff = bandAbs != null ? (maxU - bandAbs) : (maxU * thr);
+    const cutoff = bandAbs != null ? maxU - bandAbs : maxU * thr;
     let any = false;
     const approvals = utils.map((u) => {
       const a = u >= cutoff && maxU > 0 ? 1 : 0;
@@ -35312,7 +35210,7 @@ function updateOpponentQuestions() {
     const n = utils.length;
     if (n === 0) return [];
 
-    let items = utils.map((u, i) => ({ i, u }));
+    const items = utils.map((u, i) => ({ i, u }));
     items.sort((a, b) => b.u - a.u);
 
     const pts = Array(n).fill(0);
@@ -35322,7 +35220,7 @@ function updateOpponentQuestions() {
       while (j < n && items[j].u === items[i].u) j++;
 
       let sumPoints = 0;
-      for (let k = i; k < j; k++) sumPoints += (n - 1 - k);
+      for (let k = i; k < j; k++) sumPoints += n - 1 - k;
       const avg = sumPoints / (j - i);
 
       for (let k = i; k < j; k++) pts[items[k].i] = Math.max(0, avg);
@@ -35344,65 +35242,38 @@ function updateOpponentQuestions() {
     return score;
   }
 
-  let _cachedCtx = null;
-  let _lastCandId = null;
-  let _lastAnswerLength = -1;
+  function makeVoteMethod(allocatorFn) {
+    return function (ctx) {
+      const engine = window.campaignTrail_temp || window.e;
+      if (engine?.primary) return;
 
-  // the patch.
-  const __origA = window.A;
-  if (typeof __origA !== "function") return;
-
-  window.A = function patchedA(t) {
-    const out = __origA.apply(this, arguments);
-
-    try {
-      const e = window.campaignTrail_temp || window.e;
-      if (!e || e.primary) return out;
-
-      const mode = Number(e.game_type_id);
-      if (!Object.values(METHOD).includes(mode)) return out;
-
-      // simple modes
-      if (mode >= METHOD.SAINTE_LAGUE && mode <= METHOD.LR_HARE) {
-        const stateFieldsByPk = new Map((e.states_json || []).map((s) => [s.pk, s.fields]));
-        for (const st of out) {
-          const sf = stateFieldsByPk.get(st.state);
-          const seats = Number(sf?.electoral_votes || 0);
-          if (seats <= 0) continue;
-          const weights = st.result.map((r) => Math.max(0, Number(r.votes) || 0));
-          const alloc = allocateByMethod(mode, weights, seats);
-          for (let i = 0; i < st.result.length; i++) st.result[i].electoral_votes = alloc[i];
+      const { stateResults, stateFieldsByPk } = ctx;
+      for (const st of stateResults) {
+        const seats = Number(stateFieldsByPk.get(st.state)?.electoral_votes || 0);
+        if (seats <= 0) continue;
+        const weights = st.result.map((r) => Math.max(0, Number(r.votes) || 0));
+        const alloc = allocatorFn(weights, seats);
+        for (let i = 0; i < st.result.length; i++) {
+          st.result[i].electoral_votes = alloc[i] ?? 0;
         }
-        return out;
       }
+    };
+  }
 
-      const currentAnswerLength = e.player_answers ? e.player_answers.length : 0;
-      const currentCandId = e.candidate_id;
+  function makeUtilityMethod(weightFn) {
+    return function (ctx) {
+      const engine = window.campaignTrail_temp || window.e;
+      if (engine?.primary) return;
 
-      if (!_cachedCtx || currentAnswerLength !== _lastAnswerLength || _lastCandId !== currentCandId) {
-        _cachedCtx = buildContext(e);
-        _lastAnswerLength = currentAnswerLength;
-        _lastCandId = currentCandId;
-      }
-
-      const ctx = _cachedCtx;
-
-      for (const st of out) {
-        const seats = Number(ctx.stateEVByPk.get(st.state) || 0);
+      const { stateResults, stateFieldsByPk } = ctx;
+      for (const st of stateResults) {
+        const seats = Number(stateFieldsByPk.get(st.state)?.electoral_votes || 0);
         if (seats <= 0) continue;
 
-        const orderCandIds = st.result.map((r) => r.candidate);
-        const utils = computeUtilitiesForState(ctx, st.state, orderCandIds);
-
-        let weights;
-        switch (mode) {
-          case METHOD.APPROVAL_SL: weights = weightsApproval(utils); break;
-          case METHOD.BORDA_SL: weights = weightsBorda(utils); break;
-          case METHOD.COPELAND_SL: weights = weightsCopeland(utils); break;
-          default: weights = utils.slice();
-        }
-
+        const utils = st.result.map((r) => Math.max(0, Number(r.result) || 0));
+        const weights = weightFn(utils);
         const sumW = weights.reduce((a, b) => a + b, 0);
+
         let alloc;
         if (sumW <= 0) {
           alloc = Array(weights.length).fill(0);
@@ -35412,66 +35283,43 @@ function updateOpponentQuestions() {
         }
 
         for (let i = 0; i < st.result.length; i++) {
-          st.result[i].electoral_votes = alloc[i];
+          st.result[i].electoral_votes = alloc[i] ?? 0;
         }
       }
-    } catch (err) {
-      console.error("[AltVoting] Error:", err);
-      return out;
-    }
+    };
+  }
 
-    return out;
+  const ALT_METHODS = {
+    [METHOD.SAINTE_LAGUE]: makeVoteMethod(sainteLague),
+    [METHOD.DHONDT]: makeVoteMethod(dHondt),
+    [METHOD.HUNTINGTON_HILL]: makeVoteMethod(huntingtonHill),
+    [METHOD.LR_HARE]: makeVoteMethod(largestRemainderHare),
+    [METHOD.APPROVAL_SL]: makeUtilityMethod(weightsApproval),
+    [METHOD.BORDA_SL]: makeUtilityMethod(weightsBorda),
+    [METHOD.COPELAND_SL]: makeUtilityMethod(weightsCopeland),
   };
 
-  const __origGetLatestRes = window.getLatestRes;
-  window.getLatestRes = function patchedGetLatestRes(t) {
-    const e = window.campaignTrail_temp || window.e;
-    const mode = Number(e.game_type_id);
+  window.ALT_VOTING_METHODS = ALT_METHODS;
 
-    if (Object.values(METHOD).includes(mode)) {
-      const activeCandidates = e.candidate_json.filter(
-        (candidate) => e.opponents_list.includes(candidate.pk) || candidate.pk === e.candidate_id
-      );
-
-      const candidateTotals = new Map();
-      activeCandidates.forEach(cand => {
-        candidateTotals.set(cand.pk, { popvs: 0, evvs: 0 });
-      });
-
-      let total_v = 0;
-
-      for (const state of t) {
-        for (const candidateResult of state.result) {
-          const candidatePk = candidateResult.candidate;
-          const totals = candidateTotals.get(candidatePk);
-
-          if (totals) {
-            totals.popvs += (candidateResult.votes || 0);
-            totals.evvs += (candidateResult.electoral_votes || 0);
-          }
-          total_v += (candidateResult.votes || 0);
-        }
+  // bind functions onto e.game_types
+  const engine = window.campaignTrail_temp || window.e;
+  if (engine && Array.isArray(engine.game_types)) {
+    Object.entries(ALT_METHODS).forEach(([idStr, fn]) => {
+      const id = Number(idStr);
+      const existing = engine.game_types.find((t) => t.id === id);
+      if (existing) {
+        existing.fn = fn;
+      } else {
+        engine.game_types.push({
+          id,
+          name: `Method ${id}`,
+          desc: '',
+          active: true,
+          fn,
+        });
       }
-
-      const finalCandidates = activeCandidates.map(candidate => {
-        const totals = candidateTotals.get(candidate.pk) || { popvs: 0, evvs: 0 };
-        candidate.popvs = totals.popvs;
-        candidate.evvs = totals.evvs;
-        candidate.pvp = total_v > 0 ? (totals.popvs / total_v) : 0;
-        return candidate;
-      });
-
-      const sortedCandidates = finalCandidates.sort((a, b) => b.pvp - a.pvp);
-
-      window.nn2 = sortedCandidates;
-      window.nn3 = sortedCandidates.map(c => c.evvs || 0);
-
-      return [sortedCandidates, window.answerEffects];
-    }
-
-    return __origGetLatestRes.apply(this, arguments);
-  };
-
+    });
+  }
 })();
 
 // The footer - taken from TTNW* and rewritten for this mod

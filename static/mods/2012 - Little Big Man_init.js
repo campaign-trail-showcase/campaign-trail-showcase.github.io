@@ -3099,7 +3099,7 @@ document.addEventListener('mouseover', function(e) {
     tooltipText.classList.toggle('flip-bottom', shouldFlip);
 });
 
-// This is to replace the existing voting system descriptions.
+// This is to add new voting systems + replace some existing voting system descriptions.
 (function () {
   'use strict';
 
@@ -3140,25 +3140,65 @@ document.addEventListener('mouseover', function(e) {
     { val: METHOD_VALUE.COPELAND_SL, text: "Condorcet/Copeland + Sainte‑Laguë" },
   ];
 
+  // to avoid any possible crashes
+  function syncGameTypes() {
+    const engine = window.campaignTrail_temp || window.e;
+    if (!engine || !Array.isArray(engine.game_types)) return;
+
+    const methodFns = window.ALT_VOTING_METHODS || {};
+
+    NEW_OPTIONS.forEach(({ val, text }) => {
+      const id = Number(val);
+      const existing = engine.game_types.find((t) => t.id === id);
+      if (existing) {
+        existing.desc = DESCRIPTIONS[val] || existing.desc;
+        if (!existing.fn && methodFns[id]) existing.fn = methodFns[id];
+      } else {
+        engine.game_types.push({
+          id,
+          name: text,
+          desc: DESCRIPTIONS[val],
+          active: true,
+          fn: methodFns[id] || null,
+        });
+      }
+    });
+  }
+
   function updateDescription(value) {
     const descBox = document.getElementById("opponent_selection_description_window");
-    if (descBox) {
-      descBox.innerHTML = DESCRIPTIONS[value] || DESCRIPTIONS["1"];
+    if (!descBox) return;
+
+    if (DESCRIPTIONS[value]) {
+      descBox.innerHTML = DESCRIPTIONS[value];
+      return;
     }
+
+    const engine = window.campaignTrail_temp || window.e;
+    const engineType = engine?.game_types?.find((t) => String(t.id) === String(value));
+    descBox.innerHTML = engineType?.desc || DESCRIPTIONS["1"];
   }
 
   function modifySelector() {
+    syncGameTypes();
+
     const select = document.getElementById("game_type_id");
     if (!select || select.dataset.enhanced) return;
 
+    const prevValue = select.value;
+    NEW_OPTIONS.forEach(({ val }) => {
+      const existingOpt = select.querySelector(`option[value="${val}"]`);
+      if (existingOpt) existingOpt.remove();
+    });
+
     const optionsArr = Array.from(select.options);
-    const propIndex = optionsArr.findIndex(o => o.value === "2");
+    const propIndex = optionsArr.findIndex((o) => o.value === "2");
     // since we want the array order to be preserved, we should increment the index as we add
     const insertIndex = propIndex !== -1 ? propIndex + 1 : select.length;
 
     const fragment = document.createDocumentFragment();
 
-    NEW_OPTIONS.forEach(optData => {
+    NEW_OPTIONS.forEach((optData) => {
       const opt = document.createElement("option");
       opt.value = optData.val;
       opt.textContent = optData.text;
@@ -3167,6 +3207,10 @@ document.addEventListener('mouseover', function(e) {
 
     const referenceNode = select.options[insertIndex] || null;
     select.insertBefore(fragment, referenceNode);
+
+    if (prevValue && select.querySelector(`option[value="${prevValue}"]`)) {
+      select.value = prevValue;
+    }
 
     // rename existing options
     const wta = select.querySelector('option[value="1"]');
@@ -3181,7 +3225,7 @@ document.addEventListener('mouseover', function(e) {
       if (h3) h3.textContent = "How would you like electoral votes to be allocated?";
     }
 
-    select.addEventListener("change", (e) => updateDescription(e.target.value));
+    select.addEventListener("change", (evt) => updateDescription(evt.target.value));
     updateDescription(select.value);
 
     select.dataset.enhanced = "true";
