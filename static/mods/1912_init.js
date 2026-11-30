@@ -1,3 +1,11 @@
+const customModStylesheet = document.createElement("style");
+document.head.appendChild(customModStylesheet);
+function addModStyleRule(rule, index) {
+  const styleRule = `${rule}\n`;
+  customModStylesheet.textContent = index === 0
+    ? `${styleRule}${customModStylesheet.textContent}`
+    : `${customModStylesheet.textContent}${styleRule}`;
+}
 e = campaignTrail_temp;
 done = false;
 
@@ -73,7 +81,7 @@ document.head.appendChild(styleFix);
 
 
 // Ensure intro paragraph clears floats
-document.styleSheets[0].insertRule("p.intro { clear: both; margin: 0 0 20px 0; text-align: center; }", 0);
+addModStyleRule("p.intro { clear: both; margin: 0 0 20px 0; text-align: center; }", 0);
 // incase ts doesn't work on NCT <div style='overflow-y:scroll;height:370px;'>
 
 document.getElementById("inner_window_1").children[1].innerHTML = `
@@ -105,10 +113,10 @@ const content = document.getElementById("inner_window_1").children[1];
 content.style.marginLeft = "-20px";
 content.style.width = "100%";
 
-document.styleSheets[0].insertRule(".float-left { float: left; max-width: 25%; height: auto; margin: 0 15px 15px 0; }", 0);
-document.styleSheets[0].insertRule(".float-right { float: right; max-width: 25%; height: auto; margin: 0 0 15px 15px; }", 0);
-document.styleSheets[0].insertRule(".entry { overflow: auto; margin-bottom: 3px; max-width: 100%; }", 0);
-document.styleSheets[0].insertRule("#inner_window_1 * { box-sizing: border-box; }", 0);
+addModStyleRule(".float-left { float: left; max-width: 25%; height: auto; margin: 0 15px 15px 0; }", 0);
+addModStyleRule(".float-right { float: right; max-width: 25%; height: auto; margin: 0 0 15px 15px; }", 0);
+addModStyleRule(".entry { overflow: auto; margin-bottom: 3px; max-width: 100%; }", 0);
+addModStyleRule("#inner_window_1 * { box-sizing: border-box; }", 0);
 
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#73868A"

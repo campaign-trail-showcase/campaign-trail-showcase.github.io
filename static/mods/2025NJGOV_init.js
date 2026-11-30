@@ -1,3 +1,11 @@
+const customModStylesheet = document.createElement("style");
+document.head.appendChild(customModStylesheet);
+function addModStyleRule(rule, index) {
+  const styleRule = `${rule}\n`;
+  customModStylesheet.textContent = index === 0
+    ? `${styleRule}${customModStylesheet.textContent}`
+    : `${customModStylesheet.textContent}${styleRule}`;
+}
 campaignTrail_temp.modBoxTheme = {
      "header_image_url": "https://file.garden/agX089whTUPrNnBb/sdohiueguo8iwe.png",
      "header_color": "#e4e4e4",
@@ -286,9 +294,9 @@ theme.body_background = "";
 
 applyTheme(theme);
 
-document.styleSheets[0].insertRule("#game_window button{background-color: #FAFBFC; border: 1px solid rgba(27, 31, 35, 0.15); border-radius: 3px; box-shadow: rgba(27, 31, 35, 0.04) 0 1px 0, rgba(255, 255, 255, 0.25) 0 1px 0 inset; color: #24292E; cursor: pointer; padding: 2px 6px; transition: background-color 0.2s cubic-bezier(0.3, 0, 0.5, 1);}", 0);
-document.styleSheets[0].insertRule("#game_window button:active{transition: none 0s; background-color: #EDEFF2;}", 0);
-document.styleSheets[0].insertRule("#game_window button:hover{transition-duration: 0.1s; background-color: #F3F4F6;}", 0);
+addModStyleRule("#game_window button{background-color: #FAFBFC; border: 1px solid rgba(27, 31, 35, 0.15); border-radius: 3px; box-shadow: rgba(27, 31, 35, 0.04) 0 1px 0, rgba(255, 255, 255, 0.25) 0 1px 0 inset; color: #24292E; cursor: pointer; padding: 2px 6px; transition: background-color 0.2s cubic-bezier(0.3, 0, 0.5, 1);}", 0);
+addModStyleRule("#game_window button:active{transition: none 0s; background-color: #EDEFF2;}", 0);
+addModStyleRule("#game_window button:hover{transition-duration: 0.1s; background-color: #F3F4F6;}", 0);
 
 styling = document.createElement("style");
 document.head.appendChild(styling);

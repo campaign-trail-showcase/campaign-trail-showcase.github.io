@@ -1,3 +1,11 @@
+const customModStylesheet = document.createElement("style");
+document.head.appendChild(customModStylesheet);
+function addModStyleRule(rule, index) {
+  const styleRule = `${rule}\n`;
+  customModStylesheet.textContent = index === 0
+    ? `${styleRule}${customModStylesheet.textContent}`
+    : `${customModStylesheet.textContent}${styleRule}`;
+}
 campaignTrail_temp.election_json = [
     {
         "model": "campaign_trail.election",
@@ -443,11 +451,11 @@ async function appendStyle() {
 
 
 
-        document.styleSheets[0].insertRule(".inner_window_w_desc{ margin:1em 1em 0 !important;padding-top: 0.5em !important;}", 0);
-        document.styleSheets[0].insertRule(".inner_window_question{ margin:1em 1em .7em !important;padding-top: 0.3em !important;}", 0);
-        document.styleSheets[0].insertRule("#main_content_area { height:82% !important;}", 0);
-        document.styleSheets[0].insertRule(".game_header{ height:4.1em !important;}", 0);
-        document.styleSheets[0].insertRule("#game_window{ height:41em !important;}", 0);
+        addModStyleRule(".inner_window_w_desc{ margin:1em 1em 0 !important;padding-top: 0.5em !important;}", 0);
+        addModStyleRule(".inner_window_question{ margin:1em 1em .7em !important;padding-top: 0.3em !important;}", 0);
+        addModStyleRule("#main_content_area { height:82% !important;}", 0);
+        addModStyleRule(".game_header{ height:4.1em !important;}", 0);
+        addModStyleRule("#game_window{ height:41em !important;}", 0);
         resultsTableHolder.classList.add("done");
         document.getElementById("overall_details_container").children[2].children[5].remove()
         document.getElementById("overall_details_container").children[2].children[4].remove()

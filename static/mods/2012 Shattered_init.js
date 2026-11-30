@@ -1,3 +1,11 @@
+const customModStylesheet = document.createElement("style");
+document.head.appendChild(customModStylesheet);
+function addModStyleRule(rule, index) {
+  const styleRule = `${rule}\n`;
+  customModStylesheet.textContent = index === 0
+    ? `${styleRule}${customModStylesheet.textContent}`
+    : `${customModStylesheet.textContent}${styleRule}`;
+}
 campaignTrail_temp.election_json = [
   {
       "model": "campaign_trail.election",
@@ -42,7 +50,7 @@ campaignTrail_temp.election_json = [
   }
 ]
 
-document.styleSheets[0].insertRule("#main_content_area_reading { overflow: auto !important; }", 0);
+addModStyleRule("#main_content_area_reading { overflow: auto !important; }", 0);
 
 
 
@@ -538,8 +546,8 @@ nct_stuff.themes[nct_stuff.selectedTheme].text_col = "#333333";
 let themePicker = document.getElementById("theme_picker");
 if (themePicker) themePicker.style.display = "none";
 
-document.styleSheets[0].insertRule(".footer h4 { display: none;}", 0);
-document.styleSheets[0].insertRule(".person_summary ul { display: none;}", 0);
+addModStyleRule(".footer h4 { display: none;}", 0);
+addModStyleRule(".person_summary ul { display: none;}", 0);
 
 
 if (container) {
@@ -568,7 +576,7 @@ if (!campaignTrail_temp.chime) {
 //Extra Stuff
 $("#site_credits a").css({ "color": "#3261aa" });
 $("#site_credits p:contains('All DBA award images created by cherrymeringue. Thanks so much!')").css({ "color": "#3261aa" });
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
     #ExportFileButton {
         position: absolute !important;
         margin-left: -100px !important;
@@ -578,28 +586,28 @@ document.styleSheets[0].insertRule(`
 
 
 //Question Style
-document.styleSheets[0].insertRule(".inner_inner_window h3 { background-color: white !important; border-radius: 2px; margin: 0; padding: 6px 6px; font-family: 'Lucia Grande', sans-serif !important; color: #3b5592 !important; }", 0);
-document.styleSheets[0].insertRule(".inner_window_question label { font-family: 'Lucia Grande', sans-serif !important; color: #333 !important; padding: 5px 0; }", 0);
+addModStyleRule(".inner_inner_window h3 { background-color: white !important; border-radius: 2px; margin: 0; padding: 6px 6px; font-family: 'Lucia Grande', sans-serif !important; color: #3b5592 !important; }", 0);
+addModStyleRule(".inner_window_question label { font-family: 'Lucia Grande', sans-serif !important; color: #333 !important; padding: 5px 0; }", 0);
 
 
 // Set styles for results_container
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
     #results_container {
         color: #000000 !important; /* Add !important if necessary */
         overflow: scroll !important;
     }
-`, document.styleSheets[0].cssRules.length);
+`);
 
 // Set styles for inner_window_w_desc
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
     .inner_window_w_desc {
         background-color: #f6f7f9 !important; /* Add !important if necessary */
     }
-`, document.styleSheets[0].cssRules.length);
+`);
 
 
 // Remove conflicting margin settings and set uniform margins
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 #candidate_pic,
 #running_mate_pic,
 #answer_select_button,
@@ -608,18 +616,18 @@ document.styleSheets[0].insertRule(`
 }`, 0);
 
 // Set margin for the sign display
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 .inner_window_sign_display {
     margin-top: 4% !important;
 }`, 0);
 
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 #candidate_pic{
     position: absolute !important;
     top: 375px !important;  /* Adjust the top position */
     left: 0% !important;  /* Adjust the left position */
 }`, 0);
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 #running_mate_pic {
     position: absolute !important;
     top: 375px !important;  /* Adjust the top position */
@@ -627,10 +635,10 @@ document.styleSheets[0].insertRule(`
 }`, 0);
 
 //Map Style
-document.styleSheets[0].insertRule("#map_container{ background-color:#eef !important; background-image: url('https://i.imgur.com/oTxTFnJ.png') !important;}", 0);
-document.styleSheets[0].insertRule("#overall_result_container{ background-color:#edeff4 !important;}", 0);
-document.styleSheets[0].insertRule("#menu_container{ background-color:#edeff4 !important;}", 0);
-document.styleSheets[0].insertRule("#state_result_container{ background-color:#edeff4 !important;}", 0);
+addModStyleRule("#map_container{ background-color:#eef !important; background-image: url('https://i.imgur.com/oTxTFnJ.png') !important;}", 0);
+addModStyleRule("#overall_result_container{ background-color:#edeff4 !important;}", 0);
+addModStyleRule("#menu_container{ background-color:#edeff4 !important;}", 0);
+addModStyleRule("#state_result_container{ background-color:#edeff4 !important;}", 0);
 
 
 let blueBarHTML = `
@@ -688,12 +696,12 @@ styleSheet.type = "text/css";
 styleSheet.innerText = blueBarStyle;
 document.head.appendChild(styleSheet);
 
-document.styleSheets[0].insertRule(".campaign_trail_start_emphasis{ background-color: #b5d5ff00 !important; position: relative; z-index: 1 !important;}", 0);
+addModStyleRule(".campaign_trail_start_emphasis{ background-color: #b5d5ff00 !important; position: relative; z-index: 1 !important;}", 0);
 
 // Apply font, size, and overall structure with the requested styles
 
 
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 button {
     font-family: 'Lucida Grande', Tahoma, Verdana, Arial, sans-serif !important;
     font-size: 16px !important; /* Even bigger text */
@@ -714,7 +722,7 @@ button {
 }`, 0);
 
 // Apply hover effect with slight color change
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 button:hover {
     background-color: #586f9e !important; /* Slightly darker blue on hover */
     border-color: #394a63 !important; /* Darken the outline slightly on hover */
@@ -722,7 +730,7 @@ button:hover {
 }`, 0);
 
 // Apply active/click effect with darker color and pushed feeling
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 button:active {
     background-color: #4f638d !important; /* Darker blue to imitate a pressed effect */
     border-color: #394a63 !important; /* Darker outline on press */
@@ -731,7 +739,7 @@ button:active {
 }`, 0);
 
 // Apply styles specifically for the buttons with IDs #game_start, #ok_button, and #confirm_visit_button
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 #game_start,
 #answer_select_button,
 #ok_button,
@@ -756,7 +764,7 @@ document.styleSheets[0].insertRule(`
 }`, 0);
 
 // Apply hover effect with slight color change for specific buttons
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 #game_start:hover,
 #play_again_button,
 #answer_select_button:hover,
@@ -767,7 +775,7 @@ document.styleSheets[0].insertRule(`
     color: white !important;
 }`, 0);
 
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 #game_start:active,
 #play_again_button,
 #answer_select_button:active,
@@ -780,7 +788,7 @@ document.styleSheets[0].insertRule(`
 }`, 0);
 
 // Base styling for the dropdown menu with custom down arrow
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
     select {
         font-family: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif !important;
         font-size: 12px !important; /* Smaller text size */
@@ -802,7 +810,7 @@ document.styleSheets[0].insertRule(`
 `, 0);
 
 
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
     select:active, 
     select:focus {
         border-color: #3b5998;
@@ -813,7 +821,7 @@ document.styleSheets[0].insertRule(`
     }
 `, 0);
 // Styling for dropdown hover state
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
     select:hover {
         border-color: #3b5998; /* Facebook blue on hover */
         background-color: #e9ebee; /* Light grey */
@@ -822,7 +830,7 @@ document.styleSheets[0].insertRule(`
 
 
 // Styling for dropdown menu options
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
     select option {
         font-size: 12px !important;
         color: #4b4f56 !important;
@@ -832,7 +840,7 @@ document.styleSheets[0].insertRule(`
 `, 0);
 
 // Styling for the dropdown menu's selected option
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
     select option:checked {
         background-color: #f5f6f7; /* Light grey for selected option */
         color: #3b5998; /* Facebook blue */
@@ -842,7 +850,7 @@ document.styleSheets[0].insertRule(`
 
 
 
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 #overall_result button {
     font-size: 12px !important; /* Smaller font size */
     font-weight: normal !important; /* Non-bold text */
@@ -851,7 +859,7 @@ document.styleSheets[0].insertRule(`
     border-radius: 3px !important; /* Slightly rounded corners */
 }`, 0)
 
-document.styleSheets[0].insertRule(`
+addModStyleRule(`
 .overlay_window {
     background-color: #ffffff !important; /* Light background color for the overlay */
     border: 3px solid #c4cde0 !important; /* Border similar to the inner window */
@@ -863,7 +871,7 @@ document.styleSheets[0].insertRule(`
     position: relative; /* Make it relative for proper positioning */
     }`, 0);
 
-    document.styleSheets[0].insertRule(`
+    addModStyleRule(`
     #visit_window.overlay_window {
         background-color: #ffffff !important; /* Light background color for the overlay */
         border: 3px solid #c4cde0 !important; /* Border similar to the inner window */
@@ -874,24 +882,24 @@ document.styleSheets[0].insertRule(`
         max-width: 800px !important; /* Max width to prevent too much stretching */
     }`, 0);
 
-    document.styleSheets[0].insertRule(`
+    addModStyleRule(`
     #visit_content h3 {
         font-family: 'Lucia Grande', sans-serif !important; /* Apply Lucia Grande font */
         color: #3b5592 !important; /* Blue color for the header */
     }`, 0);
 
-    document.styleSheets[0].insertRule(`
+    addModStyleRule(`
     .overlay_window h3{
         background-color: #ffffff !important; /* Light background color for the overlay */
     }`, 0);
     
-    document.styleSheets[0].insertRule(`
+    addModStyleRule(`
     #visit_content p {
         font-family: 'Lucia Grande', sans-serif !important; /* Apply Lucia Grande font */
         color: #333 !important; /* Dark gray color for the paragraph text */
     }`, 0);
 
-    document.styleSheets[0].insertRule(`
+    addModStyleRule(`
     #play_again_button {
         margin-left: -10px;
         margin-top: 8px;

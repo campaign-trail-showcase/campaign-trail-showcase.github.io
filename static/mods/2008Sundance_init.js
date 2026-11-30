@@ -1,3 +1,11 @@
+const customModStylesheet = document.createElement("style");
+document.head.appendChild(customModStylesheet);
+function addModStyleRule(rule, index) {
+  const styleRule = `${rule}\n`;
+  customModStylesheet.textContent = index === 0
+    ? `${styleRule}${customModStylesheet.textContent}`
+    : `${customModStylesheet.textContent}${styleRule}`;
+}
 // Thank you for tuning into 2008 Sundance
 
 // Core Code 1
@@ -78,50 +86,50 @@ $(".container")[0].style.width = "100em";
 $(".content_single")[0].style.padding = "0px 0.723em 1em";
 // Custom styling rules
 // Keeps game window constrained and changes look of many game elements
-document.styleSheets[0].insertRule(".game_header{ height:auto !important; border-style: none !important; padding: 0 !important }", 0);
-document.styleSheets[0].insertRule(".inner_window_question{ height:23.4em !important;}", 0);
-document.styleSheets[0].insertRule(".inner_window_w_desc{ height:36.9em !important;}", 0);
-document.styleSheets[0].insertRule("#candidate_pic{ height:12.6em !important;}", 0);
-document.styleSheets[0].insertRule("#running_mate_pic{ height:12.6em !important;}", 0);
-document.styleSheets[0].insertRule(".inner_window_sign_display{ height:12.6em !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area{ height:34.2em !important;}", 0);
-document.styleSheets[0].insertRule("#menu_container{ background-color:#fff !important;}", 0);
-document.styleSheets[0].insertRule("#overall_result_container{ background-color:#fff !important;}", 0);
-document.styleSheets[0].insertRule("#overall_result{ background-color: #E8E8E8 !important;}", 0);
-document.styleSheets[0].insertRule("#state_info{ background-color: #E8E8E8 !important;}", 0);
-document.styleSheets[0].insertRule("#state_result{ background-color: #E8E8E8 !important;}", 0);
-document.styleSheets[0].insertRule("#state_result_container{ background-color:#fff !important;}", 0);
-document.styleSheets[0].insertRule("#game_window{ height:41em !important;}", 0);
-document.styleSheets[0].insertRule("#map_container{ background-color:#eef !important; background-color: #E8E8E8 !important;}", 0);
-document.styleSheets[0].insertRule(".inner_window_question h3{ background-image:linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important;}", 0);
-document.styleSheets[0].insertRule("#overall_result h3{ background-image:linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important; margin-bottom: -0.1em !important; padding: 0.1em !important;}", 0);
-document.styleSheets[0].insertRule("#state_info h3{ background-image:linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important;}", 0);
-document.styleSheets[0].insertRule("#state_result h3{ background-image:linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important;}", 0);
+addModStyleRule(".game_header{ height:auto !important; border-style: none !important; padding: 0 !important }", 0);
+addModStyleRule(".inner_window_question{ height:23.4em !important;}", 0);
+addModStyleRule(".inner_window_w_desc{ height:36.9em !important;}", 0);
+addModStyleRule("#candidate_pic{ height:12.6em !important;}", 0);
+addModStyleRule("#running_mate_pic{ height:12.6em !important;}", 0);
+addModStyleRule(".inner_window_sign_display{ height:12.6em !important;}", 0);
+addModStyleRule("#main_content_area{ height:34.2em !important;}", 0);
+addModStyleRule("#menu_container{ background-color:#fff !important;}", 0);
+addModStyleRule("#overall_result_container{ background-color:#fff !important;}", 0);
+addModStyleRule("#overall_result{ background-color: #E8E8E8 !important;}", 0);
+addModStyleRule("#state_info{ background-color: #E8E8E8 !important;}", 0);
+addModStyleRule("#state_result{ background-color: #E8E8E8 !important;}", 0);
+addModStyleRule("#state_result_container{ background-color:#fff !important;}", 0);
+addModStyleRule("#game_window{ height:41em !important;}", 0);
+addModStyleRule("#map_container{ background-color:#eef !important; background-color: #E8E8E8 !important;}", 0);
+addModStyleRule(".inner_window_question h3{ background-image:linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important;}", 0);
+addModStyleRule("#overall_result h3{ background-image:linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important; margin-bottom: -0.1em !important; padding: 0.1em !important;}", 0);
+addModStyleRule("#state_info h3{ background-image:linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important;}", 0);
+addModStyleRule("#state_result h3{ background-image:linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important;}", 0);
 // Custom tables
-document.styleSheets[0].insertRule("#main_content_area table {border: 1px solid #B2B2B2 !important; background-color: #ffffff !important; border-spacing: 0 !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area tr:nth-child(odd) {background-color: #ecf3fe !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area td {border: solid #ffffff00 !important; border-width: 1px !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area th {border-bottom: 1px solid #B2B2B2 !important; border-right: 1px solid #B2B2B2 !important; border-top: 0 !important; border-left: 0 !important; background-image: linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important; font-size: 92.5% !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area tr th:last-child {border-right: 0 !important;}", 0);
+addModStyleRule("#main_content_area table {border: 1px solid #B2B2B2 !important; background-color: #ffffff !important; border-spacing: 0 !important;}", 0);
+addModStyleRule("#main_content_area tr:nth-child(odd) {background-color: #ecf3fe !important;}", 0);
+addModStyleRule("#main_content_area td {border: solid #ffffff00 !important; border-width: 1px !important;}", 0);
+addModStyleRule("#main_content_area th {border-bottom: 1px solid #B2B2B2 !important; border-right: 1px solid #B2B2B2 !important; border-top: 0 !important; border-left: 0 !important; background-image: linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), linear-gradient(#FFF 5%, #E0E0E0, #FFF 95%) !important; font-size: 92.5% !important;}", 0);
+addModStyleRule("#main_content_area tr th:last-child {border-right: 0 !important;}", 0);
 // More custom styling
-document.styleSheets[0].insertRule("#overall_election_details a, #recommended_reading_box a {color: #00e;}", 0);
-document.styleSheets[0].insertRule("#map_footer {margin-top:1em !important;}", 0);
-document.styleSheets[0].insertRule(".election_description_window {background-color: #E8E8E8 !important;", 0);
-document.styleSheets[0].insertRule(".person_description_window {background-color: #E8E8E8 !important;", 0);
-document.styleSheets[0].insertRule(".description_window_small {background-color: #E8E8E8 !important;", 0);
-document.styleSheets[0].insertRule(".inner_window_front {background-color: #E8E8E8 !important;", 0);
-document.styleSheets[0].insertRule(".inner_window_question {background-color: #E8E8E8 !important;", 0);
-document.styleSheets[0].insertRule(".inner_window_sign_display {background-color: #E8E8E8 !important;", 0);
-document.styleSheets[0].insertRule("#campaign_sign {background-color: rgb(10,49,97) !important; border-color: rgb(179,25,66) !important;", 0);
-document.styleSheets[0].insertRule(".inner_window_w_desc {border-color: white !important;", 0);
-document.styleSheets[0].insertRule(".overlay {top:23px !important;", 0);
+addModStyleRule("#overall_election_details a, #recommended_reading_box a {color: #00e;}", 0);
+addModStyleRule("#map_footer {margin-top:1em !important;}", 0);
+addModStyleRule(".election_description_window {background-color: #E8E8E8 !important;", 0);
+addModStyleRule(".person_description_window {background-color: #E8E8E8 !important;", 0);
+addModStyleRule(".description_window_small {background-color: #E8E8E8 !important;", 0);
+addModStyleRule(".inner_window_front {background-color: #E8E8E8 !important;", 0);
+addModStyleRule(".inner_window_question {background-color: #E8E8E8 !important;", 0);
+addModStyleRule(".inner_window_sign_display {background-color: #E8E8E8 !important;", 0);
+addModStyleRule("#campaign_sign {background-color: rgb(10,49,97) !important; border-color: rgb(179,25,66) !important;", 0);
+addModStyleRule(".inner_window_w_desc {border-color: white !important;", 0);
+addModStyleRule(".overlay {top:23px !important;", 0);
 
 // Custom advisor feedback
-document.styleSheets[0].insertRule("@keyframes show {100% {transform: translateY(-0%);}}", 0);
-document.styleSheets[0].insertRule(".overlay_window { border: none !important; top: 23px !important; box-shadow: rgba(0, 0, 0, 0.7) 0px 10px 15px; background: none !important; transform: translateY(-110%); animation: show 250ms ease-in-out forwards;}", 0);
+addModStyleRule("@keyframes show {100% {transform: translateY(-0%);}}", 0);
+addModStyleRule(".overlay_window { border: none !important; top: 23px !important; box-shadow: rgba(0, 0, 0, 0.7) 0px 10px 15px; background: none !important; transform: translateY(-110%); animation: show 250ms ease-in-out forwards;}", 0);
 // Background with separate opacity
-document.styleSheets[0].insertRule(".overlay_window:before {content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: #E8E8E8 !important; opacity: 0.95; z-index: -1;}", 0);
-document.styleSheets[0].insertRule(".overlay_window h3 { font-size: 1.3em !important; margin: 0em !important; padding: 0em 0px 0.35em !important; border-bottom: none !important; background-color:#f8f8f8 !important; opacity: 0;}", 0);
+addModStyleRule(".overlay_window:before {content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: #E8E8E8 !important; opacity: 0.95; z-index: -1;}", 0);
+addModStyleRule(".overlay_window h3 { font-size: 1.3em !important; margin: 0em !important; padding: 0em 0px 0.35em !important; border-bottom: none !important; background-color:#f8f8f8 !important; opacity: 0;}", 0);
 // Plays Funk sound
 var music = new Audio('https://files.catbox.moe/xn5afd.ogg');
 music.loop = false;
@@ -147,36 +155,36 @@ const feedbackWatcherConfig = { attributes: true, childList: true, subtree: true
 const feedbackObserver = new MutationObserver(advisorFeedbackTitlebar);
 feedbackObserver.observe(gameWindowNode, feedbackWatcherConfig);
 // Advisor feedback enhancements and animation
-document.styleSheets[0].insertRule(".overlay { opacity: 0 !important;}", 0);
-document.styleSheets[0].insertRule(".game_header { position: relative !important; z-index: 102; left: -1px !important; width: calc(100% + 2px) !important;}", 0);
-document.styleSheets[0].insertRule("#game_window { overflow-y: clip !important;}", 0);
+addModStyleRule(".overlay { opacity: 0 !important;}", 0);
+addModStyleRule(".game_header { position: relative !important; z-index: 102; left: -1px !important; width: calc(100% + 2px) !important;}", 0);
+addModStyleRule("#game_window { overflow-y: clip !important;}", 0);
 // Special border
-document.styleSheets[0].insertRule("#game_window:after { border: 1px solid #00000033; position: absolute; top: 0px; left: -1px; width: 100%; height: 100%; content: ''; background-color: #00000000; pointer-events: none;}", 0);
-document.styleSheets[0].insertRule("div.footer { position: relative !important; border-top-color: #00000000 !important;}", 0);
-document.styleSheets[0].insertRule("div.footer:after { border-top: 1px solid #00000033; position: absolute; top: -11px; left: 5.5px; width: 970.2px; height: 1px; content: ''; background-color: #00000000; pointer-events: none;}", 0);
+addModStyleRule("#game_window:after { border: 1px solid #00000033; position: absolute; top: 0px; left: -1px; width: 100%; height: 100%; content: ''; background-color: #00000000; pointer-events: none;}", 0);
+addModStyleRule("div.footer { position: relative !important; border-top-color: #00000000 !important;}", 0);
+addModStyleRule("div.footer:after { border-top: 1px solid #00000033; position: absolute; top: -11px; left: 5.5px; width: 970.2px; height: 1px; content: ''; background-color: #00000000; pointer-events: none;}", 0);
 
 // Additional hullaballoo
 document.getElementById("inner_window_1").children[1].innerHTML = `  <li>Select a year and a candidate to find out.</li>  <li>You will answer questions about your platform and positions, and also about your campaign strategy.</li>  <li>The answers will affect your popularity for better or worse, both nationally and in individual states.</li>  <li>Walk the fine line between appealing to your base and winning a majority of the votes.</li>`
-document.styleSheets[0].insertRule(".campaign_trail_start_emphasis{ background-color: #b5d5ff00 !important; position: relative; z-index: 1 !important;}", 0);
-document.styleSheets[0].insertRule("#achwindow, #benefitwindow{ z-index: 999 !important;}", 0);
+addModStyleRule(".campaign_trail_start_emphasis{ background-color: #b5d5ff00 !important; position: relative; z-index: 1 !important;}", 0);
+addModStyleRule("#achwindow, #benefitwindow{ z-index: 999 !important;}", 0);
 document.getElementById("inner_window_1").children[3].innerHTML = `<img src="https://i.imgur.com/jR6NUKu.png">`
-document.styleSheets[0].insertRule("#after_button { height:14px; width:56px; z-index: 103; position: absolute; content: ''; top: 5px; left: 9px; opacity: 0; background-image: url('https://i.imgur.com/jF5O1dp.png'); display: block;}", 0);
-document.styleSheets[0].insertRule("#after_button:hover{opacity: 100%;}", 0);
-document.styleSheets[0].insertRule("#title_text { height:23px; width:123px; z-index: 103; position: absolute; content: ''; top: 0; left: 0; right: 0; margin-inline: auto; background-image: url('https://i.imgur.com/2QDyLhg.png'); display: block;}", 0);
+addModStyleRule("#after_button { height:14px; width:56px; z-index: 103; position: absolute; content: ''; top: 5px; left: 9px; opacity: 0; background-image: url('https://i.imgur.com/jF5O1dp.png'); display: block;}", 0);
+addModStyleRule("#after_button:hover{opacity: 100%;}", 0);
+addModStyleRule("#title_text { height:23px; width:123px; z-index: 103; position: absolute; content: ''; top: 0; left: 0; right: 0; margin-inline: auto; background-image: url('https://i.imgur.com/2QDyLhg.png'); display: block;}", 0);
 // Further reading styling
-document.styleSheets[0].insertRule("#recommended_reading_box { margin-left: auto !important; margin-right: auto !important; border-width: 0px !important; border-style: none !important; width: auto !important; background: url('https://i.imgur.com/En9xiMG.png') no-repeat bottom !important; height: 27.8em;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box .ftab, #recommended_reading_box .ftab-active {font-family: Segoe UI, Myriad Roman, Frutiger, Frutiger Linotype, Dejavu Sans,Arial, Helvetica Neue, sans-serif !important; font-size: 10pt; font-weight: 600; background-image: url('https://i.imgur.com/z5seodk.png');width: 117px;height: 38px;margin-top: 18px !important; margin-bottom: 18px !important; padding-top: 8.5px;box-sizing: border-box; cursor: pointer; user-select:none; color: #191919; text-shadow: rgba(255, 255, 255, 0.5) 0px 1px 0px}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box .ftab:hover {background-image: url('https://i.imgur.com/ttQZgyG.png'); color: #FFF !important; text-shadow: #191919 0px -1px 0px !important;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box .ftab:active {background-image: url('https://i.imgur.com/gjetWSc.png') !important;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box .ftab-active {background-image: url('https://i.imgur.com/rWC8m5E.png') !important; cursor: default !important; color: #FFF !important; text-shadow: rgba(0, 0, 0, 0.5) 0px 1px 0px !important;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box #start.ftab {background-image: url('https://i.imgur.com/aiX1qVw.png');}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box #start.ftab:hover {background-image: url('https://i.imgur.com/FgTOpCe.png'); color: #FFF !important; text-shadow: rgba(0, 0, 0, 0.5) 0px -1px 0px !important;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box #start.ftab:active {background-image: url('https://i.imgur.com/AA6kgtX.png') !important;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box #start.ftab-active {background-image: url('https://i.imgur.com/hco3VPj.png') !important;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box #end.ftab {width: 118px !important; background-image: url('https://i.imgur.com/OaGVjkC.png');}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box #end.ftab:hover {background-image: url('https://i.imgur.com/y9HHWgK.png'); color: #FFF !important; text-shadow: rgba(0, 0, 0, 0.5) 0px -1px 0px !important;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box #end.ftab:active {background-image: url('https://i.imgur.com/tNCtSoC.png') !important;}", 0);
-document.styleSheets[0].insertRule("#recommended_reading_box #end.ftab-active {width: 118px !important; background-image: url('https://i.imgur.com/tnEQt7b.png') !important;}", 0);
+addModStyleRule("#recommended_reading_box { margin-left: auto !important; margin-right: auto !important; border-width: 0px !important; border-style: none !important; width: auto !important; background: url('https://i.imgur.com/En9xiMG.png') no-repeat bottom !important; height: 27.8em;}", 0);
+addModStyleRule("#recommended_reading_box .ftab, #recommended_reading_box .ftab-active {font-family: Segoe UI, Myriad Roman, Frutiger, Frutiger Linotype, Dejavu Sans,Arial, Helvetica Neue, sans-serif !important; font-size: 10pt; font-weight: 600; background-image: url('https://i.imgur.com/z5seodk.png');width: 117px;height: 38px;margin-top: 18px !important; margin-bottom: 18px !important; padding-top: 8.5px;box-sizing: border-box; cursor: pointer; user-select:none; color: #191919; text-shadow: rgba(255, 255, 255, 0.5) 0px 1px 0px}", 0);
+addModStyleRule("#recommended_reading_box .ftab:hover {background-image: url('https://i.imgur.com/ttQZgyG.png'); color: #FFF !important; text-shadow: #191919 0px -1px 0px !important;}", 0);
+addModStyleRule("#recommended_reading_box .ftab:active {background-image: url('https://i.imgur.com/gjetWSc.png') !important;}", 0);
+addModStyleRule("#recommended_reading_box .ftab-active {background-image: url('https://i.imgur.com/rWC8m5E.png') !important; cursor: default !important; color: #FFF !important; text-shadow: rgba(0, 0, 0, 0.5) 0px 1px 0px !important;}", 0);
+addModStyleRule("#recommended_reading_box #start.ftab {background-image: url('https://i.imgur.com/aiX1qVw.png');}", 0);
+addModStyleRule("#recommended_reading_box #start.ftab:hover {background-image: url('https://i.imgur.com/FgTOpCe.png'); color: #FFF !important; text-shadow: rgba(0, 0, 0, 0.5) 0px -1px 0px !important;}", 0);
+addModStyleRule("#recommended_reading_box #start.ftab:active {background-image: url('https://i.imgur.com/AA6kgtX.png') !important;}", 0);
+addModStyleRule("#recommended_reading_box #start.ftab-active {background-image: url('https://i.imgur.com/hco3VPj.png') !important;}", 0);
+addModStyleRule("#recommended_reading_box #end.ftab {width: 118px !important; background-image: url('https://i.imgur.com/OaGVjkC.png');}", 0);
+addModStyleRule("#recommended_reading_box #end.ftab:hover {background-image: url('https://i.imgur.com/y9HHWgK.png'); color: #FFF !important; text-shadow: rgba(0, 0, 0, 0.5) 0px -1px 0px !important;}", 0);
+addModStyleRule("#recommended_reading_box #end.ftab:active {background-image: url('https://i.imgur.com/tNCtSoC.png') !important;}", 0);
+addModStyleRule("#recommended_reading_box #end.ftab-active {width: 118px !important; background-image: url('https://i.imgur.com/tnEQt7b.png') !important;}", 0);
 // Tab iterator functions
 tab0 = function() {
     if(document.getElementById("tab-select").children[0].classList.contains("ftab")){
@@ -244,7 +252,7 @@ tab3 = function() {
 }
 // Cool banner ads in place of the bottom bar
 document.getElementById("bottomBar").style.display = "";
-document.styleSheets[0].insertRule("#bottomBar {background-color: #fff !important;", 0);
+addModStyleRule("#bottomBar {background-color: #fff !important;", 0);
 document.getElementById("bottomBar").style.backgroundSize = "0%";
 document.getElementById("bottomBar").style.borderStyle = "none";
 document.getElementById("bottomBar").style.padding = "0";
@@ -274,36 +282,36 @@ function mute() {
 }/**/
 // Hide theme picker
 document.getElementById("theme_picker").style.display = "none";
-document.styleSheets[0].insertRule(".footer h4 { display: none;}", 0);
+addModStyleRule(".footer h4 { display: none;}", 0);
 
 /* WARNING::: THE FOLLOWING CONTROL ELEMENTS ARE ALL CUSTOM
  * THEY ARE NOT CREATED USING CSS LIBRARIES
  * because none are available at this time :)
  */
 // Custom buttons
-document.styleSheets[0].insertRule("button{font-family: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif !important; font-size: 92.5% !important; border-radius:100vw !important; border: 1px solid #5d5d5d !important; background-repeat: no-repeat !important; background-position: top, top center, top left, top right, center !important; padding: 0.1em 1em !important; background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#c5c5c5, #fff);background-size: 100%, calc(100% - 20px), 10px 37%, 10px 37%, 100% !important;cursor:pointer;box-shadow:rgba(0, 0, 0, 0.5) 0px 1px 1px;}", 0);
-//document.styleSheets[0].insertRule("button:hover{background-image: linear-gradient(hsl(0 0% 100% / 0.85), transparent 10px), linear-gradient(hsl(0 0% 100% / 0.25) 10px, transparent 10px), radial-gradient( circle at 3px 5px, hsl(0 0% 100% / 0.25) 5px, transparent 5px ), radial-gradient( circle at -1px 5px, hsl(0 0% 100% / 0.25) 5px, transparent 5px ), linear-gradient(#0342b9, #81DBFF);}");
-document.styleSheets[0].insertRule("button:hover{background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#999, #fff);}", 0);
-document.styleSheets[0].insertRule("button:active{background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#033CA5, #629ED9 50%, #90C2F2 80%, #BBF0F8) !important;}", 0);
+addModStyleRule("button{font-family: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif !important; font-size: 92.5% !important; border-radius:100vw !important; border: 1px solid #5d5d5d !important; background-repeat: no-repeat !important; background-position: top, top center, top left, top right, center !important; padding: 0.1em 1em !important; background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#c5c5c5, #fff);background-size: 100%, calc(100% - 20px), 10px 37%, 10px 37%, 100% !important;cursor:pointer;box-shadow:rgba(0, 0, 0, 0.5) 0px 1px 1px;}", 0);
+//addModStyleRule("button:hover{background-image: linear-gradient(hsl(0 0% 100% / 0.85), transparent 10px), linear-gradient(hsl(0 0% 100% / 0.25) 10px, transparent 10px), radial-gradient( circle at 3px 5px, hsl(0 0% 100% / 0.25) 5px, transparent 5px ), radial-gradient( circle at -1px 5px, hsl(0 0% 100% / 0.25) 5px, transparent 5px ), linear-gradient(#0342b9, #81DBFF);}");
+addModStyleRule("button:hover{background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#999, #fff);}", 0);
+addModStyleRule("button:active{background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#033CA5, #629ED9 50%, #90C2F2 80%, #BBF0F8) !important;}", 0);
 // Custom dropdown (with custom icon)
-document.styleSheets[0].insertRule("select {font-family: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif !important; font-size: 92.5% !important; border-radius:0.21vw !important; border: 1px solid #5d5d5d !important; background-repeat: no-repeat !important; background-position: right 7px center, top, top center, top left, top right, left, left, right !important; padding: 0.1em 0.5em !important; background-image: url('https://i.imgur.com/ZvnjTkK.png'), linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 5px 3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px 3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#c5c5c5, #fff), linear-gradient(#003BA3, #1976D3 50%, #66B7FF 70%, #A9F9FF), linear-gradient(#033CA5, #5D9EDF 50%, #9ACFFF 70%, #C3FBFF) !important; background-size: 5px, 100%, calc(100% - 8px), 4px 37%, 4px 37%, calc(100% - 19px), calc(100% - 18px), 18px;cursor: pointer;box-shadow:rgba(0, 0, 0, 0.5) 0px 1px 1px; appearance: none; padding-right: 32px !important;}", 0);
-document.styleSheets[0].insertRule("select:hover {background-image: url('https://i.imgur.com/ZvnjTkK.png'), linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 5px 3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px 3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#999, #fff), linear-gradient(#003693, #1669BC 50%, #5BA5E5 70%, #99E0E5), linear-gradient(#033996, #5590CC 50%, #8BBBE5 70%, #B0E1E5) !important;}", 0);
-document.styleSheets[0].insertRule("select:active {background-image: url('https://i.imgur.com/ZvnjTkK.png'),  linear-gradient(hsl(0 0% 100% / 0.85), transparent 8px), linear-gradient(hsl(0 0% 100% / 0.25) 8px, transparent 8px), radial-gradient( circle at 3px 3px, hsl(0 0% 100% / 0.25) 5px, transparent 5px ), radial-gradient( circle at -1px 3px, hsl(0 0% 100% / 0.25) 5px, transparent 5px ), linear-gradient(#003693, #1669BC 50%, #5BA5E5 70%, #99E0E5), linear-gradient(#033996, #5590CC 50%, #8BBBE5 70%, #B0E1E5), linear-gradient(#888, #fff) !important}", 0);
+addModStyleRule("select {font-family: Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif !important; font-size: 92.5% !important; border-radius:0.21vw !important; border: 1px solid #5d5d5d !important; background-repeat: no-repeat !important; background-position: right 7px center, top, top center, top left, top right, left, left, right !important; padding: 0.1em 0.5em !important; background-image: url('https://i.imgur.com/ZvnjTkK.png'), linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 5px 3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px 3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#c5c5c5, #fff), linear-gradient(#003BA3, #1976D3 50%, #66B7FF 70%, #A9F9FF), linear-gradient(#033CA5, #5D9EDF 50%, #9ACFFF 70%, #C3FBFF) !important; background-size: 5px, 100%, calc(100% - 8px), 4px 37%, 4px 37%, calc(100% - 19px), calc(100% - 18px), 18px;cursor: pointer;box-shadow:rgba(0, 0, 0, 0.5) 0px 1px 1px; appearance: none; padding-right: 32px !important;}", 0);
+addModStyleRule("select:hover {background-image: url('https://i.imgur.com/ZvnjTkK.png'), linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 5px 3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px 3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#999, #fff), linear-gradient(#003693, #1669BC 50%, #5BA5E5 70%, #99E0E5), linear-gradient(#033996, #5590CC 50%, #8BBBE5 70%, #B0E1E5) !important;}", 0);
+addModStyleRule("select:active {background-image: url('https://i.imgur.com/ZvnjTkK.png'),  linear-gradient(hsl(0 0% 100% / 0.85), transparent 8px), linear-gradient(hsl(0 0% 100% / 0.25) 8px, transparent 8px), radial-gradient( circle at 3px 3px, hsl(0 0% 100% / 0.25) 5px, transparent 5px ), radial-gradient( circle at -1px 3px, hsl(0 0% 100% / 0.25) 5px, transparent 5px ), linear-gradient(#003693, #1669BC 50%, #5BA5E5 70%, #99E0E5), linear-gradient(#033996, #5590CC 50%, #8BBBE5 70%, #B0E1E5), linear-gradient(#888, #fff) !important}", 0);
 
 // Emphasis buttons (including animation THIS TOOK MONTHS TO FIGURE OUT)
-document.styleSheets[0].insertRule("@keyframes dia-log { 0%{ opacity: 0;} 50%{ opacity: 1;} 100%{opacity: 0;}}", 0);
-document.styleSheets[0].insertRule("#game_start, #ok_button, #confirm_visit_button {background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%) !important; position:relative; background-color: #fff0;}", 0);
-document.styleSheets[0].insertRule("#game_start:before, #ok_button:before, #confirm_visit_button:before {content: '';position: absolute;top: 0px;left: 0px;width: 100%;height: 100%; display: block;z-index: -1;background-image: linear-gradient(#0F6BFF, #7BB7F4 50%, #ABDDFF 80%, #DCFFFF);border-radius: 100vw;background-repeat: no-repeat;background-position: center top, center top, left top, right top, center center;background-size: 100%, calc(100% - 20px), 10px 37%, 10px 37%, 100%}", 0);
-document.styleSheets[0].insertRule("#game_start:after, #ok_button:after, #confirm_visit_button:after {content: '';position: absolute;top: 0px;left: 0px;width: 100%;height: 100%; display: block;z-index: -1;background-image: linear-gradient(#033CA5, #629ED9 50%, #90C2F2 80%, #BBF0F8);border-radius: 100vw;background-repeat: no-repeat;background-position: center top, center top, left top, right top, center center;background-size: 100%, calc(100% - 20px), 10px 37%, 10px 37%, 100%; animation: 1s ease-in-out dia-log infinite;}", 0);
-document.styleSheets[0].insertRule("#game_start:hover, #ok_button:hover, #confirm_visit_button:hover {background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#0F6BFF, #7BB7F4 50%, #ABDDFF 80%, #DCFFFF) !important;}", 0);
+addModStyleRule("@keyframes dia-log { 0%{ opacity: 0;} 50%{ opacity: 1;} 100%{opacity: 0;}}", 0);
+addModStyleRule("#game_start, #ok_button, #confirm_visit_button {background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%) !important; position:relative; background-color: #fff0;}", 0);
+addModStyleRule("#game_start:before, #ok_button:before, #confirm_visit_button:before {content: '';position: absolute;top: 0px;left: 0px;width: 100%;height: 100%; display: block;z-index: -1;background-image: linear-gradient(#0F6BFF, #7BB7F4 50%, #ABDDFF 80%, #DCFFFF);border-radius: 100vw;background-repeat: no-repeat;background-position: center top, center top, left top, right top, center center;background-size: 100%, calc(100% - 20px), 10px 37%, 10px 37%, 100%}", 0);
+addModStyleRule("#game_start:after, #ok_button:after, #confirm_visit_button:after {content: '';position: absolute;top: 0px;left: 0px;width: 100%;height: 100%; display: block;z-index: -1;background-image: linear-gradient(#033CA5, #629ED9 50%, #90C2F2 80%, #BBF0F8);border-radius: 100vw;background-repeat: no-repeat;background-position: center top, center top, left top, right top, center center;background-size: 100%, calc(100% - 20px), 10px 37%, 10px 37%, 100%; animation: 1s ease-in-out dia-log infinite;}", 0);
+addModStyleRule("#game_start:hover, #ok_button:hover, #confirm_visit_button:hover {background-image: linear-gradient(rgba(255, 255, 255, 0.85), transparent 37%), linear-gradient(rgba(255, 255, 255, 0.25) 37%, transparent 37%), radial-gradient(circle at 11px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), radial-gradient(circle at -1px -3px, rgba(255, 255, 255, 0.25) 65%, transparent 70%), linear-gradient(#0F6BFF, #7BB7F4 50%, #ABDDFF 80%, #DCFFFF) !important;}", 0);
 
 // Custom radio buttons (DISABLE INCASE OF DEBUG)
-/**/document.styleSheets[0].insertRule("#game_window input, #theme_picker input {appearance: none;border-radius: 50%;width: 13px !important;height: 13px;border: 1px solid #5d5d5d !important;position: relative;top: 2px;left: 0.5em;margin-right: 0.75em;cursor: pointer;box-shadow: 0px 1px 2px #00000080;background-repeat: no-repeat;background-image: linear-gradient(hsl(0 0% 100% / 0.85), transparent 5px), radial-gradient(circle at 50% 1px, rgba(255, 255, 255, 0.25) 3px, transparent 4px), radial-gradient(circle at 50% 10px, rgba(255, 255, 255, 0.25) 1px, transparent 6px), linear-gradient(#999, #CCC 45%, #FFFFFF 95%);}", 0);
-document.styleSheets[0].insertRule("input.game_answers {margin-right: 1.2em !important;}", 0);
-document.styleSheets[0].insertRule("#game_window input:hover, #theme_picker input:hover {background-image: radial-gradient(circle at 50% 5px, rgba(0, 0, 0, 0.06) 10px, transparent 15px), linear-gradient(hsl(0 0% 100% / 0.85), transparent 5px), radial-gradient(circle at 50% 1px, rgba(255, 255, 255, 0.25) 3px, transparent 4px), radial-gradient(circle at 50% 10px, rgba(255, 255, 255, 0.25) 1px, transparent 6px), linear-gradient(#999, #CCC 45%, #FFFFFF 95%) !important;}", 0);
-document.styleSheets[0].insertRule("#game_window input:checked, #theme_picker input:checked {background-image: radial-gradient(circle at 50% 5px, rgb(0, 0, 0) 1px, transparent 2.5px), linear-gradient(rgba(255, 255, 255, 0.85), transparent 7px), radial-gradient(circle at 50% 1px, rgba(255, 255, 255, 0.25) 3px, transparent 4px), radial-gradient(circle at 50% 11px, #CBFFFF 1px, transparent 7px), linear-gradient(#00005A, #006CD8 60%, #3F7CCB 95%) !important;}", 0);
-document.styleSheets[0].insertRule("#game_window input:checked:hover, #theme_picker input:checked:hover {background-image: radial-gradient(circle at 50% 5px, rgb(0, 0, 0) 1px, transparent 2.5px), radial-gradient(circle at 50% 5px, rgba(0, 0, 0, 0.06) 10px, transparent 15px), linear-gradient(rgba(255, 255, 255, 0.85), transparent 7px), radial-gradient(circle at 50% 1px, rgba(255, 255, 255, 0.25) 3px, transparent 4px), radial-gradient(circle at 50% 11px, #CBFFFF 1px, transparent 7px), linear-gradient(#00005A, #006CD8 60%, #3F7CCB 95%) !important;}", 0);
-document.styleSheets[0].insertRule("#game_window input[disabled] {opacity: 0.6;}", 0);/**/
+/**/addModStyleRule("#game_window input, #theme_picker input {appearance: none;border-radius: 50%;width: 13px !important;height: 13px;border: 1px solid #5d5d5d !important;position: relative;top: 2px;left: 0.5em;margin-right: 0.75em;cursor: pointer;box-shadow: 0px 1px 2px #00000080;background-repeat: no-repeat;background-image: linear-gradient(hsl(0 0% 100% / 0.85), transparent 5px), radial-gradient(circle at 50% 1px, rgba(255, 255, 255, 0.25) 3px, transparent 4px), radial-gradient(circle at 50% 10px, rgba(255, 255, 255, 0.25) 1px, transparent 6px), linear-gradient(#999, #CCC 45%, #FFFFFF 95%);}", 0);
+addModStyleRule("input.game_answers {margin-right: 1.2em !important;}", 0);
+addModStyleRule("#game_window input:hover, #theme_picker input:hover {background-image: radial-gradient(circle at 50% 5px, rgba(0, 0, 0, 0.06) 10px, transparent 15px), linear-gradient(hsl(0 0% 100% / 0.85), transparent 5px), radial-gradient(circle at 50% 1px, rgba(255, 255, 255, 0.25) 3px, transparent 4px), radial-gradient(circle at 50% 10px, rgba(255, 255, 255, 0.25) 1px, transparent 6px), linear-gradient(#999, #CCC 45%, #FFFFFF 95%) !important;}", 0);
+addModStyleRule("#game_window input:checked, #theme_picker input:checked {background-image: radial-gradient(circle at 50% 5px, rgb(0, 0, 0) 1px, transparent 2.5px), linear-gradient(rgba(255, 255, 255, 0.85), transparent 7px), radial-gradient(circle at 50% 1px, rgba(255, 255, 255, 0.25) 3px, transparent 4px), radial-gradient(circle at 50% 11px, #CBFFFF 1px, transparent 7px), linear-gradient(#00005A, #006CD8 60%, #3F7CCB 95%) !important;}", 0);
+addModStyleRule("#game_window input:checked:hover, #theme_picker input:checked:hover {background-image: radial-gradient(circle at 50% 5px, rgb(0, 0, 0) 1px, transparent 2.5px), radial-gradient(circle at 50% 5px, rgba(0, 0, 0, 0.06) 10px, transparent 15px), linear-gradient(rgba(255, 255, 255, 0.85), transparent 7px), radial-gradient(circle at 50% 1px, rgba(255, 255, 255, 0.25) 3px, transparent 4px), radial-gradient(circle at 50% 11px, #CBFFFF 1px, transparent 7px), linear-gradient(#00005A, #006CD8 60%, #3F7CCB 95%) !important;}", 0);
+addModStyleRule("#game_window input[disabled] {opacity: 0.6;}", 0);/**/
 
 // Tooltips
 // Tooltip working code
@@ -443,8 +451,8 @@ bhToggle = function() {
     }
 }
 // Styling
-document.styleSheets[0].insertRule("#difficulty_level form {display: inline-block !important; padding: 0 1em !important;", 0);
-document.styleSheets[0].insertRule("#difficulty_level form p {margin: 0 !important;", 0);
+addModStyleRule("#difficulty_level form {display: inline-block !important; padding: 0 1em !important;", 0);
+addModStyleRule("#difficulty_level form p {margin: 0 !important;", 0);
 // Observer code
 const diffWatcherConfig = { attributes: true, childList: true, subtree: true };
 const diffObserver = new MutationObserver(bhToggle);

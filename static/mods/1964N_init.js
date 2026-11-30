@@ -1,3 +1,11 @@
+const customModStylesheet = document.createElement("style");
+document.head.appendChild(customModStylesheet);
+function addModStyleRule(rule, index) {
+  const styleRule = `${rule}\n`;
+  customModStylesheet.textContent = index === 0
+    ? `${styleRule}${customModStylesheet.textContent}`
+    : `${customModStylesheet.textContent}${styleRule}`;
+}
 campaignTrail_temp.achievements = {
     "Dawn of a Better Tommorow" : {
         "image" : "https://i.imgur.com/95XeeJy.png",
@@ -370,13 +378,13 @@ e = campaignTrail_temp;
 
 document.getElementById("header").src = "https://i.imgur.com/oSGmOXU.png"
 
-document.styleSheets[0].insertRule(".game_header{ height:4.5em !important;}", 0);
-document.styleSheets[0].insertRule("#game_window{ height:45em !important;}", 0);
+addModStyleRule(".game_header{ height:4.5em !important;}", 0);
+addModStyleRule("#game_window{ height:45em !important;}", 0);
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#08041A"
 
-document.styleSheets[0].insertRule(".inner_window_w_desc{ margin:1em 1em 0 !important;padding-top: 0.25em !important;}", 0);
-document.styleSheets[0].insertRule(".inner_window_question{ margin:0em 0em .1em !important;padding-top: 0.15em !important;}", 0);
+addModStyleRule(".inner_window_w_desc{ margin:1em 1em 0 !important;padding-top: 0.25em !important;}", 0);
+addModStyleRule(".inner_window_question{ margin:0em 0em .1em !important;padding-top: 0.15em !important;}", 0);
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#393647"
 

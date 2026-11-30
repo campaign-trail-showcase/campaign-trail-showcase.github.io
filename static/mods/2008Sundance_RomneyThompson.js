@@ -1,3 +1,11 @@
+const customModStylesheet = document.createElement("style");
+document.head.appendChild(customModStylesheet);
+function addModStyleRule(rule, index) {
+  const styleRule = `${rule}\n`;
+  customModStylesheet.textContent = index === 0
+    ? `${styleRule}${customModStylesheet.textContent}`
+    : `${customModStylesheet.textContent}${styleRule}`;
+}
 // Thank you for tuning into 2008 Sundance
 
 // Core Code 2
@@ -264,11 +272,11 @@ pg_loop = function(curr) {
     document.getElementById(`screen0`).style.display = "initial";
 }
 // Ending related styling
-document.styleSheets[0].insertRule("#final_results_description table.verse p {margin: 1em .5em 0 0 !important; font-size: 95%}", 0);
-document.styleSheets[0].insertRule("#final_results_description table.verse td {vertical-align: top !important; padding-left: 0 !important}", 0);
-document.styleSheets[0].insertRule("#final_results_description table.verse td.verse-number {width: 19.9px;}", 0);
-document.styleSheets[0].insertRule("#final_results_description table.verse tr {background-color: #fff0 !important}", 0);
-document.styleSheets[0].insertRule("#final_results_description table.verse {border: none !important}", 0); 
+addModStyleRule("#final_results_description table.verse p {margin: 1em .5em 0 0 !important; font-size: 95%}", 0);
+addModStyleRule("#final_results_description table.verse td {vertical-align: top !important; padding-left: 0 !important}", 0);
+addModStyleRule("#final_results_description table.verse td.verse-number {width: 19.9px;}", 0);
+addModStyleRule("#final_results_description table.verse tr {background-color: #fff0 !important}", 0);
+addModStyleRule("#final_results_description table.verse {border: none !important}", 0);
 // Endings (most of this is self explanatory)
 campaignTrail_temp.multiple_endings = true;
 endingPicker = (out, totv, aa, quickstats) => {

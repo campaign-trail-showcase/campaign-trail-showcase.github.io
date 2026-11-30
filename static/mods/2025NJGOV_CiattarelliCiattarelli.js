@@ -1,3 +1,11 @@
+const customModStylesheet = document.createElement("style");
+document.head.appendChild(customModStylesheet);
+function addModStyleRule(rule, index) {
+  const styleRule = `${rule}\n`;
+  customModStylesheet.textContent = index === 0
+    ? `${styleRule}${customModStylesheet.textContent}`
+    : `${customModStylesheet.textContent}${styleRule}`;
+}
 
 //This makes the GOP side have no RNG. This is inherently more difficult and I don't think having to replay with the same answers to win because of bad luck is fun.//
 
@@ -5695,12 +5703,12 @@ theme.header_image = "https://file.garden/agX089whTUPrNnBb/nuihjdgiopeuopji.png"
 
 applyTheme(theme);
 
-document.styleSheets[0].insertRule("#overall_result_container{background-color: #00000000 !important; position: relative; z-index: 1;}", 0);
-document.styleSheets[0].insertRule("#state_result_container{background-color: #00000000 !important;}", 0);
-document.styleSheets[0].insertRule("#state_info ul{font-size: .7em !important;}", 0);
-document.styleSheets[0].insertRule("#map_container{background-image: url('https://file.garden/agX089whTUPrNnBb/osdgosogikf.png'); background-size: 143%; border: 2px solid #252525 !important; filter: drop-shadow(0px 0px 10px #000);}", 0);
-document.styleSheets[0].insertRule("#map_container svg{width: auto; height: 524px; left: -103px !important; top: -50px !important; filter: drop-shadow(0px 0px 3px #555);}", 0);
-document.styleSheets[0].insertRule("#map_footer{position: relative; z-index: 1;}", 0);
+addModStyleRule("#overall_result_container{background-color: #00000000 !important; position: relative; z-index: 1;}", 0);
+addModStyleRule("#state_result_container{background-color: #00000000 !important;}", 0);
+addModStyleRule("#state_info ul{font-size: .7em !important;}", 0);
+addModStyleRule("#map_container{background-image: url('https://file.garden/agX089whTUPrNnBb/osdgosogikf.png'); background-size: 143%; border: 2px solid #252525 !important; filter: drop-shadow(0px 0px 10px #000);}", 0);
+addModStyleRule("#map_container svg{width: auto; height: 524px; left: -103px !important; top: -50px !important; filter: drop-shadow(0px 0px 3px #555);}", 0);
+addModStyleRule("#map_footer{position: relative; z-index: 1;}", 0);
 
 //////////////////////////////////////// Cool map highlight code, feel free to use! This should work on any map :D ////////////////////////////////////////
 
