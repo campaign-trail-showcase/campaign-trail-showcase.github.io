@@ -1,3 +1,15 @@
+const customModStylesheet = document.createElement("style");
+document.head.insertBefore(customModStylesheet, document.head.firstChild);
+function addModStyleRule(rule, index) {
+  const sheet = customModStylesheet.sheet;
+  const insertionIndex = index === 0 ? 0 : sheet.cssRules.length;
+  try {
+    sheet.insertRule(rule, insertionIndex);
+  } catch (error) {
+    if (error.name !== "SyntaxError") throw error;
+    console.error("Skipping invalid mod CSS rule:", rule, error);
+  }
+}
 //Code1
 campaignTrail_temp.election_json = [
 {
@@ -84,9 +96,9 @@ campaignTrail_temp.election_json = [
 ]
 
 document.getElementById("inner_window_1").children[1].innerHTML = `<li>Welcome to American Carnage.</li><li>An Alternate History where Donald Trump was elected the 45th President of the United States.</li><li>You will answer questions about his platforms, positions and campaign strategy, between the years 2017 and 2020.</li><li>The answers will affect his popularity, both nationally and in individual states.</li><li>These policies both their success and ideology will effect the candidate you face in the 2020 election.</li><li>Additionally, the game contains Choose Your Own Adventure elements, secret endings and achievements.</li><li>You know what you're getting into by now.</li>`;
-document.styleSheets[0].insertRule(".inner_window_w_desc{ margin:1em 0 0 0.5em !important;padding-top: 0.5em !important;}", 0);
-document.styleSheets[0].insertRule(".inner_window_question{ margin:1em 0 .7em 0.5em !important;padding-top: 0.3em !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area { height:82% !important;}", 0);
+addModStyleRule(".inner_window_w_desc{ margin:1em 0 0 0.5em !important;padding-top: 0.5em !important;}", 0);
+addModStyleRule(".inner_window_question{ margin:1em 0 .7em 0.5em !important;padding-top: 0.3em !important;}", 0);
+addModStyleRule("#main_content_area { height:82% !important;}", 0);
 
 campaignTrail_temp.modBoxTheme = {
   "header_color": "#b71d1d",

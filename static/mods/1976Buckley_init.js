@@ -1,3 +1,15 @@
+const customModStylesheet = document.createElement("style");
+document.head.insertBefore(customModStylesheet, document.head.firstChild);
+function addModStyleRule(rule, index) {
+  const sheet = customModStylesheet.sheet;
+  const insertionIndex = index === 0 ? 0 : sheet.cssRules.length;
+  try {
+    sheet.insertRule(rule, insertionIndex);
+  } catch (error) {
+    if (error.name !== "SyntaxError") throw error;
+    console.error("Skipping invalid mod CSS rule:", rule, error);
+  }
+}
 campaignTrail_temp.global_parameter_json = [
     {
         "model": "campaign_trail.global_parameter",
@@ -500,12 +512,12 @@ campaignTrail_temp.global_parameter_json = [
   document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
   nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#e8fbff";
   $("#site_credits a").css({"color":"#0066cc"});
-  document.styleSheets[0].insertRule(".game_header{ height:4.1em !important;}", 0);
-  document.styleSheets[0].insertRule("#game_window{ height:41em !important;}", 0);
+  addModStyleRule(".game_header{ height:4.1em !important;}", 0);
+  addModStyleRule("#game_window{ height:41em !important;}", 0);
   document.getElementById("inner_window_1").children[1].innerHTML = `  <li>Select a year and a candidate to find out.</li>  <li>You will answer questions about your platform and positions, and also about your campaign strategy.</li>  <li>The answers will affect your popularity for better or worse, both nationally and in individual states.</li>  <li>Walk the fine line between appealing to your base and winning a majority of the votes.</li>`
-  document.styleSheets[0].insertRule(".inner_window_w_desc{ margin:1em 1em 0 !important;padding-top: 0.5em !important;}", 0);
-  document.styleSheets[0].insertRule(".inner_window_question{ margin:1em 1em .7em !important;padding-top: 0.3em !important;}", 0);
-  document.styleSheets[0].insertRule("#main_content_area { height:82% !important;}", 0);
+  addModStyleRule(".inner_window_w_desc{ margin:1em 1em 0 !important;padding-top: 0.5em !important;}", 0);
+  addModStyleRule(".inner_window_question{ margin:1em 1em .7em !important;padding-top: 0.3em !important;}", 0);
+  addModStyleRule("#main_content_area { height:82% !important;}", 0);
   
   function onGameWindowFixHistorical() {
     const resultsTableHolder = document.getElementById("overall_details_container");

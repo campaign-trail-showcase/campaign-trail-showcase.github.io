@@ -1,3 +1,15 @@
+const customModStylesheet = document.createElement("style");
+document.head.insertBefore(customModStylesheet, document.head.firstChild);
+function addModStyleRule(rule, index) {
+  const sheet = customModStylesheet.sheet;
+  const insertionIndex = index === 0 ? 0 : sheet.cssRules.length;
+  try {
+    sheet.insertRule(rule, insertionIndex);
+  } catch (error) {
+    if (error.name !== "SyntaxError") throw error;
+    console.error("Skipping invalid mod CSS rule:", rule, error);
+  }
+}
 campaignTrail_temp.modBoxTheme = {
      "header_color": "#444444",
      "header_text_color": "#fff",
@@ -14,9 +26,9 @@ if (introTitle) {
   }
 
 document.getElementById("inner_window_1").children[1].innerHTML = `<li>Can you win the 2010 Australian Federal Election?</li><li>Heading into the race, you'll face off against either the Incumbent Australian Labor Party or the Liberal/National Coalition, depending who you choose to play as.</li><li>The answers you choose along the Campaign Trail will affect your popularity with the public for better or for worse.</li><li>Appeal to the people across Australia to get them to put their first preference for your party.</li><li>Defy the polls and either form a Majority Government, or if not, form a strong Minority Government with Crossbench MP's</li>`;
-document.styleSheets[0].insertRule(".inner_window_w_desc{ margin:1em 0 0 0.5em !important;padding-top: 0.5em !important;}", 0);
-document.styleSheets[0].insertRule(".inner_window_question{ margin:1em 0 .7em 0.5em !important;padding-top: 0.3em !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area { height:82% !important;}", 0);
+addModStyleRule(".inner_window_w_desc{ margin:1em 0 0 0.5em !important;padding-top: 0.5em !important;}", 0);
+addModStyleRule(".inner_window_question{ margin:1em 0 .7em 0.5em !important;padding-top: 0.3em !important;}", 0);
+addModStyleRule("#main_content_area { height:82% !important;}", 0);
 
 campaignTrail_temp.show_premium = true;
 campaignTrail_temp.premier_ab_test_version = -1;

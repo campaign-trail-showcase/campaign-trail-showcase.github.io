@@ -1,3 +1,15 @@
+const customModStylesheet = document.createElement("style");
+document.head.insertBefore(customModStylesheet, document.head.firstChild);
+function addModStyleRule(rule, index) {
+  const sheet = customModStylesheet.sheet;
+  const insertionIndex = index === 0 ? 0 : sheet.cssRules.length;
+  try {
+    sheet.insertRule(rule, insertionIndex);
+  } catch (error) {
+    if (error.name !== "SyntaxError") throw error;
+    console.error("Skipping invalid mod CSS rule:", rule, error);
+  }
+}
 musicMode = () => {
     songsPlayed = 0;
     // Initialise custom music
@@ -699,9 +711,9 @@ musicMode = () => {
   document.head.appendChild(style);
 
   document.getElementById("inner_window_1").children[1].innerHTML = `  <li>The year is 1968.</li>  <li>America looks to be decaying, as while the streets breed rioting, the upper echelon of government appears to do nothing.</li>  <li>The death of Bobby Kennedy has all but upended society to its fullest, pulling on its increasingly frayed ropes.</li>  <li>But there is a light. A gleam from Massachusetts. Ted Kennedy is the shining beacon of what may be, instead of what will be. He must win.</li>`
-document.styleSheets[0].insertRule(".inner_window_w_desc{ margin:1em 1em 0 !important;padding-top: 0.5em !important;}", 0);
-document.styleSheets[0].insertRule(".inner_window_question{ margin:1em 1em .7em !important;padding-top: 0.3em !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area { height:82% !important;}", 0);
+addModStyleRule(".inner_window_w_desc{ margin:1em 1em 0 !important;padding-top: 0.5em !important;}", 0);
+addModStyleRule(".inner_window_question{ margin:1em 1em .7em !important;padding-top: 0.3em !important;}", 0);
+addModStyleRule("#main_content_area { height:82% !important;}", 0);
   
   next0 = function() {
       const imageElement = document.querySelector('#election_image img');

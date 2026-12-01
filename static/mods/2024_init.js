@@ -1,3 +1,15 @@
+const customModStylesheet = document.createElement("style");
+document.head.insertBefore(customModStylesheet, document.head.firstChild);
+function addModStyleRule(rule, index) {
+  const sheet = customModStylesheet.sheet;
+  const insertionIndex = index === 0 ? 0 : sheet.cssRules.length;
+  try {
+    sheet.insertRule(rule, insertionIndex);
+  } catch (error) {
+    if (error.name !== "SyntaxError") throw error;
+    console.error("Skipping invalid mod CSS rule:", rule, error);
+  }
+}
 e = campaignTrail_temp;
 campaignTrail_temp.credits = "<button onclick='e.creditsPage()'>Astro, Martha, and...</button><br><br><button onclick='e.unlocks()'>Click Here to View Unlocked Content!</button>"
 var c = 20;
@@ -193,9 +205,9 @@ let z = new MutationObserver((mutationsList, observer) => {
 z.observe(document, { subtree: true, childList: true });
 
 document.getElementById("inner_window_1").children[1].innerHTML = `<p>Welcome to the 2024 Presidential Election, a mod for The Campaign Trail. This mod is split into two versions ― <b>2024</b>, and <b>2024: Divided States of America</b>.</p><img src="https://itsastronomical.com/assets/2024/2024introbanner.png" width="800"><li><b>2024</b> plays like your typical scenario, and is intended to emulate an "official" 2024 scenario, with Kamala Harris vs Donald Trump. Just like the original site, many questions are randomized (with an option to answer them all).</li><img src="https://itsastronomical.com/assets/2024/2024introbannerdsa.png" width="800"><li><b>2024: Divided States of America</b> takes the base of <b>2024</b> and uses it to add alternate history elements to allow for a less historical route, where you start as President Biden or Former President Donald Trump. This version also features less vanilla content, such as Choose Your Own Adventure, plenty of endings, and soundtracks for each side. To play <b>2024: Divided States of America</b>, you must select it on the election dropdown screen.</li><br><br>`;
-document.styleSheets[0].insertRule(".inner_window_w_desc{ margin:1em 0 0 0.5em;padding-top: 0.5em;}", 0);
-document.styleSheets[0].insertRule(".inner_window_question{ margin:1em 0 .7em 0.5em !important;padding-top: 0.3em !important;}", 0);
-document.styleSheets[0].insertRule("#main_content_area { height:82% !important;}", 0);
+addModStyleRule(".inner_window_w_desc{ margin:1em 0 0 0.5em;padding-top: 0.5em;}", 0);
+addModStyleRule(".inner_window_question{ margin:1em 0 .7em 0.5em !important;padding-top: 0.3em !important;}", 0);
+addModStyleRule("#main_content_area { height:82% !important;}", 0);
 corrr = '\n              <h2>THE CAMPAIGN TRAIL</h2>\n            ';
 document.getElementById("header").src = "https://www.newcampaigntrail.com/static/images/banner_classic.png";
 document.body.style.backgroundColor = "#bfe6ff";
