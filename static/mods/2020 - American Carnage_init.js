@@ -1,10 +1,14 @@
 const customModStylesheet = document.createElement("style");
-document.head.appendChild(customModStylesheet);
+document.head.insertBefore(customModStylesheet, document.head.firstChild);
 function addModStyleRule(rule, index) {
-  const styleRule = `${rule}\n`;
-  customModStylesheet.textContent = index === 0
-    ? `${styleRule}${customModStylesheet.textContent}`
-    : `${customModStylesheet.textContent}${styleRule}`;
+  const sheet = customModStylesheet.sheet;
+  const insertionIndex = index === 0 ? 0 : sheet.cssRules.length;
+  try {
+    sheet.insertRule(rule, insertionIndex);
+  } catch (error) {
+    if (error.name !== "SyntaxError") throw error;
+    console.error("Skipping invalid mod CSS rule:", rule, error);
+  }
 }
 //Code1
 campaignTrail_temp.election_json = [
