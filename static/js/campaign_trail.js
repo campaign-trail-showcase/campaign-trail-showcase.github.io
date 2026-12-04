@@ -122,6 +122,8 @@ e.statePercentDigits = 2;
 e.SelAnsContText = 'Please select an answer before continuing!';
 e.numberFormat = 'en-US';
 
+e.winDescriptor = 'to win';
+
 e.code2Loaded = false;
 e.oldColors = false;
 
@@ -1598,7 +1600,7 @@ function electionNight(type = 'general', timestep = 10, states = []) {
   const s = PROPS.ELECTIONS.get(String(e.election_id));
   const winningEV = s.winning_electoral_vote_number;
   const formattedWinningEV = formatNumbers(winningEV);
-  const evsToWin = `${!ignoreEVs ? `</br>${formattedWinningEV} to win` : ''}`;
+  const evsToWin = `${!ignoreEVs ? `</br>${formattedWinningEV} ${e.winDescriptor}` : ''}`;
   const footerText = isGeneral ? 'Go to Final Results' : 'Go back to questions';
 
   const removeElectionNightWindows = () =>
@@ -3210,7 +3212,7 @@ function finalMapScreenHtml() {
           <div id="overall_result">
             <h3>${e.primary ? 'DELEGATES' : 'ELECTORAL VOTES'}</h3>
             <ul>${candResultText}</ul>
-            ${ignoreEVs ? '' : `<p>${formatNumbers(election.winning_electoral_vote_number)} to win</p>`}
+            ${ignoreEVs ? '' : `<p>${formatNumbers(election.winning_electoral_vote_number)} ${e.winDescriptor}</p>`}
           </div>
         </div>
         <div id="state_result_container">
