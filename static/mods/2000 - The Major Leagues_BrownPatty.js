@@ -43047,66 +43047,6 @@ async function loadAndDrawCountyMap(mode) {
   window.bobertTasks = [];
 
   const initialTasks = () => {
-    // data visualizer
-    try { window.dataVisualizer?.refreshVisualization?.(); } catch (e) { }
-  };
-
-  window.bobertTasks.push(initialTasks);
-
-  let scheduled = false;
-
-  const runTasks = () => {
-    scheduled = false;
-    const tasks = window.bobertTasks;
-
-    if (tasks.length === 0) {
-      if (window.bobert) window.bobert.disconnect();
-      return;
-    }
-
-    for (let i = tasks.length - 1; i >= 0; i--) {
-      try {
-        if (tasks[i]() === true) tasks.splice(i, 1);
-      } catch (e) {
-        console.error("bobert task failed:", e);
-      }
-    }
-
-    if (tasks.length === 0 && window.bobert) {
-      window.bobert.disconnect();
-    }
-  };
-
-  const handleMutations = () => {
-    if (scheduled || window.bobertTasks.length === 0) return;
-    scheduled = true;
-    requestAnimationFrame(runTasks);
-  };
-
-  const targetNode = document.getElementById("game_window");
-
-  if (targetNode) {
-    window.bobert = new MutationObserver(handleMutations);
-    window.bobert.observe(targetNode, { childList: true, subtree: true });
-    handleMutations();
-    //console.log("bobert...");
-  } else {
-    console.warn("Zoinks! Bobert could not find game_window.");
-  }
-})();
-
-// This is a catch-all mutation observer so that
-// we keep one having them all run at once
-(function () {
-  'use strict';
-
-  if (window.bobert) {
-    window.bobert.disconnect();
-  }
-
-  window.bobertTasks = [];
-
-  const initialTasks = () => {
     // ending images
     try { window.endingImageSystem?.enforce?.(); } catch (e) { }
 

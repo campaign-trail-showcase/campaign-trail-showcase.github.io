@@ -15582,7 +15582,7 @@ handleFinalResults = function(t) {
     f.popular_votes = 0;
     f.electoral_votes = 0;
   });
-
+  
   // tally up states that have come in
   campaignTrail_temp.final_state_results.forEach((f) => {
     if (f.result_time <= t) {
@@ -15608,7 +15608,7 @@ handleFinalResults = function(t) {
     }
     return b.popular_votes - a.popular_votes;
   });
-
+  
   return i;
 };
 
@@ -15659,7 +15659,7 @@ getLatestRes = function(t) {
         const totalVotes = state.result.reduce((sum, cr) => sum + (cr.votes || 0), 0);
         const topVotes = state.result[0]?.votes || 0;
         const [winnerEVs, runnerUpEVs] = splitEVTopTwo(stateElectoralVotes, topVotes, totalVotes);
-
+        
         if (state.result[0]?.candidate) evAllocation.set(state.result[0].candidate, winnerEVs);
         if (state.result[1]?.candidate) evAllocation.set(state.result[1].candidate, runnerUpEVs);
       }
@@ -15679,7 +15679,7 @@ getLatestRes = function(t) {
         }
         totals.evvs += (evAllocation.get(candidatePk) || 0);
       }
-
+      
       if (!isIgnored) {
         total_v += candidateResult.votes;
       }
@@ -15770,7 +15770,7 @@ getLatestRes = function(t) {
           alloc[best]++;
       } else {
           // fallback if all valid candidates have 0 votes but seats remain
-          break;
+          break; 
       }
     }
     return alloc;
@@ -15812,7 +15812,7 @@ getLatestRes = function(t) {
   // context builder
   function buildContext(e) {
     const gp = e.global_parameter_json?.[0]?.fields || {};
-    const voteVar = gp.vote_variable ?? 1.0;
+    const voteVar = gp.vote_variable ?? 1.0; 
     const cIW = gp.candidate_issue_weight ?? 1;
     const rIW = gp.running_mate_issue_weight ?? 1;
 
@@ -15824,7 +15824,7 @@ getLatestRes = function(t) {
       (e.running_mate_issue_score_json || []).map((x) => [x.fields.issue, x.fields.issue_score])
     );
 
-    const ansIssueAgg = new Map();
+    const ansIssueAgg = new Map(); 
     for (const it of e.answer_score_issue_json || []) {
       const f = it.fields;
       if (!answers.includes(f.answer)) continue;
@@ -15834,7 +15834,7 @@ getLatestRes = function(t) {
       ansIssueAgg.set(f.issue, prev);
     }
 
-    const candIssue = new Map();
+    const candIssue = new Map(); 
     for (const row of e.candidate_issue_score_json || []) {
       const c = row.fields.candidate;
       if (!candIssue.has(c)) candIssue.set(c, new Map());
@@ -15870,7 +15870,7 @@ getLatestRes = function(t) {
       const k = `${f.answer}|${f.affected_candidate}`;
       asgByKey.set(k, f.global_multiplier + (asgByKey.get(k) || 0));
     }
-
+    
     const globalMultiplier = new Map();
     for (const cand of candidates) {
       let cumul = 0;
@@ -15882,7 +15882,7 @@ getLatestRes = function(t) {
       globalMultiplier.set(cand, isNaN(gm) ? 1 : gm);
     }
 
-    const csm = new Map();
+    const csm = new Map(); 
     for (const cand of candidates) csm.set(cand, new Map());
     for (const row of e.candidate_state_multiplier_json || []) {
       if (row.model !== "campaign_trail.candidate_state_multiplier") continue;
@@ -15938,7 +15938,7 @@ getLatestRes = function(t) {
     let any = false;
     const approvals = utils.map((u) => {
         const a = u >= cutoff && maxU > 0 ? 1 : 0;
-        if(a) any=true;
+        if(a) any=true; 
         return a;
     });
     if (!any) {
@@ -15951,7 +15951,7 @@ getLatestRes = function(t) {
   function weightsBorda(utils) {
     const n = utils.length;
     if (n === 0) return [];
-
+    
     let items = utils.map((u, i) => ({ i, u }));
     items.sort((a, b) => b.u - a.u);
 
@@ -15960,7 +15960,7 @@ getLatestRes = function(t) {
     while (i < n) {
       let j = i + 1;
       while (j < n && items[j].u === items[i].u) j++;
-
+      
       let sumPoints = 0;
       for (let k = i; k < j; k++) sumPoints += (n - 1 - k);
       const avg = sumPoints / (j - i);
@@ -16015,7 +16015,7 @@ getLatestRes = function(t) {
         }
         return out;
       }
-
+	  
       const currentAnswerLength = e.player_answers ? e.player_answers.length : 0;
       const currentCandId = e.candidate_id;
 
@@ -16024,7 +16024,7 @@ getLatestRes = function(t) {
           _lastAnswerLength = currentAnswerLength;
           _lastCandId = currentCandId;
       }
-
+      
       const ctx = _cachedCtx;
 
       for (const st of out) {
@@ -16067,7 +16067,7 @@ getLatestRes = function(t) {
   window.getLatestRes = function patchedGetLatestRes(t) {
     const e = window.campaignTrail_temp || window.e;
     const mode = Number(e.game_type_id);
-
+    
     if (Object.values(METHOD).includes(mode)) {
         const activeCandidates = e.candidate_json.filter(
             (candidate) => e.opponents_list.includes(candidate.pk) || candidate.pk === e.candidate_id
@@ -16084,7 +16084,7 @@ getLatestRes = function(t) {
             for (const candidateResult of state.result) {
                 const candidatePk = candidateResult.candidate;
                 const totals = candidateTotals.get(candidatePk);
-
+                
                 if (totals) {
                     totals.popvs += (candidateResult.votes || 0);
                     totals.evvs += (candidateResult.electoral_votes || 0);
@@ -16092,7 +16092,7 @@ getLatestRes = function(t) {
                 total_v += (candidateResult.votes || 0);
             }
         }
-
+        
         const finalCandidates = activeCandidates.map(candidate => {
             const totals = candidateTotals.get(candidate.pk) || { popvs: 0, evvs: 0 };
             candidate.popvs = totals.popvs;
@@ -16108,7 +16108,7 @@ getLatestRes = function(t) {
 
         return [sortedCandidates, window.answerEffects];
     }
-
+    
     return __origGetLatestRes.apply(this, arguments);
   };
 
@@ -16336,7 +16336,7 @@ const RUNNING_MATE_DATA = {
             // other feedback
 			5148: "You recall that after Columbine, the Republican-led House refused to vote on the gun control bills your husband introduced. You haven’t forgiven them for it since.",
 			5176: "God, I hope there are no lunar bears around here. Lunar bears can sure be a downer.",
-            21156: "Good, good. We honestly ran out of jokes to include here, Hill. So uh… get those Pokémon or whatever.",
+            21156: "Good, good. We honestly ran out of jokes to include here, Hill. So uh… get those Pokémon or whatever.",			
 			21264: "I’m putting Julian in charge of a task force on day one. We will have a comprehensive immigration reform bill on the floor of Congress within 100 days, and he will be its face."
         },
         issueScores: {
@@ -16431,7 +16431,7 @@ function applyDataModifications() {
         mateData.questions && campaignTrail_temp.questions_json.forEach(q => { if (mateData.questions[q.pk]) q.fields.description = mateData.questions[q.pk]; });
         mateData.answers && campaignTrail_temp.answers_json.forEach(a => { if (mateData.answers[a.pk]) a.fields.description = mateData.answers[a.pk]; });
         mateData.feedback && campaignTrail_temp.answer_feedback_json.forEach(fb => { if (mateData.feedback[fb.fields.answer]) fb.fields.answer_feedback = mateData.feedback[fb.fields.answer]; });
-
+		
 		// update issue scores
 		if (mateData.issueScores && Array.isArray(campaignTrail_temp.answer_score_issue_json)) {
 		  const answersToReplace = Object.keys(mateData.issueScores).map(Number);
@@ -16605,7 +16605,7 @@ function unlockAchievement(title) {
 	if (playthroughAchievements[title]) { // has been unlocked in this playthrough? then do nothing
         return;
     }
-
+	
     // look up the achievement data using the title
     const achData = campaignTrail_temp.achievements[title];
 
@@ -16672,7 +16672,7 @@ function processAchievementQueue() {
     requestAnimationFrame(() => {
         achievementOverlay.classList.add('show');
     });
-
+    
     // sound (we don't currently use this)
     // const achievementSound = new Audio(soundUrl);
     // ...
@@ -16684,7 +16684,7 @@ function processAchievementQueue() {
 
 function closeOverlay(overlay) {
     overlay.classList.remove('show');
-
+    
     overlay.addEventListener('transitionend', () => {
         overlay.remove();
         isAchievementShowing = false;
@@ -16971,7 +16971,7 @@ function setImage(url) {
 
 // construct the HTML for the ending page
 construct = (a = 1) => {
-    // ensure page index is within bounds
+    // ensure page index is within bounds    
 	if (a !== 'rerender') {
         const newPage = campaignTrail_temp.page + a;
         if (newPage >= 0 && newPage < campaignTrail_temp.pages.length) {
@@ -16980,12 +16980,12 @@ construct = (a = 1) => {
             campaignTrail_temp.page = 0;
         }
     }
-
+	
     let html = campaignTrail_temp.header;
 
     // main scrollable container for both narrative and stats
     html += `<div id="main-ending-scroll-container" style="height: 38em; overflow: auto; position: relative;">`;
-
+    
     // container for the narrative text
     html += `<div id="endingtxt" class="ending-narrative-content">
                 <table style='margin:0px;padding:0px;display: table;width:100%;'>
@@ -17002,14 +17002,14 @@ construct = (a = 1) => {
     // placeholder for stats, inside the main scrollable container, after the narrative
     html += `<div id="ending-stats-container" style="padding-top: 1rem;"></div>`;
     html += `</div>`;
-
+    
     let buttons = "<div class=\"button_container\" style=\"margin-top: 0.5rem;\">";
     const existingButtons = document.querySelector(".button_container");
     if (existingButtons) existingButtons.remove();
 
     const currentPage = campaignTrail_temp.page;
     const lastPage = campaignTrail_temp.pages.length - 1;
-
+    
     if (campaignTrail_temp.pages.length > 1) { // only show buttons if there's more than one page
         if(currentPage === 0){
             buttons += `<button style='position: relative;' onclick='endingConstructor(1)'>Next</button>`;
@@ -17027,7 +17027,7 @@ construct = (a = 1) => {
             campaignTrail_temp.executable[i][1]();
         }
     }
-
+  
     setTimeout(() => {
         const candImg = document.querySelector(".person_image");
         const resultsDesc = document.getElementById("final_results_description");
@@ -17039,7 +17039,7 @@ construct = (a = 1) => {
 
             resultsDesc.style.textAlign = "left";
             resultsDesc.style.width = "72%";
-            resultsDesc.style.height = "auto";
+            resultsDesc.style.height = "auto"; 
             resultsDesc.style.textOverflow = "ellipsis";
             resultsDesc.style.marginLeft = "auto";
             resultsDesc.style.marginRight = "auto";
@@ -17061,7 +17061,7 @@ construct = (a = 1) => {
             }
         }
     }, 10);
-
+    
     return html;
 };
 
@@ -17076,7 +17076,7 @@ endingConstructor = (a = 1) => {
     const difficultyTxt = document.getElementById("difficulty_mult");
     const overallVote = document.getElementById("overall_vote_statistics");
     const mapFooter = document.getElementById("map_footer");
-
+    
     if (!finalDesc) {
         console.log("#final_results_description not found. Ending cannot be displayed.");
         return;
@@ -17088,19 +17088,19 @@ endingConstructor = (a = 1) => {
     if(overallVote) { overallVote.style.position = "relative"; overallVote.style.display = "block"; }
     if(mapFooter) { mapFooter.style.position = "relative"; mapFooter.style.display = "block"; }
 
-    finalDesc.innerHTML = construct(a);
-
+    finalDesc.innerHTML = construct(a); 
+    
     // append the stats elements to the #ending-stats-container
     const statsContainer = document.getElementById("ending-stats-container");
     if (statsContainer) {
         statsContainer.innerHTML = '';
-
+        
         if(difficultyTxt) statsContainer.appendChild(difficultyTxt);
         if(overallVote) statsContainer.appendChild(overallVote);
         if(mapFooter) statsContainer.appendChild(mapFooter);
-
+        
         statsContainer.querySelectorAll(":scope > div, :scope > p, :scope > span").forEach(el => {
-            el.style.margin = "0.5rem 0";
+            el.style.margin = "0.5rem 0"; 
         });
     } else {
         console.error("#ending-stats-container not found after construct call. Stats cannot be placed.");
@@ -17112,7 +17112,7 @@ function attemptRenderEnding() {
     if (contingentMode) {
         return true;
     }
-
+    
     const finalDesc = document.getElementById("final_results_description");
     const difficultyTxt = document.getElementById("difficulty_mult");
     const overallVote = document.getElementById("overall_vote_statistics");
@@ -17229,7 +17229,7 @@ function addContingent(likelihoodA, likelihoodB, likelihoodC) {
       }
 
       const { lik } = selected[0];
-      // set CONTINGENT code:
+      // set CONTINGENT code: 
       //   1 = democratic leadership,
       //   2 = blue dogs,
       //   3 = republican moderates,
@@ -17251,7 +17251,7 @@ function addContingent(likelihoodA, likelihoodB, likelihoodC) {
 
 function endingPickerCONT() {
   contingentMode = true;
-
+  
   // tear down any observer
   if (endingObserver) {
     endingObserver.disconnect();
@@ -17266,14 +17266,14 @@ function endingPickerCONT() {
 
   // choose the content based on CONTINGENT
   let title, bodyHtml;
-
+  
   const scores = {
       sandersRelations: window.sandersRelations || 0,
       wallStreetScore: window.wallStreetScore || 0,
       globalistScore: window.globalistScore || 0,
       hawkScore: window.hawkScore || 0,
       obamaLoyalty: window.obamaLoyalty || 0,
-
+	  
       populistScore: window.populistScore || 0,
       aggressiveScore: window.aggressiveScore || 0,
       embracedSanders: window.embracedSanders === true,
@@ -17281,7 +17281,7 @@ function endingPickerCONT() {
   };
   const playerEV = window.playerEV || 260;
   const runningMateID = campaignTrail_temp.running_mate_id;
-
+  
   switch (window.CONTINGENT) {
     case 1:
 	  unlockAchievement("Tainted Love");
@@ -17316,9 +17316,9 @@ function endingPickerCONT() {
 		<hr/>
 		<p>The final tally flickered onto the screen: I was the 45th President of the United States. It felt less like a victory and more like a diagnosis, however. Of course, the press was already spinning the narrative and painting it as a moment of national grace, a triumph of pragmatism over partisanship. How enlightening. “Healing and Unity.” The words sounded pretty under the bright lights of the TV cameras, and they did look pretty; it might’ve been the font they used. And yet, to an extent, it sounded just like the terms of a surrender.</p> <p>The Republicans who crossed the aisle might’ve saved the country from Trump, but this also meant that I owned them. The first vacancy on the Court wouldn’t be mine; it would be theirs. Garland would have a hard time anyway trying to get past them, unless he’d still be up for it. The upcoming budget and my fiscal policy would definitely make my own party’s blood run cold.</p> <p>I was President, but my hands were tied. Every decision would be a negotiation, and every bill a battle on two, three, four, many, many fronts. The right would hold the concessions over my head like a guillotine, and the left… the left would never forgive me.</p> <p>The calls from my own side had already started. They weren’t congratulatory, not at all. They were accusations. The venom in their voices was hotter than any Republican attack. I had betrayed their cause, and sold out the platform for a tainted title. What a "Madam President" I was, they said. To them, I hadn’t prevented a disaster; I had become one. It’s like I was a Trojan horse for the very policies we’d fought against. I was a president with no party, a leader with no followers, and forced to go along with "bipartisanship" while the sharks from both sides circled.</p> <p>I looked out the window at the Washington Monument, piercing the gray sky like a needle. I had wanted to heal a divided nation. Instead, I had just institutionalized the division inside the Oval Office itself. My administration would be in a permanent state of war, essentially.</p> <p>The history books would call it the “Grand Compromise”, or whatever they’d name it. It’d be a very neat, tidy, respectable name for what was more of a hostage situation. I had stared into the abyss of a Trump presidency and flinched. Instead, I walked into a prison built for me, and willingly locked the door from the inside.</p> <p>Someone knocked. Ugh. It was time to go out and face the cameras, to smile and talk about the dawning of a new day. I practiced my smile in the reflection of the dark window. It looked like a grimace. God, I was such a damsel in distress. I was the woman who had finally broken the highest, hardest glass ceiling… and yet all I could feel were the shards under my feet, and the cold draft coming through the hole where my power was supposed to be. I had the title, the office, the Chaos Emeralds. Hell, I had saved the republic. And in the process, I had lost everything.</p><p>It’s morning in America.</p>
       `;
-      campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/1309740/pt/foto/us-senator-elect-and-first-lady-hillary-clinton-speaks-to-reporters-at-the-us-capitol-during-a.jpg?s=612x612&w=0&k=20&c=tLLNKXzRSRiPAasnZCiIxD62NjZlKA7dkiXlKrx5lzg='; }]);
+      campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/1309740/pt/foto/us-senator-elect-and-first-lady-hillary-clinton-speaks-to-reporters-at-the-us-capitol-during-a.jpg?s=612x612&w=0&k=20&c=tLLNKXzRSRiPAasnZCiIxD62NjZlKA7dkiXlKrx5lzg='; }]);	  
       break;
-
+	  
 	case 4:
 	  unlockAchievement("Say Goodbye Forever");
       title = "hold me, thrill me, kiss me, kill me";
@@ -17335,14 +17335,14 @@ function endingPickerCONT() {
         <p>He turned to me, his smile wide, and grabbed my hand. On autopilot, my own facial muscles contorted into what I hoped was, and probably was, a smile. We stood up. He raised our joined hands in the air; his hands were smaller than I had thought. For a split second, the room was utterly silent. And then, it erupted. Not with boos or questions or anything like that, but with surprising, thunderous, and stunning applause. They were clapping. They were all clapping. For the deal, for the show? I had no clue. But maybe it was for the audacity of it all.</p>
         <p>The walk offstage was such a blur, I almost couldn’t remember what happened next. In the elevator back up, no one spoke. Nor in the car on the way back home. Or maybe they did say something, but I genuinely didn’t recall. I had the presidency. I had done what I set out to do. I had stopped him from taking the highest office, which was an achievement in itself. But I hadn’t <i>defeated</i> him. Worse: I had absorbed him. It was funny to imagine that the presidency had turned from an office into a joint venture in such quick time, but actually— no, no, it was different. It was like a reality show with two headliners.</p><p>But I knew who the real star would always be.</p>
       `;
-      campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/610598194/pt/foto/hempstead-ny-democratic-presidential-nominee-hillary-clinton-takes-the-stage-with-republican.jpg?s=612x612&w=0&k=20&c=PMWkuNKLiu2aouvVd8VEjwLYHuz4rNRH5TYTKoVpFcI='; }]);
+      campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/610598194/pt/foto/hempstead-ny-democratic-presidential-nominee-hillary-clinton-takes-the-stage-with-republican.jpg?s=612x612&w=0&k=20&c=PMWkuNKLiu2aouvVd8VEjwLYHuz4rNRH5TYTKoVpFcI='; }]);	  
       break;
 
     default:
       title = "Error";
       bodyHtml = `<em>No coalition path selected. Something went wrong.</em>`;
   }
-
+  
   // push the narrative page first
   const narrativePageHTML = `
 	<div id="contingent-ending-flag"></div>
@@ -17367,26 +17367,26 @@ function endingPickerCONT() {
       let establishmentScores = {...scores, obamaLoyalty: scores.obamaLoyalty + 3, sandersRelations: scores.sandersRelations - 2};
       const cabinetHTML_case1 = generateCabinetTimeline('win', playerEV, runningMateID, establishmentScores);
 	  campaignTrail_temp.pages.push('<div id="contingent-ending-flag"></div>' + cabinetHTML_case1);
-	  campaignTrail_temp.executable.push([1, () => {
+	  campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 	  }]);
       break;
     case 2:
       const cabinetHTML_case2 = generateCabinetTimeline('loss', playerEV, runningMateID, scores);
       campaignTrail_temp.pages.push('<div id="contingent-ending-flag"></div>' + cabinetHTML_case2);
-	  campaignTrail_temp.executable.push([1, () => {
+	  campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 	  }]);
       break;
     case 3:
       const unityPlayerEV = 271;
       const cabinetHTML_case3 = generateCabinetTimeline('win', unityPlayerEV, runningMateID, scores);
       campaignTrail_temp.pages.push('<div id="contingent-ending-flag"></div>' + cabinetHTML_case3);
-	  campaignTrail_temp.executable.push([1, () => {
+	  campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 	  }]);
 	  break;
     case 4:
@@ -17394,26 +17394,26 @@ function endingPickerCONT() {
       let unityTicketScores = {...scores, globalistScore: -5, hawkScore: 5};
       const cabinetHTML_case4 = generateCabinetTimeline('win', playerEV, placeholderVP_ID_for_Trump, unityTicketScores);
       campaignTrail_temp.pages.push('<div id="contingent-ending-flag"></div>' + cabinetHTML_case4);
-	  campaignTrail_temp.executable.push([1, () => {
+	  campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 	  }]);
 	  break;
   }
 
   // render immediately
   endingConstructor(0);
-
+  
   const contingentObserver = new MutationObserver((mutationsList, observer) => {
         const finalDesc = document.getElementById("final_results_description");
 
         if (finalDesc && !finalDesc.querySelector("#contingent-ending-flag")) {
             console.log("Contingent ending was overwritten, re-rendering...");
-
+            
             endingConstructor('rerender');
         }
     });
-
+  
     const targetNode = document.getElementById('game_window') || document.body;
     contingentObserver.observe(targetNode, { childList: true, subtree: true });
 }
@@ -17513,11 +17513,11 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
         // re-use the cached HTML directly to ensure everything is identical
         return cachedData.html;
     }
-
+		
     const { sandersRelations, wallStreetScore, globalistScore, hawkScore, obamaLoyalty } = scores;
     let cabinet = [];
     let president, vicePresident, party, headerColor;
-    let assignedPeople = new Set();
+    let assignedPeople = new Set(); 
 
     const assignNominee = (position, nominee, seal, announceTier, confirmTier) => {
         if (!assignedPeople.has(nominee.name)) {
@@ -17532,11 +17532,11 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
         }
         return false;
     };
-
+	
 	const pickAndAssign = (position, candidates, seal, announceTier) => {
         for (const nominee of candidates) {
             if (nominee && assignNominee(position, nominee, seal, announceTier, announceTier)) {
-                return;
+                return; 
             }
         }
     };
@@ -17588,36 +17588,36 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
     // candidates & etc
 	const clintonCandidates = {
 		state: {
-			hawk: { name: "Victoria Nuland", img: "https://upload.wikimedia.org/wikipedia/commons/8/89/Victoria_Nuland_State_Department.jpg", formerRole: "Assistant Secretary of State for European and Eurasian Affairs", state: "Connecticut" },
+			hawk: { name: "Victoria Nuland", img: "https://upload.wikimedia.org/wikipedia/commons/8/89/Victoria_Nuland_State_Department.jpg", formerRole: "Assistant Secretary of State", state: "Connecticut" },
 			establishment: { name: "Bill Burns", img: "https://upload.wikimedia.org/wikipedia/commons/9/91/Assignment-_59-CF-DS-22432-05%29_Official_portrait_of_William_Burns%2C_U.S._Ambassador-designate_to_Russia_%28Photographer-_Ann_Thomas--State%29_%2859-CF-DS-22432-05_Amb_BillBurns0086_fromPSD_-_DPLA_-_24e3adb7aadd75ad1930cff23ef02645.jpg", formerRole: "Deputy Secretary of State", state: "Pennsylvania" },
 			loyalist: { name: "Jake Sullivan", img: "https://ballotpedia.s3.amazonaws.com/images/thumb/f/fb/Jake_Sullivan.jpg/150px-Jake_Sullivan.jpg", formerRole: "National Security Advisor to the VP", state: "Minnesota" },
 			progressive: { name: "Chris Murphy", img: "https://file.garden/aNtAfG887DiA_7lO/2016ALOT/412194-200px.jpeg", formerRole: "U.S. Senator", state: "Connecticut" },
-			biden_vp_loyalist: { name: "Antony Blinken", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Antony_Blinken.jpg/250px-Antony_Blinken.jpg", formerRole: "Deputy National Security Advisor", state: "New York" }
+			biden_vp_loyalist: { name: "Antony Blinken", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Secretary_Blinken%27s_Official_Department_Photo_%28cropped%29.jpg/220px-Secretary_Blinken%27s_Official_Department_Photo_%28cropped%29.jpg", formerRole: "Deputy National Security Advisor", state: "New York" }
 		},
 		treasury: {
 			progressive: { name: "Gary Gensler", img: "https://www.cftc.gov/sites/default/files/inline-images/38817-1.gif", formerRole: "Chair of the CFTC", state: "Maryland" },
 			corporate: { name: "Sheryl Sandberg", img: "https://hcsanfrancisco.clubs.harvard.edu/images/article_images/105.jpg", formerRole: "COO of Facebook", state: "California" },
 			establishment: { name: "Lael Brainard", img: "https://www.cmc.edu/sites/default/files/news/2014/04/Lael_Brainard1-214x300.jpg", formerRole: "Federal Reserve Governor", state: "Virginia" },
-			technocrat: { name: "Janet Yellen", img: "https://www.frbsf.org/wp-content/uploads/yellen.jpg", formerRole: "Chair of the Federal Reserve", state: "New York" },
+			technocrat: { name: "Janet Yellen", img: "https://www.federalreserve.gov/aboutthefed/bios/board/yellen_janet_rdax_161x201.jpgs", formerRole: "Chair of the Federal Reserve", state: "New York" },
 			loyalist: { name: "Gene Sperling", img: "https://obamawhitehouse.archives.gov/sites/obamawhitehouse.archives.gov/files/person-photo/sperlingphoto.jpg", formerRole: "Director, National Economic Council", state: "Michigan" }
 		},
 		defense: {
 			hawk: { name: "Michèle Flournoy", img: "https://i.dailymail.co.uk/i/pix/2013/01/04/article-2257216-16C0DB90000005DC-894_634x411.jpg", formerRole: "Under Secretary of Defense", state: "California" },
 			dove: { name: "Adam Smith", img: "https://upload.wikimedia.org/wikipedia/commons/1/17/Adam_Smith_WA-9.jpg", formerRole: "Ranking Member, HASC", state: "Washington" },
-			unity: { name: "Susan Collins", img: "https://cdn.britannica.com/92/132792-050-82842A26/Susan-Collins-2009.jpg", formerRole: "U.S. Senator (R)", state: "Maine" },
+			unity: { name: "Susan Collins", img: "https://www.nndb.com/people/210/000032114/susan-collins.jpg", formerRole: "U.S. Senator (R)", state: "Maine" },
 			establishment: { name: "Ash Carter", img: "https://www.nextgov.com/media/ps360/GIG/FCWNow/People/C/Carter_Ashton.png", formerRole: "Secretary of Defense", state: "Pennsylvania" },
-			biden_vp_loyalist: { name: "Gen. Lloyd Austin", img: " https://live.staticflickr.com/1479/26683652522_75b39f4600_3k.jpg", formerRole: "Commander, U.S. Central Command", state: "Georgia" }
+			biden_vp_loyalist: { name: "Gen. Lloyd Austin", img: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Lloyd_J._Austin.jpg", formerRole: "Commander, U.S. Central Command", state: "Georgia" }
 		},
 		attorneyGeneral: {
 			progressive: { name: "Xavier Becerra", img: "https://upload.wikimedia.org/wikipedia/commons/6/61/Xavier_Becerra%2C_Official_Portrait.JPG", formerRole: "U.S. Representative", state: "California" },
 			loyalist: { name: "Jennifer Granholm", img: "https://www.mackinac.org/media/images/2018/Granholm.jpg", formerRole: "Former Governor", state: "Michigan" },
 			incumbent: { name: "Loretta Lynch", img: "https://www.justice.gov/usao/biographies/images/spotlight-lynch-full.jpg", formerRole: "Attorney General", state: "New York" },
 			prosecutor: { name: "Preet Bharara", img: "https://static01.nyt.com/images/2013/06/10/world/asia/10-preet-interview-IndiaInk/10-preet-interview-IndiaInk-articleInline.jpg", formerRole: "U.S. Attorney, SDNY", state: "New York" },
-			biden_vp_loyalist: { name: "Sally Yates", img: "https://upload.wikimedia.org/wikipedia/commons/4/49/Sally_Yates.jpg", formerRole: "Deputy Attorney General", state: "Georgia" },
+			biden_vp_loyalist: { name: "Sally Yates", img: "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sally_Q._Yates_%281%29.jpg", formerRole: "Deputy Attorney General", state: "Georgia" },
 			unity: { name: "Brian Sandoval", img: "https://www.ontheissues.org/Governor/Brian_Sandoval.jpg", formerRole: "Governor of Nevada (R)", state: "Nevada" }
 		},
 		interior: {
-			progressive: { name: "Raúl Grijalva", img: "https://upload.wikimedia.org/wikipedia/commons/d/d0/Raul_Grijalva_Official_Portrait%2C_2014.jpg", formerRole: "U.S. Representative", state: "Arizona" },
+			progressive: { name: "Raúl Grijalva", img: "https://reproductivefreedomforall.org/wp-content/uploads/2017/11/croc-raul-grijalva.jpg", formerRole: "U.S. Representative", state: "Arizona" },
 			establishment: { name: "Sally Jewell", img: "https://www.usatoday.com/gcdn/media/USATODAY/USATODAY/2013/02/06/ap-obama-interior-3_4.jpg?width=660&height=879&fit=crop&format=pjpg&auto=webp", formerRole: "Secretary of the Interior", state: "Washington" },
 			western_dem: { name: "John Hickenlooper", img: "https://upload.wikimedia.org/wikipedia/commons/1/15/John_W._Hickenlooper_World_Economic_Forum_2013_%28cropped%29.jpg", formerRole: "Governor of Colorado", state: "Colorado" },
 			tribal_affairs: { name: "Denise Juneau", img: "https://epe.brightspotcdn.com/ca/bc/76bc24b7eedcbc75a3680df57e61/10-campaign-denise-juneau-mug.jpg", formerRole: "State Supt. of Public Instruction", state: "Montana" }
@@ -17625,7 +17625,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 		agriculture: {
 			progressive: { name: "Chellie Pingree", img: "https://www.pressherald.com/wp-content/uploads/sites/4/2013/04/KJ-Chellie-Pingree-gif.gif", formerRole: "U.S. Representative", state: "Maine" },
 			establishment: { name: "Tom Vilsack", img: "https://www.hamilton.edu/assets/mmlibrary/images/670x/vilsack.jpg", formerRole: "Secretary of Agriculture", state: "Iowa" },
-			rural_outreach: { name: "Heidi Heitkamp", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Heidi_Heitkamp_official_portrait.jpg/250px-Heidi_Heitkamp_official_portrait.jpg", formerRole: "U.S. Senator", state: "North Dakota" },
+			rural_outreach: { name: "Heidi Heitkamp", img: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Heidi_Heitkamp_official_portrait_113th_Congress.jpg", formerRole: "U.S. Senator", state: "North Dakota" },
 			biden_vp_loyalist: { name: "Krysta Harden", img: "https://www.motherjones.com/wp-content/uploads/Krysta_Harden_hirez.jpg", formerRole: "Deputy Secretary of Agriculture", state: "Georgia" }
 		},
 		commerce: {
@@ -17649,15 +17649,15 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 		},
 		hud: {
 			establishment: { name: "Julián Castro", img: "https://npeaction.org/wp-content/uploads/2019/02/oEOE5IDE_400x400.jpg", formerRole: "Secretary of HUD", state: "Texas" },
-			progressive: { name: "Keith Ellison", img: "https://s3.amazonaws.com/berkley-center/KeithEllison.jpg", formerRole: "U.S. Representative", state: "Minnesota" },
+			progressive: { name: "Keith Ellison", img: " https://upload.wikimedia.org/wikipedia/commons/c/c9/Keith_Ellison%2C_U.S._House_of_Representatives_from_Minnesota%27s_5th_district_01.jpg", formerRole: "U.S. Representative", state: "Minnesota" },
 			mayor: { name: "Stephanie Rawlings-Blake", img: "https://m.media-amazon.com/images/M/MV5BMTc5OTgwNTg5NV5BMl5BanBnXkFtZTgwMDY3MzcyOTE@._V1_.jpg", formerRole: "Mayor of Baltimore", state: "Maryland" },
-			booker_vp_loyalist: { name: "Shaun Donovan", img: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Shaun_Donovan_official_photo.jpg", formerRole: "Former Secretary of HUD", state: "New York" }
+			booker_vp_loyalist: { name: "Shaun Donovan", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQy4AHQdOABzeH4kcS3d1BzX-BbAgTz-OWxwA&s", formerRole: "Former Secretary of HUD", state: "New York" }
 		},
 		transportation: {
 			infrastructure: { name: "Eric Garcetti", img: "https://cdn.britannica.com/14/191614-050-DFF52410/Eric-Garcetti.jpg", formerRole: "Mayor of Los Angeles", state: "California" },
 			establishment: { name: "Anthony Foxx", img: "https://s.wsj.net/public/resources/images/OB-XG443_0428tr_G_20130428174057.jpg", formerRole: "Secretary of Transportation", state: "North Carolina" },
 			technocrat: { name: "Jane Garvey", img: "https://media.gettyimages.com/id/1164441/pt/foto/federal-aviation-administration-administrator-jane-garvey-testifies-september-20-2001-during-a.jpg?s=612x612&w=0&k=20&c=gB48z4EW3clmEPMlSKngr7HYs9e0HSyUGT_6gdVzgkA=", formerRole: "Administrator of the FAA", state: "Massachusetts" },
-			unity: { name: "Ray LaHood", img: "https://www.ttnews.com/sites/default/files/images/articles/ray-lahood.jpg", formerRole: "Former Sec. of Transportation (R)", state: "Illinois" }
+			unity: { name: "Ray LaHood", img: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Ray_LaHood_official_portrait.jpg", formerRole: "Former Sec. of Transportation (R)", state: "Illinois" }
 		},
 		energy: {
 			green: { name: "Jay Inslee", img: "https://media2.s-nbcnews.com/i/streams/2012/November/121110/1C4694604-121109-inslee-723p.jpg", formerRole: "Governor of Washington", state: "Washington" },
@@ -17669,7 +17669,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			union: { name: "Randi Weingarten", img: "https://static.wikia.nocookie.net/althistory/images/2/2e/Weingarten_108.jpg", formerRole: "President, AFT", state: "New York" },
 			reformer: { name: "Linda Darling-Hammond", img: "https://www.aera.net/portals/38/darling-hammond.jpg", formerRole: "Professor, Stanford University", state: "California" },
 			establishment: { name: "John King Jr.", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/John_B._King_official_portrait.jpg/250px-John_B._King_official_portrait.jpg", formerRole: "Secretary of Education", state: "New York" },
-			unity: { name: "Bill Haslam", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Bill-haslam-highlands-debate-tn1.jpg/640px-Bill-haslam-highlands-debate-tn1.jpg", formerRole: "Governor of Tennessee (R)", state: "Tennessee" }
+			unity: { name: "Bill Haslam", img: "https://upload.wikimedia.org/wikipedia/commons/6/69/Bill-haslam-highlands-debate-tn1_%28cropped%29.jpg", formerRole: "Governor of Tennessee (R)", state: "Tennessee" }
 		},
 		veterans: {
 			bipartisan: { name: "Robert McDonald", img: "https://www.vetshq.com/wp-content/blogs.dir/files/sites/11/2014/06/IMAGE-POST-BOB-MCDONALD-063014.jpg", formerRole: "Secretary of Veterans Affairs (R)", state: "Ohio" },
@@ -17678,13 +17678,13 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			progressive: { name: "Patty Murray", img: "https://upload.wikimedia.org/wikipedia/commons/f/fd/Patty_Murray_official_portrait.jpg", formerRole: "U.S. Senator", state: "Washington" }
 		},
 		homeland: {
-			establishment: { name: "Jeh Johnson", img: "https://www.dhs.gov/sites/default/files/images/s1-official-bio-web.jpg", formerRole: "Secretary of Homeland Security", state: "New Jersey" },
+			establishment: { name: "Jeh Johnson", img: "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Jeh_Johnson_official_portrait.jpg", formerRole: "Secretary of Homeland Security", state: "New Jersey" },
 			centrist: { name: "Alejandro Mayorkas", img: "https://i.dailymail.co.uk/i/pix/2013/07/23/article-2375290-1AF571D6000005DC-143_306x423.jpg", formerRole: "Deputy Secretary of DHS", state: "California" },
 			counter_terror: { name: "Lisa Monaco", img: "https://images.axios.com/V43dgt0tHYh2gvGY9Mx0zOZqeMk=/723x0:4191x3468/1024x1024/2021/04/20/1618924706388.jpg", formerRole: "Homeland Security Advisor", state: "Massachusetts" },
 			unity: { name: "Michael Chertoff", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Michael_Chertoff%2C_official_DHS_photo_portrait%2C_2007.jpg/250px-Michael_Chertoff%2C_official_DHS_photo_portrait%2C_2007.jpg", formerRole: "Former Secretary of DHS (R)", state: "New Jersey" }
 		}
 	};
-
+    
 	const trumpCandidates = {
 		vp: { name: "Mike Pence", img: "https://upload.wikimedia.org/wikipedia/commons/0/06/Mike_Pence_February_2015_cropped_color_corrected_2_by_3.jpg", formerRole: "Governor of Indiana", state: "Indiana" },
 		state: {
@@ -17764,7 +17764,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 		president = { name: "Hillary Clinton", img: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Secretary_Clinton_and_Australian_Foreign_Minister_Rudd_Deliver_Remarks_%285681069115%29_%28cropped%29.jpg", formerRole: "Former Secretary of State", state: "New York" };
 		party = "Democratic";
 		headerColor = "#002D62";
-
+		
 		let tempVP;
 		if (runningMateID === 999) {
 			tempVP = { name: "Donald Trump", img: "https://www.thesun.co.uk/wp-content/uploads/2019/06/NINTCHDBPICT000494691093-e1559546002438.jpg?strip=all&w=960", formerRole: "Businessman", state: "New York" };
@@ -17860,7 +17860,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			candidates.interior.tribal_affairs
         ].filter(Boolean);
         pickAndAssign("Secretary of the Interior", interiorPicks, seals.interior, 3);
-
+        
         const agriculturePicks = [
 			(runningMateID === 213 && candidates.agriculture.biden_vp_loyalist),
 			(playerEV < 300 && candidates.agriculture.rural_outreach),
@@ -17876,7 +17876,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			candidates.commerce.establishment
         ].filter(Boolean);
         pickAndAssign("Secretary of Commerce", commercePicks, seals.commerce, 3);
-
+        
         const laborPicks = [
 			(sandersRelations >= 5 && playerEV > 330 && candidates.labor.progressive_unity),
             (sandersRelations >= 3 && candidates.labor.union),
@@ -17897,7 +17897,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
         const educationPicks = [
             (playerEV < 300 && candidates.education.unity),
 			(sandersRelations >= 4 && candidates.education.union),
-			(obamaLoyalty >= 2 && candidates.education.establishment),
+			(obamaLoyalty >= 2 && candidates.education.establishment), 
 			candidates.education.reformer
         ].filter(Boolean);
         pickAndAssign("Secretary of Education", educationPicks, seals.education, 3);
@@ -17914,24 +17914,24 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 		president = { name: "Donald Trump", img: "https://www.thesun.co.uk/wp-content/uploads/2019/06/NINTCHDBPICT000494691093-e1559546002438.jpg?strip=all&w=960", formerRole: "Businessman", state: "New York" };
 		party = "Republican";
 		headerColor = "#AE1C23";
-
+		
 		const populistScore = window.populistScore || 0;
 		const aggressiveScore = window.aggressiveScore || 0;
-
+		
 		const embracedSanders = window.embracedSanders === true;
 		const tookResponsibilityForEmails = window.tookResponsibilityForEmails === true;
 
 		const vpName = getTrumpVP(populistScore, aggressiveScore, embracedSanders, tookResponsibilityForEmails);
 
 		const selectedVPData = trumpVPs[vpName] || trumpVPs["Mike Pence"];
-
+		
 		// define and assign the final vicePresident object
 		vicePresident = { position: "Vice President", ...selectedVPData, seal: seals.vp };
 		assignedPeople.add(vicePresident.name);
 
 		const candidates = trumpCandidates;
 		const trumpMandate = (playerEV < 200) ? 100 : (270 - playerEV);
-
+		
 		// Tier 1 appointments
 		const agPicks = [
 			(vpName === "Chris Christie" && candidates.attorneyGeneral.loyalist_2),
@@ -17940,15 +17940,15 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			candidates.attorneyGeneral.loyalist_1                                  // Default loyalist -> Giuliani
 		].filter(Boolean);
 		pickAndAssign("Attorney General", agPicks, seals.attorneyGeneral, 1);
-
+		
 		const defensePicks = [
 			(vpName === "Mike Flynn" && candidates.defense.loyalist),
-			(aggressiveScore >= 3 && candidates.defense.hardliner),
+			(aggressiveScore >= 3 && candidates.defense.hardliner), 
 			(vpName === "Mike Pence" && candidates.defense.general),
 			candidates.defense.general
 		].filter(Boolean);
 		pickAndAssign("Secretary of Defense", defensePicks, seals.defense, 1);
-
+		
 		const treasuryPicks = [
 			(populistScore >= 4 && candidates.treasury.populist),
 			(trumpMandate < 40 && candidates.treasury.unity),
@@ -17956,7 +17956,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			candidates.treasury.establishment
 		].filter(Boolean);
 		pickAndAssign("Secretary of the Treasury", treasuryPicks, seals.treasury, 1);
-
+		
 		const homelandPicks = [
 			(aggressiveScore >= 3 && candidates.homeland.hardliner),
 			(populistScore >= 3 && candidates.homeland.loyalist),
@@ -17964,7 +17964,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			candidates.homeland.general
 		].filter(Boolean);
 		pickAndAssign("Secretary of Homeland Security", homelandPicks, seals.homeland, 1);
-
+		
 		// Tier 2 appointments
 		const statePicks = [
 			(hawkScore >= 3 && candidates.state.hawk),
@@ -17981,14 +17981,14 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			candidates.hhs.establishment
 		].filter(Boolean);
 		pickAndAssign("Secretary of HHS", hhsPicks, seals.hhs, 2);
-
+		
 		const commercePicks = [
 			(populistScore >= 3 && candidates.commerce.populist),
 			(trumpMandate < 50 && candidates.commerce.establishment),
 			candidates.commerce.business
 		].filter(Boolean);
 		pickAndAssign("Secretary of Commerce", commercePicks, seals.commerce, 2);
-
+		
 		pickAndAssign("Secretary of Transportation", [candidates.transportation.establishment, candidates.transportation.alternate], seals.transportation, 2);
 
 		// Tier 3 appointments
@@ -17999,23 +17999,23 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 			candidates.interior.western
 		].filter(Boolean);
 		pickAndAssign("Secretary of the Interior", interiorPicks, seals.interior, 3);
-
+		
 		pickAndAssign("Secretary of Agriculture", [candidates.agriculture.establishment, candidates.agriculture.populist, candidates.agriculture.agribusiness], seals.agriculture, 3);
-
+		
 		pickAndAssign("Secretary of Labor", [candidates.labor.business, candidates.labor.establishment], seals.labor, 3);
-
+		
 		const hudPicks = [
 			(populistScore >= 3 && candidates.hud.loyalist),
 			candidates.hud.alternate
 		].filter(Boolean);
 		pickAndAssign("Secretary of Housing & Urban Development", hudPicks, seals.hud, 3);
-
+		
 		const energyPicks = [
 			(populistScore >= 3 && candidates.energy.oil_gas),
 			candidates.energy.establishment
 		].filter(Boolean);
 		pickAndAssign("Secretary of Energy", energyPicks, seals.energy, 3);
-
+		
 		const educationPicks = [
 			(vpName === "Mike Pence" && candidates.education.alternate),
 			candidates.education.establishment
@@ -18024,7 +18024,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 
 		pickAndAssign("Secretary of Veterans Affairs", [candidates.veterans.establishment, candidates.veterans.alternate], seals.veterans, 3);
 	}
-
+    
     // html generation
 	let html = `
 	<div style="max-width: 800px; margin: 1em auto; font-family: sans-serif;">
@@ -18103,19 +18103,19 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 	}
 
 	html += `</tbody></table></div>`;
-
+	
 	window.generatedCabinetCache[cacheKey] = { html };
-
+	 
 	return html;
 }
 
 // main ending picker function
 endingPicker = (out, totv, aa, quickstats) => {
     console.log("Preparing ending data...");
-
+    
     // reset contingent mode when starting a new ending picker
     contingentMode = false;
-
+    
     campaignTrail_temp.pages = [];
     campaignTrail_temp.header = "";
     campaignTrail_temp.executable = [];
@@ -18125,17 +18125,17 @@ endingPicker = (out, totv, aa, quickstats) => {
     const playerEV = quickstats[0];
     const playerCandidateId = campaignTrail_temp.candidate_id;
     let popularVoteWon = aa[0].popular_votes > aa[1].popular_votes;
-
+    
     // sort by electoral votes to ensure we handle any number of candidates correctly
     const sortedResults = [...aa].sort((a, b) => b.electoral_votes - a.electoral_votes);
-
+    
     // find the player's position in the sorted results
     const playerIndex = sortedResults.findIndex(result => result.candidate === playerCandidateId);
-
+    
     // get opponent EVs (that is, the candidate with most EVs who isn't the player)
     let opponentEVs = 0;
     let otherOpponentEVs = 0;
-
+    
     if (playerIndex === 0) {
         // player is winning, get second and third place
         opponentEVs = sortedResults.length > 1 ? sortedResults[1].electoral_votes : 0;
@@ -18143,7 +18143,7 @@ endingPicker = (out, totv, aa, quickstats) => {
     } else {
         // player isn't winning, get first place and third place (or second non-player)
         opponentEVs = sortedResults[0].electoral_votes;
-
+        
         // find the next highest candidate who isn't the player
         for (let i = 1; i < sortedResults.length; i++) {
             if (sortedResults[i].candidate !== playerCandidateId) {
@@ -18152,18 +18152,18 @@ endingPicker = (out, totv, aa, quickstats) => {
             }
         }
     }
-
+	
 	const winningEV =
 	  campaignTrail_temp?.election_json?.find(f => Number(f.pk) === Number(campaignTrail_temp.election_id))
 		?.fields?.winning_electoral_vote_number ?? 270;
 
 	const someoneHasMajority = aa.some(r => (r.electoral_votes || 0) >= winningEV);
-
+    
     if (typeof CONTINGENT !== 'undefined' && CONTINGENT > 0) {
         endingPickerCONT();
         return "";
     }
-
+	
 	// for the achievements
 	if (out === "win") {
 		checkAndApplyUnlocks(playerEV, campaignTrail_temp.running_mate_id);
@@ -18195,11 +18195,11 @@ endingPicker = (out, totv, aa, quickstats) => {
 	if (playerEV < 270 && opponentEVs < 270) {
 		unlockAchievement("Tongue-Tied");
 	}
-
+	    
     if(typeof nct_stuff !== 'undefined' && nct_stuff.themes && nct_stuff.selectedTheme) {
         nct_stuff.themes[nct_stuff.selectedTheme].text_col = "white";
     }
-
+	
 	// Define scores with a neutral starting point
 	let scores = {
 		sandersRelations: 0,
@@ -18246,51 +18246,51 @@ endingPicker = (out, totv, aa, quickstats) => {
 	if (answers.includes(5198)) scores.obamaLoyalty -= 2;
 	if (answers.includes(5199)) scores.obamaLoyalty -= 1;
 
-
+    
     // Clinton loss - nothing.
 	if ((playerEV == 0 || playerEV == 3)){
         campaignTrail_temp.pages.push(`<div style="font-family: 'Times New Roman', Times, serif; border: 1px solid #ccc; padding: 15px; background-color: #fdfdfd;"> <h3 style="text-align: center; border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 0;">The Chappaqua Chronicle</h3> <p style="text-align: center; font-size: 0.9em; color: #555;">Your Community, Your News | Saturday, March 18, 2017</p> <h4 style="font-weight: bold;">Mrs. Clinton Parks Car on Chappaqua Street</h4> <p><strong>CHAPPAQUA, NY</strong> – In a display of normalcy that has become increasingly common for the former presidential candidate, Chappaqua resident Hillary Clinton successfully parallel parked a dark-colored SUV on South Greeley Avenue this morning. The maneuver, described by one onlooker as “pretty good, maybe a little close to the curb,” preceded a brief trip into the local DeCicco & Sons Market.</p> <p>Inside, dressed in a black jacket, Mrs. Clinton was seen navigating the produce aisle, pausing to inspect a bunch of kale before moving on to the dairy section. She offered polite smiles to the few shoppers who recognized her, eventually purchasing a carton of milk, a bag of quinoa, and a rotisserie chicken.</p> <p>“Oh yes, she and the President [Bill Clinton] come in from time to time,” remarked Brenda Scofield, 62, a retired teacher bagging her groceries nearby. “We just try to give them their space. They’re our neighbors, after all.”</p> <p>Mrs. Clinton has kept a decidedly low profile since the conclusion to last fall’s presidential contest, which saw her fail to win any of the 50 states in the country and their votes in the Electoral College. Aside from occasional walks in the nearby woods with her husband and their dogs, a local pastime that has gained some national attention, she has made few public appearances since.</p> <p>However, whispers in local Democratic circles have begun to circulate about a potential next act. With veteran Congresswoman Nita Lowey (D-NY17), 79, reportedly mulling retirement ahead of the 2018 midterms, some party insiders have quietly wondered if Mrs. Clinton might consider a run for the House of Representatives. Such a move would allow her to re-enter the political fray, representing the community she has called home for nearly two decades.</p> <p>When asked by this reporter for comment on her parking technique or future political plans, the former First Lady simply offered a warm smile and a slight wave before loading her groceries into her vehicle. For now, it seems her most immediate concern isn’t holding a congressional district, but simply getting home before the ice cream melts.</p> </div>`);
         campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/1236930867/pt/foto/us-first-lady-and-senator-elect-hillary-rodham-clinton-is-bundled-against-the-cold-during-a.jpg?s=612x612&w=0&k=20&c=pRr63Borwnky7WeZShL8dnEhpwTdo__8Lgwx3nK7CGQ='; }]);
-
+		
 		const cabinetHTML = generateCabinetTimeline('loss', playerEV, campaignTrail_temp.running_mate_id, scores);
 		campaignTrail_temp.pages.push(cabinetHTML);
-		campaignTrail_temp.executable.push([1, () => {
+		campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 		}]);
-
+		
 		campaignTrail_temp.pages.push(`<head><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Special+Elite&display=swap" rel="stylesheet"></head><div style="background-color: #F3EAD3; font-family: 'Special Elite', 'Courier New', monospace; color: #4a4a4a; padding: 40px; border: 1px solid #dcdcdc; max-width: 600px; margin: auto; text-align: left;"><div style="text-align: center; font-size: 12px; font-style: italic; color: #666; margin-bottom: 15px;">An excerpt from Harmony Korine's forthcoming collection, <i>The Last American Car Wash</i>.</div><hr style="border: none; border-top: 1px solid #ccc; margin: 0 auto 25px auto; width: 80%;"><h4 style="text-align: center; font-weight: bold; margin-bottom: 40px; letter-spacing: 2px;">SUICIDE NOTE #8</h4> <p style="line-height: 1.8; font-size: 16px;"> The car keeps going to the same house, my driver told<br> me. They just change the face in the back seat. That's<br> not a thing you people want to hear. You think the<br> speeches change the direction of the wheels. That the<br> family photos on the Resolute Desk mean a new chapter<br> is being written. In the real rooms they just pass<br> the keys from one hand to the next. The windows are<br> tinted so you can't see there's no one driving at all.</p><div style="text-align: right; margin-top: 50px;"> <p style="font-family: 'Brush Script MT', cursive; font-size: 24px; margin: 0; padding-bottom: 2px; border-bottom: 1px solid #888;"> Barack </p> <p style="font-size: 14px; color: #666; margin: 0;"> signature </p></div> </div>`);
 		campaignTrail_temp.executable.push([2, () => { campaignTrail_temp.image = 'https://media.newyorker.com/photos/59097d6d019dfc3494ea3ac5/master/pass/Cunnane-ElectionNightattheWhiteHousewithWaffleFries.jpg'; }]);
-
+		
     }
 	// Clinton loss - bigly!
     else if (playerEV >= 4 && playerEV < 200 && someoneHasMajority) {
         campaignTrail_temp.pages.push(`<div style="background: rgba(0, 0, 0, 0.65); color: white; padding: 1.2em; display: inline-block; border-radius: .5em 0 0 .5em;"><h3><span style="color:#eee;">chasing pirates</span></h3><p>The first domino was Florida, as it so often is. The second one was Ohio. But the one that broke the spell was Pennsylvania. The networks called it at 1:36 a.m. With it, the red bar for Trump nudged past the threshold, and the state on the holographic TV map flickered from toss-up gray to a deep, final crimson.<br/><br/>No one screamed. No one threw anything. The sound that followed was worse: a collective exhalation, as if a hundred people or so had been holding their breath for eighteen months and had all let it go at once. If anything, it felt like whatever energy they had was sucked out of them entirely. They had already abandoned the Javits Center hours ago, and were in a random Manhattan hotel waiting for a miracle that wasn’t coming.<br/><br/>Hillary stood before the wall of screens, her expression unreadable. She had watched the Blue Wall, the firewall she had been assured would hold, crumble brick by brick. Michigan was bleeding, Wisconsin was gone, and she didn’t even wanna think about Minnesota. This wasn’t like a normal landslide, no, it was like a death by a thousand cuts... each one a precinct in a county she’d never heard of, and each one a vote <i>she</i> was supposed to have. The final margin wouldn’t be a chasm.<br/><br/>Slowly, as if moving through water, she walked to the main television. She picked up the remote from a table littered with half-empty coffee cups and some binders. With a quiet <i>click</i>, the screen went black. It was over.<br/><br/>The sudden silence was absolute. In the dark glass of the TV, she saw not a President-elect, but a woman. Tired. Impossibly tired, too, with lines around her eyes that not even the best makeup could hide, and her reflection was so pale she looked as if she had seen a ghost.<br/><br/>Bill moved to her side and put a hand on her arm. His voice was quite low. “Hillary… Barack is on the line. He thinks… h-he says for the good of the country, we should think about a concession call.”<br/><br/>She didn’t turn to look at him. She just kept staring at the TV screen. “I want to go home, Bill.”<br/><br/>“I know,” he said gently. “But the markets, the transition… we need a smooth transfer of power, Hill. We have to show…”<br/><br/>“No,” she said. Her voice wasn’t sharp or angry, although it was quite flat. “I want to go home. Please.”<br/><br/>He looked from his wife to the stunned faces of Podesta and Huma and the rest of her inner circle, all standing frozen. They looked like figures in a wax museum. It was pathetic. And he saw the truth in her eyes. Their fight was over. There was nothing left to give them anymore. And so he nodded. “Okay,” he whispered. “Okay, honey. We’ll go home.”<br/><br/>The ride to Chappaqua was a silent, rather surreal journey through a world that no longer belonged to her. The Secret Service motorcade moved through the sleeping suburbs of New York. She didn’t even want to think about the thousands of Hillary voters in this area who were having it just as bad as her, if not worse. Hillary leaned her head against the cool glass of the window, watching the streetlights streak by in blurry lines of gold and white and some red.<br/><br/>Why? This question wasn’t just political analysis, unfortunately. What had she done? She’d built a working coalition, she’d won the debates, she’d endured every attack, every smear, and every resurrected ghost from their long, public life. She had been told, and had believed, that she was the most qualified person to ever seek the office. And it wasn’t enough. Shit. By the barest of margins, in just the right places, it wasn’t enough. Was it the emails? Was it Russia? Was it fucking James Comey? Or was it something more fundamental? Was it… <i>her</i>? The question echoed in her mind. She didn’t want to answer it.<br/><br/>They pulled into their driveway just before 3 a.m. The house was understandably dark and quiet, and it was a sanctuary that felt worlds away from the noise and the numbers of NYC. Bill unlocked the front door, and the familiar scent of home washed over them. It was hard to describe it, but it felt good.<br/><br/>Hillary walked into the living room, letting her purse slide from her shoulder and hit the floor with a soft thud. She looked at the living room couch — it was a normal couch, to be honest, but at least she could call it comfortable — and sighed. Her legs seemed to give way beneath her. She sank onto the cushions, curled into a ball, pulled a pillow into her chest and held it like a toy.<br/><br/>Bill was there in an instant. He sat on the edge of the couch, and let his hand rest on her back, rubbing slow, gentle circles between her shoulder blades. He didn’t speak. There were no words for this, no good words for it, at least. There was no talk of tomorrow; tomorrow was a foreign country. Trump threatened to lock her up. His supporters wanted her dead. Hillary didn’t know what else awaited her.<br/><br/>She didn’t cry. Her grief was probably too deep for tears. It was just a cold, heavy stone in her stomach. She lay there, thinking about all the work, all the hope, the hands she’d shaken, the babies she’d held, and all the the stories she’d listened to. All of it had, somehow, led to this. To her being in a dark room, with a silent phone, and a few questions that would haunt her for the rest of her life.<br/><br/><i>Why? Why now? What had I done to the world to deserve this?</i><br/><br/>She didn’t know. And as her husband sat beside her, she had a terrifying feeling that perhaps, she never would.</p></div>`);
         campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/777997/pt/foto/first-lady-and-u-s-senate-candidate-hillary-rodham-clinton-appearsh-on-a-television-screen-as-she.jpg?s=612x612&w=0&k=20&c=GNPJvElysf-yudqc52g6i-KsqSZnafiXbG85aYyG0UU='; }]);
-
+		
 		const cabinetHTML = generateCabinetTimeline('loss', playerEV, campaignTrail_temp.running_mate_id, scores);
 		campaignTrail_temp.pages.push(cabinetHTML);
-		campaignTrail_temp.executable.push([1, () => {
+		campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 		}]);
-
+		
 		campaignTrail_temp.pages.push(`<div style="background: #000000; color: white; padding: 15px; display: inline-block; border-radius: 0px;"><h2><span style="color:#FF0000; font-family: Impact, sans-serif; font-size: 48px;">TMZ</span></h2><h3><span style="color:#FFFFFF; font-family: Arial, sans-serif;">BREAKING: TRUMP'S MCDONALD'S INAUGURATION FEAST -- 300 BIG MACS, DIET COKES & 'WINNERS ONLY' POLICY!!!</h3><p><span style="color:#FFFFFF; font-family: Arial, sans-serif;"> <b>Posted January 21st, 2017 @ 2:47 AM PT</b><br><br><span style="background-color: #FF0000; padding: 2px 5px;">EXCLUSIVE</span> Donald Trump just threw what multiple White House sources are calling the "most insane" inaugural celebration in presidential history -- and we've got ALL the deets!!!<br><br>TMZ has learned the new President ordered over 300 Big Macs, 400 orders of fries, and what one staffer described as "enough Diet Coke to fill the Lincoln Memorial reflecting pool" for last night's victory party. Sources tell us Trump personally inspected each burger to ensure they had "the perfect amount of special sauce," which we determined was Szechuan sauce, introduced briefly in 1998 as part of a promotional stunt for the Disney movie "Mulan".<br><br>Here's where it gets CRAZY -- we're told Hillary Clinton's portrait from her time as First Lady was temporarily removed from the East Wing and replaced with a gold-framed photo of Trump eating KFC on his private jet!!! The photo (or rather, art) in question was made by cartoonist Ben Garrison, who reportedly drew this last December to celebrate the President's triumpant win in the elections last year.<br><br>GET THIS ... Trump allegedly made guests eat their Big Macs with GOLD-PLATED UTENSILS he had specially made for the occasion. One of the 'special guests' told us, "He kept saying 'winners eat like winners' and wouldn't let anyone have dessert until they admitted his crowd was bigger than Obama's." It has also been informed to us that the "gold aesthetic" of the President is something he is planning to  focus on as he opens his first term.<br><br>The guest list was WILD too -- Kid Rock performed the national anthem (twice), followed by a rendition of his song "American Bad Ass" (relesed 2000), and -- you're not gonna believe this -- Trump advisors reportedly had a cardboard cutout of Hillary placed near the buffet table with a sign reading "LOSER'S TABLE - NO FOOD."<br><br>Multiple attendees confirmed Trump gave a toast at midnight where he declared, "The White House has never been more classy" while literally holding a Big Mac in one hand and a Diet Coke in the other. Impressive! It has also been reported that one of the attendants, 2012 nominee Mitt Romney, was spotted eating his burger with a knife and fork in the corner, looking "profoundly uncomfortable."<br><br>We reached out to Hillary's team for comment about the cardboard cutout ... this story will be updated when they reply to us.<br><br><b>UPDATE 7:48 AM:</b> Trump just tweeted: "FAKE NEWS TMZ got it wrong - I've never held a party with 300, 400, 500 Big Macs. I would Have definitely Done it, However! Thankfully, my Parties are Much bigger than all Parties that have been reported in History before. The bazinga"</span></p></div>`);
 		campaignTrail_temp.executable.push([2, () => { campaignTrail_temp.image = 'https://www.thetimes.com/imageserver/image/%2Fmethode%2Ftimes%2Fprod%2Fweb%2Fbin%2F8567e550-18ac-11e9-944c-54b267eb465b.jpg?crop=711%2C1067%2C444%2C0'; }]);
-
+		
     }
 	// Clinton loss
     else if (playerEV < 270 && opponentEVs >= 270) {
         campaignTrail_temp.pages.push(`<div style="background: rgba(0, 0, 0, 0.65); color: white; padding: 1.2em; display: inline-block; border-radius: .5em 0 0 .5em;"><h3><span style="color:#eee;">dead on arrival</span></h3><p><span style="color:#eee;">The television screen went black with a soft sigh, leaving only the reflection of Hillary’s face staring back from the dark glass. She’d turned it off somewhere between Florida falling and the inevitable mathematics of defeat becoming undeniable. Outside, November rain tapped against the hotel window.<br/><br/>It wasn’t supposed to happen this way. No, no, not after everything. Not after building her ground game, gaining endorsements, and the coalition-building that she had taken years to construct. Not after being told she was the most qualified candidate in history, for God’s sake. Not like <i>this</i>. But here she was, watching her future dissolve in real time, state by state, vote by vote.<br/><br/>The phone buzzed on the nightstand. It was Huma’s phone, apparently forgotten in the rush of the night’s unraveling. The caller ID read “Conway, K.” Hillary sighed. She picked it up anyway. What else was there to do?<br/><br/>“Huma? Oh-oh, Mrs. Clinton? This is Kellyanne Conway. I—well, I wanted to—” There was a pause. “Uh, here, let me put him on.”<br/><br/>Trump’s voice came through surprisingly tinny. “Hillary? Wow. I mean, wow. That happened, huh? I don’t—I don’t even know what to say. You ran a great campaign, really, I mean it. Great campaign. The best. Really tremendous. Better than anyone expected, to be honest. I don’t know what happened, you probably don’t either, right? These things, they just—they happen, you know? The American people, they spoke, and I respect that. I really do. We both do, right?”<br/><br/>“Yeah,” she said, although she was not sure if she was being fully honest or not. “Yeah, we do.”<br/><br/>“You know, Hillary, you’re very talented. Very smart. Always said that. I told you this at my wedding, right? It was a great wedding, too. Even when we disagreed—and we disagreed a lot, didn’t we?—I always said Hillary’s smart. Really smart. Scary smart, actually. Maybe we should work together, you know? I’m gonna need good people. The best people. And you’re good people, Hillary. Really good. Maybe Secretary of State again? You were good at that. I don’t know, UN Ambassador? We’ll figure it out. We’ll make it work.”<br/><br/>“Sure,” she heard herself say. “Sure, Donald.”<br/><br/>“See? That’s what I’m talking about. Unity. That’s what this country needs. Unity, healing. And you and me, we can do that. We’re both New Yorkers, right? Well, sorta. But we understand each other. We get it. The media, they don’t get it, but we do. We’re dealmakers, we make things happen. That’s why—I mean, tonight was crazy, wasn’t it? Just crazy. Nobody saw this coming. Nobody. Well, maybe some people did, but I definitely didn’t. It was insane. Have you seen those numbers in Indiana? E-Evan Bayh, that little guy, he tried so hard. And yet he died like a dog. Crazy stuff.”<br/><br/>“Mm-hmm.” She nodded at her reflection in the dark window. At that point, some numbness had settled in almost completely. Although strange, it felt quite familiar.<br/><br/>“And the rallies, Hillary—did you see the rallies? The crowds were incredible. Really incredible. Thousands and thousands of people. Beautiful MAGA people. Great Americans. They really wanted change, you know? Real change. Not that I’m saying you weren’t change—you would have been change too, in your own way. A different kind of change. Historic change, actually. First woman president, that would have been something. But they wanted my kind of change, I guess. Who knows? Politics, right? It’s crazy. Really crazy business. Always has been.”<br/><br/>“Yeah, you too, Donald.” The words came out automatically.<br/><br/>“You too what? Oh, right, yeah. Thanks. You’re very gracious, Hillary. Very classy. Always said that about you. Classy lady, presidential, really. That’s why I think we could really work together. Make America Great Again, but together, you know? That would be funny. Can you believe it? The media would love that, they’d eat it up. It’s like having your cake and eating it too. Think about it. ’Hillary Clinton joins the Trump administration.’ CNN would double their ratings. Think about the fake news media, how would they react. Can you imagine? Better than The Apprentice, probably.”<br/><br/>“Sounds good,” she whispered, her breath fogging the window for a moment before disappearing. Like, well, everything else tonight.<br/><br/>“I mean, we could do infrastructure. You always talked about infrastructure. Roads, bridges, airports. I love building things. We could build together. Make deals. Great deals, beautiful deals. The greatest deals anyone’s ever seen. We’re gonna redefine the definition of a deal. China wouldn’t know what hit them. Russia either. We’d show these losers what we can do.”<br/><br/>“Mm-hmm.” The rain kept falling, each drop sliding down the glass, as was expected.<br/><br/>She thought about her mother suddenly. Oh, Dorothy, who had traveled across the country on a train as a child, abandoned and alone. She’d told that story so many times during the campaign, about wanting to go back and tell that little girl that her daughter would grow up to be president. But now that train was disappearing into the distance, and the little girl would never know. The future Hillary had promised her was gone.<br/><br/>“You know what, Hillary? I’m really glad we’re talking like this. Really glad. Shows we’re both bigger than the campaign, you know? Bigger than the attacks and the ads and all that stuff. That’s politics. Business is business, but this is different. This is about America. About making things better. And we can do that. Together. I really believe that.”<br/><br/>“Yeah,” she said again, though the word was barely audible. “Yeah, Donald.”<br/><br/>For all that mattered, she was already gone. The person who had walked into this room hours ago, the one who had believed, who had planned, and had seen tomorrow stretching out in front of her like a golden highway — well, that person had died somewhere between the first swing state falling and the moment she reached for the remote. What remained was just a mere echo, nodding at random promises that would never be fulfilled, while the rain washed away the last traces of things that might have been.<br/><br/>And the phone kept buzzing with Trump’s voice, enthusiastic and uncertain all at once. But Hillary Clinton had already left the building. She was somewhere else now, in a place where eighteen months of fighting and hoping and dreaming couldn’t reach her. It was somewhere where the weight of history and the expectations of millions couldn’t follow her.<br/><br/>Perhaps it was true that the past is a gaping hole. She ran from it, so far away, and after it grew to an unbelievable size — think of, say, a snowball —, she decided to fight back. She lost.<br/><br/>She was dead on arrival, and she knew it. The rest was just paperwork.</span></p></div>`);
         campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/1450259207/pt/foto/american-first-lady-of-the-united-states-hillary-clinton-at-the-white-house-in-washington-dc.jpg?s=612x612&w=0&k=20&c=geQrzWOiztdD73tNJ_TTC5x4yaY4KT6UclrHzCn7GAs='; }]);
-
+		
 		const cabinetHTML = generateCabinetTimeline('loss', playerEV, campaignTrail_temp.running_mate_id, scores);
 		campaignTrail_temp.pages.push(cabinetHTML);
-		campaignTrail_temp.executable.push([1, () => {
+		campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 		}]);
-
+		
 		campaignTrail_temp.pages.push(`<div style="background: #000000; color: white; padding: 15px; display: inline-block; border-radius: 0px;"><h2><span style="color:#FF0000; font-family: Impact, sans-serif; font-size: 48px;">TMZ</span></h2><h3><span style="color:#FFFFFF; font-family: Arial, sans-serif;">BREAKING: TRUMP'S MCDONALD'S INAUGURATION FEAST -- 300 BIG MACS, DIET COKES & 'WINNERS ONLY' POLICY!!!</h3><p><span style="color:#FFFFFF; font-family: Arial, sans-serif;"> <b>Posted January 21st, 2017 @ 2:47 AM PT</b><br><br><span style="background-color: #FF0000; padding: 2px 5px;">EXCLUSIVE</span> Donald Trump just threw what multiple White House sources are calling the "most insane" inaugural celebration in presidential history -- and we've got ALL the deets!!!<br><br>TMZ has learned the new President ordered over 300 Big Macs, 400 orders of fries, and what one staffer described as "enough Diet Coke to fill the Lincoln Memorial reflecting pool" for last night's victory party. Sources tell us Trump personally inspected each burger to ensure they had "the perfect amount of special sauce," which we determined was Szechuan sauce, introduced briefly in 1998 as part of a promotional stunt for the Disney movie "Mulan".<br><br>Here's where it gets CRAZY -- we're told Hillary Clinton's portrait from her time as First Lady was temporarily removed from the East Wing and replaced with a gold-framed photo of Trump eating KFC on his private jet!!! The photo (or rather, art) in question was made by cartoonist Ben Garrison, who reportedly drew this last December to celebrate the President's triumpant win in the elections last year.<br><br>GET THIS ... Trump allegedly made guests eat their Big Macs with GOLD-PLATED UTENSILS he had specially made for the occasion. One of the 'special guests' told us, "He kept saying 'winners eat like winners' and wouldn't let anyone have dessert until they admitted his crowd was bigger than Obama's." It has also been informed to us that the "gold aesthetic" of the President is something he is planning to  focus on as he opens his first term.<br><br>The guest list was WILD too -- Kid Rock performed the national anthem (twice), followed by a rendition of his song "American Bad Ass" (relesed 2000), and -- you're not gonna believe this -- Trump advisors reportedly had a cardboard cutout of Hillary placed near the buffet table with a sign reading "LOSER'S TABLE - NO FOOD."<br><br>Multiple attendees confirmed Trump gave a toast at midnight where he declared, "The White House has never been more classy" while literally holding a Big Mac in one hand and a Diet Coke in the other. Impressive! It has also been reported that one of the attendants, 2012 nominee Mitt Romney, was spotted eating his burger with a knife and fork in the corner, looking "profoundly uncomfortable."<br><br>We reached out to Hillary's team for comment about the cardboard cutout ... this story will be updated when they reply to us.<br><br><b>UPDATE 7:48 AM:</b> Trump just tweeted: "FAKE NEWS TMZ got it wrong - I've never held a party with 300, 400, 500 Big Macs. I would Have definitely Done it, However! Thankfully, my Parties are Much bigger than all Parties that have been reported in History before. So sad!"</span></p></div>`);
 		campaignTrail_temp.executable.push([2, () => { campaignTrail_temp.image = 'https://www.thetimes.com/imageserver/image/%2Fmethode%2Ftimes%2Fprod%2Fweb%2Fbin%2F8567e550-18ac-11e9-944c-54b267eb465b.jpg?crop=711%2C1067%2C444%2C0'; }]);
     }
@@ -18298,36 +18298,36 @@ endingPicker = (out, totv, aa, quickstats) => {
 	else if (playerEV >= 535){
         campaignTrail_temp.pages.push(`<div style="background: rgba(0, 0, 0, 0.65); color: white; padding: 1.2em; display: inline-block; border-radius: .5em 0 0 .5em;"><h3><span style="color:#eee;">young presidents</span></h3><p>The music was perfect. It was something with just enough beat to move to, and just enough joy to lift her spirits. Hillary found herself in the center of it all. It was funny, too — she was spinning with her arms outstretched, laughing in a way that felt both foreign and familiar. The room was pulsing with energy. There were faces beaming at her from every direction, and it was not hard to guess why.</p><p>She was grinning! Actually grinning, and it felt wonderful. When was the last time she’d smiled like this? It was not her usual campaign smile, but it was this pure, unguarded joy that seemed to bubble up from somewhere deep inside her chest.</p><p>There was a kaleidoscope of supporters and staffers and friends, all moving to the same rhythm, swirling around her. It was amazing. She caught glimpses of familiar faces within the blur; she was pretty sure she saw Huma there. There was a laugh that was almost certainly Podesta’s, but the rest was all very blurry.</p><p>She spun faster and faster, and the room was becoming a whirl of golden light. Her feet felt light, almost like she was floating. This was what victory felt like, she thought. What vindication tasted like, too. Every doubt, every sleepless night, every moment of wondering if she was asking too much of the universe… well, all of it was worth this feeling.</p><p>The music seemed to swell, to lift her higher. Hillary closed her eyes and let herself be carried by it. It was… stunning. Someone was calling her name, but it sounded distant. She was too busy, too. No, she was flying now, spinning in space, untethered from gravity and worry and a lot of other things.</p><p>“Hillary!”</p><p>The voice was sharper now. She kept spinning, kept smiling, but something was tugging at the edges of whatever was going on with her. That golden light was flickering.</p><p>“Hillary, wake up!”</p><p>Her eyes snapped open. The music cut off abruptly, and was replaced by a ringing silence that felt much more empty. She was staring at a ceiling; not the ornate ceiling of a hotel ballroom, no, but the familiar expanse of their living room in Chappaqua. She was at home. The spinning sensation continued for a moment before gradually settling into stillness.</p><p>Hillary was lying on the couch with her head against the armrest. Bill’s worried face was just hovering above her. His hand was on her shoulder.</p><p>“Hey,” he said softly. “Um… you’re okay. You’re home.”</p><p>She blinked, trying to orient herself. What?</p><p>“I was…” she started, then stopped. Had she been dancing? There had been music, she was sure of that. And lights. And a lot of faces, too. She just couldn’t remember all of them.</p><p>“What happened?” she asked, her voice sounding strange to her own ears.</p><p>Bill sat down on the edge of the coffee table, close enough to touch but giving her space to breathe. “I-I found you here about ten minutes ago. You were… I don’t know, it looked like you were dreaming, but your eyes were open. You were smiling and moving like you were dancing, but you wouldn’t respond when I called your name.”</p><p>She sat up slowly, the room tilting slightly before settling. “I… I don’t remember coming in here.”</p><p>“You were in the kitchen making tea,” Bill said carefully. “I heard the kettle whistling from upstairs, but when I came down, the stove was still on and you were here on the couch. Hillary, you were gone for almost twenty minutes.”</p><p><i>What!?</i> Twenty minutes? It had felt like hours in that other place, that… beautiful, shiny space full of music and light and the kind of happiness she’d almost forgotten was possible. But twenty minutes was, honestly, a lot.</p><p>She pressed her palms against her temples, trying to piece together the sequence of events. Tea. Hmm. She remembered wanting tea. Then the kettle, yeah. And then… nothing until the party, the dancing, and the good feeling of being exactly where she was supposed to be.</p><p>“I’m scared,” she whispered, her admission coming out before she could stop it.</p><p>Bill moved closer, taking her hands in his. “Look, we’re going to figure this out. Maybe it’s stress, maybe you’re just exhausted. When’s the last time you really slept?”</p><p>She couldn’t remember that either. The days had been blending together lately, each one carrying the weight of whatever came next, and it seemed she was always busy doing something — especially at this time of year. If anything, it felt like sleep to her had been replaced by some sort of half-conscious state that never felt like true rest.</p><p>“The party felt so real,” she said quietly. “I was so happy there.”</p><p>Bill’s expression softened. He’d watched her carry so much for so long, and had seen the way she held herself together even when the seams were showing. “Tell me about it.”</p><p>But as she tried to describe it, the details slipped away through her fingers. (Figuratively, that is.) There had been music, celebration, sure, and at least a general feeling of everything falling into place. But the specifics were gone.</p><p>Outside, evening was settling over their quiet street. She’d almost forgotten that it was Christmas season. Not that it changed much, of course, but still. She was supposed to be <i>happy</i> and not doing… whatever this was.</p><p>Hillary leaned against Bill’s shoulder, grateful for his solid presence, even as part of her longed to slip back into that other place where everything made sense and happiness wasn’t such a rare and precious thing.</p></div>`);
         campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/51761681/pt/foto/little-rock-ar-former-u-s-president-william-j-clinton-his-wife-u-s-senator-hillary-rodham.jpg?s=612x612&w=0&k=20&c=BHLBdfEp3Q3L45QDPwBfuLO0nbs-YwEcA2jq0XzPAfk='; }]);
-
+		
 		const cabinetHTML = generateCabinetTimeline('win', playerEV, campaignTrail_temp.running_mate_id, scores);
 		campaignTrail_temp.pages.push(cabinetHTML);
-		campaignTrail_temp.executable.push([1, () => {
+		campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 		}]);
     }
     // Clinton win - Obama-esque
     else if(playerEV >= 333){
         campaignTrail_temp.pages.push(`<div style="background: rgba(0, 0, 0, 0.65); color: white; padding: 1.2em; display: inline-block; border-radius: .5em 0 0 .5em;"><h3><span style="color:#eee;">all that glitters is gold</span></h3><p>It wasn’t even 11:00 PM when Pennsylvania fell. Then Wisconsin. Then Michigan. The states that were supposed to be hers all along, the ones that had slipped through her fingers like water in every poll, every projection, in every nightmare of her sleepless nights for the past eighteen months… they came home. <br/><br/>Hillary stood backstage at the Javits Center, watching the numbers crawl across the monitors. She couldn’t believe it. She was President-elect. For real real, not for play play. Everything felt strange.<br/><br/>The crowd beyond the curtain was already roaring. They knew before she did, somehow. Maybe that’s what the internet was for. Or maybe they’d always known. Perhaps they always believed in something she’d been too battered to trust.<br/><br/>She walked to the podium on rather unsteady legs. The lights were blinding and the noise was incredibly overwhelming. Thousands of faces looked up at her — men and women, young and old, black and white, and many more.<br/><br/>“My fellow Americans,” she began, and her voice caught. <em>Ouch.</em> She cleared her throat and tried again. “My fellow Americans, we have made history tonight.”<br/><br/>The roar was almost deafening. She stood there, letting it wash over her, and letting it fill the hollow spaces that over sixteen years of public service had carved out. All the times she’d been told to step aside, to wait her turn, to smile more, to be less — hell, all the ways she’d been diminished, dissected, dismissed —, it all led to this. What a ride.<br/><br/>She thought of Arkansas, of being the governor’s wife who wouldn’t take his name at first. She thought of the White House, of being the First Lady who dared to have opinions; a lot of them, too. She thought of the Senate, of having to prove herself over and over again. She thought of 2008, of coming so close the first time only to watch it slip away.<br/><br/>But tonight, ha. Tonight was different.<br/><br/>“This summer,” she continued, finding her rhythm now, “a writer asked me: If I could go back in time and tell anyone in history about this milestone, who would it be? And the answer was easy: my mother, Dorothy.”<br/><br/><i>Oh, mother.</i><br/><br/>“You may have heard me talk about her difficult childhood. She was abandoned by her parents when she was just 8 years old. They put her on a train to California, where she was mistreated by her grandparents and ended up out on her own, working as a housemaid. Yet she still found a way to offer me the boundless love and support she never received herself.”<br/><br/>Hillary’s voice was more steady now, but her heart was racing. The more she thought about it, the more it started pumping. It was as if she could feel the weight of every woman who had been told no, every girl who had been told to lower her voice, and every person who had been made to feel small. It was revealing.<br/><br/>“She taught me the words of our Methodist faith: ’Do all the good you can, for all the people you can, in all the ways you can, as long as ever you can.’”<br/><br/>The crowd was quieter now, listening. She could feel them leaning in. The moment was pretty much crystallizing around them all.<br/><br/>“I think about my mother every day. Sometimes, I think about her on that train. I wish I could walk down the aisle and find the little wooden seats where she sat, holding tight to her even-younger sister, alone, terrified. She doesn’t yet know how much she will suffer. She doesn’t yet know she will find the strength to escape that suffering — that is still a long way off. The whole future is still unknown as she stares out at the vast country moving past her.”<br/><br/>She paused. Her eyes were bright with unshed tears and, for a moment, she thought she would break down there. <i>N-no</i>. “I dream of going up to her, and sitting down next to her, taking her in my arms and saying: look at me, listen to me. You will survive. You will have a good family of your own, and three children. And as hard as it might be to imagine, your daughter will grow up and become the president of the United States.”<br/><br/>And then it all erupted. God, it felt like thunder. It may’ve very well been actual thunder. Well, kind of like breaking glass. Shattering it — haha, get it? — and every barrier that had ever existed at once.<br/><br/>“I am as sure of this as anything I have ever known,” Hillary shouted over the noise, trying her best to keep her voice strong and clear, “America is the greatest country in the world. And from tonight, going forward, together we will make America even greater than it has ever been — for <i>each and every one of us</i>.”<br/><br/>It was over. Confetti began to fall, thousands and thousands of pieces of carefully-crafted glass-like material floating down from the ceiling above, each one catching the light from the stage. The applause she was receiving now was so loud that she almost wanted to ask them to stop. It was really over.<br/><br/>Hillary stood there in the center of it all, watching it cascade around her, and for a moment she couldn’t see anything. Not the crowd, not the cameras, not the many people just a few feet behind her on stage, and not even the future that stretched out before her.<br/><br/>She smiled. It was a real smile, too, and not the practiced one she’d worn through a thousand campaign events. She laid her head down on the podium in front of her, feeling the cool wood against her forehead, and for the first time in longer than she could remember, she cried.<br/><br/>Not from sadness or exhaustion or the weight of what was to come, no. But from something simpler, something she’d almost forgotten how to feel.<br/><br/>Relief… joy… or well, the knowledge that she was enough. That she had always been enough. Hillary just couldn’t see it then.<br/><br/>She did it. The glass ceiling above her was already broken. But the one inside her, the one built from years of doubt and criticism that always whispered in her ear that she wasn’t quite what America wanted… well, that one finally shattered too.<br/><br/>In the cascading light and noise and pure, irresistible love of the moment, Hillary Clinton became what she’d always been destined to be: not just the first woman president, but exactly the president America needed.<br/><br/>She had enough. Finally, beautifully, completely, she had enough.</p></div>`);
         campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/584451190/pt/foto/democratic-presidential-nominee-hillary-clinton-after-her-speech-to-the-democratic-national.jpg?s=612x612&w=0&k=20&c=jDrKfbdnLjsITQYNU2boMylnFF2jTAESdKwAbABqh6s='; }]);
-
+		
 		const cabinetHTML = generateCabinetTimeline('win', playerEV, campaignTrail_temp.running_mate_id, scores);
 		campaignTrail_temp.pages.push(cabinetHTML);
-		campaignTrail_temp.executable.push([1, () => {
+		campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
-		}]);
+			setImage(campaignTrail_temp.image); 
+		}]);		
     }
     // Clinton win - normal
     else if(playerEV >= 270){
         campaignTrail_temp.pages.push(`<div style="background: #fdfaf2 url('https://www.transparenttextures.com/patterns/paper-fibers.png'); color: #212121; border: 2px solid #ddd; padding: .5em 3.5em; font-family: 'Georgia', serif; line-height: 1.7; box-shadow: 0 3px 6px rgba(0,0,0,0.08), 0 10px 20px rgba(0,0,0,0.12); max-width: 800px; margin: 2em auto;"><div style="text-align: center; margin-bottom: 3.5em; border-bottom: 2px solid #b38600; padding-bottom: 2em;"> <h1 style="font-family: 'Times New Roman', Times, serif; font-size: 2.5em; font-weight: bold; color: #002D62; margin-bottom: 0.4em; letter-spacing: 0.05em;">WHAT HAPPENED NEXT</h1> <h2 style="font-family: 'Georgia', serif; font-size: 1.1em; font-weight: normal; color: #5A768A; font-style: italic; margin-bottom: 0.5em;">A Memoir of Breaking Through</h2> <p style="font-size: 0.9em; color: #5A768A; margin: 0; font-variant: small-caps; letter-spacing: 0.1em; text-align: center">Hillary Rodham Clinton</p></div><h3 style="text-align: center; font-family: 'Georgia', serif; font-weight: normal; font-style: italic; letter-spacing: .1em; border-bottom: 1px solid #e0e0e0; padding-bottom: 1em; margin-bottom: 1.5em; color: #b38600;">Chapter 18: Miss Americana</h3><blockquote style="text-align: center; font-style: italic; margin-bottom: 3em; color: #4a4a4a;"> “You have to make the good out of the bad because that’s all you have got to make it out of.” <br><cite>— Robert Penn Warren, <em>All the King’s Men</em></cite></blockquote><p style="text-indent: 0;"><span style="font-size: 4.5em; float: left; line-height: .7em; margin-right: 0.05em; margin-top: 0.1em; color: #b38600; font-family: 'Georgia', serif;">T</span>he Javits Center was all glass and steel. It was like a cathedral built to house a coronation, Bill once told me. But ambition, I learned that night, has a curfew. Ours was 2 a.m. The networks were still calling it a razor’s edge, and the union guys, who were far less patient than the rest of us, started rolling up the carpets. You can definitely rent the future, but only by the hour. That’s a detail they don’t teach you in civics class and that I should’ve recalled that night.</p><p style="text-indent: 2em;">The numbers coming in were a slow-motion car wreck. It was a cascade of bad news from places I really, really, <i>really</i> couldn’t afford to lose. Florida went south, in every sense of the word, Ohio followed it down the drain, and I watched as easily winnable Senate seats for our party swept away. The electoral map on the giant screens wasn’t just turning red; it was hemorrhaging. It felt as if I was staring at a crime scene photo where I was the primary suspect. It hurt.</p><p style="text-indent: 2em;">It’s a funny thing, politics. You spend a billion dollars to conquer the free world and you end up in a room with a minibar and a television bolted to the wall to keep honest people from stealing it. It reminds me of a quote from Vladimir Lenin, the former head of the Soviet Union. He once said “there are decades where nothing happens, and there are weeks where decades happen.” Of course, what he didn’t know is that there were also hours where millennia happen. I saw it all that night. And so there we were, like a government-in-exile before we had even formed a government, decamping to a Midtown Hilton with none of the glamour we had seen earlier that day. Our victory party had become a wake, we’d kicked ourselves out of the funeral home, and the election wasn’t even over yet.</p><p style="text-indent: 2em;">The electoral map was a splash of red with islands of blue bleeding at the edges. That had been the case for a couple of elections now, although seeing the Obama coalition made me realize that, perhaps, this could stop being the case. And then people kept going to the Blue Wall. It wasn’t a wall. Maybe once it was, but not anymore. It was just a fence at this point, and there was a big, orange-haired wolf huffing and puffing at it and making surprising headway. I’d been in a lot of fights, but this one was different. This one I was supposed to win on points, and here I was, on the ropes, praying to hear a bell that could never ring.</p><p style="text-indent: 2em;">“We’re still breathing in Michigan,” Podesta kept telling me. “If we hold Pennsylvania…” He trailed off. I didn’t even bother listening to the rest. I was tired. Ultimately, these “ifs” were cheap chips in a game where the house was raking them all in.</p><p style="text-indent: 2em;">I’d had enough. To me, hope had become that last shot of whiskey in a glass; I knew it wouldn’t be enough, and I took it anyway out of habit, but I still wanted more. More and more and more and more. But it never came. I walked into the adjoining bedroom. The bed was a rather generic slab of foam that wasn’t very comfortable. I didn’t even bother with the covers, all I wanted for a moment was to pull the plug on the world and relax in the quiet darkness behind my own eyes. For a few hours, at least, I could be a civilian again. A former First Lady. A former Secretary of State. A Presidential candidate… a loser. It’s like there was a blind spot in my head, a bullet-shaped hole where the answers should be. One could call it denial. I’ve never been a detective, and I hardly had the answers to anything, but just like one, I wanted to dig inside my skull and scrape out the pain.</p><hr style="border: 1px solid #e0e0e0"/><p style="text-indent: 2em;">I barely slept. The knock came in my door an hour or two later. Grey light was seeping through the curtains like smoke; my watch said it was a little after five. My aide, Huma stood in the doorway, silhouetted against the hallway light, looking like she’d just witnessed the end of the world. I prepared myself for it.</p><p style="text-indent: 2em;">“T-they called it,” she said. “It’s yours. It’s over.”</p><p style="text-indent: 2em;">I sat up, and it felt like the room was spinning for a second from the sudden return to consciousness. “Over how?”</p><p style="text-indent: 2em;">Something flickered across her face. It looked like a smile; I never wondered if it was meant to be one. “It’s over. You won.”</p><p style="text-indent: 2em;">Her words didn’t land. They just hung there. <em>Madam President-elect.</em> Pfft. It didn’t click. I walked back into the other room, where the other talking heads in my campaign were screaming now. The map was finally filled in. I was over 270; I won. A lot closer than I had imagined, admittedly, and this kind of felt a lot like surviving a car crash.</p><p style="text-indent: 2em;">“Give me a moment,” I said to the room. Luckily, nobody argued. Power, even the kind that comes with a few bruises, commands a certain respect.</p><p style="text-indent: 2em;">The hotel bathroom had this harsh, fluorescent light that made me shiver. I stared at the mirror and realized I looked like hell warmed over. There was mascara smudged into dark crescents under my eyes, my lipstick had all but worn off, and my hair was out of place. Still, the makeup was good stuff — god bless waterproofing. A few splashes of cold water, a little repair work with what was left in my purse, and I started to recognize myself again.</p><p style="text-indent: 2em;">That woman. That woman in the mirror had climbed mountains before. She’d taken punches from better fighters than she had ever seen. And sure, she’d been counted out more times than a bad boxer, but here she was, still standing and still swinging. I straightened my shoulders and felt something click back into place; probably my actual shoulder.</p><p style="text-indent: 2em;">When I walked back out, the room had filled up. Staffers were appearing like crazy, and all of them were trying to look like they’d never doubted this moment would come. If I walked into a tree and shook it, at least thirty of them would fall down. Podesta was on three phones at once, and his voice was strong now that he had good news to peddle. The television was still babbling, but the sound had changed. It was the sound of victory.</p><p style="text-indent: 2em;">I looked out the window. The sun was coming up over Manhattan, painting the sky the color of a rather nice purple and gold and red. It was beautiful. Especially now that I’d won the whole damn thing. The glass ceiling was broken, all right, and now I just had to walk barefoot across the shards.</p><p style="text-indent: 2em;">This wasn’t the end of the fight. I realized it was just the start of a much harder one. But I’d been getting ready for hard fights my whole life, so I expected this. And after everything, from the emails to the investigations to the rallies to the debates… I was still here. </p><p style="text-indent: 2em;">The phone was ringing again. I assumed it was probably congratulations from people who’d written my obituary twelve hours ago — famously, the New York Times does a lot of that —, but I just let someone else answer it. I needed to, even if just for a few more minutes, stand in this cracked light and remember what winning felt like. It’s what I did. It felt… different. Especially when it comes to proving the bastards wrong.</p><p style="text-indent: 2em;">Outside, New York was waking up to a different world. But inside, I was getting ready to build it.</p><div style="margin-top: 3.5em; padding-top: 2em; border-top: 1px solid #e0e0e0; text-align: center; color: #5A768A; font-size: 0.85em; font-style: italic;"> snippet from "<em>What Happened Next: A Memoir of Breaking Through</em>"<br> Published by Simon & Schuster, 2018</div></div>`);
         campaignTrail_temp.executable.push([0, () => { campaignTrail_temp.image = 'https://media.gettyimages.com/id/1430734089/pt/foto/american-politician-diplomat-and-former-lawyer-first-lady-hillary-clinton-talks-to-media-after.jpg?s=612x612&w=0&k=20&c=6H4sHrlutyJm-y74Zi1b2R4TbL29h5wH6y29ZXjFU-Q='; }]);
-
+		
 		const cabinetHTML = generateCabinetTimeline('win', playerEV, campaignTrail_temp.running_mate_id, scores);
 		campaignTrail_temp.pages.push(cabinetHTML);
-		campaignTrail_temp.executable.push([1, () => {
+		campaignTrail_temp.executable.push([1, () => { 
 			campaignTrail_temp.image = 'https://www.trolleytours.com/wp-content/uploads/2016/06/white-house-480x270.jpg';
-			setImage(campaignTrail_temp.image);
+			setImage(campaignTrail_temp.image); 
 		}]);
     }
     // Tie/no one above 270
@@ -18359,12 +18359,12 @@ endingPicker = (out, totv, aa, quickstats) => {
           addContingent(likA, likB, likC);
         }]);
     }
-
+	
 	if (playerEV >= 270 && campaignTrail_temp.running_mate_id == 211) { // Booker
 		campaignTrail_temp.pages.push(`<div style="background: #ffffff; color: #111111; padding: 20px; display: inline-block; border-radius: 3px; border: 1px solid #e3e3e3; text-align: left;"> <head> <meta charset="UTF-8"> <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=PT+Serif:wght@400&display=swap" rel="stylesheet"> <style> .politico-article-container { font-family: 'Roboto', sans-serif; } .politico-category { color: #d71e25; font-weight: 700; font-size: 14px; text-transform: uppercase; margin-bottom: 8px; } .politico-headline { font-family: 'Roboto', sans-serif; font-size: 32px; font-weight: 700; line-height: 1.1; margin-bottom: 10px; color: #000000; } .politico-byline { font-size: 13px; color: #6c6c6c; margin-bottom: 15px; } .politico-body { font-family: 'PT Serif', serif; font-size: 18px; line-height: 1.6; color: #333333; } .politico-body a { color: #0065a4; text-decoration: none; } .politico-social-btn { display: inline-block; padding: 8px 12px; margin-right: 8px; border-radius: 4px; color: white; text-decoration: none; font-size: 14px; font-weight: bold; } .facebook { background-color: #3b5998; } .twitter { background-color: #1da1f2; } .politico-tags-container { border-top: 1px solid #e3e3e3; padding-top: 15px; margin-top: 20px; } .politico-tag { display: inline-block; background-color: #f1f1f1; color: #555; padding: 5px 10px; border-radius: 15px; font-size: 12px; margin: 3px; text-decoration: none; } </style> </head> <div class="politico-article-container"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/11/POLITICOLOGO.svg" alt="Politico logo"> <div class="politico-category">WHITE HOUSE</div> <h1 class="politico-headline">The First 'Second Girlfriend'</h1> <p class="politico-byline">By <b>TARA PALMERI</b> and <b>JAKE SHERMAN</b> | 04/12/2017 06:12 AM EDT</p> <div style="margin-bottom: 20px;"> <a href="#" class="politico-social-btn facebook">Share on Facebook</a> <a href="#" class="politico-social-btn twitter">Share on Twitter</a> </div> <div class="politico-body"> <p>While President Clinton is busy wrangling Congress over judicial nominees, the real drama in Washington isn’t at 1600 Pennsylvania Avenue — it’s actually few miles away at Number One Observatory Circle, where the official residence of the Vice President has a new, and historically unofficial, occupant: ROSARIO DAWSON.</p> <p>The celebrated actress and activist, currently dating VICE PRESIDENT CORY BOOKER, has become a fixture in the administration’s social scene, but her undefined role is causing heartburn on both sides of the aisle. The White House has yet to issue official guidance on her title, with internal memos reportedly referring to her simply as “the Vice President’s partner.”</p> <p>Social conservatives are having a field day. “The Vice President’s residence is a symbol of the American family, not a co-ed dorm room,” said Mark Fields of the American Heritage Council in a blistering press release. The criticism has become a constant hum on conservative talk radio, but also on networks such as Fox News.</p> <p>More surprising, perhaps, is the consternation on the left. Dawson, who was a fiery surrogate for Bernie Sanders during the 2016 primary, has found herself at the heart of the establishment she once railed against. “It’s jarring,” one former Sanders staffer told POLITICO. “Everyone thought she’d be pushing for a $15 minimum wage from inside the Naval Observatory, but it seems like she's just having fun?”</p> <p>The tension boiled over last month when Dawson went off-script at a charity gala, calling the administration’s position on charter schools “a little too cozy with Wall Street for my taste.” The comment, which directly contradicted remarks by the Education Secretary, sent the VP’s comms shop into a five-alarm fire drill. For a White House that values message discipline above all, perhaps an engagement might be the cleanest way to solve its Rosario problem.</p> </div> <div class="politico-tags-container"> <span style="font-size: 14px; font-weight: bold; color: #333;">This article tagged under:</span><br> <a href="#" class="politico-tag">White House</a> <a href="#" class="politico-tag">Hillary Clinton</a> <a href="#" class="politico-tag">Cory Booker</a> <a href="#" class="politico-tag">Rosario Dawson</a> <a href="#" class="politico-tag">Clinton Administration</a> </div> </div> </div>`);
 		campaignTrail_temp.executable.push([2, () => { campaignTrail_temp.image = 'https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/UVBZC6HQFQI6TCPL5RLM2QKHGI.jpg'; }]);
 	}
-
+    
     if (endingObserver) {
         endingObserver.disconnect();
         endingObserver = null;
@@ -18390,7 +18390,7 @@ endingPicker = (out, totv, aa, quickstats) => {
     });
 
     endingObserver.observe(targetNode, config);
-
+    
     return "";
 };
 
@@ -20019,66 +20019,6 @@ endingPicker = (out, totv, aa, quickstats) => {
   };
 })();
 
-// This is a catch-all mutation observer so that
-// we keep one having them all run at once
-(function () {
-  'use strict';
-
-  if (window.bobert) {
-    window.bobert.disconnect();
-  }
-
-  window.bobertTasks = [];
-
-  const initialTasks = () => {
-    // data visualizer
-    try { window.dataVisualizer?.refreshVisualization?.(); } catch (e) { }
-  };
-
-  window.bobertTasks.push(initialTasks);
-
-  let scheduled = false;
-
-  const runTasks = () => {
-    scheduled = false;
-    const tasks = window.bobertTasks;
-
-    if (tasks.length === 0) {
-      if (window.bobert) window.bobert.disconnect();
-      return;
-    }
-
-    for (let i = tasks.length - 1; i >= 0; i--) {
-      try {
-        if (tasks[i]() === true) tasks.splice(i, 1);
-      } catch (e) {
-        console.error("bobert task failed:", e);
-      }
-    }
-
-    if (tasks.length === 0 && window.bobert) {
-      window.bobert.disconnect();
-    }
-  };
-
-  const handleMutations = () => {
-    if (scheduled || window.bobertTasks.length === 0) return;
-    scheduled = true;
-    requestAnimationFrame(runTasks);
-  };
-
-  const targetNode = document.getElementById("game_window");
-
-  if (targetNode) {
-    window.bobert = new MutationObserver(handleMutations);
-    window.bobert.observe(targetNode, { childList: true, subtree: true });
-    handleMutations();
-    //console.log("bobert...");
-  } else {
-    console.warn("Zoinks! Bobert could not find game_window.");
-  }
-})();
-
 // Everyone's favorite tooltips. This was rewritten from a similar tooltip mechanism
 // that was in W. I'm not sure who were the original authors. For the styling, apparently
 // it was taken from the 2021DE scenario, albeit I'm not sure. I should elaborate more in
@@ -20098,18 +20038,18 @@ function createTooltipProcessor(tooltipList) {
     // deduplicate and prep sorting
     // we filter unique keys to prevent redundant regex processing
     const seenKeys = new Set();
-
+    
     // sort by length (descending) so, e.g. "Joe Biden" is matched before "Biden"
     // we do this sort BEFORE creating the regex string
     const sortedList = [...tooltipList].sort((a, b) => b.searchString.length - a.searchString.length);
 
     for (const item of sortedList) {
         if (!item.searchString || seenKeys.has(item.searchString)) continue;
-
+        
         seenKeys.add(item.searchString);
         sortedKeys.push(escapeRegex(item.searchString));
-
-        // store mapping - since regex is case insensitive ('i'),
+        
+        // store mapping - since regex is case insensitive ('i'), 
         // we map the lowercase match to the object
         tooltipMap.set(item.searchString.toLowerCase(), item);
     }
@@ -20117,10 +20057,10 @@ function createTooltipProcessor(tooltipList) {
     // create one regex with no capturing groups for individual items.
     // \b ensures we don't match, e.g., "Barack" inside "BarackObama"
     const pattern = sortedKeys.join('|');
-
+    
     // don't create empty regex
-    const TOOLTIP_REGEX = pattern.length > 0 ?
-        new RegExp(`(?<=\\b|\\s|^|“|")(${pattern})(?=[.,;!?]?\\b|\\s|”|"|$)`, 'gi')
+    const TOOLTIP_REGEX = pattern.length > 0 ? 
+        new RegExp(`(?<=\\b|\\s|^|“|")(${pattern})(?=[.,;!?]?\\b|\\s|”|"|$)`, 'gi') 
         : null;
 
     // cache
@@ -20128,7 +20068,7 @@ function createTooltipProcessor(tooltipList) {
 
     function _applyTooltipsToString(str) {
         if (!TOOLTIP_REGEX || !str || typeof str !== 'string') return str;
-
+        
         // return cached result if exists
         if (cache.has(str)) return cache.get(str);
 
@@ -20294,7 +20234,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 		{ title: "Stop The World I Wanna Get Off With You", artist: "Arctic Monkeys", coverLink: "https://lh3.googleusercontent.com/D2kk6n8VH8YTwZoY9Vczdmrm74WvvkWgiCgIVVLcMv-NXyzZFgL-J64Mwls0p9P7x1aqM1xovqry5JM=w544-h544-l90-rj", videoIds: ["H8oiojAmKCI"] },
 		{ title: "I Wanna Be Adored", artist: "The Stone Roses", coverLink: "https://lh3.googleusercontent.com/gsnCII7GsI0y6dG9-dvrtIgwFVqP1UTKgE4aX0cHaQ4JKyO83D8d8xGr15fWn3WtiC4e5xQdGe6vnkdxww=w544-h544-l90-rj", videoIds: ["aa10yl8mirk"] }
 	  ];
-
+	
 	let PLAYLISTS_DATA = [];
 
     // constants
@@ -20354,7 +20294,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             this.artist = artist;
             this.coverLink = coverLink;
             this.videoIds = Array.isArray(videoIds) ? videoIds : [videoIds];
-            this.currentVideoIndex = 0;
+            this.currentVideoIndex = 0; 
         }
         getTitle() { return this.title; }
         getArtist() { return this.artist; }
@@ -20364,7 +20304,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         tryNextVideo() { if (this.currentVideoIndex < this.videoIds.length - 1) { this.currentVideoIndex++; return true; } return false; }
         resetVideoIndex() { this.currentVideoIndex = 0; }
     }
-
+    
     class Playlist {
         constructor(songs = []) { this.songs = songs; this.currentSongIndex = 0; }
         addSong(song) { this.songs.push(song); }
@@ -20392,7 +20332,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
     let hasUserInitiatedPlayback = true;
     let isQueueSectionExpanded = true;
 
-    const TARGET_FPS = 20;
+    const TARGET_FPS = 20; 
     const FRAME_INTERVAL = 1000 / TARGET_FPS;
     let lastRafUpdateTime = 0;
     let playerShouldBeUpdatingWhenVisible = false;
@@ -20439,12 +20379,12 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
     }
 
     function resetProgressUI() {
-        if (progressBar && lastProgressRatio !== 0) {
-            progressBar.value = 0;
+        if (progressBar && lastProgressRatio !== 0) { 
+            progressBar.value = 0; 
             progressBar.style.setProperty('--progress-percent', '0%');
             lastProgressRatio = 0;
         }
-        if (currentTimeElement && lastRenderedTimeText !== "0:00") {
+        if (currentTimeElement && lastRenderedTimeText !== "0:00") { 
             currentTimeElement.textContent = "0:00";
             lastRenderedTimeText = "0:00";
         }
@@ -20463,19 +20403,19 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             if (lastRenderedTitle !== "No song loaded") { titleElement.textContent = "No song loaded"; titleElement.title = ""; lastRenderedTitle = "No song loaded"; }
             if (lastRenderedArtist !== "") { artistElement.textContent = ""; artistElement.title = ""; lastRenderedArtist = ""; }
             youtubeLinkElement.href = "#"; youtubeLinkElement.classList.add('hidden');
-
+            
             updatePlayPauseButton(true);
             resetProgressUI();
         } else {
             const coverLink = currentSong.getCoverLink();
             if (lastRenderedCover !== coverLink) { coverElement.src = coverLink; coverElement.alt = `Cover art for ${currentSong.getTitle()}`; lastRenderedCover = coverLink; }
-
+            
             const songTitle = currentSong.getTitle();
             if (lastRenderedTitle !== songTitle) { titleElement.textContent = songTitle; titleElement.title = songTitle; lastRenderedTitle = songTitle; }
-
+            
             const songArtist = currentSong.getArtist();
             if (lastRenderedArtist !== songArtist) { artistElement.textContent = songArtist; artistElement.title = songArtist; lastRenderedArtist = songArtist; }
-
+            
             youtubeLinkElement.href = currentSong.getYoutubeLink(); youtubeLinkElement.classList.remove('hidden');
         }
 
@@ -20487,16 +20427,16 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             updatePlayPauseButton(true);
             if (durationElement) durationElement.textContent = "--:--";
         }
-
+        
         updateVolumeIcon();
         if (repeatButtonElement) updateRepeatButtonUI();
         if (shuffleButtonElement) updateShuffleButtonUI();
         if (playlistSelectorElement && playlistSelectorElement.value !== activePlaylistIndex.toString()) playlistSelectorElement.value = activePlaylistIndex.toString();
-
+        
         updateQueueDisplay();
     }
 
-    function updateDurationDisplay() {
+    function updateDurationDisplay() { 
         if (!durationElement) return;
         if (!isPlayerActive() || !hasUserInitiatedPlayback) {
             if (durationElement.textContent !== "--:--") durationElement.textContent = "--:--";
@@ -20528,10 +20468,10 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 
         const videoIdToLoad = currentSong.getCurrentVideoId();
         if (!videoIdToLoad) {
-            onPlayerError({ data: 100 });
+            onPlayerError({ data: 100 }); 
             return;
         }
-
+        
         ytPlayer.loadVideoById({ videoId: videoIdToLoad, startSeconds: 0, suggestedQuality: 'small' });
         window._musicPlayerAutoplayIntent = autoplay;
     }
@@ -20548,7 +20488,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 
         const newSongs = selectedPlaylistData.songs.map(d => new Song(d.title, d.artist, d.coverLink, d.videoIds || d.videoId));
         originalSongOrderForCurrentPlaylist = [...newSongs];
-
+        
         if (isShuffleActive) {
             const currentSongVideoId = playlist?.getCurrentSong()?.getCurrentVideoId();
             playlist = new Playlist(shuffleArray(newSongs));
@@ -20562,7 +20502,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             playlist = new Playlist(newSongs);
             playlist.setCurrentSongIndex(0);
         }
-
+        
         if (!hasUserInitiatedPlayback) {
             updateUI();
             loadCurrentSong(false);
@@ -20577,12 +20517,12 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         if (!hasUserInitiatedPlayback) {
             if (playlist.isEmpty()) return;
             hasUserInitiatedPlayback = true;
-            loadCurrentSong(true);
+            loadCurrentSong(true); 
         } else {
             const state = ytPlayer.getPlayerState();
             if (state === YT.PlayerState.PLAYING) {
                 ytPlayer.pauseVideo();
-            } else {
+            } else { 
                 if (playlist.isEmpty() && PLAYLISTS_DATA.length > 0 && PLAYLISTS_DATA[activePlaylistIndex].songs.length > 0) {
                     loadCurrentSong(true);
                 } else if (!playlist.isEmpty()) {
@@ -20597,10 +20537,10 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         }
     }
 
-    function updatePlayPauseButton(isPaused) {
+    function updatePlayPauseButton(isPaused) { 
         if (!playPauseButton || lastIsPaused === isPaused) return;
         lastIsPaused = isPaused;
-
+        
         const img = playPauseButton.querySelector('img');
         const label = isPaused ? "Play" : "Pause";
         if (img) {
@@ -20610,8 +20550,8 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         playPauseButton.setAttribute('aria-label', label);
         playPauseButton.title = label;
     }
-
-    function rafUpdateProgress(timestamp) {
+    
+    function rafUpdateProgress(timestamp) { 
         if (!isUpdaterRunning) return;
         if (!isPlayerActive() || !hasUserInitiatedPlayback) {
             stopRafUpdater(); return;
@@ -20622,24 +20562,24 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             lastRafUpdateTime = timestamp;
             const currentTime = ytPlayer.getCurrentTime();
             if (!cachedDuration) cachedDuration = ytPlayer.getDuration();
-
+            
             if (cachedDuration > 0) {
                 const ratio = currentTime / cachedDuration;
                 if (Math.abs(ratio - lastProgressRatio) > 0.001) {
                     const progress = ratio * 100;
-                    if (progressBar) {
-                        progressBar.value = progress;
-                        progressBar.style.setProperty('--progress-percent', `${progress}%`);
+                    if (progressBar) { 
+                        progressBar.value = progress; 
+                        progressBar.style.setProperty('--progress-percent', `${progress}%`); 
                     }
                     lastProgressRatio = ratio;
                 }
-
+                
                 const newTimeText = formatTime(currentTime);
                 if (currentTimeElement && newTimeText !== lastRenderedTimeText) {
                     currentTimeElement.textContent = newTimeText;
                     lastRenderedTimeText = newTimeText;
                 }
-
+                
                 if (durationElement && durationElement.textContent === "--:--") updateDurationDisplay();
             } else {
                 resetProgressUI();
@@ -20648,8 +20588,8 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         if (isUpdaterRunning) rafId = requestAnimationFrame(rafUpdateProgress);
         else if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
     }
-
-    function startRafUpdater() {
+    
+    function startRafUpdater() { 
         if (isUpdaterRunning || !isPlayerActive() || ytPlayer.getPlayerState() !== YT.PlayerState.PLAYING || !hasUserInitiatedPlayback) return;
         if (document.visibilityState === 'hidden') {
             playerShouldBeUpdatingWhenVisible = true; return;
@@ -20658,14 +20598,14 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         if (rafId) cancelAnimationFrame(rafId);
         rafId = requestAnimationFrame(rafUpdateProgress);
     }
-
-    function stopRafUpdater() {
+    
+    function stopRafUpdater() { 
         if (!isUpdaterRunning && !rafId) return;
         isUpdaterRunning = false;
         if (rafId) { cancelAnimationFrame(rafId); rafId = null; }
     }
-
-    function handleVisibilityChange() {
+    
+    function handleVisibilityChange() { 
         if (!isPlayerActive() || !hasUserInitiatedPlayback) return;
         if (document.visibilityState === 'hidden') {
             if (isUpdaterRunning) { stopRafUpdater(); playerShouldBeUpdatingWhenVisible = true; }
@@ -20685,7 +20625,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         setVolumeFromSlider(false);
         updateUI();
 		updateVolumeIcon();
-
+		
 		if (hasUserInitiatedPlayback && playlist && !playlist.isEmpty()) {
             loadCurrentSong(true);
         }
@@ -20731,8 +20671,8 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
                 } else {
                     const previousSongIndex = playlist.currentSongIndex;
                     playlist.playNext();
-                    const isLastSongAndNotRepeatingAll = playlist.currentSongIndex === 0 &&
-                                                        previousSongIndex === playlist.getSongs().length -1 &&
+                    const isLastSongAndNotRepeatingAll = playlist.currentSongIndex === 0 && 
+                                                        previousSongIndex === playlist.getSongs().length -1 && 
                                                         repeatMode !== 'all';
                     loadCurrentSong(!isLastSongAndNotRepeatingAll);
                 }
@@ -20744,8 +20684,8 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
                 updatePlayPauseButton(true);
                 stopRafUpdater();
                 resetProgressUI();
-                updateUI();
-                updateDurationDisplay();
+                updateUI(); 
+                updateDurationDisplay(); 
 
                 if (window._musicPlayerAutoplayIntent === true) ytPlayer.playVideo();
                 break;
@@ -20757,8 +20697,8 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
                 break;
         }
     }
-
-    function onPlayerError(event) {
+    
+    function onPlayerError(event) { 
         const recoverableErrorCodes = [2, 5, 100, 101, 150];
         const errorCodes = { 2: 'Invalid parameter.', 5: 'HTML5 error.', 100: 'Not found/private.', 101: 'Embedding disallowed.', 150: 'Embedding disallowed.' };
         const errorMsg = errorCodes[event.data] || `Unknown error (${event.data})`;
@@ -20767,7 +20707,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         if (currentSong && recoverableErrorCodes.includes(event.data)) {
             if (currentSong.tryNextVideo()) {
                 loadCurrentSong(window._musicPlayerAutoplayIntent, true);
-                return;
+                return; 
             }
         }
 
@@ -20776,7 +20716,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         if (titleElement) { titleElement.textContent = "Error"; lastRenderedTitle = "Error"; }
         if (artistElement) { artistElement.textContent = errorMsg; lastRenderedArtist = errorMsg; }
     }
-
+    
     function setVolumeFromSlider(shouldUnmute = true) {
 		if (!volumeSlider || !volumePercentageElement) return;
 		const volumeValue = parseFloat(volumeSlider.value);
@@ -20792,7 +20732,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             lastVolumePercent = newVolumePercent;
         }
 	}
-
+	
     function toggleMute() {
 		if (!isPlayerActive() || !volumeSlider || !volumeIconElement) return;
 
@@ -20801,25 +20741,25 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 			const restoreVolume = (volumeBeforeMute > 0) ? volumeBeforeMute : 0.5;
 			ytPlayer.setVolume(restoreVolume * 100);
 			volumeSlider.value = restoreVolume;
-
-            setVolumeFromSlider(false);
+            
+            setVolumeFromSlider(false); 
 			volumeIconElement.src = ICON_VOLUME;
 			volumeIconElement.alt = "Mute";
 			volumeIconElement.title = "Mute";
 		} else {
 			const currentSliderValue = parseFloat(volumeSlider.value);
 			if (currentSliderValue > 0) volumeBeforeMute = currentSliderValue;
-
+			
 			ytPlayer.mute();
 			volumeSlider.value = 0;
-
+            
             setVolumeFromSlider(false);
 			volumeIconElement.src = ICON_MUTED;
 			volumeIconElement.alt = "Unmute";
 			volumeIconElement.title = "Unmute";
 		}
 	}
-
+	
     function updateVolumeIcon() {
 		if (!volumeIconElement || !volumeSlider) return;
 		const isMutedBySlider = parseFloat(volumeSlider.value) === 0;
@@ -20830,8 +20770,8 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 		volumeIconElement.alt = isEffectivelyMuted ? "Unmute" : "Mute";
 		volumeIconElement.title = isEffectivelyMuted ? "Unmute" : "Mute";
 	}
-
-    function toggleRepeatMode() {
+	
+    function toggleRepeatMode() { 
         switch (repeatMode) {
             case 'none': repeatMode = 'all'; break;
             case 'all': repeatMode = 'one'; break;
@@ -20840,21 +20780,21 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         updateRepeatButtonUI();
         updateQueueDisplay();
     }
-
-    function updateRepeatButtonUI() {
+    
+    function updateRepeatButtonUI() { 
         if (!repeatButtonElement) return;
         const img = repeatButtonElement.querySelector('img');
         let iconSrc = ICON_REPEAT_NONE; let label = "Repeat Off";
         repeatButtonElement.classList.remove('repeat-active', 'repeat-one');
-
+        
         if (repeatMode === 'all') { iconSrc = ICON_REPEAT_ALL; label = "Repeat All"; repeatButtonElement.classList.add('repeat-active'); }
         else if (repeatMode === 'one') { iconSrc = ICON_REPEAT_ONE; label = "Repeat One"; repeatButtonElement.classList.add('repeat-active', 'repeat-one'); }
-
+        
         if (img) { img.src = iconSrc; img.alt = ""; }
         repeatButtonElement.setAttribute('aria-label', label); repeatButtonElement.title = label;
     }
-
-    function toggleShuffleMode() {
+    
+    function toggleShuffleMode() { 
         if (!playlist || playlist.isEmpty()) return;
 
         isShuffleActive = !isShuffleActive;
@@ -20877,13 +20817,13 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         updateQueueDisplay();
         updateUI();
     }
-
-    function updateShuffleButtonUI() {
+    
+    function updateShuffleButtonUI() { 
         if (!shuffleButtonElement) return;
         const img = shuffleButtonElement.querySelector('img');
         let iconSrc = isShuffleActive ? ICON_SHUFFLE_ON : ICON_SHUFFLE_OFF;
         let label = isShuffleActive ? "Shuffle On" : "Shuffle Off";
-
+        
         shuffleButtonElement.classList.toggle('shuffle-active', isShuffleActive);
         if (img) { img.src = iconSrc; img.alt = ""; }
         shuffleButtonElement.setAttribute('aria-label', label); shuffleButtonElement.title = label;
@@ -20904,10 +20844,10 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 
         const currentIndex = playlist.currentSongIndex;
         const numSongs = playlist.songs.length;
-
+        
         const currentState = `${activePlaylistIndex}-${currentIndex}-${repeatMode}-${isShuffleActive}-${numSongs}`;
-        if (lastQueueRenderState === currentState) return;
-
+        if (lastQueueRenderState === currentState) return; 
+        
         lastQueueRenderState = currentState;
         queueListElement.innerHTML = '';
         const songs = playlist.getSongs();
@@ -20923,9 +20863,9 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         for (let i = 1; i < numSongs && songsShownCount < MAX_QUEUE_ITEMS_DISPLAYED; i++) {
             let nextIndex = (currentIndex + i) % numSongs;
             if (repeatMode !== 'all' && !isShuffleActive && nextIndex < (currentIndex + i) && nextIndex < currentIndex) {
-                break;
+                break; 
             }
-
+            
             const song = songs[nextIndex];
             const li = document.createElement("li");
             li.className = PLAYER_QUEUE_ITEM_CLASS;
@@ -20976,11 +20916,11 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             toggleIcon.innerHTML = "▶";
         }
     }
-
+	
 	function createPlayerElements() {
         const fragment = document.createDocumentFragment();
         playerContainer = document.createElement("div"); playerContainer.id = PLAYER_ELEMENT_ID; fragment.appendChild(playerContainer);
-
+        
         const mainPlayerArea = document.createElement("div"); mainPlayerArea.id = "player-main-area"; playerContainer.appendChild(mainPlayerArea);
         mainContentWrapper = document.createElement("div"); mainContentWrapper.id = PLAYER_MAIN_CONTENT_WRAPPER_ID; mainPlayerArea.appendChild(mainContentWrapper);
 
@@ -21010,25 +20950,25 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         progressBar = document.createElement("input"); progressBar.type = "range"; progressBar.id = PROGRESS_BAR_ID; progressBar.value = "0"; progressBar.min = "0"; progressBar.max = "100"; progressBar.step = "0.1"; progressBar.title="Seek"; progressBar.style.setProperty('--progress-percent', '0%'); progressBarContainer.appendChild(progressBar);
         durationElement = document.createElement("span"); durationElement.id = DURATION_ID; durationElement.textContent = "--:--"; progressBarContainer.appendChild(durationElement);
         rightPanel.appendChild(progressBarContainer);
-
+        
         const controlsContainer = document.createElement("div"); controlsContainer.id = CONTROLS_CONTAINER_ID;
         const controls = document.createElement("div"); controls.id = CONTROLS_ID;
-
+        
         shuffleButtonElement = document.createElement("button"); shuffleButtonElement.id = SHUFFLE_BUTTON_ID; shuffleButtonElement.classList.add(PLAYER_CONTROL_BUTTON_CLASS, 'player-shuffle-button');
         const shuffleIcon = document.createElement("img"); shuffleIcon.alt = ""; shuffleIcon.src = ICON_SHUFFLE_OFF; shuffleButtonElement.appendChild(shuffleIcon); controls.appendChild(shuffleButtonElement);
-
+        
         prevButtonElement = document.createElement("button"); prevButtonElement.id = PREV_BUTTON_ID; prevButtonElement.classList.add(PLAYER_CONTROL_BUTTON_CLASS); prevButtonElement.setAttribute('aria-label', 'Previous song'); prevButtonElement.title = 'Previous song';
         const prevIcon = document.createElement("img"); prevIcon.src = ICON_PREV; prevIcon.alt = ""; prevButtonElement.appendChild(prevIcon); controls.appendChild(prevButtonElement);
-
+        
         playPauseButton = document.createElement("button"); playPauseButton.id = PLAY_PAUSE_BUTTON_ID; playPauseButton.classList.add(PLAYER_CONTROL_BUTTON_CLASS);
         const playPauseIcon = document.createElement("img"); playPauseIcon.alt = ""; playPauseIcon.src = ICON_PLAY; playPauseButton.appendChild(playPauseIcon); controls.appendChild(playPauseButton);
-
+        
         nextButtonElement = document.createElement("button"); nextButtonElement.id = NEXT_BUTTON_ID; nextButtonElement.classList.add(PLAYER_CONTROL_BUTTON_CLASS); nextButtonElement.setAttribute('aria-label', 'Next song'); nextButtonElement.title = 'Next song';
         const nextIcon = document.createElement("img"); nextIcon.src = ICON_NEXT; nextIcon.alt = ""; nextButtonElement.appendChild(nextIcon); controls.appendChild(nextButtonElement);
 
         repeatButtonElement = document.createElement("button"); repeatButtonElement.id = REPEAT_BUTTON_ID; repeatButtonElement.classList.add(PLAYER_CONTROL_BUTTON_CLASS, 'player-repeat-button');
         const repeatIcon = document.createElement("img"); repeatIcon.alt = ""; repeatIcon.src = ICON_REPEAT_NONE; repeatButtonElement.appendChild(repeatIcon); controls.appendChild(repeatButtonElement);
-
+        
         controlsContainer.appendChild(controls);
 
         volumeContainer = document.createElement("div"); volumeContainer.id = VOLUME_CONTAINER_ID;
@@ -21104,7 +21044,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             if (!isSeeking || !hasUserInitiatedPlayback) return;
             const percentage = progressBar.value;
             progressBar.style.setProperty('--progress-percent', `${percentage}%`);
-
+            
             if (isPlayerActive() && currentTimeElement) {
                 const duration = cachedDuration || ytPlayer.getDuration();
                 if (duration > 0) currentTimeElement.textContent = formatTime((percentage / 100) * duration);
@@ -21124,13 +21064,13 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             if (ytPlayer.getPlayerState() === YT.PlayerState.PLAYING) startRafUpdater();
             else stopRafUpdater();
         });
-
+        
         const handleSeekEnd = () => { if (isSeeking) progressBar.dispatchEvent(new Event('change')); };
         progressBar.addEventListener("mouseup", handleSeekEnd);
         progressBar.addEventListener("touchend", handleSeekEnd);
-
+		
 		volumeSlider.addEventListener("input", () => { setVolumeFromSlider(true); updateVolumeIcon(); });
-
+        
         playlistSelectorElement.addEventListener("change", (event) => {
             const newIndex = parseInt(event.target.value, 10);
             if (!isNaN(newIndex)) {
@@ -21167,12 +21107,12 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
               --transition-speed: 0.2s; --transition-func: cubic-bezier(0.4, 0, 0.2, 1);
               --queue-item-hover-bg: #f0f0f0;
             }
-            #${PLAYER_ELEMENT_ID} {
-                background-color: var(--player-bg); border-radius: var(--border-radius);
-                font-family: var(--font-family); font-size: var(--base-font-size);
-                color: var(--text-primary); padding: var(--spacing-md);
-                box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
-                margin: var(--spacing-md) auto; overflow: hidden; position: relative;
+            #${PLAYER_ELEMENT_ID} { 
+                background-color: var(--player-bg); border-radius: var(--border-radius); 
+                font-family: var(--font-family); font-size: var(--base-font-size); 
+                color: var(--text-primary); padding: var(--spacing-md); 
+                box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); 
+                margin: var(--spacing-md) auto; overflow: hidden; position: relative; 
                 box-sizing: border-box; max-width: clamp(50rem, 70vw, 60rem);
             }
             #player-main-area { display: flex; flex-direction: column; }
@@ -21189,15 +21129,15 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
                 margin-bottom: var(--spacing-sm);
             }
             #${PLAYLIST_SELECTOR_CONTAINER_ID} label { font-size: var(--artist-font-size); color: var(--text-secondary); flex-shrink: 0; }
-            #${PLAYLIST_SELECTOR_ID} {
-                font-family: var(--font-family); font-size: 13px; padding: 4px 8px;
-                border: 1px solid var(--border-color); border-radius: var(--border-radius);
-                background-color: var(--player-bg); color: var(--text-primary);
-                flex-grow: 1; min-width: 150px; height: auto; box-sizing: border-box;
-                -webkit-appearance: none; -moz-appearance: none; appearance: none;
-                background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%204%205%22%3E%3Cpath%20fill%3D%22%23555%22%20d%3D%22M2%200L0%202h4zm0%205L0%203h4z%22/%3E%3C/svg%3E');
-                background-repeat: no-repeat; background-position: right 8px center;
-                background-size: 8px 10px; padding-right: 25px; cursor:pointer;
+            #${PLAYLIST_SELECTOR_ID} { 
+                font-family: var(--font-family); font-size: 13px; padding: 4px 8px; 
+                border: 1px solid var(--border-color); border-radius: var(--border-radius); 
+                background-color: var(--player-bg); color: var(--text-primary); 
+                flex-grow: 1; min-width: 150px; height: auto; box-sizing: border-box; 
+                -webkit-appearance: none; -moz-appearance: none; appearance: none; 
+                background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%204%205%22%3E%3Cpath%20fill%3D%22%23555%22%20d%3D%22M2%200L0%202h4zm0%205L0%203h4z%22/%3E%3C/svg%3E'); 
+                background-repeat: no-repeat; background-position: right 8px center; 
+                background-size: 8px 10px; padding-right: 25px; cursor:pointer; 
             }
             #${PLAYLIST_SELECTOR_ID}:focus { outline: 1px solid var(--accent-color); border-color: var(--accent-color); }
             .hidden { display: none !important; }
@@ -21248,10 +21188,10 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             #${VOLUME_SLIDER_ID}::-webkit-slider-thumb { margin-top: -5.5px; height: 14px; width: 14px; }
             #${VOLUME_SLIDER_ID}::-moz-range-thumb { height: 14px; width: 14px; }
 			#${YOUTUBE_PLAYER_DIV_ID} { position: absolute !important; top: 0 !important; left: 0 !important; width: 1px !important; height: 1px !important; opacity: 0 !important; pointer-events: none !important; }
-
-            #${QUEUE_CONTAINER_ID} {
-                margin-top: var(--spacing-md);
-                padding-top: var(--spacing-sm);
+            
+            #${QUEUE_CONTAINER_ID} { 
+                margin-top: var(--spacing-md); 
+                padding-top: var(--spacing-sm); 
                 border-top: 1px solid var(--border-color);
                 overflow: hidden;
                 transition: max-height 0.3s ease-in-out;
@@ -21263,10 +21203,10 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
                  overflow-y: auto;
                  max-height: calc(150px - 2em - var(--spacing-sm));
              }
-            #${QUEUE_TITLE_ID} {
-                font-size: var(--artist-font-size);
-                color: var(--text-secondary);
-                margin: 0 0 var(--spacing-sm) 0;
+            #${QUEUE_TITLE_ID} { 
+                font-size: var(--artist-font-size); 
+                color: var(--text-secondary); 
+                margin: 0 0 var(--spacing-sm) 0; 
                 font-weight: 500;
                 cursor: pointer;
                 user-select: none;
@@ -21281,11 +21221,11 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
                 display: inline-block;
             }
             #${QUEUE_LIST_ID} { list-style: none; margin: 0; padding: 0; }
-            .${PLAYER_QUEUE_ITEM_CLASS} {
-                padding: var(--spacing-xs) var(--spacing-sm);
-                font-size: 13px;
-                border-radius: var(--border-radius);
-                cursor: pointer;
+            .${PLAYER_QUEUE_ITEM_CLASS} { 
+                padding: var(--spacing-xs) var(--spacing-sm); 
+                font-size: 13px; 
+                border-radius: var(--border-radius); 
+                cursor: pointer; 
                 transition: background-color var(--transition-speed) var(--transition-func);
                 white-space: nowrap;
                 overflow: hidden;
@@ -21304,26 +21244,26 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             #${QUEUE_CONTAINER_ID}.queue-collapsed #${QUEUE_TOGGLE_ICON_ID} {
                 transform: rotate(-90deg);
             }
-            @media (max-width: 600px) {
-                :root {
+            @media (max-width: 600px) { 
+                :root { 
                     --cover-art-size: 100%;
-                    --button-size: 32px;
-                    --title-font-size: 15px;
-                    --artist-font-size: 13px;
-                }
+                    --button-size: 32px; 
+                    --title-font-size: 15px; 
+                    --artist-font-size: 13px; 
+                } 
                 #${PLAYER_ELEMENT_ID} { padding: var(--spacing-sm); margin-inline: auto }
                 #${PLAYER_MAIN_CONTENT_WRAPPER_ID} { flex-direction: column; gap: var(--spacing-md); }
-                #${DISPLAY_BOX_ID} { width: 100%; }
+                #${DISPLAY_BOX_ID} { width: 100%; } 
                 #${COVER_ID} { max-width: 250px; margin: 0 auto; display: block; }
                 #${PLAYER_RIGHT_PANEL_ID} { width: 100%; }
                 #${INFO_CONTAINER_ID} { text-align: center; }
                 .${TITLE_LINE_WRAPPER_CLASS} { justify-content: center; }
                 #${ARTIST_ID} { text-align: center; }
-                #${CONTROLS_ID} { justify-content: center; }
+                #${CONTROLS_ID} { justify-content: center; } 
                 #${CONTROLS_CONTAINER_ID} { flex-direction: column; gap: var(--spacing-sm); }
-                #${VOLUME_CONTAINER_ID} { justify-content: center; }
-                #${VOLUME_PERCENTAGE_ID} { display: none; }
-                #${VOLUME_SLIDER_ID} { width: 120px; }
+                #${VOLUME_CONTAINER_ID} { justify-content: center; } 
+                #${VOLUME_PERCENTAGE_ID} { display: none; } 
+                #${VOLUME_SLIDER_ID} { width: 120px; } 
             }
         `;
         document.head.appendChild(style);
@@ -21349,7 +21289,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
                 playlist = new Playlist(initialSongs);
             }
 
-            const playerFragment = createPlayerElements();
+            const playerFragment = createPlayerElements(); 
 
             if (playlistSelectorElement && PLAYLISTS_DATA && PLAYLISTS_DATA.length > 0) {
                 PLAYLISTS_DATA.forEach((pl, index) => {
@@ -21855,7 +21795,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         #dossier_button {
             transition: all 0.2s;
         }
-
+		
 	.dossier-window {
 		width: 400px;
 		background-color: ${THEME.background};
@@ -22013,7 +21953,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         "Bob Corker": { photo: 'https://media.gettyimages.com/id/465795280/pt/foto/washington-dc-chairman-bob-corker-participates-in-a-senate-foreign-relations-committee-hearing.jpg?s=612x612&w=0&k=20&c=10N3krIXNNm7fa64_ANhJY958Waw1hNEymEvbX74yOY=', desc: "Senator from Tennessee." },
         "Mary Fallin": { photo: 'https://media.gettyimages.com/id/107236871/pt/foto/washington-dc-oklahoma-governor-elect-mary-fallin-talks-to-reporters-after-meeting-with.jpg?s=612x612&w=0&k=20&c=ZLVbNfPUlqgO_lsdBpUcsrQ7v-6ehEQgIdrCUMje7go=', desc: "Governor of Oklahoma." }
     };
-
+    
     const VP_RATIONALES = {
         "Mike Pence": "Governor Mike Pence is the consensus choice to unite the party. He is a disciplined messenger who brings deep connections to social conservatives and the party establishment. With your campaign striking a relatively moderate tone so far, Trump’s team has likely opted for a VP who can reassure wavering Republicans and provide a steady, traditional counterpart to Trump’s volatile style.",
         "Chris Christie": "Governor Chris Christie’s selection is likely a nod to his reputation as a political brawler. Given your campaign’s aggressive posture so far, Trump has chosen a running mate who won’t hesitate to go on the attack. Christie was an early endorser of his, and this pick rewards that loyalty while adding a seasoned, if rather controversial, political fighter to the ticket.",
@@ -22512,7 +22452,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
     function showStateSelectionModal(operation) {
         const ct_temp = campaignTrail_temp;
         if (!ct_temp || !ct_temp.states_json) { alert("Error: State data is not available for selection."); return; }
-
+        
         const existingModal = document.getElementById('dossierStateSelectionModal');
         if (existingModal) existingModal.remove();
 
@@ -22582,7 +22522,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         modalOverlay.appendChild(modalContent);
         document.body.appendChild(modalOverlay);
     }
-
+    
     // execution op modal
     function showExecutionModal(operation, targetStateName = null) {
         const existingModal = document.getElementById('dossierExecutionModal');
@@ -22656,7 +22596,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         modalOverlay.appendChild(modalContent);
         document.body.appendChild(modalOverlay);
     }
-
+    
     // execution
     function executeOperation(operation, cost, successChance, targetStateName = null) {
         const ct_temp = campaignTrail_temp;
@@ -22705,7 +22645,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
     function showOperationResult(operation, success, message) {
         const overlay = document.createElement('div');
         overlay.className = 'dossier-modal-overlay';
-
+        
         const popup = document.createElement('div');
         popup.className = 'dossier-modal';
         popup.style.borderTop = `6px solid ${success ? THEME.accentGreen : THEME.accentRed}`;
@@ -22773,7 +22713,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         if (!popOutMenu) return;
 
         updateCooldowns();
-
+        
         const pcDisplay = document.getElementById('dossier_pc_display');
         if (pcDisplay) {
             pcDisplay.textContent = `POLITICAL CAPITAL: ${politicalCapital}`;
@@ -22797,9 +22737,9 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         if (popOutMenu) popOutMenu.remove();
         updateCooldowns();
 
-        if (typeof campaignTrail_temp === 'undefined' || campaignTrail_temp === null) {
-            alert("Dossier cannot be opened: critical session parameters are unavailable.");
-            return;
+        if (typeof campaignTrail_temp === 'undefined' || campaignTrail_temp === null) { 
+            alert("Dossier cannot be opened: critical session parameters are unavailable."); 
+            return; 
         }
 
         if (campaignTrail_temp.question_number === 1 && operationHistory.lastQuestionNumber !== 1) {
@@ -22814,7 +22754,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 
         const docHeader = document.createElement('div');
         docHeader.className = 'dossier-header dossier-drag-header';
-
+        
         const menuTitle = document.createElement('h1');
         menuTitle.className = 'dossier-title';
         menuTitle.textContent = 'The dossier.';
@@ -22911,7 +22851,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 
     function showCandidatesSection(container) {
         container.innerHTML = '';
-
+        
         const sectionHeader = document.createElement('div');
         sectionHeader.className = 'dossier-section-header';
 
@@ -22968,7 +22908,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             fontSize: '11px',
             color: THEME.textSecondary
         });
-
+        
         const activeStatus = document.createElement('span');
         activeStatus.innerHTML = `<span style="color: ${THEME.primary}; font-weight: 500;">●</span> Active campaign`;
         const inactiveStatus = document.createElement('span');
@@ -22986,10 +22926,10 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         const numActiveOverall = Math.max(1, totalOriginalCandidates - (currentQ - 1));
         const candidatesForDisplay = CANDIDATE_DATA.map((cand, index) => ({ ...cand, originalIndex: index, isActive: false }));
         const trumpData = candidatesForDisplay.find(c => c.id === 'TRUMP_2016');
-
+        
         let activeSlotsToFill = numActiveOverall;
-        if (numActiveOverall === 1 && trumpData) {
-            trumpData.isActive = true;
+        if (numActiveOverall === 1 && trumpData) { 
+            trumpData.isActive = true; 
         } else {
             if (trumpData && activeSlotsToFill > 0) {
                 trumpData.isActive = true;
@@ -23006,10 +22946,10 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 
         const sortedPrimaryCandidates = candidatesForDisplay
             .filter(c => c.id !== 'TRUMP_2016')
-            .sort((a, b) => {
-                if (a.isActive && !b.isActive) return -1;
-                if (!a.isActive && b.isActive) return 1;
-                return a.originalIndex - b.originalIndex;
+            .sort((a, b) => { 
+                if (a.isActive && !b.isActive) return -1; 
+                if (!a.isActive && b.isActive) return 1; 
+                return a.originalIndex - b.originalIndex; 
             });
 
         const isTrumpNominee = numActiveOverall === 1 && trumpData && trumpData.isActive;
@@ -23048,7 +22988,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
                 const roleEl = document.createElement('div');
                 roleEl.className = 'dossier-ticket-role';
                 roleEl.textContent = role;
-
+                
                 const descEl = document.createElement('div');
                 descEl.className = 'dossier-ticket-desc';
                 descEl.textContent = data.desc;
@@ -23073,7 +23013,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 
             const rationaleText = VP_RATIONALES[selectedTrumpVP.name] || "No strategic analysis available for this selection.";
             rationaleContainer.innerHTML = `<strong>Our analysis:</strong> ${rationaleText}`;
-
+            
             ticketContainer.appendChild(rationaleContainer);
             listContainer.appendChild(ticketContainer);
         } else {
@@ -23297,10 +23237,10 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         requestAnimationFrame(() => { popOutMenu.style.opacity = '1'; });
     }
 
-    function isPositionVisible(x, y, width, height) {
-        const vpW = window.innerWidth;
-        const vpH = window.innerHeight;
-        return (x >= 0 && y >= 0 && x + width <= vpW && y + height <= vpH);
+    function isPositionVisible(x, y, width, height) { 
+        const vpW = window.innerWidth; 
+        const vpH = window.innerHeight; 
+        return (x >= 0 && y >= 0 && x + width <= vpW && y + height <= vpH); 
     }
 
     function centerMenuOnScreen(menu) {
@@ -23329,8 +23269,8 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
     function makeDraggable(element) {
         let isDragging = false, startX, startY, startLeft, startTop;
         const header = element.querySelector('.dossier-drag-header');
-        if (!header) return;
-
+        if (!header) return; 
+        
         const getCoords = (e) => e.touches ? e.touches[0] : e;
         const startDrag = (e) => {
             const coords = getCoords(e);
@@ -23419,7 +23359,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 // This is for the recommended reading box. Specifically, it sets up
 // the styling for the tab system we have here.
 // Taken from 2004Sundance, rewritten for this mod and rewritten
-// again for 2012LBM
+// again for 2012LBM 
 (function() {
     'use strict';
 
@@ -23474,7 +23414,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
             tabs.forEach((tab, idx) => {
                 const isActive = (idx === activeIndex);
                 tab.className = isActive ? 'ftab-active' : 'ftab';
-                if (tab.id === 'start') tab.id = 'start';
+                if (tab.id === 'start') tab.id = 'start'; 
             });
 
             contentPanes.forEach((pane, idx) => {
@@ -23500,7 +23440,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
         box._tabsInitialized = true;
         console.log('Recommended reading tabs initialized.');
     }
-
+	
 	function ensureInitialized() {
 		const box = document.getElementById('recommended_reading_box');
 		if (!box) return;
@@ -23508,7 +23448,7 @@ tooltipProcessor.applyToObject(campaignTrail_temp.answer_feedback_json);
 		if (!stylesAdded) addStyles();
 		if (!box._tabsInitialized) initializeTabs(box);
 	}
-
+	
 	window.recommendedReading = { addStyles, initializeTabs, ensureInitialized };
 })();
 
@@ -23521,21 +23461,21 @@ const LEFT_CANDIDATE_ID  = 203; // Greens
 const STATE_REGIONS = {
   "ME": "New England", "ME-01": "New England", "ME-02": "New England",
   "NH": "New England", "VT": "New England", "MA": "New England", "RI": "New England", "CT": "New England",
-
+  
   "NY": "Mid-Atlantic", "NJ": "Mid-Atlantic", "PA": "Mid-Atlantic", "DE": "Mid-Atlantic", "MD": "Mid-Atlantic", "DC": "Mid-Atlantic",
-
+  
   "OH": "Midwest", "MI": "Midwest", "IN": "Midwest", "IL": "Midwest", "WI": "Midwest", "MN": "Midwest", "IA": "Midwest",
-
-  "ND": "Great Plains", "SD": "Great Plains", "NE": "Great Plains",
+  
+  "ND": "Great Plains", "SD": "Great Plains", "NE": "Great Plains", 
   "NE-01": "Great Plains", "NE-02": "Great Plains", "NE-03": "Great Plains", "KS": "Great Plains",
-
+  
   "VA": "South", "WV": "South", "NC": "South", "SC": "South", "GA": "South", "FL": "South",
   "KY": "South", "TN": "South", "AL": "South", "MS": "South", "AR": "South", "LA": "South",
-
+  
   "TX": "Southwest", "OK": "Southwest", "NM": "Southwest", "AZ": "Southwest",
-
+  
   "UT": "Mountain West", "ID": "Mountain West", "MT": "Mountain West", "WY": "Mountain West", "CO": "Mountain West", "NV": "Mountain West",
-
+  
   "CA": "West Coast", "OR": "West Coast", "WA": "West Coast", "AK": "West Coast", "HI": "West Coast"
 };
 
@@ -23618,9 +23558,9 @@ const THIRD_PARTY_MODIFICATIONS = {
     unlistedScale: 0.22,
     regionalMultipliers: { "Great Plains": 0.6 },
     issueScores: { 100: -0.7, 101: -0.4, 102: -0.2, 103: -0.6, 104: -0.3 },
-    stateMultipliers: {
-      "NE": 0.50, "NE-01": 0.40, "NE-02": 0.35, "NE-03": 0.45,
-      "IA": 0.10, "KS": 0.12, "SD": 0.10, "ND": 0.12, "WY": 0.10
+    stateMultipliers: { 
+      "NE": 0.50, "NE-01": 0.40, "NE-02": 0.35, "NE-03": 0.45, 
+      "IA": 0.10, "KS": 0.12, "SD": 0.10, "ND": 0.12, "WY": 0.10 
     }
   },
   "Steve Kerbel": {
@@ -23781,12 +23721,12 @@ function applySwitcheroo(modData) {
 
     if (modData.stateMultipliers && modData.stateMultipliers[abbr] !== undefined) {
       entry.state_multiplier = modData.stateMultipliers[abbr];
-    }
+    } 
     else {
       const region = STATE_REGIONS[abbr];
       const baseline = _baselineThirdPartyData.stateMultipliers[key] || entry.state_multiplier;
-      const regionalFactor = (modData.regionalMultipliers && region && modData.regionalMultipliers[region] !== undefined)
-                             ? modData.regionalMultipliers[region]
+      const regionalFactor = (modData.regionalMultipliers && region && modData.regionalMultipliers[region] !== undefined) 
+                             ? modData.regionalMultipliers[region] 
                              : unlistedScale;
 
       entry.state_multiplier = baseline * regionalFactor;
@@ -23922,17 +23862,17 @@ function getJumpIndexFromPk(pk) {
 function questionSwapper(pk1, pk2) {
   const activeList = campaignTrail_temp.questions_json;
   const reserveList = campaignTrail_temp.questions_reserve || [];
-
+  
   const n1 = Number(pk1);
   const n2 = Number(pk2);
 
   function findQuestionLocation(pk) {
     let index = activeList.findIndex(q => q.pk == pk);
     if (index !== -1) return { list: activeList, index: index, type: 'active' };
-
+    
     index = reserveList.findIndex(q => q.pk == pk);
     if (index !== -1) return { list: reserveList, index: index, type: 'reserve' };
-
+    
     return null;
   }
 
@@ -23994,39 +23934,39 @@ cyoAdventure = function (a) {
         window.populistScore -= 1;
         window.aggressiveScore -= 1;
     }
-
+	
 	if (ans == 5170 || ans == 5151 || ans == 5189 || ans == 20798 || ans == 20938 || ans == 5200 || ans == 5201 || ans == 5202 || ans == 21115) {
 		feelthebern++;
 	}
-
+	
 	if (ans == 20988 || ans == 5251 || ans == 5172 || ans == 20988 || ans == 5198) {
         yeshillaryyes++;
     }
-
-	if (ans == 20893 || ans == 5179 || ans == 20893 || ans == 5261 || ans == 21156) {
+	
+	if (ans == 20893 || ans == 5179 || ans == 20893 || ans == 5261 || ans == 21156) { 
 		hipnfly++;
 	}
-
+	
 	if (ans == 5215 || ans == 21013 || ans == 21108 || ans == 21001 || ans == 5231) {
 		hawkhill++;
 	}
-
+	
 	if (ans == 5175 || ans == 5220 || ans == 5142 || ans == 5184 || ans == 5223) {
 		goodtimes++;
 	}
 	if (ans == 5215) {
         goodtimes--;
     }
-
+	
 	// no Goldman Sachs
 	if (ans == 5139 || ans == 5141 || ans == 5142) {
         questionSwapper(1073, 21327);
     }
-
+	
 	if (e.question_number === 7) {
 		setThirdParties();
     }
-
+	
 };
 
 // There are a couple of veep possibilities here for Trump, Johnson, and Stein.
@@ -24087,7 +24027,7 @@ cyoAdventure = function (a) {
 			issue_scores: { "1000": 0.1, "1001": 0.0, "1002": 0.0, "1003": 0.1, "1004": 0.1 }
 		}
 	};
-
+	
 	 function applyIssueShift(candidateId, shifts) {
         const arr = campaignTrail_temp.candidate_issue_score_json;
         for (const [key, delta] of Object.entries(shifts)) {
@@ -24095,17 +24035,17 @@ cyoAdventure = function (a) {
 
             // first try matching on issue
             let entry = arr.find(s => s.fields.candidate === candidateId && s.fields.issue == key);
-
+            
             // if not found, try matching against the entry's PK
             if (!entry) {
                 entry = arr.find(s => s.fields.candidate === candidateId && s.pk == key);
             }
-
+            
             if (!entry) {
                 console.warn(`No issue-score row for candidate ${candidateId}, key ${key}`);
                 continue;
             }
-
+            
             const oldScore = entry.fields.issue_score;
             entry.fields.issue_score += delta;
             //console.log(
@@ -24144,7 +24084,7 @@ cyoAdventure = function (a) {
         // apply issue shifts
         //console.log("Applying issue score shifts...");
         applyIssueShift(TRUMP_CANDIDATE_ID, profile.issue_scores);
-
+		
         //console.log(`Effects applied!`);
     }
 
@@ -24224,7 +24164,7 @@ cyoAdventure = function (a) {
             isProcessing = false;
         }
     }
-
+	
 	window.handleAdvisorUpdate = handleAdvisorUpdate;
 
 })();
@@ -24370,7 +24310,7 @@ function addVPColumn(table, isHistorical = false) {
             const dataCell = document.createElement('td');
 
             if (isHistorical) {
-                const matchedName = Object.keys(vpTableHistorical).find(name =>
+                const matchedName = Object.keys(vpTableHistorical).find(name => 
                     cellText.includes(name) || cellText.includes(name.split(" ").pop())
                 );
                 dataCell.innerText = matchedName ? vpTableHistorical[matchedName] : "Bill Weld";
@@ -24395,7 +24335,7 @@ function onGameWindowChangeCandidates() {
     // details container
     if (processDetails) {
         const tables = detailsContainer.querySelectorAll('table');
-        if (tables.length > 0) addVPColumn(tables[0], false); // the main results table
+        if (tables.length > 0) addVPColumn(tables[0], false); // the main results table 
         if (tables.length > 1) addVPColumn(tables[1], true);  // the historical comparison table
         detailsContainer.classList.add("done-vp"); // mark as processed
     }
@@ -24420,35 +24360,35 @@ window.dynamicEndingTable = { tick: onGameWindowChangeCandidates };
     if (window.bobert) {
         window.bobert.disconnect();
     }
-
+	
 	window.bobertTasks = [];
-
-	const initialTasks = () => {
+	
+	const initialTasks = () => {		
 		// trevor mooresies & others
 		if (typeof window.handleAdvisorUpdate === 'function') {
 			window.handleAdvisorUpdate();
 		}
-
+	
 		// add VPs & etc to results
 		if (window.dynamicEndingTable?.tick) {
 			window.dynamicEndingTable.tick();
 		}
-
+		
 		// recommended reading section
 		if (window.recommendedReading?.ensureInitialized) {
 			window.recommendedReading.ensureInitialized();
 		}
-
+		
 		// data visualizer
 		try { window.dataVisualizer?.refreshVisualization?.(); } catch (e) { }
-
+		
     };
-
+	
 	window.bobertTasks.push(initialTasks);
-
+	
 	const handleMutations = (mutationsList) => {
         if (!window.bobertTasks) return;
-
+        
         for (let i = 0; i < window.bobertTasks.length; i++) {
             try {
                 window.bobertTasks[i]();
@@ -29634,7 +29574,7 @@ async function loadAndDrawCountyMap(mode) {
 	  var self = this;
       e(this.paper.canvas).on("click mouseover mouseout", function(evt) {
         var state = evt.target.dataState;
-
+        
         if (state) {
             if (evt.type === "click") {
                 self._onClick(evt);
@@ -29712,7 +29652,7 @@ async function loadAndDrawCountyMap(mode) {
 
       var stateShapes = {};
       var stateHitAreas = {};
-
+	  
 	  for (var s in paths) {
         if (!paths.hasOwnProperty(s)) continue;
         var pathData = paths[s];
@@ -29733,7 +29673,7 @@ async function loadAndDrawCountyMap(mode) {
       for (var s in paths) {
         if (!paths.hasOwnProperty(s)) continue;
         var pathData = paths[s];
-
+        
         stateHitAreas[s] = paper.path(pathData).attr(hitAreaAttrs);
         stateHitAreas[s].node.dataState = s;
       }
@@ -29764,12 +29704,12 @@ async function loadAndDrawCountyMap(mode) {
         opacity: 0,
         cursor: "pointer",
       };
-
+      
       for (var i = 0, w, x, y, attrs; i < labelStates.length; ++i) {
         w = labelStates[i];
         x = ((i + 1) % 2) * columnOffset + baseX;
         y = i * rowOffset + baseY;
-
+        
         attrs = {};
         if (this.options.stateSpecificLabelBackingStyles[w]) {
           e.extend(attrs, backingStyles, this.options.stateSpecificLabelBackingStyles[w]);
@@ -29777,7 +29717,7 @@ async function loadAndDrawCountyMap(mode) {
           attrs = backingStyles;
         }
         this.labelShapes[w] = paper.rect(x, y, scaledWidth, scaledHeight, scaledRadius).attr(attrs);
-
+        
         attrs = {};
         if (this.options.stateSpecificLabelTextStyles[w]) {
           e.extend(attrs, textStyles, this.options.stateSpecificLabelTextStyles[w]);
@@ -29788,7 +29728,7 @@ async function loadAndDrawCountyMap(mode) {
           attrs["font-size"] = parseInt(attrs["font-size"]) / this.scale + "px";
         }
         this.labelTexts[w] = paper.text(x + scaledWidth / 2, y + scaledHeight / 2, w).attr(attrs);
-
+        
 		this.labelHitAreas[w] = paper.rect(x, y, scaledWidth, scaledHeight, scaledRadius).attr(hitAreaAttrs).toFront();
         this.labelHitAreas[w].node.dataState = w;
       }
@@ -29811,7 +29751,7 @@ async function loadAndDrawCountyMap(mode) {
       var r = this.labelShapes[e];
       var i = this.labelTexts[e];
       var s = this.labelHitAreas[e];
-
+      
       var stateData = {
         shape: t,
         hitArea: n,
@@ -29942,7 +29882,7 @@ async function loadAndDrawCountyMap(mode) {
     },
     bringShapeToFront: function (e) {
 	  if (this.topShape === e) return;
-
+      
       if (this.topShape) {
         e.insertAfter(this.topShape);
       }

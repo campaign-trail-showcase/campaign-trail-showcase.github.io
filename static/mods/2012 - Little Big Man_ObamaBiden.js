@@ -1372,7 +1372,7 @@ campaignTrail_temp.answers_json = [
         "pk": 121,
         "fields": {
             "question": 31,
-            "description": "Right now, I think? payroll taxes cap out at $110,000 in income. Let’s lift that cap, make millionaires and billionaires pay the same rate as middle-class workers, and expand benefits for seniors living in poverty. I’m telling you, we can afford to increase benefits."
+            "description": "Right now, I think that, um, payroll taxes cap out at $110,000 in income. Let’s lift that cap, make millionaires and billionaires pay the same rate as middle-class workers, and expand benefits for seniors living in poverty. I’m telling you, we can afford to increase benefits."
         }
     },
     {
@@ -2276,7 +2276,7 @@ campaignTrail_temp.answers_json = [
         "pk": 292,
         "fields": {
             "question": 81,
-            "description": "Our financial markets should reward long-term investment that creates jobs, and not computer algorithms that skim profits in a millisecond. Everything is not computer. A small tax is a sensible way to rein in the most speculative behavior and restore a sense of fairness to the system."
+            "description": "Our financial markets should reward long-term investment that creates jobs, and not computer algorithms that skim profits in a millisecond. Everything is not a, uh, computer. A small tax is a sensible way to rein in the most speculative behavior and restore a sense of fairness to the system."
         }
     },
     {
@@ -23459,6 +23459,9 @@ function closeOverlay(overlay) {
 // from the one there. Part of the design, that is — the underlying implementation
 // for this took longer than I wanted to.
 
+// ============================================================================
+// LBM ENDING SYSTEM (Synced with upstream + bobert integration)
+// ============================================================================
 campaignTrail_temp.multiple_endings = true;
 
 campaignTrail_temp.page = 0;
@@ -23467,14 +23470,11 @@ campaignTrail_temp.header = "";
 campaignTrail_temp.image = false;
 campaignTrail_temp.executable = {};
 
-let endingObserver = null;
-
 window.endingImageSystem = (() => {
   let currentTargetImage = null;
   let active = false;
 
   function enforce() {
-    // if inactive or no target, do nothing
     if (!active || !currentTargetImage) return;
 
     const img = document.querySelector(".person_image");
@@ -23484,7 +23484,6 @@ window.endingImageSystem = (() => {
       img.src = currentTargetImage;
     }
 
-    // only force display block if we are actually active
     if (img.style.display === 'none') {
       img.style.display = 'block';
     }
@@ -23505,68 +23504,170 @@ window.endingImageSystem = (() => {
 })();
 window.setImage = window.endingImageSystem.setImage;
 
-// optimize rendering for the scroll container
+// Scroll container & Expand modal styles
 const extraEndingStyles = new CSSStyleSheet();
 extraEndingStyles.replaceSync(`
   #main-ending-scroll-container {
     contain: content;
-    will-change: scroll-position;
     -webkit-overflow-scrolling: touch;
-    height: 38em;
+    height: 40em;
     overflow: auto;
     position: relative;
   }
   .slide-wrapper {
     width: 100%;
-    will-change: opacity;
     animation: slideFadeIn 0.4s ease-out forwards;
   }
   @keyframes slideFadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
   }
-  /* ensure images don't cause layout shifts during load */
-  /*.slide-wrapper img {
-    max-width: 100%;
-    height: auto;
-  }*/
+  #results_container { /* necessary fix for this mod apparently? */
+	height: auto !important;
+	min-height: 38em;
+	padding-bottom: 3rem;
+  }
+  
+  #expand-ending-btn {
+    position: absolute;
+    bottom: 50px;
+    left: 10px;
+    z-index: 100;
+  }
+  #expand-ending-modal {
+    position: fixed;
+    top: 5%;
+    left: 10%;
+    width: 80%;
+    height: 80%;
+    box-sizing: border-box;
+    background: #f4f4f4;
+    color: #333;
+    z-index: 9999;
+    padding: 2em;
+    border: 2px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    overflow-y: auto;
+    display: none;
+  }
+  #expand-modal-close {
+    position: sticky;
+    top: 0;
+    float: right;
+    margin-bottom: 1em;
+    z-index: 10000;
+  }
 `);
 
-document.adoptedStyleSheets = [...document.adoptedStyleSheets, extraEndingStyles];
+if (!document.adoptedStyleSheets.includes(extraEndingStyles)) {
+  document.adoptedStyleSheets = [...document.adoptedStyleSheets, extraEndingStyles];
+}
 
-// image preloader
+// Image preloader (deduplicated & skips data: URIs)
 function preloadEndingAssets() {
   if (!campaignTrail_temp.pages) return;
 
-  const tempImg = new Image();
+  const preloaded = new Set();
+  const preloadUrl = (url) => {
+    if (!url || url.startsWith('data:') || preloaded.has(url)) return;
+    preloaded.add(url);
+    new Image().src = url;
+  };
 
   Object.values(campaignTrail_temp.executable || {}).forEach(func => {
-    // this is a rough heuristic to catch image sets
+    if (typeof func !== 'function') return;
     const str = func.toString();
     const match = str.match(/['"](https?:\/\/[^'"]+)['"]/);
-    if (match) {
-      new Image().src = match[1];
-    }
+    if (match) preloadUrl(match[1]);
   });
 
-  // scan HTML content for <img> tags
+  const parser = new DOMParser();
   campaignTrail_temp.pages.forEach(html => {
-    const parser = new DOMParser();
     const doc = parser.parseFromString(html, 'text/html');
-    const imgs = doc.querySelectorAll('img');
-    imgs.forEach(img => {
-      new Image().src = img.src;
+    doc.querySelectorAll('img').forEach(img => {
+      const src = img.getAttribute('src');
+      if (src && /^https?:\/\//i.test(src)) {
+        preloadUrl(src);
+      }
     });
   });
 }
 
-// construct the HTML for the ending page
 let resetPage = false;
 let currentSlide = null;
 
+function closeExpandModal() {
+  const modal = document.getElementById("expand-ending-modal");
+  const contentDiv = document.getElementById("expand-modal-content");
+  const narrativeDiv = document.getElementById("endingtxt");
+
+  if (modal) modal.style.display = "none";
+
+  // Return live slide back to #endingtxt so state/listeners stay intact
+  if (contentDiv && narrativeDiv && currentSlide && contentDiv.contains(currentSlide)) {
+    narrativeDiv.appendChild(currentSlide);
+  }
+}
+
+function setupExpandButton() {
+  const resultsContainer = document.getElementById("results_container") || document.getElementById("game_window");
+  if (!resultsContainer) return;
+
+  if (window.getComputedStyle(resultsContainer).position === 'static') {
+    resultsContainer.style.position = 'relative';
+  }
+
+  let modal = document.getElementById("expand-ending-modal");
+  let contentDiv = document.getElementById("expand-modal-content");
+
+  if (!modal) {
+    modal = document.createElement("div");
+    modal.id = "expand-ending-modal";
+
+    const closeBtn = document.createElement("button");
+    closeBtn.id = "expand-modal-close";
+    closeBtn.innerText = "Close";
+    closeBtn.onclick = closeExpandModal;
+
+    contentDiv = document.createElement("div");
+    contentDiv.id = "expand-modal-content";
+
+    modal.appendChild(closeBtn);
+    modal.appendChild(contentDiv);
+    document.body.appendChild(modal);
+
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && modal.style.display === "block") {
+        closeExpandModal();
+      }
+    });
+  }
+
+  if (!document.getElementById("expand-ending-btn")) {
+    const expandBtn = document.createElement("button");
+    expandBtn.id = "expand-ending-btn";
+    expandBtn.innerText = "Expand";
+
+    expandBtn.onclick = () => {
+      if (currentSlide && currentSlide.isConnected) {
+        contentDiv.innerHTML = "";
+        contentDiv.appendChild(currentSlide);
+      } else {
+        contentDiv.innerHTML = campaignTrail_temp.pages[campaignTrail_temp.page] || "";
+      }
+      modal.scrollTop = 0;
+      modal.style.display = "block";
+    };
+
+    resultsContainer.appendChild(expandBtn);
+  }
+}
+
 window.endingConstructor = (direction = 1) => {
-  // handle page indexing
-  if (typeof resetPage !== 'undefined' && resetPage) {
+  closeExpandModal();
+
+  if (resetPage) {
     direction = 0;
     resetPage = false;
   }
@@ -23575,32 +23676,27 @@ window.endingConstructor = (direction = 1) => {
   const newPage = oldPage + direction;
 
   if (newPage < 0 || newPage >= campaignTrail_temp.pages.length) {
-    return; // out of bounds
+    return;
   }
 
   campaignTrail_temp.page = newPage;
 
-  let finalDesc = document.getElementById("final_results_description");
   let scrollContainer = document.getElementById("main-ending-scroll-container");
   let narrativeDiv = document.getElementById("endingtxt");
   let buttonProxy = document.getElementById("ending-button-proxy");
 
   if (!scrollContainer) {
     const finalDesc = document.getElementById("final_results_description");
-
     const shellFragment = document.createDocumentFragment();
 
-    // container
     scrollContainer = document.createElement("div");
     scrollContainer.id = "main-ending-scroll-container";
 
-    // narrative area
     narrativeDiv = document.createElement("div");
     narrativeDiv.id = "endingtxt";
     narrativeDiv.className = "ending-narrative-content";
     scrollContainer.appendChild(narrativeDiv);
 
-    // stats area
     const statsContainer = document.createElement("div");
     statsContainer.id = "ending-stats-container";
     statsContainer.style.paddingTop = "1rem";
@@ -23616,24 +23712,24 @@ window.endingConstructor = (direction = 1) => {
     scrollContainer.appendChild(statsContainer);
     shellFragment.appendChild(scrollContainer);
 
-    // buttons
     buttonProxy = document.createElement("div");
     buttonProxy.id = "ending-button-proxy";
     buttonProxy.className = "button_container";
-    buttonProxy.style.marginTop = "0.5rem";
+    buttonProxy.style.marginTop = "-2rem";
     shellFragment.appendChild(buttonProxy);
 
     finalDesc.style.cssText = "text-align: left; width: 72%; height: auto; margin-left: auto; margin-right: auto; display: block;";
     finalDesc.innerHTML = "";
     finalDesc.appendChild(shellFragment);
 
+    currentSlide = null;
     preloadEndingAssets();
   }
 
-  // hide only the previously active slide
-  if (currentSlide) currentSlide.style.display = 'none';
+  if (currentSlide && currentSlide.isConnected) {
+    currentSlide.style.display = 'none';
+  }
 
-  // render slide
   const slideId = `slide-wrapper-${newPage}`;
   let nextSlide = document.getElementById(slideId);
 
@@ -23643,8 +23739,7 @@ window.endingConstructor = (direction = 1) => {
     nextSlide = document.createElement("div");
     nextSlide.id = slideId;
     nextSlide.className = "slide-wrapper";
-    nextSlide.innerHTML = `
-      <table style='margin:0px;padding:0px;display: table;width:100%;'>
+    nextSlide.innerHTML = `<table style='margin:0px;padding:0px;display: table;width:100%;'>
         <tbody style='display: table-row-group;'>
           <tr style='display: table-row;'>
             <td style='border: none;padding: 0px;display: table-cell;'>
@@ -23652,14 +23747,12 @@ window.endingConstructor = (direction = 1) => {
             </td>
           </tr>
         </tbody>
-      </table>
-    `;
+      </table>`;
     narrativeDiv.appendChild(nextSlide);
   }
 
   currentSlide = nextSlide;
 
-  // update the buttons
   let btnHtml = "";
   const lastPage = campaignTrail_temp.pages.length - 1;
 
@@ -23677,7 +23770,6 @@ window.endingConstructor = (direction = 1) => {
   }
   buttonProxy.innerHTML = btnHtml;
 
-  // execute scripts & images
   campaignTrail_temp.image = false;
   if (window.endingImageSystem) window.endingImageSystem.reset();
 
@@ -23699,7 +23791,6 @@ window.endingConstructor = (direction = 1) => {
 };
 
 function attemptRenderEnding() {
-  // if we're in contingent mode, don't attempt to render regular endings
   if (contingentMode) {
     return true;
   }
@@ -23710,17 +23801,39 @@ function attemptRenderEnding() {
   const mapFooter = document.getElementById("map_footer");
 
   if (finalDesc && difficultyTxt && overallVote && mapFooter) {
-    console.log("Ending elements found. Rendering ending.");
+    setupExpandButton();
     endingConstructor(0);
-    if (endingObserver) {
-      endingObserver.disconnect();
-      endingObserver = null;
-      //console.log("Ending observer disconnected.");
-    }
     return true;
   }
-  //console.log("Ending elements not yet ready. Observer will continue watching.");
   return false;
+}
+
+// helper to handle the observer logic via bobert
+function finalizeRendering() {
+  const narrativeDiv = document.getElementById("endingtxt");
+  if (narrativeDiv) {
+    narrativeDiv.innerHTML = "";
+  }
+
+  if (attemptRenderEnding()) {
+    return;
+  }
+
+  window.bobertTasks = (window.bobertTasks || []).filter(t => !t._isEndingTask);
+
+  const endingTask = () => {
+    if (document.getElementById("main-ending-scroll-container")) return true;
+    return attemptRenderEnding();
+  };
+  endingTask._isEndingTask = true;
+  window.bobertTasks.push(endingTask);
+
+  if (window.bobert) {
+    const targetNode = document.getElementById("game_window");
+    if (targetNode) {
+      window.bobert.observe(targetNode, { childList: true, subtree: true });
+    }
+  }
 }
 
 // this makes the contingent scheme work at least
@@ -23842,25 +23955,20 @@ function addContingent(likelihoodA, likelihoodB, likelihoodC) {
 
 function endingPickerCONT() {
   contingentMode = true;
+  closeExpandModal();
 
-  // tear down any observer
-  if (window.contingentSafetyObserver) {
-    window.contingentSafetyObserver.disconnect();
-    window.contingentSafetyObserver = null;
-  }
-  if (endingObserver) {
-    endingObserver.disconnect();
-    endingObserver = null;
+  // clear any pending ending/contingent tasks from bobert
+  if (Array.isArray(window.bobertTasks)) {
+    window.bobertTasks = window.bobertTasks.filter(
+      t => !t._isEndingTask && !t._isContingentTask
+    );
   }
 
-  const oldSlide = document.getElementById("slide-wrapper-0");
-  if (oldSlide) {
-    oldSlide.remove();
-  }
   const narrativeDiv = document.getElementById("endingtxt");
   if (narrativeDiv) {
-    narrativeDiv.innerHTML = "";
+    narrativeDiv.innerHTML = ""; // removes all old slide-wrapper-* nodes
   }
+  currentSlide = null;
 
   // reset the temp state
   campaignTrail_temp.pages = [];
@@ -24316,21 +24424,31 @@ function endingPickerCONT() {
   // begin rendering
   const renderIfNeeded = () => {
     const finalDesc = document.getElementById("final_results_description");
-    if (finalDesc && !finalDesc.querySelector("#contingent-ending-flag")) {
+    if (finalDesc && document.getElementById("difficulty_mult") && !finalDesc.querySelector("#contingent-ending-flag")) {
+      setupExpandButton();
       endingConstructor(0);
+      return true;
     }
+    return false;
   };
 
-  renderIfNeeded();
+  if (!renderIfNeeded()) {
+    window.bobertTasks = (window.bobertTasks || []).filter(t => !t._isContingentTask);
+    const contingentTask = () => {
+      if (!contingentMode) return true;
+      return renderIfNeeded();
+    };
+    contingentTask._isContingentTask = true;
+    window.bobertTasks.push(contingentTask);
 
-  window.contingentSafetyObserver = new MutationObserver((mutationsList) => {
-    renderIfNeeded();
-  });
-
-  const targetNode = document.getElementById('game_window') || document.body;
-  window.contingentSafetyObserver.observe(targetNode, { childList: true, subtree: true });
+    if (window.bobert) {
+      const targetNode = document.getElementById("game_window");
+      if (targetNode) {
+        window.bobert.observe(targetNode, { childList: true, subtree: true });
+      }
+    }
+  }
 }
-
 // This function generates the HTML for the congressional results slide
 // and injects it into the ending sequence.
 function generateAndPushCongressSlide() {
@@ -26334,7 +26452,7 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
 
   // Obama VP candidates
   const obamaVPs = {
-    30: { name: "Joe Biden", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Joe_Biden_official_portrait_crop.jpg/250px-Joe_Biden_official_portrait_crop.jpg", formerRole: "Vice President", state: "Delaware" },
+    30: { name: "Joe Biden", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Joe_Biden_official_portrait_2013_%28cropped%29.jpg/250px-Joe_Biden_official_portrait_2013_%28cropped%29.jpg", formerRole: "Vice President", state: "Delaware" },
     34: { name: "Hillary Clinton", img: "https://upload.wikimedia.org/wikipedia/commons/7/7e/Secretary_Clinton_and_Australian_Foreign_Minister_Rudd_Deliver_Remarks_%285681069115%29_%28cropped%29.jpg", formerRole: "Secretary of State", state: "New York" },
     35: { name: "Christine Gregoire", img: "https://mamaseattle.org/wp-content/uploads/2019/04/governor-christine-gregoire-bio.jpg", formerRole: "Governor of Washington", state: "Washington" },
     36: { name: "Brian Schweitzer", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSjBTCo3quM0x_2DA1wTmw-Vc7Llc1WygplQ&s", formerRole: "Governor of Montana", state: "Montana" },
@@ -26385,18 +26503,18 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
       historical: { name: "John Kerry", img: "https://media-cldnry.s-nbcnews.com/image/upload/t_fit-1500w,f_auto,q_auto:best/msnbc/Components/Photos/060103/060103_kerry_vsml_6a.jpg", formerRole: "Senator", state: "Massachusetts" },
       loyalist: { name: "Susan Rice", img: "https://s.abcnews.com/images/Politics/abc_this_week_susan_rice_jt_120916_wmain.jpg", formerRole: "U.S. Ambassador to the UN", state: "Washington, D.C." },
       clinton_vp: { name: "Tom Donilon", img: "https://i.guim.co.uk/img/static/sys-images/Media/Pix/pictures/2010/10/8/1286562850111/US-national-security-advi-006.jpg?width=465&dpr=1&s=none&crop=none", formerRole: "National Security Advisor", state: "Virginia" },
-      centrist: { name: "William Burns", img: "https://upload.wikimedia.org/wikipedia/commons/9/91/Assignment-_59-CF-DS-22432-05%29_Official_portrait_of_William_Burns%2C_U.S._Ambassador-designate_to_Russia_%28Photographer-_Ann_Thomas--State%29_%2859-CF-DS-22432-05_Amb_BillBurns0086_fromPSD_-_DPLA_-_24e3adb7aadd75ad1930cff23ef02645.jpg", formerRole: "Deputy Secretary of State", state: "Pennsylvania" },
+      centrist: { name: "William Burns", img: "https://catalog.archives.gov/medialz/stillpix/059-cf/59-CF-DS-22432-05/59-CF-DS-22432-05_Amb_BillBurns0086_fromPSD.jpg", formerRole: "Deputy Secretary of State", state: "Pennsylvania" },
     },
     treasury: {
       establishment: { name: "Jack Lew", img: "https://pdaspeakers.com/wp-content/uploads/2021/12/lew_jack.jpg", formerRole: "White House Chief of Staff", state: "New York" },
       continuity: { name: "Timothy Geithner", img: "https://cdn.britannica.com/69/129969-050-65C8AF0A/Timothy-Geithner.jpg", formerRole: "Secretary of the Treasury", state: "New York" },
       progressive: { name: "Janet Yellen", img: "https://www.frbsf.org/wp-content/uploads/yellen.jpg", formerRole: "Vice Chair, Federal Reserve", state: "California" },
-      wall_street: { name: "Larry Summers", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Lawrence_Summers_Treasury_portrait.jpg/250px-Lawrence_Summers_Treasury_portrait.jpg", formerRole: "Former Treasury Secretary", state: "Massachusetts" }
+      wall_street: { name: "Larry Summers", img: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Lawrence_Summers_2012_%28cropped%29.jpg", formerRole: "Former Treasury Secretary", state: "Massachusetts" }
     },
     defense: {
       dove: { name: "Chuck Hagel", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Chuck_Hagel_official_photo.jpg/250px-Chuck_Hagel_official_photo.jpg", formerRole: "Former Senator (R)", state: "Nebraska" },
       establishment: { name: "Ash Carter", img: "https://www.nextgov.com/media/ps360/GIG/FCWNow/People/C/Carter_Ashton.png", formerRole: "Deputy Secretary of Defense", state: "Pennsylvania" },
-      hawk: { name: "Michèle Flournoy", img: "https://i.dailymail.co.uk/i/pix/2013/01/04/article-2257216-16C0DB90000005DC-894_634x411.jpg", formerRole: "Under Secretary of Defense", state: "California" },
+      hawk: { name: "Michèle Flournoy", img: "https://i.dailymail.co.uk/i/pix/2013/01/04/article-2257216-16C0DB90000005DC-894_634x411.jpg", formerRole: "Under Secretary of Defense for Policy", state: "California" },
       continuity: { name: "Leon Panetta", img: "https://upload.wikimedia.org/wikipedia/commons/5/5e/Leon_Panetta%2C_official_DoD_photo_portrait%2C_2011_%28cropped%29.jpg", formerRole: "Secretary of Defense", state: "California" }
     },
     attorneyGeneral: {
@@ -26415,14 +26533,14 @@ function generateCabinetTimeline(victoryType, playerEV, runningMateID, scores) {
       alternative: { name: "Heidi Heitkamp", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Heidi_Heitkamp_official_portrait.jpg/250px-Heidi_Heitkamp_official_portrait.jpg", formerRole: "Senator", state: "North Dakota" }
     },
     commerce: {
-      establishment: { name: "Penny Pritzker", img: "https://upload.wikimedia.org/wikipedia/commons/c/cd/Penny_Pritzker_official_photograph.jpg", formerRole: "Businesswoman", state: "Illinois" },
+      establishment: { name: "Penny Pritzker", img: "https://upload.wikimedia.org/wikipedia/commons/5/56/Penny-pritzker-by-bill-cramer.jpg", formerRole: "Businesswoman", state: "Illinois" },
       alternative: { name: "Sheryl Sandberg", img: "https://hcsanfrancisco.clubs.harvard.edu/images/article_images/105.jpg", formerRole: "COO of Facebook", state: "California" },
       unity: { name: "Meg Whitman", img: "https://cdn.mos.cms.futurecdn.net/2z4RhTK2CtBRLhvc3Adp9C.jpg", formerRole: "CEO of Hewlett Packard (R)", state: "California" }
     },
     labor: {
       progressive: { name: "Tom Perez", img: "https://cwa-union.org/sites/default/files/migrated/cwafiles.org/national/issues/PolicyIssues/NLRB/Perez_photo2.jpg", formerRole: "Assistant AG for Civil Rights", state: "Maryland" },
-      continuity: { name: "Hilda Solis", img: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Hilda_Solis.jpg/250px-Hilda_Solis.jpg", formerRole: "Secretary of Labor", state: "California" },
-      union: { name: "Richard Trumka", img: "https://upload.wikimedia.org/wikipedia/commons/4/40/Richard_Trumka.jpg", formerRole: "President, AFL-CIO", state: "Pennsylvania" }
+      continuity: { name: "Hilda Solis", img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Hilda_Solis_Secr%C3%A9taire_au_travail.jpg/250px-Hilda_Solis_Secr%C3%A9taire_au_travail.jpg", formerRole: "Secretary of Labor", state: "California" },
+      union: { name: "Richard Trumka", img: " https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Richard_Trumka.jpg/250px-Richard_Trumka.jpg", formerRole: "President, AFL-CIO", state: "Pennsylvania" }
     },
     hhs: {
       continuity: { name: "Kathleen Sebelius", img: "https://cdnph.upi.com/sv/ph/og/upi/69071236036337/2009/1/65bc6a7d4d037fc5c3b1b9f9891201e2/v1.5/Personality-Spotlight-Kathleen-Sebelius.jpg", formerRole: "Secretary of HHS", state: "Kansas" },
@@ -27977,6 +28095,1085 @@ function generateTimelineHTML(timelineData) {
       </table>
     </div>
   `;
+}
+
+// rough attempt at getting dynamic WP election article
+// pages to work here
+window.generatedElectionWikiCache = window.generatedElectionWikiCache || {};
+
+const WIKI_ELECTION_ASSETS = {
+  parties: {
+    "Democratic": { color: "#3333FF", mapColor: "#698DC5" },
+    "Republican": { color: "#E81B23", mapColor: "#F07763" },
+    "Libertarian": { color: "#FED105", mapColor: "#FED105" },
+    "Green": { color: "#17AA5C", mapColor: "#73C167" },
+    "Reform": { color: "#008080", mapColor: "#48A9A6" },
+    "Constitution": { color: "#A356DE", mapColor: "#B388EB" },
+    "Independent": { color: "#808080", mapColor: "#B5B5B5" }
+  },
+  // Democratic ticket
+  obama: {
+    name: "Barack Obama",
+    party: "Democratic",
+    homeState: "Illinois",
+    title: "incumbent president",
+    img: "https://upload.wikimedia.org/wikipedia/commons/5/55/President_Barack_Obama%2C_2012_portrait_crop.jpg"
+  },
+  obamaVPs: {
+    30: { name: "Joe Biden", homeState: "Delaware", title: "incumbent Vice President" },
+    34: { name: "Hillary Clinton", homeState: "New York", title: "Secretary of State" },
+    35: { name: "Christine Gregoire", homeState: "Washington", title: "Washington Governor" },
+    36: { name: "Brian Schweitzer", homeState: "Montana", title: "Montana Governor" },
+    37: { name: "Chris Dodd", homeState: "Connecticut", title: "former Connecticut Senator" },
+    38: { name: "Evan Bayh", homeState: "Indiana", title: "former Indiana Senator" },
+    39: { name: "Gray Davis", homeState: "California", title: "former California Governor" },
+    40: { name: "Kathleen Sebelius", homeState: "Kansas", title: "Secretary of Health and Human Services" }
+  },
+  // Republican contenders
+  gopNominees: {
+    "Mitt Romney": {
+      homeState: "Massachusetts",
+      title: "former Massachusetts Governor",
+      img: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mitt_Romney_by_Gage_Skidmore_6_cropped.jpg/500px-Mitt_Romney_by_Gage_Skidmore_6_cropped.jpg",
+      primaryNote: "Meanwhile, the Republican Party experienced a competitive primary, with Romney consistently competitive in the polls and winning the support of many party leaders, securing the nomination in May after defeating former senator Rick Santorum, former House Speaker Newt Gingrich, and Texas congressman Ron Paul."
+    },
+    "Rick Santorum": {
+      homeState: "Pennsylvania",
+      title: "former Pennsylvania Senator",
+      img: "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Rick_Santorum_by_Gage_Skidmore_6.jpg",
+      primaryNote: "Meanwhile, the Republican Party experienced a turbulent primary, with Santorum surging from a surprise win in the Iowa caucuses to consolidate social conservatives and overtake early front-runner Mitt Romney, former House Speaker Newt Gingrich, and Texas congressman Ron Paul."
+    },
+    "Newt Gingrich": {
+      homeState: "Georgia",
+      title: "former Speaker of the House",
+      img: "https://cdn.britannica.com/94/98394-004-F7E46D69/Newt-Gingrich.jpg",
+      primaryNote: "Meanwhile, the Republican Party experienced a bruising primary, in which Gingrich rode a decisive victory in South Carolina and an anti-establishment insurgency across the South to defeat former Massachusetts governor Mitt Romney, former senator Rick Santorum, and Texas congressman Ron Paul."
+    },
+    "Jon Huntsman": {
+      homeState: "Utah",
+      title: "former U.S. Ambassador to China and Utah Governor",
+      img: "https://cdn.britannica.com/63/149863-004-45FF402B/Jon-Huntsman-Jr.jpg",
+      primaryNote: "In an upset during the Republican primaries, Huntsman, who had served as Obama's ambassador to China until 2011, parlayed an unexpected victory in New Hampshire into a moderate coalition that defeated front-runner Mitt Romney and more conservative rivals."
+    },
+    "Ron Paul": {
+      homeState: "Texas",
+      title: "Texas Congressman",
+      img: "https://cdn.britannica.com/84/144184-050-74D952BC/Ron-Paul-2007.jpg",
+      primaryNote: "In a shock to the Republican establishment, Paul leveraged an aggressive caucus and delegate-accumulation strategy, alongside a fervent libertarian youth movement, to capture a contested nomination in Tampa over Mitt Romney, Rick Santorum, and Newt Gingrich."
+    },
+    "Rick Perry": {
+      homeState: "Texas",
+      title: "Texas Governor",
+      img: "https://cdn.britannica.com/00/151900-050-53911589/Rick-Perry.jpg",
+      primaryNote: "Following a chaotic Republican primary, Perry recovered from early debate stumbles to consolidate Southern and evangelical conservatives, overtaking Mitt Romney, Rick Santorum, and Newt Gingrich to claim the nomination."
+    },
+    "Michele Bachmann": {
+      homeState: "Minnesota",
+      title: "Minnesota Congresswoman",
+      img: "https://mndaily.com/wp-content/uploads/2008/10/bachman.JPG",
+      primaryNote: "Powered by the Tea Party movement following her victory in the Ames Straw Poll, Bachmann mounted a grassroots insurgency that eclipsed establishment favorite Mitt Romney and other conservative contenders to win the Republican nomination."
+    }
+  },
+  gopVPStates: {
+    "Paul Ryan": { homeState: "Wisconsin", title: "Wisconsin congressman" },
+    "Chris Christie": { homeState: "New Jersey", title: "New Jersey governor" },
+    "Marco Rubio": { homeState: "Florida", title: "Florida senator" },
+    "Rob Portman": { homeState: "Ohio", title: "Ohio senator" },
+    "Bob McDonnell": { homeState: "Virginia", title: "Virginia governor" },
+    "Bobby Jindal": { homeState: "Louisiana", title: "Louisiana governor" },
+    "Sarah Palin": { homeState: "Alaska", title: "former Alaska governor" },
+    "John Bolton": { homeState: "Maryland", title: "former U.N. ambassador" },
+    "Condoleezza Rice": { homeState: "California", title: "former Secretary of State" },
+    "Rick Perry": { homeState: "Texas", title: "Texas governor" },
+    "Rand Paul": { homeState: "Kentucky", title: "Kentucky senator" },
+    "Nikki Haley": { homeState: "South Carolina", title: "South Carolina governor" },
+    "Mike Huckabee": { homeState: "Arkansas", title: "former Arkansas governor" },
+    "Jim DeMint": { homeState: "South Carolina", title: "South Carolina senator" },
+    "Tim Pawlenty": { homeState: "Minnesota", title: "former Minnesota governor" },
+    "Herman Cain": { homeState: "Georgia", title: "businessman" },
+    "Andrew Napolitano": { homeState: "New Jersey", title: "former judge" },
+    "Justin Amash": { homeState: "Michigan", title: "Michigan congressman" },
+    "Lew Rockwell": { homeState: "Alabama", title: "author and commentator" },
+    "Allen West": { homeState: "Florida", title: "Florida congressman" },
+    "Steve King": { homeState: "Iowa", title: "Iowa congressman" }
+  },
+  // Other parties
+  thirdParty: {
+    "Gary Johnson": {
+      party: "Libertarian", homeState: "New Mexico", title: "former New Mexico governor",
+      defaultVP: "Jim Gray", vpState: "California",
+      img: "https://cdn.britannica.com/06/190706-050-7F1E3B2F/Gary-Johnson-2011.jpg",
+      color: "#FED105", mapColor: "#FED105"
+    },
+    "Jon Voight": {
+      party: "Independent", homeState: "California", title: "actor",
+      defaultVP: "Alex Jones", vpState: "Texas",
+      img: "https://www.hollywoodreporter.com/wp-content/uploads/2014/07/jon_voight_-_p_-_2014.jpg.jpg",
+      color: "#8B0000", mapColor: "#C87D55"
+    },
+    "Jesse Ventura": {
+      party: "Reform", homeState: "Minnesota", title: "former Minnesota governor",
+      defaultVP: "Howard Stern", vpState: "New York",
+      img: "https://npr.brightspotcdn.com/dims4/default/3db886b/2147483647/strip/true/crop/252x200+0+0/resize/880x698!/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fsites%2Fwrkf%2Ffiles%2F201310%2Fventura.png",
+      color: "#008080", mapColor: "#48A9A6"
+    },
+    "Virgil Goode": {
+      party: "Constitution", homeState: "Virginia", title: "former Virginia congressman",
+      defaultVP: "Jim Clymer", vpState: "Pennsylvania",
+      img: "https://upload.wikimedia.org/wikipedia/commons/2/28/Virgil_Goode_speaking.jpg",
+      color: "#A356DE", mapColor: "#B388EB"
+    },
+    "Clint Eastwood": {
+      party: "Libertarian", homeState: "California", title: "actor and filmmaker",
+      defaultVP: "Penn Jillette", vpState: "Nevada",
+      img: "https://globalnews.ca/wp-content/uploads/2014/06/ceastwood.jpg?quality=65&strip=all",
+      color: "#708090", mapColor: "#9DB2BF"
+    },
+    "Jill Stein": {
+      party: "Green", homeState: "Massachusetts", title: "physician and activist",
+      defaultVP: "Cheri Honkala", vpState: "Pennsylvania",
+      img: "https://www.democracynow.org/images/story/33/21733/splash/Jill_Stein.jpg",
+      color: "#17AA5C", mapColor: "#73C167"
+    },
+    "Roseanne Barr": {
+      party: "Green", homeState: "Hawaii", title: "actress and comedian",
+      defaultVP: "Cindy Sheehan", vpState: "California",
+      img: "https://upload.wikimedia.org/wikipedia/commons/b/b3/Roseanne_Barr_2010.jpg",
+      color: "#FF4500", mapColor: "#F2994A"
+    },
+    "Susan Sarandon": {
+      party: "Green", homeState: "New York", title: "actress and activist",
+      defaultVP: "Cynthia Nixon", vpState: "New York",
+      img: "https://caras.com.br/wp-content/uploads/legacy/2014/12/12/img-649145-susan-sarandon20141212151418406132.jpg",
+      color: "#FF69B4", mapColor: "#E888B5"
+    },
+    "Cynthia Nixon": {
+      party: "Green", homeState: "New York", title: "actress and activist",
+      defaultVP: "Susan Sarandon", vpState: "New York",
+      img: "https://upload.wikimedia.org/wikipedia/commons/2/23/Cynthia_Nixon_at_the_2009_Tribeca_Film_Festival.jpg",
+      color: "#9370DB", mapColor: "#B388EB"
+    },
+    "Soleil Moon Frye": {
+      party: "Green", homeState: "California", title: "actress and director",
+      defaultVP: "Harmony Korine", vpState: "Tennessee",
+      img: "https://static1.purepeople.com/articles/0/15/09/60/@/1655328-soleil-moon-frye-a-los-angeles-le-7-580x0-2.jpg",
+      color: "#FFD700", mapColor: "#EED263"
+    }
+  }
+};
+
+// SVG paths & coordinates
+const WIKI_2012_SVG_PATHS = {
+  AK: "M161.1 453.7l-.3 85.4 1.6 1 3.1.2 1.5-1.1h2.6l.2 2.9 7 6.8.5 2.6 3.4-1.9.6-.2.3-3.1 1.5-1.6 1.1-.2 1.9-1.5 3.1 2.1.6 2.9 1.9 1.1 1.1 2.4 3.9 1.8 3.4 6 2.7 3.9 2.3 2.7 1.5 3.7 5 1.8 5.2 2.1 1 4.4.5 3.1-1 3.4-1.8 2.3-1.6-.8-1.5-3.1-2.7-1.5-1.8-1.1-.8.8 1.5 2.7.2 3.7-1.1.5-1.9-1.9-2.1-1.3.5 1.6 1.3 1.8-.8.8s-.8-.3-1.3-1c-.5-.6-2.1-3.4-2.1-3.4l-1-2.3s-.3 1.3-1 1c-.6-.3-1.3-1.5-1.3-1.5l1.8-1.9-1.5-1.5v-5h-.8l-.8 3.4-1.1.5-1-3.7-.6-3.7-.8-.5.3 5.7v1.1l-1.5-1.3-3.6-6-2.1-.5-.6-3.7-1.6-2.9-1.6-1.1v-2.3l2.1-1.3-.5-.3-2.6.6-3.4-2.4-2.6-2.9-4.8-2.6-4-2.6 1.3-3.2V542l-1.8 1.6-2.9 1.1-3.7-1.1-5.7-2.4h-5.5l-.6.5-6.5-3.9-2.1-.3-2.7-5.8-3.6.3-3.6 1.5.5 4.5 1.1-2.9 1 .3-1.5 4.4 3.2-2.7.6 1.6-3.9 4.4-1.3-.3-.5-1.9-1.3-.8-1.3 1.1-2.7-1.8-3.1 2.1-1.8 2.1-3.4 2.1-4.7-.2-.5-2.1 3.7-.6v-1.3l-2.3-.6 1-2.4 2.3-3.9v-1.8l.2-.8 4.4-2.3 1 1.3h2.7l-1.3-2.6-3.7-.3-5 2.7-2.4 3.4-1.8 2.6-1.1 2.3-4.2 1.5-3.1 2.6-.3 1.6 2.3 1 .8 2.1-2.7 3.2-6.5 4.2-7.8 4.2-2.1 1.1-5.3 1.1-5.3 2.3 1.8 1.3-1.5 1.5-.5 1.1-2.7-1-3.2.2-.8 2.3h-1l.3-2.4-3.6 1.3-2.9 1-3.4-1.3-2.9 1.9h-3.2l-2.1 1.3-1.6.8-2.1-.3-2.6-1.1-2.3.6-1 1-1.6-1.1v-1.9l3.1-1.3 6.3.6 4.4-1.6 2.1-2.1 2.9-.6 1.8-.8 2.7.2 1.6 1.3 1-.3 2.3-2.7 3.1-1 3.4-.6 1.3-.3.6.5h.8l1.3-3.7 4-1.5 1.9-3.7 2.3-4.5 1.6-1.5.3-2.6-1.6 1.3-3.4.6-.6-2.4-1.3-.3-1 1-.2 2.9-1.5-.2-1.5-5.8-1.3 1.3-1.1-.5-.3-1.9-4 .2-2.1 1.1-2.6-.3 1.5-1.5.5-2.6-.6-1.9 1.5-1 1.3-.2-.6-1.8v-4.4l-1-1-.8 1.5h-6.1l-1.5-1.3-.6-3.9-2.1-3.6v-1l2.1-.8.2-2.1 1.1-1.1-.8-.5-1.3.5-1.1-2.7 1-5 4.5-3.2 2.6-1.6 1.9-3.7 2.7-1.3 2.6 1.1.3 2.4 2.4-.3 3.2-2.4 1.6.6 1 .6h1.6l2.3-1.3.8-4.4s.3-2.9 1-3.4c.6-.5 1-1 1-1l-1.1-1.9-2.6.8-3.2.8-1.9-.5-3.6-1.8-5-.2-3.6-3.7.5-3.9.6-2.4-2.1-1.8-1.9-3.7.5-.8 6.8-.5h2.1l1 1h.6l-.2-1.6 3.9-.6 2.6.3 1.5 1.1-1.5 2.1-.5 1.5 2.7 1.6 5 1.8 1.8-1-2.3-4.4-1-3.2 1-.8-3.4-1.9-.5-1.1.5-1.6-.8-3.9-2.9-4.7-2.4-4.2 2.9-1.9h3.2l1.8.6 4.2-.2 3.7-3.6 1.1-3.1 3.7-2.4 1.6 1 2.7-.6 3.7-2.1 1.1-.2 1 .8 4.5-.2 2.7-3.1h1.1l3.6 2.4 1.9 2.1-.5 1.1.6 1.1 1.6-1.6 3.9.3.3 3.7 1.9 1.5 7.1.6 6.3 4.2 1.5-1 5.2 2.6 2.1-.6 1.9-.8 4.8 1.9zM46 482.6l2.1 5.3-.2 1-2.9-.3-1.8-4-1.8-1.5H39l-.2-2.6 1.8-2.4 1.1 2.4 1.5 1.5zm-2.6 33.5l3.7.8 3.7 1 .8 1-1.6 3.7-3.1-.2-3.4-3.6zM22.7 502l1.1 2.6 1.1 1.6-1.1.8-2.1-3.1V502zM9 575.1l3.4-2.3 3.4-1 2.6.3.5 1.6 1.9.5 1.9-1.9-.3-1.6 2.7-.6 2.9 2.6-1.1 1.8-4.4 1.1-2.7-.5-3.7-1.1-4.4 1.5-1.6.3zm48.9-4.5l1.6 1.9 2.1-1.6-1.5-1.3zm2.9 3l1.1-2.3 2.1.3-.8 1.9h-2.4zm23.6-1.9l1.5 1.8 1-1.1-.8-1.9zm8.8-12.5l1.1 5.8 2.9.8 5-2.9 4.4-2.6-1.6-2.4.5-2.4-2.1 1.3-2.9-.8 1.6-1.1 1.9.8 3.9-1.8.5-1.5-2.4-.8.8-1.9-2.7 1.9-4.7 3.6-4.8 2.9zm42.3-19.8l2.4-1.5-1-1.8-1.8 1z",
+  HI: "M233.1 519.3l1.9-3.6 2.3-.3.3.8-2.1 3.1zm10.2-3.7l6.1 2.6 2.1-.3 1.6-3.9-.6-3.4-4.2-.5-4 1.8zm30.7 10l3.7 5.5 2.4-.3 1.1-.5 1.5 1.3 3.7-.2 1-1.5-2.9-1.8-1.9-3.7-2.1-3.6-5.8 2.9zm20.2 8.9l1.3-1.9 4.7 1 .6-.5 6.1.6-.3 1.3-2.6 1.5-4.4-.3zm5.3 5.2l1.9 3.9 3.1-1.1.3-1.6-1.6-2.1-3.7-.3zm7-1.2l2.3-2.9 4.7 2.4 4.4 1.1 4.4 2.7v1.9l-3.6 1.8-4.8 1-2.4-1.5zm16.6 15.6l1.6-1.3 3.4 1.6 7.6 3.6 3.4 2.1 1.6 2.4 1.9 4.4 4 2.6-.3 1.3-3.9 3.2-4.2 1.5-1.5-.6-3.1 1.8-2.4 3.2-2.3 2.9-1.8-.2-3.6-2.6-.3-4.5.6-2.4-1.6-5.7-2.1-1.8-.2-2.6 2.3-1 2.1-3.1.5-1-1.6-1.8z",
+  AL: "M628.5 466.4l.6.2 1.3-2.7 1.5-4.4 2.3.6 3.1 6v1l-2.7 1.9 2.7.3 5.2-2.5-.3-7.6-2.5-1.8-2-2 .4-4 10.5-1.5 25.7-2.9 6.7-.6 5.6.1-.5-2.2-1.5-.8-.9-1.1 1-2.6-.4-5.2-1.6-4.5.8-5.1 1.7-4.8-.2-1.7-1.8-.7-.5-3.6-2.7-3.4-2-6.5-1.4-6.7-1.8-5-3.8-16-3.5-7.9-.8-5.6.1-2.2-9 .8-23.4 2.2-12.2.8-.2 6.4.2 16.7-.7 31-.3 14.1 2.8 18.8 1.6 14.7z",
+  AR: "M587.3 346.1l-6.4-.7.9-3.1 3.1-2.6.6-2.3-1.8-2.9-31.9 1.2-23.3.7-23.6.3 1.5 6.9.1 8.5 1.4 10.9.3 38.2 2.1 1.6 3-1.2 2.9 1.2.4 10.1 25.2-.2 26.8-.8.9-1.9-.3-3.8-1.7-3.1 1.5-1.4-1.4-2.2.7-2.4 1.1-5.9 2.7-2.3-.8-2.2 4-5.6 2.5-1.1-.1-1.7-.5-1.7 2.9-5.8 2.5-1.1.2-3.3 2.1-1.4.9-4.1-1.4-4 4.2-2.4.3-2.1 1.2-4.2.9-3.1z",
+  AZ: "M135.1 389.7l-.3 1.5.5 1 18.9 10.7 12.1 7.6 14.7 8.6 16.8 10 12.3 2.4 25.4 2.7 6-39.6 7-53.1 4.4-31-24.6-3.6-60.7-11-.2 1.1-2.6 16.5-2.1 3.8-2.8-.2-1.2-2.6-2.6-.4-1.2-1.1-1.1.1-2.1 1.7-.3 6.8-.3 1.5-.5 12.5-1.5 2.4-.4 3.3 2.8 5 1.1 5.5.7 1.1 1.1.9-.4 2.4-1.7 1.2-3.4 1.6-1.6 1.8-1.6 3.6-.5 4.9-3 2.9-1.9.9-.1 5.8-.6 1.6.5.8 3.9.4-.9 3-1.7 2.4-3.7.4z",
+  CA: "M122.7 385.9l-19.7-2.7-10-1.5-.5-1.8v-9.4l-.3-3.2-2.6-4.2-.8-2.3-3.9-4.2-2.9-4.7-2.7-.2-3.2-.8-.3-1 1.5-.6-.6-3.2-1.5-2.1-4.8-.8-3.9-2.1-1.1-2.3-2.6-4.8-2.9-3.1H57l-3.9-2.1-4.5-1.8-4.2-.5-2.4-2.7.5-1.9 1.8-7.1.8-1.9v-2.4l-1.6-1-.5-2.9-1.5-2.6-3.4-5.8-1.3-3.1-1.5-4.7-1.6-5.3-3.2-4.4-.5-2.9.8-3.9h1.1l2.1-1.6 1.1-3.6-1-2.7-2.7-.5-1.9-2.6-2.1-3.7-.2-8.2.6-1.9.6-2.3.5-2.4-5.7-6.3V236l.3-.5.3-3.2-1.3-4-2.3-4.8-2.7-4.5-1.8-3.9 1-3.7.6-5.8 1.8-3.1.3-6.5-1.1-3.6-1.6-4.2L14 184l.8-3.2 1.5-4.2 1.8-.8.3-1.1 3.1-2.6 5.2-11.8.2-7.4 1.69-4.9 38.69 11.8 25.6 6.6-8 31.3-8.67 33.1L88.84 250 131 312.3l17.1 26.1-.4 3.1 2.8 5.2 1.1 5.4 1 1.5.7.6-.2 1.4-1.4 1-3.4 1.6-1.9 2.1-1.7 3.9-.5 4.7-2.6 2.5-2.3 1.1-.1 6.2-.6 1.9 1 1.7 3 .3-.4 1.6-1.4 2-3.9.6zM48.8 337l1.3 1.5-.2 1.3-3.2-.1-.6-1.2-.6-1.5zm1.9 0l1.2-.6 3.6 2.1 3.1 1.2-.9.6-4.5-.2-1.6-1.6zm20.7 19.8l1.8 2.3.8 1 1.5.6.6-1.5-1-1.8-2.7-2-1.1.2v1.2zm-1.4 8.7l1.8 3.2 1.2 1.9-1.5.2-1.3-1.2s-.7-1.5-.7-1.9v-2.2z",
+  CO: "M380.2 235.5l-36-3.5-79.1-8.6-2.2 22.1-7 50.4-1.9 13.7 34 3.9 37.5 4.4 34.7 3 14.3.6z",
+  CT: "M852 190.9l3.6-3.2 1.9-2.1.8.6 2.7-1.5 5.2-1.1 7-3.5-.6-4.2-.8-4.4-1.6-6-4.3 1.1-21.8 4.7.6 3.1 1.5 7.3v8.3l-.9 2.1 1.7 2.2z",
+  DE: "M834.4 247.2l-1 .5-3.6-2.4-1.8-4.7-1.9-3.6-2.3-1-2.1-3.6.5-2 .5-2.3.1-1.1-.6.1-1.7 1-2 1.7-.2.3 1.4 4.1 2.3 5.6 3.7 16.1 5-.3 6-1.1z",
+  FL: "M750.2 445.2l-5.2-.7-.7.8 1.5 4.4-.4 5.2-4.1-1-.2-2.8H737l-5.3.7-32.4 1.9-8.2-.3-1.7-1.7-2.5-4.2H681l-6.6.5-35.4 4.2-.3 2.8 1.6 1.6 2.9 2 .3 8.4 3.3-.6 6-2.1 6-.5 4.4-.6 7.6 1.8 8.1 3.9 1.6 1.5 2.9 1.1 1.6 1.9.3 2.7 3.2-1.3h3.9l3.6-1.9 3.7-3.6 3.1.2.5-1.1-.8-1 .2-1.9 4-.8h2.6l2.9 1.5 4.2 1.5 2.4 3.7 2.7 1 1.1 3.4 3.4 1.6 1.6 2.6 1.9.6 5.2 1.3 1.3 3.1 3 3.7v9.5l-1.5 4.7.3 2.7 1.3 4.8 1.8 4 .8-.5 1.5-4.5-2.6-1-.3-.6 1.6-.6 4.5 1 .2 1.6-3.2 5.5-2.1 2.4 3.6 3.7 2.6 3.1 2.9 5.3 2.9 3.9 2.1 5 1.8.3 1.6-2.1 1.8 1.1 2.6 4 .6 3.6 3.1 4.4.8-1.3 3.9.3 3.6 2.3 3.4 5.2.8 3.4.3 2.9 1.1 1 1.3.5 2.4-1 1.5-1.6 3.9-.2 3.1-1.5 2.7-3.2-.5-1.9-.3-2.4.6-1.9-.3-1.9 2.4-1.3.3-3.4-.6-1.8-.5-12-1.3-7.6-4.5-8.2-3.6-5.8-2.6-5.3-2.9-2.9-2.9-7.4.7-1.4 1.1-1.3-1.6-2.9-4-3.7-4.8-5.5-3.7-6.3-5.3-9.4-3.7-9.7-2.3-7.3zm17.7 132.7l2.4-.6 1.3-.2 1.5-2.3 2.3-1.6 1.3.5 1.7.3.4 1.1-3.5 1.2-4.2 1.5-2.3 1.2zm13.5-5l1.2 1.1 2.7-2.1 5.3-4.2 3.7-3.9 2.5-6.6 1-1.7.2-3.4-.7.5-1 2.8-1.5 4.6-3.2 5.3-4.4 4.2-3.4 1.9z",
+  GA: "M750.2 444.2l-5.6-.7-1.4 1.6 1.6 4.7-.3 3.9-2.2-.6-.2-3h-5.2l-5.3.7-32.3 1.9-7.7-.3-1.4-1.2-2.5-4.3-.8-3.3-1.6-.9-.5-.5.9-2.2-.4-5.5-1.6-4.5.8-4.9 1.7-4.8-.2-2.5-1.9-.7-.4-3.2-2.8-3.5-1.9-6.2-1.5-7-1.7-4.8-3.8-16-3.5-8-.8-5.3.1-2.3 3.3-.3 13.6-1.6 18.6-2 6.3-1.1.5 1.4-2.2.9-.9 2.2.4 2 1.4 1.6 4.3 2.7 3.2-.1 3.2 4.7.6 1.6 2.3 2.8.5 1.7 4.7 1.8 3 2.2 2.3 3 2.3 1.3 2 1.8 1.4 2.7 2.1 1.9 4.1 1.8 2.7 6 1.7 5.1 2.8.7 2.1 1.9 2 5.7 2.9 1.6 1.7-.8.4 1.2-3.3 6.2.5 2.6-1.5 4.2-2.3 10 .8 6.3z",
+  IA: "M556.8 183.6l2.1 2.1.3.7-2 3 .3 4 2.6 4.1 3.1 1.6 2.4.3.9 1.8.2 2.4 2.5 1 .9 1.1.5 1.6 3.8 3.3.6 1.9-.7 3-1.7 3.7-.6 2.4-2.1 1.6-1.6.5-5.7 1.5-1.6 4.8.8 1.8 1.7 1.5-.2 3.5-1.9 1.4-.7 1.8v2.4l-1.4.4-1.7 1.4-.5 1.7.4 1.7-1.3 1-2.3-2.7-1.4-2.8-8.3.8-10 .6-49.2 1.2-1.6-4.3-.4-6.7-1.4-4.2-.7-5.2-2.2-3.7-1-4.6-2.7-7.8-1.1-5.6-1.4-1.9-1.3-2.9 1.7-3.8 1.2-6.1-2.7-2.2-.3-2.4.7-2.4 1.8-.3 61.1-.6 21.2-.7z",
+  ID: "M175.3 27.63l-4.8 17.41L166 65.9l-3.4 16.22-.4 9.67 1.2 4.44 3.5 2.66-.2 3.91-3.9 4.4-4.5 6.6-.9 2.9-1.2 1.1-1.8.8-4.3 5.3-.4 3.1-.4 1.1.6 1 2.6-.1 1.1 2.3-2.4 5.8-1.2 4.2-8.8 35.3 20.7 4.5 39.5 7.9 34.8 6.1 4.9-29.2 3.8-24.1-2.7-2.4-.4-2.6-.8-1.1-2.1 1-.7 2.6-3.2.5-3.9-1.6-3.8.1-2.5.7-3.4-1.5-2.4.2-2.4 2-2-1.1-.7-4 .7-2.9-2.5-2.9-3.3-2.6-2.7-13.1-.1-4.7-.3-.1-.2.4-5.1 3.5-1.7-.2-2.9-3.4-.2-3.1 7-17.13-.4-1.94-3.4-1.15-.6-1.18-2.6-3.46-4.6-10.23-3.2-1.53-2-4.95 1.3-4.63-3.2-7.58 4.4-21.52z",
+  IL: "M618.7 214.3l-.8-2.6-1.3-3.7-1.6-1.8-1.5-2.6-.4-5.5-15.9 1.8-17.4 1h-12.3l.2 2.1 2.2.9 1.1 1.4.4 1.4 3.9 3.4.7 2.4-.7 3.3-1.7 3.7-.8 2.7-2.4 1.9-1.9.6-5.2 1.3-1.3 4.1.6 1.1 1.9 1.8-.2 4.3-2.1 1.6-.5 1.3v2.8l-1.8.6-1.4 1.2-.4 1.2.4 2-1.6 1.3-.9 2.8.3 3.9 2.3 7 7 7.6 5.7 3.7v4.4l.7 1.2 6.6.6 2.7 1.4-.7 3.5-2.2 6.2-.8 3 2 3.7 6.4 5.3 4.8.8 2.2 5.1 2 3.4-.9 2.8 1.5 3.8 1.7 2.1 1.6-.3 1-2.2 2.4-1.7 2.8-1 6.1 2.5.5-.2v-1.1l-1.2-2.7.4-2.8 2.4-1.6 3.4-1.2-.5-1.3-.8-2 1.2-1.3 1-2.7v-4l.4-4.9 2.5-3 1.8-3.8 2.5-4-.5-5.3-1.8-3.2-.3-3.3.8-5.3-.7-7.2-1.1-15.8-1.4-15.3-.9-11.7z",
+  IN: "M622.9 216.1l1.5 1 1.1-.3 2.1-1.9 2.5-1.8 14.3-1.1 18.4-1.8 1.6 15.5 4.9 42.6-.6 2.9 1.3 1.6.2 1.3-2.3 1.6-3.6 1.7-3.2.4-.5 4.8-4.7 3.6-2.9 4 .2 2.4-.5 1.4h-3.5l-1.4-1.7-5.2 3 .2 3.1-.9.2-.5-.9-2.4-1.7-3.6 1.5-1.4 2.9-1.2-.6-1.6-1.8-4.4.5-5.7 1-2.5 1.3v-2.6l.4-4.7 2.3-2.9 1.8-3.9 2.7-4.2-.5-5.8-1.8-3.1-.3-3.2.8-5.3-.7-7.1-.9-12.6-2.5-30.1z",
+  KS: "M485.9 259.5l-43.8-.6-40.6-1.2-21.7-.9-4.3 64.8 24.3 1 44.7 2.1 46.3.6 12.6-.3.7-35-1.2-11.1-2.5-2-2.4-3-2.3-3.6.6-3 1.7-1.4v-2.1l-.8-.7-2.6-.2-3.5-3.4z",
+  KY: "M607.2 331.8l12.6-.7.1-4.1h4.3l30.4-3.2 45.1-4.3 5.6-3.6 3.9-2.1.1-1.9 6-7.8 4.1-3.6 2.1-2.4-3.3-2-2.5-2.7-3-3.8-.5-2.2-2.6-1.4-.9-1.9-.2-6.1-2.6-2-1.9-1.1-.5-2.3-1.3.2-2 1.2-2.5 2.7-1.9-1.7-2.5-.5-2.4 1.4h-2.3l-1.8-2-5.6-.1-1.8-4.5-2.9-1.5-2.1.8-4.2.2-.5 2.1 1.2 1.5.3 2.1-2.8 2-3.8 1.8-2.6.4-.5 4.5-4.9 3.6-2.6 3.7.2 2.2-.9 2.3-4.5-.1-1.3-1.3-3.9 2.2.2 3.3-2.4.6-.8-1.4-1.7-1.2-2.7 1.1-1.8 3.5-2.2-1-1.4-1.6-3.7.4-5.6 1-2.8 1.3-1.2 3.4-1 1 1.5 3.7-4.2 1.4-1.9 1.4-.4 2.2 1.2 2.4v2.2l-1.6.4-6.1-2.5-2.3.9-2 1.4-.8 1.8 1.7 2.4-.9 1.8-.1 3.3-2.4 1.3-2.1 1.7z",
+  LA: "M526.9 485.9l8.1-.3 10.3 3.6 6.5 1.1 3.7-1.5 3.2 1.1 3.2 1 .8-2.1-3.2-1.1-2.6.5-2.7-1.6.8-1.5 3.1-1 1.8 1.5 1.8-1 3.2.6 1.5 2.4.3 2.3 4.5.3 1.8 1.8-.8 1.6-1.3.8 1.6 1.6 8.4 3.6 3.6-1.3 1-2.4 2.6-.6 1.8-1.5 1.3 1 .8 2.9-2.3.8.6.6 3.4-1.3 2.3-3.4.8-.5-2.1-.3.8-1.6-.2-1.5 2.1-.5 1.1-1.3.6.8.6 3.1 4.2.6 4 1.9 1 1.5h2.9l1.1 1 2.3-3.1V493h-1.3l-3.4-2.7-5.8-.8-3.2-2.3 1.1-2.7 2.3.3.2-.6-1.8-1v-.5h3.2l1.8-3.1-1.3-1.9-.3-2.7-1.5.2-1.9 2.1-.6 2.6-3.1-.6-1-1.8 1.8-1.9 1.9-1.7-2.2-6.5-3.4-3.4 1-7.3-.2-.5-1.3.2-33.1 1.4-.8-2.4.8-8.5 8.6-14.8-.9-2.6 1.4-.4.4-2-2.2-2 .1-1.9-2-4.5-.4-5.1.1-.7-26.4.8-25.2.1.4 9.7.7 9.5.5 3.7 2.6 4.5.9 4.4 4.3 6 .3 3.1.6.8-.7 8.3-2.8 4.6 1.2 2.4-.5 2.6-.8 7.3-1.3 3 .2 3.7z",
+  MA: "M887.5 172.5l-.5-2.3.8-1.5 2.9-1.5.8 3.1-.5 1.8-2.4 1.5v1l1.9-1.5 3.9-4.5 3.9-1.9 4.2-1.5-.3-2.4-1-2.9-1.9-2.4-1.8-.8-2.1.2-.5.5 1 1.3 1.5-.8 2.1 1.6.8 2.7-1.8 1.8-2.3 1-3.6-.5-3.9-6-2.3-2.6h-1.8l-1.1.8-1.9-2.6.3-1.5 2.4-5.2-2.9-4.4-3.7 1.8-1.8 2.9-18.3 4.7-13.8 2.5-.6 10.6.7 4.9 22-4.8 11.2-2.8 2 1.6 3.4 4.3 2.9 4.7zm12.5 1.4l2.2-.7.5-1.7 1 .1 1 2.3-1.3.5-3.9.1zm-9.4.8l2.3-2.6h1.6l1.8 1.5-2.4 1-2.2 1z",
+  MD: "M834.8 264.1l1.7-3.8.5-4.8-6.3 1.1-5.8.3-3.8-16.8-2.3-5.5-1.5-4.6-22.2 4.3-37.6 7.6 2 10.4 4.8-4.9 2.5-.7 1.4-1.5 1.8-2.7 1.6.7 2.6-.2 2.6-2.1 2-1.5 2.1-.6 1.5 1.1 2.7 1.4 1.9 1.8 1.3 1.4 4.8 1.6-.6 2.9 5.8 2.1 2.1-2.6 3.7 2.5-2.1 3.3-.7 3.3-1.8 2.6v2.1l.3.8 2 1.3 3.4 1.1 4.3-.1 3.1 1 2.1.3 1-2.1-1.5-2.1v-1.8l-2.4-2.1-2.1-5.5 1.3-5.3-.2-2.1-1.3-1.3s1.5-1.6 1.5-2.3c0-.6.5-2.1.5-2.1l1.9-1.3 1.9-1.6.5 1-1.5 1.6-1.3 3.7.3 1.1 1.8.3.5 5.5-2.1 1 .3 3.6.5-.2 1.1-1.9 1.6 1.8-1.6 1.3-.3 3.4 2.6 3.4 3.9.5 1.6-.8 3.2 4.2 1 .4zm-14.5.2l1.1 2.5.2 1.8 1.1 1.9s.9-.9.9-1.2c0-.3-.7-3.1-.7-3.1l-.7-2.3z",
+  ME: "M865.8 91.9l1.5.4v-2.6l.8-5.5 2.6-4.7 1.5-4-1.9-2.4v-6l.8-1 .8-2.7-.2-1.5-.2-4.8 1.8-4.8 2.9-8.9 2.1-4.2h1.3l1.3.2v1.1l1.3 2.3 2.7.6.8-.8v-1l4-2.9 1.8-1.8 1.5.2 6 2.4 1.9 1 9.1 29.9h6l.8 1.9.2 4.8 2.9 2.3h.8l.2-.5-.5-1.1 2.8-.5 1.9 2.1 2.3 3.7V85l-2.1 4.7-1.9.6-3.4 3.1-4.8 5.5h-1.3c-.6 0-1-2.1-1-2.1l-1.8.2-1 1.5-2.4 1.5-1 1.5 1.6 1.5-.5.6-.5 2.7-1.9-.2v-1.6l-.3-1.3-1.5.3-1.8-3.2-2.1 1.3 1.3 1.5.3 1.1-.8 1.3.3 3.1.2 1.6-1.6 2.6-2.9.5-.3 2.9-5.3 3.1-1.3.5-1.6-1.5-3.1 3.6 1 3.2-1.5 1.3-.2 4.4-1.1 6.3-2.2-.9-.5-3.1-4-1.1-.2-2.5-11.7-37.43zm36.5 15.6l1.5-1.5 1.4 1.1.6 2.4-1.7.9zm6.7-5.9l1.8 1.9s1.3.1 1.3-.2c0-.3.2-2 .2-2l.9-.8-.8-1.8-2 .7z",
+  MI: "M644.5 211l19.1-1.9.2 1.1 9.9-1.5 12-1.7.1-.6.2-1.5 2.1-3.7 2-1.7-.2-5.1 1.6-1.6 1.1-.3.2-3.6 1.5-3 1.1.6.2.6.8.2 1.9-1-.4-9.1-3.2-8.2-2.3-9.1-2.4-3.2-2.6-1.8-1.6 1.1-3.9 1.8-1.9 5-2.7 3.7-1.1.6-1.5-.6s-2.6-1.5-2.4-2.1c.2-.6.5-5 .5-5l3.4-1.3.8-3.4.6-2.6 2.4-1.6-.3-10-1.6-2.3-1.3-.8-.8-2.1.8-.8 1.6.3.2-1.6-2.6-2.2-1.3-2.6h-2.6l-4.5-1.5-5.5-3.4h-2.7l-.6.6-1-.5-3.1-2.3-2.9 1.8-2.9 2.3.3 3.6 1 .3 2.1.5.5.8-2.6.8-2.6.3-1.5 1.8-.3 2.1.3 1.6.3 5.5-3.6 2.1-.6-.2v-4.2l1.3-2.4.6-2.4-.8-.8-1.9.8-1 4.2-2.7 1.1-1.8 1.9-.2 1 .6.8-.6 2.6-2.3.5v1.1l.8 2.4-1.1 6.1-1.6 4 .6 4.7.5 1.1-.8 2.4-.3.8-.3 2.7 3.6 6 2.9 6.5 1.5 4.8-.8 4.7-1 6-2.4 5.2-.3 2.7-3.2 3.1zm-33.3-72.4l-1.3-1.1-1.8-10.4-3.7-1.3-1.7-2.3-12.6-2.8-2.8-1.1-8.1-2.2-7.8-1-3.9-5.3.7-.5 2.7-.8 3.6-2.3v-1l.6-.6 6-1 2.4-1.9 4.4-2.1.2-1.3 1.9-2.9 1.8-.8 1.3-1.8 2.3-2.3 4.4-2.4 4.7-.5 1.1 1.1-.3 1-3.7 1-1.5 3.1-2.3.8-.5 2.4-2.4 3.2-.3 2.6.8.5 1-1.1 3.6-2.9 1.3 1.3h2.3l3.2 1 1.5 1.1 1.5 3.1 2.7 2.7 3.9-.2 1.5-1 1.6 1.3 1.6.5 1.3-.8h1.1l1.6-1 4-3.6 3.4-1.1 6.6-.3 4.5-1.9 2.6-1.3 1.5.2v5.7l.5.3 2.9.8 1.9-.5 6.1-1.6 1.1-1.1 1.5.5v7l3.2 3.1 1.3.6 1.3 1-1.3.3-.8-.3-3.7-.5-2.1.6-2.3-.2-3.2 1.5h-1.8l-5.8-1.3-5.2.2-1.9 2.6-7 .6-2.4.8-1.1 3.1-1.3 1.1-.5-.2-1.5-1.6-4.5 2.4h-.6l-1.1-1.6-.8.2-1.9 4.4-1 4-3.2 6.9zm-29.6-56.5l1.8-2.1 2.2-.8 5.4-3.9 2.3-.6.5.5-5.1 5.1-3.3 1.9-2.1.9zm86.2 32.1l.6 2.5 3.2.2 1.3-1.2s-.1-1.5-.4-1.6c-.3-.2-1.6-1.9-1.6-1.9l-2.2.2-1.6.2-.3 1.1z",
+  MN: "M464.6 66.79l-.6 3.91v10.27l1.6 5.03 1.9 3.32.5 9.93 1.8 13.45 1.8 7.3.4 6.4v5.3l-1.6 1.8-1.8 1.3v1.5l.9 1.7 4.1 3.5.7 3.2v35.9l60.3-.6 21.2-.7-.5-6-1.8-2.1-7.2-4.6-3.6-5.3-3.4-.9-2-2.8h-3.2l-3.5-3.8-.5-7 .1-3.9 1.5-3-.7-2.7-2.8-3.1 2.2-6.1 5.4-4 1.2-1.4-.2-8 .2-3 2.6-3 3.8-2.9 1.3-.2 4.5-5 1.8-.8 2.3-3.9 2.4-3.6 3.1-2.6 4.8-2 9.2-4.1 3.9-1.8.6-2.3-4.4.4-.7 1.1h-.6l-1.8-3.1-8.9.3-1 .8h-1l-.5-1.3-.8-1.8-2.6.5-3.2 3.2-1.6.8h-3.1l-2.6-1v-2.1l-1.3-.2-.5.5-2.6-1.3-.5-2.9-1.5.5-.5 1-2.4-.5-5.3-2.4-3.9-2.6h-2.9l-1.3-1-2.3.6-1.1 1.1-.3 1.3h-4.8v-2.1l-6.3-.3-.3-1.5h-4.8l-1.6-1.6-1.5-6.1-.8-5.5-1.9-.8-2.3-.5-.6.2-.3 8.2-30.1-.03z",
+  MO: "M593.1 338.7l.5-5.9 4.2-3.4 1.9-1v-2.9l.7-1.6-1.1-1.6-2.4.3-2.1-2.5-1.7-4.5.9-2.6-2-3.2-1.8-4.6-4.6-.7-6.8-5.6-2.2-4.2.8-3.3 2.2-6 .6-3-1.9-1-6.9-.6-1.1-1.9v-4.1l-5.3-3.5-7.2-7.8-2.3-7.3-.5-4.2.7-2.4-2.6-3.1-1.2-2.4-7.7.8-10 .6-48.8 1.2 1.3 2.6-.1 2.2 2.3 3.6 3 3.9 3.1 3 2.6.2 1.4 1.1v2.9l-1.8 1.6-.5 2.3 2.1 3.2 2.4 3 2.6 2.1 1.3 11.6-.8 40 .5 5.7 23.7-.2 23.3-.7 32.5-1.3 2.2 3.7-.8 3.1-3.1 2.5-.5 1.8 5.2.5 4.1-1.1z",
+  MS: "M604.3 472.5l2.6-4.2 1.8.8 6.8-1.9 2.1.3 1.5.8h5.2l.4-1.6-1.7-14.8-2.8-19 1-45.1-.2-16.7.2-6.3-4.8.3-19.6 1.6-13 .4-.2 3.2-2.8 1.3-2.6 5.1.5 1.6.1 2.4-2.9 1.1-3.5 5.1.8 2.3-3 2.5-1 5.7-.6 1.9 1.6 2.5-1.5 1.4 1.5 2.8.3 4.2-1.2 2.5-.2.9.4 5 2 4.5-.1 1.7 2.3 2-.7 3.1-.9.3.6 1.9-8.6 15-.8 8.2.5 1.5 24.2-.7 8.2-.7 1.9-.3.6 1.4-1 7.1 3.3 3.3 2.2 6.4z",
+  MT: "M361.1 70.77l-5.3 57.13-1.3 15.2-59.1-6.6-49-7.1-1.4 11.2-1.9-1.7-.4-2.5-1.3-1.9-3.3 1.5-.7 2.5-2.3.3-3.8-1.6-4.1.1-2.4.7-3.2-1.5-3 .2-2.1 1.9-.9-.6-.7-3.4.7-3.2-2.7-3.2-3.3-2.5-2.5-12.6-.1-5.3-1.6-.8-.6 1-4.5 3.2-1.2-.1-2.3-2.8-.2-2.8 7-17.15-.6-2.67-3.5-1.12-.4-.91-2.7-3.5-4.6-10.41-3.2-1.58-1.8-4.26 1.3-4.63-3.2-7.57 4.4-21.29L222 37.3l18.4 3.4 32.3 5.3 29.3 4 29.2 3.5 30.8 3.07z",
+  NC: "M786.7 357.7L774 350l-3.1-.8-16.6 2.1-1.6-3-2.8-2.2-16.7.5-7.4.9-9.2 4.5-6.8 2.7-6.5 1.2-13.4 1.4.1-4.1 1.7-1.3 2.7-.7.7-3.8 3.9-2.5 3.9-1.5 4.5-3.7 4.4-2.3.7-3.2 4.1-3.8.7 1 2.5.2 2.4-3.6 1.7-.4 2.6.3 1.8-4 2.5-2.4.5-1.8.1-3.5 4.4.1 38.5-5.6 57.5-12.3 2 4.8 3.6 6.5 2.4 2.4.6 2.3-2.4.2.8.6-.3 4.2-2.6 1.3-.6 2.1-1.3 2.9-3.7 1.6-2.4-.3-1.5-.2-1.6-1.3.3 1.3v1h1.9l.8 1.3-1.9 6.3h4.2l.6 1.6 2.3-2.3 1.3-.5-1.9 3.6-3.1 4.8H828l-1.1-.5-2.7.6-5.2 2.4-6.5 5.3-3.4 4.7-1.9 6.5-.5 2.4-4.7.5-5.1 1.5zm49.3-26.2l2.6-2.5 3.2-2.6 1.5-.6.2-2-.6-6.1-1.5-2.3-.6-1.9.7-.2 2.7 5.5.4 4.4-.2 3.4-3.4 1.5-2.8 2.4-1.1 1.2z",
+  ND: "M471 126.4l-.4-6.2-1.8-7.3-1.8-13.61-.5-9.7-1.9-3.18-1.6-5.32V70.68l.6-3.85-1.8-5.54-28.6-.59-18.6-.6-26.5-1.3-25.2-2.16-.9 14.42-4.7 50.94 56.8 3.9 56.9 1.7z",
+  NE: "M470.3 204.3l-1-2.3-.5-1.6-2.9-1.6-4.8-1.5-2.2-1.2-2.6.1-3.7.4-4.2 1.2-6-4.1-2.2-2-10.7.6-41.5-2.4-35.6-2.2-4.3 43.7 33.1 3.3-1.4 21.1 21.7 1 40.6 1.2 43.8.6h4.5l-2.2-3-2.6-3.9.1-2.3-1.4-2.7-1.9-5.2-.4-6.7-1.4-4.1-.5-5-2.3-3.7-1-4.7-2.8-7.9-1-5.3z",
+  NH: "M881.7 141.3l1.1-3.2-2.7-1.2-.5-3.1-4.1-1.1-.3-3-11.7-37.48-.7.08-.6 1.6-.6-.5-1-1-1.5 1.9-.2 2.29.5 8.41 1.9 2.8v4.3l-3.9 4.8-2.4.9v.7l1.1 1.9v8.6l-.8 9.2-.2 4.7 1 1.4-.2 4.7-.5 1.5 1 1.1 5.1-1.2 13.8-3.5 1.7-2.9 4-1.9z",
+  NJ: "M823.7 228.3l.1-1.5 2.7-1.3 1.7-2.8 1.7-2.4 3.3-3.2v-1.2l-6.1-4.1-1-2.7-2.7-.3-.1-.9-.7-2.2 2.2-1.1.2-2.9-1.3-1.3.2-1.2 1.9-3.1V193l2.5-3.1 5.6 2.5 6.4 1.9 2.5 1.2.1 1.8-.5 2.7.4 4.5-2.1 1.9-1.1 1 .5.5 2.7-.3 1.1-.8 1.6 3.4.2 9.4.6 1.1-1.1 5.5-3.1 6.5-2.7 4-.8 4.8-2.1 2.4h-.8l-.3-2.7.8-1-.2-1.5-4-.6-4.8-2.3-3.2-2.9-1-2z",
+  NM: "M270.2 429.4l-16.7-2.6-1.2 9.6-15.8-2 6-39.7 7-53.2 4.4-30.9 34 3.9 37.4 4.4 32 2.8-.3 10.8-1.4-.1-7.4 97.7-28.4-1.8-38.1-3.7.7 6.3z",
+  NV: "M123.1 173.6l38.7 8.5 26 5.2-10.6 53.1-5.4 29.8-3.3 15.5-2.1 11.1-2.6 16.4-1.7 3.1-1.6-.1-1.2-2.6-2.8-.5-1.3-1.1-1.8.1-.9.8-1.8 1.3-.3 7.3-.3 1.5-.5 12.4-1.1 1.8-16.7-25.5-42.1-62.1-12.43-19 8.55-32.6 8.01-31.3z",
+  NY: "M843.4 200l.5-2.7-.2-2.4-3-1.5-6.5-2-6-2.6-.6-.4-2.7-.3-2-1.5-2.1-5.9-3.3-.5-2.4-2.4-38.4 8.1-31.6 6-.5-6.5 1.6-1.2 1.3-1.1 1-1.6 1.8-1.1 1.9-1.8.5-1.6 2.1-2.7 1.1-1-.2-1-1.3-3.1-1.8-.2-1.9-6.1 2.9-1.8 4.4-1.5 4-1.3 3.2-.5 6.3-.2 1.9 1.3 1.6.2 2.1-1.3 2.6-1.1 5.2-.5 2.1-1.8 1.8-3.2 1.6-1.9h2.1l1.9-1.1.2-2.3-1.5-2.1-.3-1.5 1.1-2.1v-1.5h-1.8l-1.8-.8-.8-1.1-.2-2.6 5.8-5.5.6-.8 1.5-2.9 2.9-4.5 2.7-3.7 2.1-2.4 2.4-1.8 3.1-1.2 5.5-1.3 3.2.2 4.5-1.5 7.4-2.2.7 4.9 2.4 6.5.8 5-1 4.2 2.6 4.5.8 2-.9 3.2 3.7 1.7 2.7 10.2v5.8l-.6 10.9.8 5.4.7 3.6 1.5 7.3v8.1l-1.1 2.3 2.1 2.7.5.9-1.9 1.8.3 1.3 1.3-.3 1.5-1.3 2.3-2.6 1.1-.6 1.6.6 2.3.2 7.9-3.9 2.9-2.7 1.3-1.5 4.2 1.6-3.4 3.6-3.9 2.9-7.1 5.3-2.6 1-5.8 1.9-4 1.1-1-.4z",
+  OH: "M663.8 211.2l1.7 15.5 4.8 41.1 3.9-.2 2.3-.8 3.6 1.8 1.7 4.2 5.4.1 1.8 2h1.7l2.4-1.4 3.1.5 1.5 1.3 1.8-2 2.3-1.4 2.4-.4.6 2.7 1.6 1 2.6 2 .8.2 2-.1 1.2-.6v-2.1l1.7-1.5.1-4.8 1.1-4.2 1.9-1.3 1 .7 1 1.1.7.2.4-.4-.9-2.7v-2.2l1.1-1.4 2.5-3.6 1.3-1.5 2.2.5 2.1-1.5 3-3.3 2.2-3.7.2-5.4.5-5V230l-1.2-3.2 1.2-1.8 1.3-1.2-.6-2.8-4.3-25.6-6.2 3.7-3.9 2.3-3.4 3.7-4 3.9-3.2.8-2.9.5-5.5 2.6-2.1.2-3.4-3.1-5.2.6-2.6-1.5-2.2-1.3z",
+  OK: "M411.9 334.9l-1.8 24.3-.9 18 .2 1.6 4 3.6 1.7.9h.9l.9-2.1 1.5 1.9 1.6.1.3-.2.2-1.1 2.8 1.4-.4 3.5 3.8.5 2.5 1 4.2.6 2.3 1.6 2.5-1.7 3.5.7 2.2 3.1 1.2.1v2.3l2.1.7 2.5-2.1 1.8.6 2.7.1.7 2.3 4.4 1.8 1.7-.3 1.9-4.2h1.3l1.1 2.1 4.2.8 3.4 1.3 3 .8 1.6-.7.7-2.7h4.5l1.9.9 2.7-1.9h1.4l.6 1.4h3.6l2-1.8 2.3.6 1.7 2.2 3 1.7 3.4.9 1.9 1.2-.3-37.6-1.4-10.9-.1-8.6-1.5-6.6-.6-6.8.1-4.3-12.6.3-46.3-.5-44.7-2.1-41.5-1.8-.4 10.7z",
+  OR: "M67.44 158.9l28.24 7.2 27.52 6.5 17 3.7 8.8-35.1 1.2-4.4 2.4-5.5-.7-1.3-2.5.1-1.3-1.8.6-1.5.4-3.3 4.7-5.7 1.9-.9.9-.8.7-2.7.8-1.1 3.9-5.7 3.7-4 .2-3.26-3.4-2.49-1.2-4.55-13.1-3.83L132.9 85l-14.8.37-1.1-1.31-5.1 1.84-4.5-.48-2.4-1.58-1.3.54-4.68-.29-1.96-1.43-4.84-1.77-1.1-.07-4.45-1.27-1.76 1.52-6.26-.24-5.31-3.85.21-9.28-2.05-3.5-4.1-.6-.7-2.5-2.4-.5-5.8 2.1-2.3 6.5-3.2 10-3.2 6.5-5 14.1-6.5 13.6-8.1 12.6-1.9 2.9-.8 8.6-1.3 6 2.71 3.5z",
+  PA: "M736.6 192.2l1.3-.5 5.7-5.5.7 6.9 33.5-6.5 36.9-7.8 2.3 2.3 3.1.4 2 5.6 2.4 1.9 2.8.4.1.1-2.6 3.2v3.1l-1.9 3.1-.2 1.9 1.3 1.3-.2 1.9-2.4 1.1 1 3.4.2 1.1 2.8.3.9 2.5 5.9 3.9v.4l-3.1 3-1.5 2.2-1.7 2.8-2.7 1.2-1.4.3-2.1 1.3-1.6 1.4-22.4 4.3L757 241l-11.3 1.4-3.9.7-5.1-22.4-4.3-25.9z",
+  RI: "M873.6 175.7l-.8-4.4-1.6-6 5.7-1.5 1.5 1.3 3.4 4.3 2.8 4.4-2.8 1.4-1.3-.2-1.1 1.8-2.4 1.9-2.8 1.1z",
+  SC: "M759 413.6l-2.1-1-1.9-5.6-2.5-2.3-2.5-.5-1.5-4.6-3-6.5-4.2-1.8-1.9-1.8-1.2-2.6-2.4-2-2.3-1.3-2.2-2.9-3.2-2.4-4.4-1.7-.4-1.4-2.3-2.8-.5-1.5-3.8-5.4-3.4.1-3.9-2.5-1.2-1.2-.2-1.4.6-1.6 2.7-1.3-.8-2 6.4-2.7 9.2-4.5 7.1-.9 16.4-.5 2.3 1.9 1.8 3.5 4.6-.8 12.6-1.5 2.7.8 12.5 7.4 10.1 8.3-5.3 5.4-2.6 6.1-.5 6.3-1.6.8-1.1 2.7-2.4.6-2.1 3.6-2.7 2.7-2.3 3.4-1.6.8-3.6 3.4-2.9.2 1 3.2-5 5.3-2.3 1.6z",
+  SD: "M471 181.1l-.9 3.2.4 3 2.6 2-1.2 5.4-1.8 4.1 1.5 3.3.7 1.1-1.3.1-.7-1.6-.6-2-3.3-1.8-4.8-1.5-2.5-1.3-2.9.1-3.9.4-3.8 1.2-5.3-3.8-2.7-2.4-10.9.8-41.5-2.4-35.6-2.2L354 162l2.8-34 .4-5 56.9 3.9 56.9 1.7v2.7l-1.3 1.5-2 1.5-.1 2.2 1.1 2.2 4.1 3.4.5 2.7v35.9z",
+  TN: "M670.8 359.6l-13.1 1.2-23.3 2.2-37.6 2.7-11.8.4.9-.6.9-4.5-1.2-3.6 3.9-2.3.4-2.5 1.2-4.3 3-9.5.5-5.6.3-.2 12.3-.2 13.6-.8.1-3.9 3.5-.1 30.4-3.3 54-5.2 10.3-1.5 7.6-.2 2.4-1.9 1.3.3-.1 3.3-.4 1.6-2.4 2.2-1.6 3.6-2-.4-2.4.9-2.2 3.3-1.4-.2-.8-1.2-1.1.4-4.3 4-.8 3.1-4.2 2.2-4.3 3.6-3.8 1.5-4.4 2.8-.6 3.6-2.5.5-2 1.7-.2 4.8z",
+  TX: "M282.8 425.6l37 3.6 29.3 1.9 7.4-97.7 54.4 2.4-1.7 23.3-1 18 .2 2 4.4 4.1 2 1.1h1.8l.5-1.2.7.9 2.4.2 1.1-.6v-.2l1 .5-.4 3.7 4.5.7 2.4.9 4.2.7 2.6 1.8 2.8-1.9 2.7.6 2.2 3.1.8.1v2.1l3.3 1.1 2.5-2.1 1.5.5 2.1.1.6 2.1 5.2 2 2.3-.5 1.9-4h.1l1.1 1.9 4.6.9 3.4 1.3 3.2 1 2.4-1.2.7-2.3h3.6l2.1 1 3-2h.4l.5 1.4h4.7l1.9-1.8 1.3.4 1.7 2.1 3.3 1.9 3.4 1 2.5 1.4 2.7 2 3.1-1.2 2.1.8.7 20 .7 9.5.6 4.1 2.6 4.4.9 4.5 4.2 5.9.3 3.1.6.8-.7 7.7-2.9 4.8 1.3 2.6-.5 2.4-.8 7.2-1.3 3 .3 4.2-5.6 1.6-9.9 4.5-1 1.9-2.6 1.9-2.1 1.5-1.3.8-5.7 5.3-2.7 2.1-5.3 3.2-5.7 2.4-6.3 3.4-1.8 1.5-5.8 3.6-3.4.6-3.9 5.5-4 .3-1 1.9 2.3 1.9-1.5 5.5-1.3 4.5-1.1 3.9-.8 4.5.8 2.4 1.8 7 1 6.1 1.8 2.7-1 1.5-3.1 1.9-5.7-3.9-5.5-1.1-1.3.5-3.2-.6-4.2-3.1-5.2-1.1-7.6-3.4-2.1-3.9-1.3-6.5-3.2-1.9-.6-2.3.6-.6.3-3.4-1.3-.6-.6-1 1.3-4.4-1.6-2.3-3.2-1.3-3.4-4.4-3.6-6.6-4.2-2.6.2-1.9-5.3-12.3-.8-4.2-1.8-1.9-.2-1.5-6-5.3-2.6-3.1v-1.1l-2.6-2.1-6.8-1.1-7.4-.6-3.1-2.3-4.5 1.8-3.6 1.5-2.3 3.2-1 3.7-4.4 6.1-2.4 2.4-2.6-1-1.8-1.1-1.9-.6-3.9-2.3v-.6l-1.8-1.9-5.2-2.1-7.4-7.8-2.3-4.7v-8.1l-3.2-6.5-.5-2.7-1.6-1-1.1-2.1-5-2.1-1.3-1.6-7.1-7.9-1.3-3.2-4.7-2.3-1.5-4.4-2.6-2.9-1.7-.5zm174.4 141.7l-.6-7.1-2.7-7.2-.6-7 1.5-8.2 3.3-6.9 3.5-5.4 3.2-3.6.6.2-4.8 6.6-4.4 6.5-2 6.6-.3 5.2.9 6.1 2.6 7.2.5 5.2.2 1.5z",
+  UT: "M228.4 305.9l24.6 3.6 1.9-13.7 7-50.5 2.3-22-32.2-3.5 2.2-13.1 1.8-10.6-34.7-6.1-12.5-2.5-10.6 52.9-5.4 30-3.3 15.4-1.7 9.2z",
+  VA: "M834.7 265.2l-.2 2.8-2.9 3.8-.4 4.6.5 3.4-1.8 5-2.2 1.9-1.5-4.6.4-5.4 1.6-4.2.7-3.3-.1-1.7zm-60.3 44.6l-38.6 5.6-4.8-.1-2.2-.3-2.5 1.9-7.3.1-10.3 1.6-6.7.6 4.1-2.6 4.1-2.3v-2.1l5.7-7.3 4.1-3.7 2.2-2.5 3.6 4.3 3.8.9 2.7-1 2-1.5 2.4 1.2 4.6-1.3 1.7-4.4 2.4.7 3.2-2.3 1.6.4 2.8-3.2.2-2.7-.8-1.2 4.8-10.5 1.8-5.2.5-4.7.7-.2 1.1 1.7 1.5 1.2 3.9-.2 1.7-8.1 3-.6.8-2.6 2.8-2.2 1.1-2.1 1.8-4.3.1-4.6 3.6 1.4 6.6 3.1.3-5.2 3.4 1.2-.6 2.9 8.6 3.1 1.4 1.8-.8 3.3-1.3 1.3-.5 1.7.5 2.4 2 1.3 3.9 1.4 2.9 1 4.9.9 2.2 2.1 3.2.4.9 1.2-.4 4.7 1.4 1.1-.5 1.9 1.2.8-.2 1.4-2.7-.1.1 1.6 2.3 1.5.1 1.4 1.8 1.8.5 2.5-2.6 1.4 1.6 1.5 5.8-1.7 3.7 6.2z",
+  VT: "M832.7 111.3l2.4 6.5.8 5.3-1 3.9 2.5 4.4.9 2.3-.7 2.6 3.3 1.5 2.9 10.8v5.3l11.5-2.1-1-1.1.6-1.9.2-4.3-1-1.4.2-4.7.8-9.3v-8.5l-1.1-1.8v-1.6l2.8-1.1 3.5-4.4v-3.6l-1.9-2.7-.3-5.79-26.1 6.79z",
+  WA: "M74.5 67.7l-2.3-4.3-4.1-.7-.4-2.4-2.5-.6-2.9-.5-1.8 1-2.3-2.9.3-2.9 2.7-.3 1.6-4-2.6-1.1.2-3.7 4.4-.6-2.7-2.7-1.5-7.1.6-2.9v-7.9l-1.8-3.2 2.3-9.4 2.1.5 2.4 2.9 2.7 2.6 3.2 1.9 4.5 2.1 3.1.6 2.9 1.5 3.4 1 2.3-.2V22l1.3-1.1 2.1-1.3.3 1.1.3 1.8-2.3.5-.3 2.1 1.8 1.5 1.1 2.4.6 1.9 1.5-.2.2-1.3-1-1.3-.5-3.2.8-1.8-.6-1.5V19l1.8-3.6-1.1-2.6L91.9 8l.3-.8 1.4-.8L98 7.9l9.7 2.7 8.6 1.9 20 5.7 23 5.7 15 3.49-4.8 17.56-4.5 20.83-3.4 16.25-.4 9.18-12.9-3.72-15.3-3.47-14.5.32-1.1-1.53-5.7 2.09-3.9-.42-2.6-1.79-1.7.65-4.15-.25-1.72-1.32-5.16-1.82-1.18-.16-4.8-1.39-1.92 1.65-5.65-.25-4.61-3.35zm9.6-55.4l2-.2.5 1.4 1.5-1.6h2.3l.8 1.5-1.5 1.7.6.8-.7 2-1.4.4s-.9.1-.9-.2c0-.3 1.5-2.6 1.5-2.6l-1.7-.6-.3 1.5-.7.6-1.5-2.3z",
+  WI: "M541.4 109.9l2.9.5 2.9-.6 7.4-3.2 2.9-1.9 2.1-.8 1.9 1.5-1.1 1.1-1.9 3.1-.6 1.9 1 .6 1.8-1 1.1-.2 2.7.8.6 1.1 1.1.2.6-1.1 4 5.3 8.2 1.2 8.2 2.2 2.6 1.1 12.3 2.6 1.6 2.3 3.6 1.2L609 138l1.6 1.4 1.5.9-1.1 2.3-1.8 1.6-2.1 4.7-1.3 2.4.2 1.8 1.5.3 1.1-1.9 1.5-.8.8-2.3 1.9-1.8 2.7-4 4.2-6.3.8-.5.3 1-.2 2.3-2.9 6.8-2.7 5.7-.5 3.2-.6 2.6.8 1.3-.2 2.7-1.9 2.4-.5 1.8.6 3.6.6 3.4-1.5 2.6-.8 2.9-1 3.1 1.1 2.4.6 6.1 1.6 4.5-.2 3-15.9 1.8-17.5 1H567l-.7-1.5-2.9-.4-2.6-1.3-2.3-3.7-.3-3.6 2-2.9-.5-1.4-2.1-2.2-.8-3.3-.6-6.8-2.1-2.5-7-4.5-3.8-5.4-3.4-1-2.2-2.8h-3.2l-2.9-3.3-.5-6.5.1-3.8 1.5-3.1-.8-3.2-2.5-2.8 1.8-5.4 5.2-3.8 1.6-1.9-.2-8.1.2-2.8 2.4-2.8z",
+  WV: "M758.9 254.3l5.8-6 2.6-.8 1.6-1.5 1.5-2.2 1.1.3 3.1-.2 4.6-3.6 1.5-.5 1.3 1 2.6 1.2 3 3-.4 4.3-5.4-2.6-4.8-1.8-.1 5.9-2.6 5.7-2.9 2.4-.8 2.3-3 .5-1.7 8.1-2.8.2-1.1-1-1.2-2-2.2.5-.5 5.1-1.8 5.1-5 11 .9 1.4-.1 2-2.2 2.5-1.6-.4-3.1 2.3-2.8-.8-1.8 4.9-3.8 1-2.5-1.3-2.5 1.9-2.3.7-3.2-.8-3.8-4.5-3.5-2.2-2.5-2.5-2.9-3.7-.5-2.3-2.8-1.7-.6-1.3-.2-5.6.3.1 2.4-.2 1.8-1V275l1.7-1.5.1-5.2.9-3.6 1.1-.7.4.3 1 1.1 1.7.5 1.1-1.3-1-3.1v-1.6l3.1-4.6 1.2-1.3 2 .5 2.6-1.8 3.1-3.4 2.4-4.1.2-5.6.5-4.8v-4.9l-1.1-3 .9-1.3.8-.7 4.3 19.3 4.3-.8 11.2-1.3z",
+  WY: "M353 161.9l-1.5 25.4-4.4 44-2.7-.3-83.3-9.1-27.9-3 2-12 6.9-41 3.8-24.2 1.3-11.2 48.2 7 59.1 6.5z",
+  DC: "M807,260 l-6.26,-3.18 -5.97,3.6 1.09,-6.93 -5.27,-4.56 6.93,-1.11 2.71,-6.42 3.19,6.25 6.94,0.59 -4.96,4.97z"
+};
+
+// for EV coordinates
+const WIKI_2012_LABELS = {
+  large: [
+    { id: "AK", x: 110, y: 504, cx: 155, cy: 504 },
+    { id: "HI", x: 261, y: 565, cx: 300, cy: 575 },
+    { id: "WA", x: 105, y: 62,  cx: 145, cy: 62  },
+    { id: "OR", x: 88,  y: 136, cx: 126, cy: 136 },
+    { id: "CA", x: 55,  y: 298, cx: 102, cy: 298 },
+    { id: "NV", x: 120, y: 242, cx: 156, cy: 242 },
+    { id: "AZ", x: 182, y: 368, cx: 225, cy: 368 },
+    { id: "UT", x: 209, y: 265, cx: 245, cy: 265 },
+    { id: "ID", x: 183, y: 162, cx: 219, cy: 162 },
+    { id: "MT", x: 270, y: 100, cx: 306, cy: 100 },
+    { id: "WY", x: 290, y: 191, cx: 326, cy: 191 },
+    { id: "CO", x: 311, y: 283, cx: 349, cy: 283 },
+    { id: "NM", x: 290, y: 381, cx: 328, cy: 381 },
+    { id: "TX", x: 410, y: 458, cx: 465, cy: 449 },
+    { id: "OK", x: 451, y: 370, cx: 488, cy: 370 },
+    { id: "KS", x: 434, y: 303, cx: 470, cy: 303 },
+    { id: "NE", x: 411, y: 232, cx: 450, cy: 223 },
+    { id: "SD", x: 405, y: 170, cx: 441, cy: 170 },
+    { id: "ND", x: 405, y: 103, cx: 441, cy: 103 },
+    { id: "MN", x: 484, y: 129, cx: 528, cy: 129 },
+    { id: "WI", x: 561, y: 163, cx: 604, cy: 163 },
+    { id: "IL", x: 579, y: 261, cx: 622, cy: 261 },
+    { id: "IA", x: 513, y: 224, cx: 550, cy: 224 },
+    { id: "MO", x: 525, y: 306, cx: 569, cy: 306 },
+    { id: "AR", x: 534, y: 384, cx: 570, cy: 384 },
+    { id: "LA", x: 536, y: 452, cx: 572, cy: 452 },
+    { id: "MS", x: 587, y: 428, cx: 622, cy: 428 },
+    { id: "AL", x: 641, y: 422, cx: 676, cy: 422 },
+    { id: "GA", x: 697, y: 419, cx: 740, cy: 419 },
+    { id: "FL", x: 743, y: 505, cx: 787, cy: 505 },
+    { id: "SC", x: 745, y: 380, cx: 781, cy: 380 },
+    { id: "NC", x: 763, y: 342, cx: 808, cy: 342 },
+    { id: "TN", x: 633, y: 353, cx: 677, cy: 353 },
+    { id: "KY", x: 666, y: 311, cx: 702, cy: 311 },
+    { id: "IN", x: 630, y: 262, cx: 673, cy: 262 },
+    { id: "MI", x: 645, y: 193, cx: 688, cy: 193 },
+    { id: "OH", x: 685, y: 248, cx: 728, cy: 248 },
+    { id: "WV", x: 730, y: 281, cx: 765, cy: 281 },
+    { id: "VA", x: 767, y: 294, cx: 811, cy: 294 },
+    { id: "PA", x: 764, y: 220, cx: 808, cy: 220 },
+    { id: "NY", x: 798, y: 167, cx: 842, cy: 167 },
+    { id: "ME", x: 884, y: 90,  cx: 889, cy: 66  }
+  ],
+  small: [
+    { id: "NH", x: 800, y: 58,  cx: 866, cy: 50  },
+    { id: "VT", x: 790, y: 82,  cx: 856, cy: 74  },
+    { id: "MA", x: 927, y: 164, cx: 1002, cy: 156 },
+    { id: "RI", x: 925, y: 199, cx: 990, cy: 191 },
+    { id: "CT", x: 918, y: 228, cx: 985, cy: 220 },
+    { id: "NJ", x: 898, y: 260, cx: 974, cy: 252 },
+    { id: "DE", x: 891, y: 284, cx: 958, cy: 276 },
+    { id: "MD", x: 883, y: 305, cx: 960, cy: 297 },
+    { id: "DC", x: 864, y: 327, cx: 932, cy: 319 }
+  ]
+};
+
+// 2008 baseline winners for checking
+const BASELINE_2008_WINNERS = {
+  AL: 17, AK: 17, AZ: 17, AR: 17, CA: 16, CO: 16, CT: 16, DE: 16, FL: 16, GA: 17,
+  HI: 16, ID: 17, IL: 16, IN: 16, IA: 16, KS: 17, KY: 17, LA: 17, ME: 16, MD: 16,
+  MA: 16, MI: 16, MN: 16, MS: 17, MO: 17, MT: 17, NE: 17, NV: 16, NH: 16, NJ: 16,
+  NM: 16, NY: 16, NC: 16, ND: 17, OH: 16, OK: 17, OR: 16, PA: 16, RI: 16, SC: 17,
+  SD: 17, TN: 17, TX: 17, UT: 17, VT: 16, VA: 16, WA: 16, WV: 17, WI: 16, WY: 17,
+  DC: 16, "ME-01": 16, "ME-02": 16, "NE-01": 17, "NE-02": 16, "NE-03": 17
+};
+
+function generateElectionWikiSlide() {
+  const E = campaignTrail_temp;
+  const cacheKey = `wiki2012_${window.CONTINGENT || "normal"}_${E.running_mate_id}_${window.opName}`;
+  if (window.generatedElectionWikiCache[cacheKey]) {
+    return window.generatedElectionWikiCache[cacheKey];
+  }
+
+  const answers = new Set(E.player_answers || []);
+  const stateMapByPk = new Map((E.states_json || []).map(s => [s.pk, s.fields]));
+
+  // assemble candidate metadata
+  const rmId = Number(E.running_mate_id || 30);
+  const demVP = WIKI_ELECTION_ASSETS.obamaVPs[rmId] || WIKI_ELECTION_ASSETS.obamaVPs[30];
+
+  const gopFullName = (window.opName && String(window.opName).trim()) || "Mitt Romney";
+  const gopLast = gopFullName.split(/\s+/).pop();
+  const gopMeta = WIKI_ELECTION_ASSETS.gopNominees[gopFullName] || WIKI_ELECTION_ASSETS.gopNominees["Mitt Romney"];
+  const gopVPName = (window.vpName && String(window.vpName).trim()) || "Paul Ryan";
+  const gopVPMeta = WIKI_ELECTION_ASSETS.gopVPStates[gopVPName] || { homeState: "Wisconsin", title: "Republican nominee" };
+
+  const cand18Json = (E.candidate_json || []).find(c => c.pk === 18);
+  const rightName = (window.rightNomineeName && String(window.rightNomineeName).trim()) ||
+    (cand18Json ? `${cand18Json.fields.first_name} ${cand18Json.fields.last_name}`.trim() : "Gary Johnson");
+  const rightMeta = WIKI_ELECTION_ASSETS.thirdParty[rightName] || WIKI_ELECTION_ASSETS.thirdParty["Gary Johnson"];
+  const rightVP = window.rightVPName || rightMeta.defaultVP;
+
+  const cand19Json = (E.candidate_json || []).find(c => c.pk === 19);
+  const leftName = (window.leftNomineeName && String(window.leftNomineeName).trim()) ||
+    (cand19Json ? `${cand19Json.fields.first_name} ${cand19Json.fields.last_name}`.trim() : "Jill Stein");
+  const leftMeta = WIKI_ELECTION_ASSETS.thirdParty[leftName] || WIKI_ELECTION_ASSETS.thirdParty["Jill Stein"];
+  const leftVP = window.leftVPName || leftMeta.defaultVP;
+
+  const candidateProfiles = {
+    16: {
+      id: 16,
+      name: "Barack Obama",
+      lastName: "Obama",
+      party: "Democratic",
+      homeState: "Illinois",
+      title: "incumbent president",
+      runningMate: demVP.name,
+      runningMateTitle: demVP.title,
+      runningMateState: demVP.homeState,
+      img: WIKI_ELECTION_ASSETS.obama.img,
+      color: WIKI_ELECTION_ASSETS.parties.Democratic.color,
+      mapColor: WIKI_ELECTION_ASSETS.parties.Democratic.mapColor
+    },
+    17: {
+      id: 17,
+      name: gopFullName,
+      lastName: gopLast,
+      party: "Republican",
+      homeState: gopMeta.homeState,
+      title: gopMeta.title,
+      runningMate: gopVPName,
+      runningMateTitle: gopVPMeta.title,
+      runningMateState: gopVPMeta.homeState,
+      img: gopMeta.img,
+      color: WIKI_ELECTION_ASSETS.parties.Republican.color,
+      mapColor: WIKI_ELECTION_ASSETS.parties.Republican.mapColor
+    },
+    18: {
+      id: 18,
+      name: rightName,
+      lastName: rightName.split(/\s+/).pop(),
+      party: rightMeta.party,
+      homeState: rightMeta.homeState,
+      title: rightMeta.title,
+      runningMate: rightVP,
+      runningMateTitle: "",
+      runningMateState: rightMeta.vpState,
+      img: rightMeta.img,
+      color: rightMeta.color,
+      mapColor: rightMeta.mapColor
+    },
+    19: {
+      id: 19,
+      name: leftName,
+      lastName: leftName.split(/\s+/).pop(),
+      party: leftMeta.party,
+      homeState: leftMeta.homeState,
+      title: leftMeta.title,
+      runningMate: leftVP,
+      runningMateTitle: "",
+      runningMateState: leftMeta.vpState,
+      img: leftMeta.img,
+      color: leftMeta.color,
+      mapColor: leftMeta.mapColor
+    }
+  };
+
+  // tally overall and per-state results
+  const overallTotals = {
+    16: { ev: 0, pv: 0, states: 0, dc: false, splitDistricts: [] },
+    17: { ev: 0, pv: 0, states: 0, dc: false, splitDistricts: [] },
+    18: { ev: 0, pv: 0, states: 0, dc: false, splitDistricts: [] },
+    19: { ev: 0, pv: 0, states: 0, dc: false, splitDistricts: [] }
+  };
+
+  (E.final_overall_results || []).forEach(r => {
+    if (overallTotals[r.candidate]) {
+      overallTotals[r.candidate].ev = r.electoral_votes || 0;
+      overallTotals[r.candidate].pv = r.popular_votes || 0;
+    }
+  });
+
+  const totalPopularVotes = Object.values(overallTotals).reduce((sum, t) => sum + t.pv, 0) || 1;
+  Object.values(overallTotals).forEach(t => {
+    t.pct = (t.pv / totalPopularVotes) * 100;
+  });
+
+  // parse state-by-state winners and EV splits
+  const stateBreakdown = {}; // abbr -> { evByCand: {id: ev}, winnerId, pluralWinnerId, totalEV }
+  const DISTRICT_PKS = new Set([1051, 1052, 1053, 1054, 1055]);
+  const flipsToDem = [];
+  const flipsToRep = [];
+  const flipsToThird = [];
+
+  (E.final_state_results || []).forEach(sr => {
+    const sf = stateMapByPk.get(sr.state);
+    if (!sf) return;
+    const abbr = sf.abbr;
+    const sortedRes = [...(sr.result || [])].sort(
+      (a, b) => (b.electoral_votes - a.electoral_votes) || (b.votes - a.votes)
+    );
+    const topCand = sortedRes[0]?.candidate;
+    const voteLeader = [...(sr.result || [])].sort((a, b) => b.votes - a.votes)[0]?.candidate;
+
+    const evByCand = {};
+    (sr.result || []).forEach(r => {
+      if ((r.electoral_votes || 0) > 0) {
+        evByCand[r.candidate] = (evByCand[r.candidate] || 0) + r.electoral_votes;
+      }
+    });
+
+    stateBreakdown[abbr] = {
+      pk: sr.state,
+      name: sf.name,
+      abbr,
+      totalEV: sf.electoral_votes,
+      winnerId: topCand,
+      voteLeader,
+      evByCand,
+      marginPct: sortedRes.length >= 2
+        ? ((sortedRes[0].votes - sortedRes[1].votes) / Math.max(1, sortedRes.reduce((s, x) => s + (x.votes || 0), 0))) * 100
+        : 100
+    };
+
+    // track state/district count & flips vs 2008
+    if (!DISTRICT_PKS.has(sr.state)) {
+      if (abbr === "DC") {
+        if (overallTotals[voteLeader]) overallTotals[voteLeader].dc = true;
+      } else {
+        if (overallTotals[voteLeader]) overallTotals[voteLeader].states += 1;
+      }
+    }
+
+    const base2008 = BASELINE_2008_WINNERS[abbr];
+    if (base2008 && voteLeader && voteLeader !== base2008) {
+      const label = abbr === "ME-01" ? "Maine's 1st congressional district"
+        : abbr === "ME-02" ? "Maine's 2nd congressional district"
+        : abbr === "NE-01" ? "Nebraska's 1st congressional district"
+        : abbr === "NE-02" ? "Nebraska's 2nd congressional district"
+        : abbr === "NE-03" ? "Nebraska's 3rd congressional district"
+        : sf.name;
+      if (voteLeader === 16) flipsToDem.push(label);
+      else if (voteLeader === 17) flipsToRep.push(label);
+      else flipsToThird.push({ state: label, cand: candidateProfiles[voteLeader] });
+    }
+  });
+
+  // merge ME and NE district EVs into the map displays
+  const mergeDistricts = (parentAbbr, districtAbbrs) => {
+    const parent = stateBreakdown[parentAbbr];
+    if (!parent) return;
+    const combined = { ...parent.evByCand };
+    districtAbbrs.forEach(dAbbr => {
+      const d = stateBreakdown[dAbbr];
+      if (!d) return;
+      Object.entries(d.evByCand).forEach(([cid, ev]) => {
+        combined[cid] = (combined[cid] || 0) + ev;
+      });
+      if (d.winnerId && d.winnerId !== parent.voteLeader && overallTotals[d.winnerId]) {
+        overallTotals[d.winnerId].splitDistricts.push(dAbbr);
+      }
+    });
+    parent.combinedEvByCand = combined;
+  };
+  mergeDistricts("ME", ["ME-01", "ME-02"]);
+  mergeDistricts("NE", ["NE-01", "NE-02", "NE-03"]);
+
+  // format "States carried" string
+  const formatStatesCarried = (t) => {
+    let parts = [String(t.states)];
+    if (t.dc) parts.push("DC");
+    if (t.splitDistricts.length > 0) {
+      parts = parts.concat(t.splitDistricts);
+    }
+    return parts.join(" + ");
+  };
+
+  // determine winner, contingent outcome, & infobox candidates
+  const sortedByEV = [16, 17, 18, 19]
+    .map(id => ({ ...candidateProfiles[id], ...overallTotals[id] }))
+    .sort((a, b) => (b.ev - a.ev) || (b.pv - a.pv));
+
+  const topEV = sortedByEV[0].ev;
+  const isContingent = topEV < 270;
+  let contingentWinnerId = null;
+
+  if (isContingent && window.CONTINGENT) {
+    // 1: Pelosi, 3: GOP Moderates, 4: Barackstuck -> Obama; 2: Blue Dog betrayal -> Republican
+    contingentWinnerId = (window.CONTINGENT === 2) ? 17 : 16;
+  }
+
+  const electedCandidate = isContingent
+    ? (contingentWinnerId ? candidateProfiles[contingentWinnerId] : null)
+    : sortedByEV[0];
+
+  // infobox should include top 2 by EV/PV, plus any 3rd/4th party who won >= 1 EV or >= 5% PV
+  const infoboxCandidates = sortedByEV.filter((c, idx) => idx < 2 || c.ev > 0 || c.pct >= 5.0);
+  // ensure contingent winner is always in infobox if tie occurred
+  if (contingentWinnerId && !infoboxCandidates.some(c => c.id === contingentWinnerId)) {
+    const cw = sortedByEV.find(c => c.id === contingentWinnerId);
+    if (cw) infoboxCandidates.push(cw);
+  }
+
+  // candidates who earned at least 1 EV
+  const legendCandidates = sortedByEV.filter((c, idx) => idx < 2 || c.ev > 0);
+  
+  // crazy stuff
+  function svgToBase64DataUri(svgString) {
+    const bytes = new TextEncoder().encode(svgString);
+    let binary = "";
+    for (let i = 0; i < bytes.length; i++) {
+      binary += String.fromCharCode(bytes[i]);
+    }
+    return "data:image/svg+xml;base64," + btoa(binary);
+  }
+
+  // build SVG map
+  function buildDynamicSVG() {
+    let pathsHtml = "";
+    let labelsLargeHtml = "";
+    let labelsSmallHtml = "";
+    let splitCirclesHtml = "";
+    let splitTextHtml = "";
+	
+	// render all 50 states + DC
+    Object.entries(WIKI_2012_SVG_PATHS).forEach(([abbr, d]) => {
+      const sb = stateBreakdown[abbr];
+      const winnerId = sb ? (sb.voteLeader || sb.winnerId) : 17;
+      const fill = candidateProfiles[winnerId]?.mapColor || "#CCCCCC";
+      const strokeAttr = abbr === "DC" ? ` stroke="#FFFFFF"` : "";
+      pathsHtml += `<path id="${abbr}" d="${d}" fill="${fill}"${strokeAttr}/>\n`;
+    });
+
+    const getDisplayDist = (abbr) => {
+      const sb = stateBreakdown[abbr];
+      if (!sb) return [];
+      const source = sb.combinedEvByCand || sb.evByCand || {};
+      return Object.entries(source)
+        .map(([cid, ev]) => ({ cid: Number(cid), ev }))
+        .filter(x => x.ev > 0)
+        .sort((a, b) => {
+          if (a.cid === sb.voteLeader) return -1;
+          if (b.cid === sb.voteLeader) return 1;
+          return b.ev - a.ev;
+        });
+    };
+
+    // large states (interior numbers + split circles)
+    WIKI_2012_LABELS.large.forEach(cfg => {
+      const dist = getDisplayDist(cfg.id);
+      const totalEV = stateBreakdown[cfg.id]?.totalEV || "";
+      if (dist.length <= 1) {
+        const val = dist[0]?.ev || totalEV;
+        labelsLargeHtml += `<text id="${cfg.id}n" x="${cfg.x}" y="${cfg.y}">${val}</text>\n`;
+      } else { // if state is split (e.g. ME, NE, or the other election modes)
+        const primary = dist[0];
+        const secondary = dist.slice(1);
+        const mainX = cfg.id === "ME" ? 874 : (cfg.id === "NE" ? 393 : cfg.x - 14);
+        const mainY = cfg.id === "ME" ? 110 : cfg.y;
+        labelsLargeHtml += `<text id="${cfg.id}n" x="${mainX}" y="${mainY}">${primary.ev}</text>\n`;
+
+        secondary.forEach((sec, idx) => {
+          const cx = (cfg.id === "ME" && idx === 0) ? 889 : (cfg.cx + idx * 31);
+          const cy = (cfg.id === "ME" && idx === 0) ? 66 : cfg.cy;
+          const fill = candidateProfiles[sec.cid]?.mapColor || "#CCCCCC";
+          splitCirclesHtml += `<circle id="${cfg.id}-S${idx + 1}" cx="${cx}" cy="${cy}" r="14" fill="${fill}"/>\n`;
+          splitTextHtml += `<text id="${cfg.id}-S${idx + 1}n" x="${cx}" y="${cy + 9}" text-anchor="middle">${sec.ev}</text>\n`;
+        });
+      }
+    });
+
+    // if state is split (e.g. ME, NE, or the other election modes)
+    WIKI_2012_LABELS.small.forEach(cfg => {
+      const dist = getDisplayDist(cfg.id);
+      const totalEV = stateBreakdown[cfg.id]?.totalEV || "";
+      if (dist.length <= 1) {
+        const val = dist[0]?.ev || totalEV;
+        labelsSmallHtml += `<text id="${cfg.id}n" x="${cfg.x}" y="${cfg.y}">${cfg.id} ${val}</text>\n`;
+      } else {
+        const primary = dist[0];
+        const secondary = dist.slice(1);
+        labelsSmallHtml += `<text id="${cfg.id}n" x="${cfg.x}" y="${cfg.y}">${cfg.id} ${primary.ev}</text>\n`;
+        secondary.forEach((sec, idx) => {
+          const cx = cfg.cx + idx * 30;
+          const cy = cfg.cy;
+          const fill = candidateProfiles[sec.cid]?.mapColor || "#CCCCCC";
+          splitCirclesHtml += `<circle id="${cfg.id}-S${idx + 1}" cx="${cx}" cy="${cy}" r="12" fill="${fill}"/>\n`;
+          splitTextHtml += `<text id="${cfg.id}-S${idx + 1}n" x="${cx}" y="${cy + 7}" font-size="18" text-anchor="middle">${sec.ev}</text>\n`;
+        });
+      }
+    });
+
+    // legend
+    const isStandardTwoWay = legendCandidates.length <= 2;
+    const rectX = isStandardTwoWay ? 828 : 818;
+    const textX = isStandardTwoWay ? 855 : 845;
+    const legendFontSize = isStandardTwoWay ? 28 : 22;
+    const startRectY = isStandardTwoWay ? 406 : (legendCandidates.length === 3 ? 390 : 374);
+    const startTextY = isStandardTwoWay ? 425 : (startRectY + 17.5);
+    const stepY = 33;
+
+    let legendRectsHtml = "";
+    let legendLargeTextHtml = "";
+    let legendSmallTextHtml = "";
+
+    legendCandidates.forEach((c, idx) => {
+      const yRect = startRectY + idx * stepY;
+      const yText = startTextY + idx * stepY;
+      const labelId = c.id === 16 ? "DemL" : (c.id === 17 ? "RepL" : `Third${c.id}L`);
+      const rectId = c.id === 16 ? "Dem" : (c.id === 17 ? "Rep" : `Third${c.id}`);
+
+      legendRectsHtml += `<rect id="${rectId}" x="${rectX}" y="${yRect}" height="19" width="19" fill="${c.mapColor}" stroke="#000000" stroke-width="0.8"/>\n`;
+      if (isStandardTwoWay) {
+        legendLargeTextHtml += `<text id="${labelId}" x="${textX}" y="${yText}">${c.lastName}</text>\n`;
+      } else {
+        legendSmallTextHtml += `<text id="${labelId}" x="${textX}" y="${yText}">${c.lastName}</text>\n`;
+      }
+    });
+
+    const splitGroupHtml = splitCirclesHtml ? `<g id="statesplit">\n${splitCirclesHtml}</g>\n` : "";
+    const splitTextGroupHtml = splitTextHtml ? `<g font-size="25">\n${splitTextHtml}</g>\n` : "";
+
+    const svgMarkup = `<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+	<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="593" viewBox="0 0 1020 593">
+	<title>2012 US presidential election results</title>
+	<g id="outlines">
+	${pathsHtml}</g>
+	${splitGroupHtml}<g id="text" font-family="Helvetica Neue, Arial, sans-serif" font-weight="bold" fill="#000000">
+	  <g font-size="28">
+	${labelsLargeHtml}${legendLargeTextHtml}  </g>
+	${splitTextGroupHtml}  <g font-size="22">
+	${labelsSmallHtml}${legendSmallTextHtml}  </g>
+	</g>
+	<g>
+	${legendRectsHtml}</g>
+	<path id="lines" d="M844,62l13,29 M832,86l8,17 M889,153l34,3 M882,178l41,12 M866,184l51,33 M845,230l50,22 M837,250l51,26 M833,261l46,33 M800,251l61,61" stroke="#000000" stroke-width="1.6"/>
+	<path id="frames" fill="none" stroke="#A9A9A9" stroke-width="2" d="M215,493v55l36,45 M0,425h147l68,68h85l54,54v46"/>
+	</svg>`;
+
+    return svgToBase64DataUri(svgMarkup);
+  }
+
+  // build article lede
+  const link = (txt) => `<a href="#" onclick="return false;">${txt}</a>`;
+  const fmtList = (arr) => {
+    if (!arr || arr.length === 0) return "";
+    if (arr.length === 1) return arr[0];
+    if (arr.length === 2) return `${arr[0]} and ${arr[1]}`;
+    return `${arr.slice(0, -1).join(", ")}, and ${arr[arr.length - 1]}`;
+  };
+
+  const obamaStats = overallTotals[16];
+  const gopStats = overallTotals[17];
+  const rightStats = overallTotals[18];
+  const leftStats = overallTotals[19];
+
+  // P1 = outcome, tickets, and notable third-party thresholds
+  let para1 = `The ${link("2012 United States presidential election")} was the 57th quadrennial ${link("presidential election")}, held on Tuesday, November 6, 2012. `;
+
+  const demTicketDesc = `the ${link("Democratic")} ticket of incumbent ${link("President")} ${link("Barack Obama")} and ${demVP.title} ${link(demVP.name)}`;
+  const gopTicketDesc = `the ${link("Republican")} ticket of ${gopMeta.title} ${link(gopFullName)} and ${gopVPMeta.title} ${link(gopVPName)}`;
+
+  if (isContingent) {
+    para1 += `No candidate secured the required majority of 270 electoral votes, as Obama and ${gopLast} finished in an Electoral College deadlock with ${obamaStats.ev} and ${gopStats.ev} electoral votes, respectively` +
+      ((rightStats.ev > 0 || leftStats.ev > 0) ? ` alongside third-party electoral votes` : ``) +
+      `. Triggering a ${link("contingent election")} in the ${link("House of Representatives")} under the ${link("Twelfth Amendment")} for the first time since ${link("1824")}, `;
+    if (window.CONTINGENT === 1) {
+      para1 += `Obama was narrowly re-elected after House Speaker ${link("Nancy Pelosi")} brokered defections among moderate Republicans.`;
+    } else if (window.CONTINGENT === 2) {
+      para1 += `a coalition of conservative ${link("Blue Dog Democrats")} broke ranks with the president and joined House Republicans to elect ${gopLast} as the 45th president.`;
+    } else if (window.CONTINGENT === 3) {
+      para1 += `a bloc of moderate Republicans negotiated a governing compromise with the White House to return Obama to office.`;
+    } else if (window.CONTINGENT === 4) {
+      para1 += `Obama retained the presidency following a chaotic and highly publicized behind-the-scenes negotiation on Capitol Hill.`;
+    } else {
+      para1 += `the House convened in January 2013 to resolve the impasse.`;
+    }
+  } else if (sortedByEV[0].id === 16) {
+    para1 += `Incumbent ${link("Democratic")} president ${link("Barack Obama")} and his running mate, ${demVP.title} ${link(demVP.name)}, were re-elected to a second term, defeating ${gopTicketDesc}.`;
+  } else if (sortedByEV[0].id === 17) {
+    para1 += `${gopTicketDesc.charAt(0).toUpperCase() + gopTicketDesc.slice(1)} defeated ${demTicketDesc}.`;
+  } else {
+    const win3rd = sortedByEV[0];
+    para1 += `In an unprecedented upset, the ${link(win3rd.party)} ticket of ${win3rd.title} ${link(win3rd.name)} and running mate ${link(win3rd.runningMate)} defeated both ${demTicketDesc} and ${gopTicketDesc}.`;
+  }
+
+  // note third/fourth party performance if they won EVs or >4% PV
+  const notableThirdParties = [
+    { stats: rightStats, prof: candidateProfiles[18] },
+    { stats: leftStats, prof: candidateProfiles[19] }
+  ].filter(x => x.stats.ev > 0 || x.stats.pct >= 4.0);
+
+  if (notableThirdParties.length > 0 && sortedByEV[0].id <= 17) {
+    const tpPhrases = notableThirdParties.map(x =>
+      `${link(x.prof.party)} nominee ${link(x.prof.name)} (${x.stats.pct.toFixed(1)}%` +
+      (x.stats.ev > 0 ? ` and ${x.stats.ev} electoral ${x.stats.ev === 1 ? "vote" : "votes"}` : "") + `)`
+    );
+    const anyEV = notableThirdParties.some(x => x.stats.ev > 0);
+    para1 += ` The election also featured a major third-party showing by ${fmtList(tpPhrases)}, marking the first time since ${anyEV ? link("1968") : link("1996")} that a third-party ticket ${anyEV ? "won pledged electoral votes" : "surpassed 4% of the national popular vote"}.`;
+  }
+
+  // P2 = primaries & conventions (plus Biden replacement, if true, & GOP nominee!)
+  let para2 = `As the incumbent president, Obama secured the Democratic nomination with no serious opposition. `;
+  if (rmId !== 30) {
+    para2 += `However, in a shakeup at the ${link("Democratic National Convention")} in ${link("Charlotte")}, Obama dropped incumbent vice president ${link("Joe Biden")} from the ticket in favor of ${demVP.title} ${link(demVP.name)}. `;
+  }
+  para2 += gopMeta.primaryNote;
+
+  // P3 = campaign issues, pivots, debates, and October surprises
+  const campaignPoints = [];
+  campaignPoints.push(`focused heavily on domestic issues, including the recovery from the ${link("Great Recession")}, the looming ${link("fiscal cliff")}, and the future of the ${link("Affordable Care Act")}`);
+  if (answers.has(88)) {
+    campaignPoints.push(`saw Obama unexpectedly break with his party's platform by reaffirming his opposition to same-sex marriage`);
+  } else if (answers.has(85)) {
+    campaignPoints.push(`featured Obama's historic endorsement of ${link("same-sex marriage")}`);
+  }
+  if (answers.has(166)) {
+    campaignPoints.push(`included criticism from Obama himself over aspects of his own signature health care law`);
+  }
+  if (answers.has(21551) || answers.has(21555) || answers.has(21534)) {
+    campaignPoints.push(`featured a series of sharp exchanges during the ${link("presidential debates")}`);
+  }
+  if (answers.has(21255) || answers.has(1736)) {
+    campaignPoints.push(`was interrupted in its final days by ${link("Hurricane Sandy")}, during which Obama suspended campaigning to coordinate federal disaster relief alongside New Jersey governor ${link("Chris Christie")}`);
+  }
+  if ((window.wasntme || 0) >= 1) {
+    campaignPoints.push(`included an aggressive youth-turnout drive backed by entertainer ${link("Sean Combs")}`);
+  }
+  let para3 = `The general election campaign ${campaignPoints[0]}. Foreign policy also drew scrutiny following the ${link("death of Osama bin Laden")}, the drawdown of U.S. forces in Afghanistan, and the ${link("Benghazi attack")}.`;
+  if (campaignPoints.length > 1) {
+    para3 += ` Notably, the race ${fmtList(campaignPoints.slice(1))}.`;
+  }
+
+  // P4 = margins, PV vs. EV, and 2008-to-2012 Flips
+  const winnerObj = electedCandidate || sortedByEV[0];
+  const runnerUpObj = sortedByEV.find(c => c.id !== winnerObj.id) || sortedByEV[1];
+  const winnerPVLeader = [...sortedByEV].sort((a, b) => b.pv - a.pv)[0];
+
+  let para4 = "";
+  if (isContingent) {
+    para4 += `In the popular vote, ${winnerPVLeader.name} finished ahead with ${winnerPVLeader.pct.toFixed(1)}% (${winnerPVLeader.pv.toLocaleString()} votes)`;
+    const secondPV = [...sortedByEV].sort((a, b) => b.pv - a.pv)[1];
+    para4 += ` to ${secondPV.name}'s ${secondPV.pct.toFixed(1)}% (${secondPV.pv.toLocaleString()} votes), while the Electoral College ended without a 270-vote majority.`;
+  } else {
+    para4 += `${winnerObj.lastName} won a ${winnerObj.ev >= 365 ? "decisive" : (winnerObj.ev >= 300 ? "comfortable" : "narrow")} victory in the Electoral College, capturing ${winnerObj.ev} electoral votes and ${winnerObj.pct.toFixed(1)}% of the popular vote compared to ${runnerUpObj.lastName}'s ${runnerUpObj.ev} electoral votes and ${runnerUpObj.pct.toFixed(1)}%.`;
+    if (winnerObj.id !== winnerPVLeader.id) {
+      para4 += ` Because ${runnerUpObj.lastName} won the national popular vote, this marked the fourth election in U.S. history (and second since ${link("2000")}) in which the winning candidate lost the popular vote.`;
+    }
+  }
+
+  const flipClauses = [];
+  if (flipsToRep.length > 0) {
+    flipClauses.push(`${gopLast} flipped ${fmtList(flipsToRep)} back into the Republican column`);
+  }
+  if (flipsToDem.length > 0) {
+    flipClauses.push(`Obama picked up ${fmtList(flipsToDem)} after they had voted Republican in 2008`);
+  }
+  if (flipsToThird.length > 0) {
+    flipClauses.push(`${fmtList(flipsToThird.map(f => `${f.cand.name} carried ${f.state}`))}`);
+  }
+  if (flipClauses.length > 0) {
+    para4 += ` Compared to 2008, ${fmtList(flipClauses)}.`;
+  } else {
+    para4 += ` The electoral map largely mirrored 2008, with every state and congressional district voting for the same party as in the previous election.`;
+  }
+
+  // infobox HTML
+  const totalVEP2012 = 222400000; // voting-eligible baseline
+  const turnoutPct = Math.min(99.9, Math.max(10.0, (totalPopularVotes / totalVEP2012) * 100));
+  const turnoutDiff = turnoutPct - 61.6; // 2008 turnout was 61.6%
+  const turnoutUp = turnoutDiff >= 0;
+  const turnoutIcon = turnoutUp
+    ? `<span title="Increase" style="color:#00af89; font-size:10px; line-height:1;">▲</span>`
+    : `<span title="Decrease" style="color:#dd3333; font-size:10px; line-height:1;">▼</span>`;
+  const turnoutHtml = `${turnoutPct.toFixed(1)}% (${turnoutIcon} ${Math.abs(turnoutDiff).toFixed(1)} ${link("pp")})`;
+
+  const colCount = infoboxCandidates.length;
+  const infoboxWidth = colCount >= 4 ? "410px" : (colCount === 3 ? "370px" : "348px");
+  const portraitWidth = colCount >= 4 ? "86" : (colCount === 3 ? "102" : "136");
+  const portraitHeight = colCount >= 4 ? "115" : (colCount === 3 ? "136" : "180");
+
+  // determine winner IDs for bolding (EV winner + PV winner if split)
+  const evWinnerId = electedCandidate ? electedCandidate.id : sortedByEV[0].id;
+  const pvWinnerId = [...sortedByEV].sort((a, b) => b.pv - a.pv)[0].id;
+  const maybeBold = (cond, htmlStr) => (cond ? `<b>${htmlStr}</b>` : htmlStr);
+
+  // colors!
+  const getBarColor = (c) => (c.id === 16 ? "#0044C9" : c.color);
+
+  const portraitCells = infoboxCandidates.map(c => `
+    <td class="notheme" style="text-align:center; border-bottom:6px solid ${getBarColor(c)}; padding:2px 3px 0 3px;">
+      <img src="${c.img}" alt="${c.name}" width="${portraitWidth}" height="${portraitHeight}" style="width:${portraitWidth}px; height:${portraitHeight}px; object-fit:cover; object-position:top; display:block; margin:0 auto;" onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/8/89/Portrait_Placeholder.png'">
+    </td>
+  `).join("");
+
+  const renderCandRow = (labelHtml, cellFn) => `
+    <tr>
+      <th style="width:75px; text-align:left; vertical-align:top;">${labelHtml}</th>
+      ${infoboxCandidates.map(c => `<td style="width:75px; text-align:center; vertical-align:top;">${cellFn(c)}</td>`).join("")}
+    </tr>
+  `;
+
+  // map caption
+  const mapLegendSentences = legendCandidates.map((c, idx) => {
+    const rmLast = (c.runningMate || "").split(/\s+/).pop();
+    const ticketText = rmLast ? `${c.lastName}/${rmLast}` : c.lastName;
+    const colorName = c.id === 16 ? "Blue"
+      : c.id === 17 ? "Red"
+      : c.party === "Libertarian" ? "Yellow"
+      : c.party === "Green" ? "Green"
+      : c.party === "Reform" ? "Teal"
+      : c.party === "Constitution" ? "Purple"
+      : c.party;
+    const labelColor = c.id === 16 ? "#0044C9" : (c.id === 17 ? "#CC0000" : c.color);
+    const spanWord = `<span style="color:${labelColor}; font-weight:bold;">${idx === 0 ? colorName : colorName.toLowerCase()}</span>`;
+    return `${spanWord} denotes states won by ${ticketText}`;
+  });
+  const mapCaptionHtml = `Presidential election results map. ${fmtList(mapLegendSentences)}. Numbers indicate ${link("electoral votes")} cast by each state and the ${link("District of Columbia")}.`;
+
+  const electedBlock = electedCandidate
+    ? `<p style="margin:4px 0 0 0; text-align: right">${link(electedCandidate.name)}<br>${link(electedCandidate.party)}${isContingent ? " <small>(House)</small>" : ""}</p>`
+    : `<p style="margin:4px 0 0 0;">Deadlocked</p>`;
+
+  const infoboxHtml = `
+    <table class="infobox ib-election infobox-table vevent" style="width:${infoboxWidth};">
+      <caption class="infobox-title summary">2012 United States presidential election</caption>
+      <tbody>
+        <tr>
+          <td colspan="2" class="infobox-subheader">
+            <span class="flagicon">
+              <img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/120px-Flag_of_the_United_States.svg.png" alt="" width="50" height="26" style="border:1px solid #a2a9b1; vertical-align:middle;">
+            </span>
+            <hr>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-subheader">
+            <div style="width:100%; margin:1px 0; display:inline-table;">
+              <div style="display:table-cell; text-align:left; vertical-align:middle; padding:0 0.5em 0 0; width:20%;">←&nbsp;${link("2008")}</div>
+              <div style="display:table-cell; text-align:center; vertical-align:middle; padding:0 1px; width:60%;"><b>November 6, 2012</b></div>
+              <div style="display:table-cell; text-align:right; vertical-align:middle; padding:0 0 0 0.5em; width:20%;">${link("2016")}&nbsp;→</div>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <th colspan="2" class="infobox-header">
+            <hr>538 members of the ${link("Electoral College")}<br>270 electoral votes needed to win
+          </th>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-full-data">${link("Opinion&nbsp;polls")}</td>
+        </tr>
+        <tr>
+          <th scope="row" class="infobox-label">Turnout</th>
+          <td class="infobox-data">${turnoutHtml}</td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-full-data">
+            <table class="wiki-cand-grid" style="background:transparent; color:inherit; width:100%; border-collapse:separate; border-spacing:2px;">
+              <tbody>
+                <tr>
+                  <td>&nbsp;</td>
+                  ${portraitCells}
+                </tr>
+                ${renderCandRow("Nominee", c => maybeBold(c.id === evWinnerId, link(c.name)))}
+                ${renderCandRow("Party", c => link(c.party))}
+                ${renderCandRow("Home&nbsp;state", c => link(c.homeState))}
+                ${renderCandRow("Running&nbsp;mate", c => maybeBold(c.id === evWinnerId, link(c.runningMate)))}
+                ${renderCandRow("Electoral&nbsp;vote", c => maybeBold(c.id === evWinnerId, `${c.ev}${isContingent && c.id === contingentWinnerId ? "*" : ""}`))}
+                ${renderCandRow("States&nbsp;carried", c => maybeBold(c.id === evWinnerId, formatStatesCarried(c)))}
+                ${renderCandRow("Popular&nbsp;vote", c => maybeBold(c.id === pvWinnerId, c.pv.toLocaleString()))}
+                ${renderCandRow("Percentage", c => maybeBold(c.id === pvWinnerId, `${c.pct.toFixed(1)}%`))}
+              </tbody>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-full-data">
+            <hr>
+            <figure style="margin:4px auto; text-align:center;">
+              <img src="${buildDynamicSVG()}"
+                   alt="2012 United States presidential election results map"
+                   width="348" height="202"
+                   style="width:100%; max-width:348px; height:auto; display:block; margin:0 auto;">
+            </figure>
+            <div style="text-align:center; font-size:95%; line-height:1.35; padding:2px 2px 4px 2px;">
+              ${mapCaptionHtml}
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="infobox-full-data">
+            <hr>
+            <table role="presentation" cellspacing="0" cellpadding="0" style="background:transparent; color:inherit; width:100%; border-collapse:collapse;">
+              <tbody>
+                <tr>
+                  <td style="width:50%; text-align:left; vertical-align:top; padding:2px 4px 2px 0;">
+                    <b>President before election</b><br>
+                    <p style="margin:4px 0 0 0;">${link("Barack Obama")}<br>${link("Democratic")}</p>
+                  </td>
+                  <td style="width:50%; text-align:right; vertical-align:top; padding:2px 0 2px 4px;">
+                    <b>Elected President</b><br>
+                    ${electedBlock}
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  `;
+
+  // WP page wrapper
+  const html = `
+    <div class="wiki-2012-election" style="background:#fff; color:#202122; padding:16px 20px; max-width:1000px; margin:0 auto; border:1px solid #a2a9b1; text-align:left; font-family:sans-serif; font-size:13.5px; line-height:1.55;">
+      <style>
+        .wiki-2012-election a { color: #0645AD; text-decoration: none; }
+        .wiki-2012-election a:hover { text-decoration: underline; }
+        .wiki-2012-election .wiki-tabs {
+          display: flex; gap: 14px; border-bottom: 1px solid #a7d7f9;
+          margin-bottom: 10px; font-size: 12.5px;
+        }
+        .wiki-2012-election .wiki-tab-active {
+          border-bottom: 2px solid #000; padding-bottom: 4px; color: #202122; font-weight: normal;
+        }
+        .wiki-2012-election .wiki-h1 {
+          font-family: 'Linux Libertine', 'Georgia', 'Times', serif;
+          font-size: 1.9em; font-weight: normal; margin: 4px 0 2px 0;
+          border-bottom: 1px solid #a2a9b1; padding-bottom: 4px; color: #000;
+        }
+        .wiki-2012-election .wiki-tagline {
+          font-size: 12px; color: #54595d; margin-bottom: 10px;
+        }
+        .wiki-2012-election .wiki-hatnote {
+          font-style: italic; padding-left: 1.4em; margin-bottom: 12px; font-size: 13px;
+        }
+        /* Authentic Wikipedia Vector Infobox Styling */
+        .wiki-2012-election table.infobox {
+          float: right;
+          clear: right;
+          margin: 0.5em 0 0.5em 1em;
+          padding: 0.2em;
+          border: 1px solid #a2a9b1;
+          border-spacing: 3px;
+          background-color: #f8f9fa;
+          color: #202122;
+          font-size: 88%;
+          line-height: 1.5em;
+          text-align: left;
+        }
+        .wiki-2012-election table.infobox caption.infobox-title {
+          font-size: 125%;
+          font-weight: bold;
+          padding: 0.2em;
+          text-align: center;
+          color: #000;
+        }
+		.wiki-2012-election table.infobox table {
+          border: 0 !important;
+        }
+        .wiki-2012-election table.infobox th,
+        .wiki-2012-election table.infobox td:not(.notheme) {
+          border: 0 !important;
+        }
+        .wiki-2012-election table.infobox td.notheme {
+          border-top: 0 !important;
+          border-left: 0 !important;
+          border-right: 0 !important;
+        }
+        .wiki-2012-election table.infobox hr {
+          border: 0;
+          height: 1px;
+          background-color: #a2a9b1;
+          margin: 0.25em 0;
+        }
+        .wiki-2012-election .infobox-subheader {
+          text-align: center;
+          padding: 0.2em 0.4em;
+        }
+        .wiki-2012-election .infobox-header {
+          text-align: center;
+          font-weight: bold;
+          padding: 0.2em 0.4em;
+        }
+        .wiki-2012-election .infobox-full-data {
+          text-align: center;
+          padding: 0.2em 0.4em;
+        }
+        .wiki-2012-election .infobox-label {
+          text-align: left;
+          vertical-align: top;
+          padding: 0.2em 0.4em;
+          font-weight: bold;
+          width: 30%;
+        }
+        .wiki-2012-election .infobox-data {
+          text-align: left;
+          vertical-align: top;
+          padding: 0.2em 0.4em;
+        }
+        .wiki-2012-election .wiki-cand-grid th,
+        .wiki-2012-election .wiki-cand-grid td {
+          padding: 2px 3px;
+          line-height: 1.35em;
+          border: none;
+        }
+        .wiki-2012-election .wiki-lede p {
+          margin: 0 0 12px 0;
+          font-size: 13.5px;
+          line-height: 1.6;
+        }
+        @media (max-width: 720px) {
+          .wiki-2012-election table.infobox {
+            float: none;
+            width: 100% !important;
+            margin: 0 0 16px 0;
+          }
+        }
+      </style>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <div style="display:flex; align-items:center;">
+          <img src="https://file.garden/aNtAfG887DiA_7lO/2012LBM/wplogo.png" alt="Wikipedia, the free encyclopedia" style="height:40px; margin-right:12px;">
+          <div style="font-size:12px; color:#36c;">
+            <span style="margin-right:8px;"><strong>Read</strong></span>
+            <span style="margin-right:8px;">View source</span>
+            <span style="margin-right:8px;">View history</span>
+            <span>Tools</span>
+          </div>
+        </div>
+        <div style="font-size:12px; color:#36c;">
+          <span style="margin-right:8px;">Donate</span>
+          <span style="margin-right:8px;">Create account</span>
+          <span>Log in</span>
+        </div>
+      </div>
+
+      <div class="wiki-tabs">
+        <span class="wiki-tab-active">Article</span>
+        <span>${link("Talk")}</span>
+      </div>
+
+      <h1 class="wiki-h1">2012 United States presidential election</h1>
+      <div class="wiki-tagline">From Wikipedia, the free encyclopedia</div>
+
+      ${infoboxHtml}
+
+      <div class="wiki-hatnote">
+        For related races, see ${link("2012 United States elections")}.
+      </div>
+
+      <div class="wiki-lede">
+        <p>${para1}</p>
+        <p>${para2}</p>
+        <p>${para3}</p>
+        <p>${para4}</p>
+      </div>
+      <div style="clear:both;"></div>
+    </div>
+  `;
+
+  window.generatedElectionWikiCache[cacheKey] = html;
+  return html;
 }
 
 // all the endings go here!
@@ -30184,7 +31381,7 @@ const bonusSlides = [
     id: "syllabus_slide",
     condition: (ev) => ev >= 379 && ev < 535 && (window.liberalismScore < 4),
     image: "https://www.usnews.com/object/image/00000159-225b-d4fc-a3df-b7ff54520000/161221newslawyers-potus02jpg-editorial.lawyers_potus02.jpg?update-time=1482509136633&size=responsive640",
-    html: `<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet"><style> .syllabus-container { background-color: #f9f9f9; color: #333; font-family: 'Lato', sans-serif; border: 1px solid #ddd; border-radius: 4px; padding: 25px; text-align: left; } .syllabus-header { text-align: center; border-bottom: 2px solid #002147; padding-bottom: 15px; margin-bottom: 20px; } .university-logo { max-width: 180px; margin-bottom: 10px; } .course-title { font-family: 'Libre Baskerville', serif; font-size: 1.8em; font-weight: 700; color: #002147; margin: 0; } .course-subtitle { font-size: 1.1em; color: #555; } .section-heading { font-family: 'Libre Baskerville', serif; font-weight: 700; font-size: 1.2em; color: #002147; border-bottom: 1px solid #ccc; padding-bottom: 5px; margin-top: 25px; margin-bottom: 15px; } .syllabus-body p { line-height: 1.6; font-size: 0.95em; } .reading-list { list-style-type: disc; padding-left: 20px; font-size: 0.9em; } .reading-list li { margin-bottom: 8px; } .reading-list i { color: #444; }</style><div class="syllabus-container"> <div class="syllabus-header"> <img src="https://mc-1b49d921-43a2-4264-88fd-647979-cdn-endpoint.azureedge.net/-/jssmedia/images/logo-background.svg?iar=0&rev=b968dab0e0ea49fc9b0aa0c58ff8b152&hash=628BA7D1E0FA4A1881740BDA2A4D9F98" alt="University Crest" class="university-logo"> <h1 class="course-title">GOVT 412: The Obama Presidency and the Second Gilded Age</h1> <p class="course-subtitle">The University of Chicago - Harris School of Public Policy<br>Fall Semester, 2038 | Tuesday/Thursday 2:00-3:50 PM | Keller 3020<br>Dr. Aliyah Hassan | Office Hours: Wed 2-4 PM, Rubenstein 405 | ahassan@uchicago.edu</p> </div> <div class="syllabus-body"> <div class="section-heading">Course Description</div> <p>This seminar examines the eight-year presidency of Barack Obama (2009-2017) as a fulcrum point in 21st-century American politics. While his first term was defined by crisis management and the passage of the landmark Affordable Care Act, the decisive 2012 electoral mandate enabled him a second term of rather ambitious, institutional reform. We will analyze how President Obama leveraged this mandate to pass comprehensive immigration reform, expand federal climate policy, and pursue diplomatic openings with Iran and Cuba. The course will also situate the Obama coalition as the last great triumph of 20th-century liberal internationalism before the subsequent rise of digital populism and the fragmentation of the global order. </p> <div class="section-heading">Required Texts</div> <ul class="reading-list"> <li>Obama, Barack. <i>A More Perfect Union: A Presidential Memoir, 2009-2017.</i></li><li>Axelrod, David. <i>Believer: My Forty Years in Politics.</i> (primary source, 2015)</li><li>Caro, Robert A. <i>The Years of Lyndon Johnson</i> series. (comparative reading, selections)</li> <li>Jamison, David. <i>The Bridge: Barack Obama and the American Experiment.</i></li> <li>Srinivasan, Priya. <i>The Audacity of Restraint: A Progressive Critique of the Obama Years.</i></li> <li>Donnelly, Mark. <i>The Unraveling: How Globalism Failed the Nation-State.</i></li><p style="font-size: 0.9em; margin-top: 10px;"><i>Note: Additional articles and primary documents will be available on Canvas.</i></p> </ul> <div class="section-heading">Selected Weekly Topics</div> <ul class="reading-list"> <li><b>Week 3:</b> The 2012 Mandate: Interpreting a Decisive Victory</li> <li><b>Week 5:</b> Legislating the Coalition: The Immigration Compromise of 2014</li> <li><b>Week 6:</b> ACA 2.0 and the Fight for the Public Option</li> <li><b>Week 8:</b> The Snowden Affair and the Limits of Executive Power</li> <li><b>Week 10:</b> The Obama Doctrine Abroad: From the Iran Deal to the Cuban Thaw</li> <li><b>Week 13:</b> Legacy and Aftermath: The Post-Presidential Era</li> </ul><div class="section-heading">Assessment & Grading</div><p><b>Seminar Participation:</b> 20%<br><b>Midterm Policy Memo:</b> 25%<br><b>Primary Source Analysis:</b> 20%<br><b>Final Research Paper (15-20 pages):</b> 35%</p><div class="section-heading">Prerequisites</div><p>GOVT 200 or consent of instructor. Prior coursework in American political institutions recommended.</p> </div></div>`
+    html: `<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet"><style> .syllabus-container { background-color: #f9f9f9; color: #333; font-family: 'Lato', sans-serif; border: 1px solid #ddd; border-radius: 4px; padding: 25px; text-align: left; } .syllabus-header { text-align: center; border-bottom: 2px solid #002147; padding-bottom: 15px; margin-bottom: 20px; } .university-logo { max-width: 180px; margin-bottom: 10px; } .course-title { font-family: 'Libre Baskerville', serif; font-size: 1.8em; font-weight: 700; color: #002147; margin: 0; } .course-subtitle { font-size: 1.1em; color: #555; } .section-heading { font-family: 'Libre Baskerville', serif; font-weight: 700; font-size: 1.2em; color: #002147; border-bottom: 1px solid #ccc; padding-bottom: 5px; margin-top: 25px; margin-bottom: 15px; } .syllabus-body p { line-height: 1.6; font-size: 0.95em; } .reading-list { list-style-type: disc; padding-left: 20px; font-size: 0.9em; } .reading-list li { margin-bottom: 8px; } .reading-list i { color: #444; }</style><div class="syllabus-container"> <div class="syllabus-header"> <img src="https://web.archive.org/web/20210920214154if_/https://mc-1b49d921-43a2-4264-88fd-647979-cdn-endpoint.azureedge.net/-/jssmedia/images/logo-background.svg?iar=0&rev=b968dab0e0ea49fc9b0aa0c58ff8b152&hash=628BA7D1E0FA4A1881740BDA2A4D9F98" alt="University Crest" class="university-logo"> <h1 class="course-title">GOVT 412: The Obama Presidency and the Second Gilded Age</h1> <p class="course-subtitle">The University of Chicago - Harris School of Public Policy<br>Fall Semester, 2038 | Tuesday/Thursday 2:00-3:50 PM | Keller 3020<br>Dr. Aliyah Hassan | Office Hours: Wed 2-4 PM, Rubenstein 405 | ahassan@uchicago.edu</p> </div> <div class="syllabus-body"> <div class="section-heading">Course Description</div> <p>This seminar examines the eight-year presidency of Barack Obama (2009-2017) as a fulcrum point in 21st-century American politics. While his first term was defined by crisis management and the passage of the landmark Affordable Care Act, the decisive 2012 electoral mandate enabled him a second term of rather ambitious, institutional reform. We will analyze how President Obama leveraged this mandate to pass comprehensive immigration reform, expand federal climate policy, and pursue diplomatic openings with Iran and Cuba. The course will also situate the Obama coalition as the last great triumph of 20th-century liberal internationalism before the subsequent rise of digital populism and the fragmentation of the global order. </p> <div class="section-heading">Required Texts</div> <ul class="reading-list"> <li>Obama, Barack. <i>A More Perfect Union: A Presidential Memoir, 2009-2017.</i></li><li>Axelrod, David. <i>Believer: My Forty Years in Politics.</i> (primary source, 2015)</li><li>Caro, Robert A. <i>The Years of Lyndon Johnson</i> series. (comparative reading, selections)</li> <li>Jamison, David. <i>The Bridge: Barack Obama and the American Experiment.</i></li> <li>Srinivasan, Priya. <i>The Audacity of Restraint: A Progressive Critique of the Obama Years.</i></li> <li>Donnelly, Mark. <i>The Unraveling: How Globalism Failed the Nation-State.</i></li><p style="font-size: 0.9em; margin-top: 10px;"><i>Note: Additional articles and primary documents will be available on Canvas.</i></p> </ul> <div class="section-heading">Selected Weekly Topics</div> <ul class="reading-list"> <li><b>Week 3:</b> The 2012 Mandate: Interpreting a Decisive Victory</li> <li><b>Week 5:</b> Legislating the Coalition: The Immigration Compromise of 2014</li> <li><b>Week 6:</b> ACA 2.0 and the Fight for the Public Option</li> <li><b>Week 8:</b> The Snowden Affair and the Limits of Executive Power</li> <li><b>Week 10:</b> The Obama Doctrine Abroad: From the Iran Deal to the Cuban Thaw</li> <li><b>Week 13:</b> Legacy and Aftermath: The Post-Presidential Era</li> </ul><div class="section-heading">Assessment & Grading</div><p><b>Seminar Participation:</b> 20%<br><b>Midterm Policy Memo:</b> 25%<br><b>Primary Source Analysis:</b> 20%<br><b>Final Research Paper (15-20 pages):</b> 35%</p><div class="section-heading">Prerequisites</div><p>GOVT 200 or consent of instructor. Prior coursework in American political institutions recommended.</p> </div></div>`
   },
   {
     id: "south_park_sbfs",
@@ -33289,7 +34486,8 @@ endingPicker = (out, totv, aa, quickstats) => {
   contingentMode = false;
   campaignTrail_temp.pages = [];
   campaignTrail_temp.header = "";
-  campaignTrail_temp.executable = [];
+  campaignTrail_temp.executable = {};
+  currentSlide = null;
   campaignTrail_temp.page = 0;
   campaignTrail_temp.image = false;
 
@@ -33536,43 +34734,20 @@ endingPicker = (out, totv, aa, quickstats) => {
     campaignTrail_temp.image = 'https://static01.nyt.com/images/2013/08/22/us/SPEECH1/SPEECH1-articleLarge.jpg?quality=100&auto=webp';
     if (typeof setImage === 'function') setImage(campaignTrail_temp.image);
   };
+  
+  // 2012 election article slide
+  const electionWikiHTML = generateElectionWikiSlide();
+  campaignTrail_temp.pages.push(electionWikiHTML);
+  const electionWikiIdx = campaignTrail_temp.pages.length - 1;
+  campaignTrail_temp.executable[electionWikiIdx] = () => {
+    campaignTrail_temp.image = 'https://static01.nyt.com/images/2013/08/22/us/SPEECH1/SPEECH1-articleLarge.jpg?quality=100&auto=webp';
+    if (typeof setImage === 'function') setImage(campaignTrail_temp.image);
+  };
 
   // render.
   finalizeRendering();
   return "";
 };
-
-// helper to handle the observer logic
-function finalizeRendering() {
-  if (endingObserver) {
-    endingObserver.disconnect();
-    endingObserver = null;
-  }
-
-  const narrativeDiv = document.getElementById("endingtxt");
-  if (narrativeDiv) {
-    narrativeDiv.innerHTML = "";
-  }
-
-  if (attemptRenderEnding()) {
-    return;
-  }
-
-  const targetNode = document.getElementById('game_window') || document.body;
-  const config = { childList: true, subtree: true };
-
-  endingObserver = new MutationObserver((mutationsList, observer) => {
-    for (const mutation of mutationsList) {
-      if (mutation.type === 'childList') {
-        if (attemptRenderEnding()) {
-          break;
-        }
-      }
-    }
-  });
-
-  endingObserver.observe(targetNode, config);
-}
 
 // Candidate variables
 // see: https://www.reddit.com/r/thecampaigntrail/comments/1kqpl9o/nct_and_cts_update_variables_in/

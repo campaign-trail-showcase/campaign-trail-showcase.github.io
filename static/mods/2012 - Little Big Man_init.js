@@ -1,7 +1,7 @@
 /*
 * @title: 2012: Little Big Man / Little Big Man / 2012a
 * @author: StrawberryMaster & Friends
-* @version: 1.4.1
+* @version: 1.4.2
 * @description: The 2012 election in the eyes of Barack Obama (and a couple of others, too)
 *
 * Coding license: Apache License 2.0
@@ -2191,6 +2191,7 @@ const css = `
 			    top: 365px;
 			    position: absolute;
 			}
+			
 			/* fade-in - inspired by the ATW fade-in */
 			@keyframes broadcastFade {
 				0% {
@@ -2893,7 +2894,7 @@ const tooltipList = [
   { searchString: "Bush tax cuts", image: "https://file.garden/aNtAfG887DiA_7lO/2012LBM/taxcuts.png", text: "The tax cuts on income, capital gains, and dividends passed under your predecessor. You extended most of them in 2010, but now want to let the cuts for the wealthiest expire. Republicans want to make them all permanent." },
   { searchString: "No Child Left Behind", image: "https://www.mackinac.org/media/images/2002/mer2002-01p01a.jpg", text: "The Bush-era education law that relies heavily on standardized testing. It had bipartisan support once, but now faces widespread criticism. Your administration has been granting waivers from its requirements." },
   { searchString: "Citizens United", image: "https://scpr.brightspotcdn.com/dims4/default/31de428/2147483647/strip/true/crop/3000x2111+0+0/resize/880x619!/quality/90/?url=https%3A%2F%2Fa.scpr.org%2F98863_c2b3b4e75ba6d47d3e1c5edf30bd1a09_original.jpg", text: "The 2010 Supreme Court decision that opened the floodgates for corporate and union spending in elections, giving rise to the 'Super PACs' that are dominating the airwaves." },
-  { searchString: "Dodd-Frank", image: "https://www.cfr.org/sites/default/files/styles/immersive_image_3_2_desktop_2x/public/image/2023/05/DoddFrank_BG.webp", text: "The landmark financial reform bill passed in 2010. It was designed to prevent another 2008-style crisis by regulating Wall Street." },
+  { searchString: "Dodd-Frank", image: "https://web.archive.org/web/20240803212513if_/https://www.cfr.org/sites/default/files/styles/immersive_image_3_2_desktop_2x/public/image/2023/05/DoddFrank_BG.webp", text: "The landmark financial reform bill passed in 2010. It was designed to prevent another 2008-style crisis by regulating Wall Street." },
   { searchString: "ARRA", image: "https://file.garden/aNtAfG887DiA_7lO/2012LBM/arra.png", text: "The American Recovery and Reinvestment Act of 2009. This massive stimulus package passed in your first months in office." },
   { searchString: "Solyndra", image: "https://static01.nyt.com/images/2011/09/23/us/SOLAR-2/SOLAR-2-jumbo.jpg?quality=75&auto=webp&disable=upscale", text: "A California-based solar panel company that received a large federal loan guarantee and then went bankrupt. It has become a go-to example for Republicans of your administration’s failed ‘crony capitalist’ green energy policies." },
   { searchString: "Fast and Furious", image: "https://assets.gadgets360cdn.com/pricee/assets/product/202203/0288efa78166dcd46d17d7bc34119909_1647877883.jpg?downsize=400:*", text: "An ATF ‘gunwalking’ operation that allowed weapons to fall into the hands of Mexican drug cartels. The ensuing scandal has led to calls for Attorney General Eric Holder’s resignation. Unrelated: the less cooler movie Fast Five." },
@@ -2931,7 +2932,7 @@ const tooltipList = [
   { searchString: "Soviets", image: "https://pyxis.nymag.com/v1/imgs/030/b11/8ca7149383d802da8835cb8dc0267eb591-24-barack-obama-soviet-constitution.2x.h473.w710.jpg", text: "Beware decadent pleasure-seeking, comrade." },
   { searchString: "Destroy, Build, Destroy", image: "https://image.tmdb.org/t/p/w780/eLq1NupfoZLc8VhiMYRdEeMmFAO.jpg", text: "Wrecking stuff, broh." },
   { searchString: "bottomless pit", image: "https://images.wikia.com/gravityfalls/images/1/19/S1e14_Which_you_can_see_here_is_Bottomless.png", text: "Which as you can see here, is bottomless." },
-  { searchString: "Blackberry", image: "https://obama.artifacts.archives.gov/internal/media/dispatcher/32529/preview", text: "You call it glorble. glorble is getting old, and can’t easily compete with all these newfangled smart phones." },
+  { searchString: "Blackberry", image: "https://web.archive.org/web/20250714033046if_/https://obama.artifacts.archives.gov/internal/media/dispatcher/32529/preview", text: "You call it glorble. glorble is getting old, and can’t easily compete with all these newfangled smart phones." },
   { searchString: "Anthony Bourdain", image: "https://i.insider.com/5b1aad721ae66235008b55b7?width=700", text: "Your father figure, sort of." },
   { searchString: "SpongeBob", image: "https://preview.redd.it/look-whos-accompanying-obama-on-his-way-to-israel-feedback-v0-icqwc35hh15f1.png?width=640&crop=smart&auto=webp&s=30d0df36a4163b52708056b23f6268ff9869819b", text: "Look who’s accompanying Obama on his way to Israel!" },
   { searchString: "the recession", image: "https://danieljmitchell.wordpress.com/wp-content/uploads/2012/07/obama-build-that.jpg", text: "You didn’t build that." },
