@@ -2926,7 +2926,7 @@
     "value": "1970TX",
     "text": "1970TX",
     "mode": "",
-    "tags": "Historical State",
+    "tags": "Historical State DBA_2025",
     "awards": "#2 2025 DBA for Best State/Local Mod",
     "awardimageurls": "/static/dba2025/DBA_State_and_Local_-_2nd.png",
     "creators": [
@@ -3381,7 +3381,10 @@
     "mode": "",
     "tags": "Althist",
     "awards": "",
-    "awardimageurls": ""
+    "awardimageurls": "",
+    "creators": [
+      "pabloni21"
+    ]
   },
   {
     "value": "1888 Hyperion",
