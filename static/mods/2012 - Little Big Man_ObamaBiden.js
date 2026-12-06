@@ -23539,14 +23539,14 @@ extraEndingStyles.replaceSync(`
     top: 5%;
     left: 10%;
     width: 80%;
-    height: 80%;
+    height: 90%;
     box-sizing: border-box;
     background: #f4f4f4;
     color: #333;
     z-index: 9999;
     padding: 2em;
-    border: 2px solid #333;
-    border-radius: 8px;
+    border: 2px solid #7d7d7d;
+    border-radius: 3px;
     box-shadow: 0 0 20px rgba(0,0,0,0.5);
     overflow-y: auto;
     display: none;
@@ -29708,6 +29708,45 @@ const mainEndings = [
 <p>But he wouldn’t have had it any other way.</p></div>`
   },
   {
+    id: "dangerous_type",
+    condition: (ev) => ev >= 270 && (window.heyheyhey >= 1) && hasSelectedAnswer(21414),
+    image: "https://deadline.com/wp-content/uploads/2016/06/obama-fallon-1.jpg",
+    title: "dangerous type",
+    html: `<div style="background: linear-gradient(to bottom, #15223C, #20335B); color: #fff; border: 1px solid #777; border-radius: 8px 0; padding: 20px; font-family: Georgia, serif; box-shadow: 0 1px 3px rgba(0,0,0,0.2), inset 0 1px 0 rgba(100, 100, 100, 0.7);"><h3><span style="color:#aaccff; font-weight: normal; font-style: italic;">dangerous type</span></h3>
+
+	<p><strong>November 16th, 2012 - 12:38 AM</strong></p>
+
+	<p>Going up to 30 Rock after midnight had been a bit of a late addition to the schedule, squeezed right between a dinner on the Upper East Side and an early flight back to Andrews. At this point, Barack’s lower back was stiff from weeks and weeks of hotel mattresses, and his eyes felt gritty under the countless hallway lights he had gone by so far. Why? Somebody on Plouffe’s staff had cleared the booking two days after the election, thinking it would be smart, and by the time Barack read the daily brief in the car, it was too late to back out. Yeah, he was going in.</p>
+
+	<p>He had done the show enough times during the campaign already. This was all so ridiculous, he knew exactly what to do. Wait behind the curtain, walk out while the band played something brassy, shake Jimmy’s hand, sit in that stupid armchair to the left of the desk. Studio 6B was always freezing, too, which he hated. Barack tugged his cuffs down, smiled toward the bleachers, and eventually crossed one leg, sorting through the talking points he wanted to hit that night.</p>
+
+	<p>Jimmy, the devil-in-waiting, didn’t seem to do his usual bits. Generally speaking, he often stood behind his chair clapping too long, laughing at nothing while he squared his cards, or burning off his nerves like a goddamn golden retriever. He’d done this many times during his previous appearances, so what was he planning on now? Tonight he sat down right away, folded his forearms on the desk, and rested his chin in his palm. He looked over at Barack with wide, huge, shiny eyes, smiling even after the band faded out.</p>
+
+	<p>“Four more years,” Jimmy said. His voice was lower than usual, a little raspy; maybe he’d worn it down before the monologue. He reached across the desk and tapped the handle of the blue <i>Late Night</i> mug between them, leaving his fingers on the rim. “Oh wow, oh wow. You know, Mr. President, a lot of guys in Washington play it safe. Heh, tight collars, those boring ties… it gets so, so dull.” He tilted his head so his hair fell across his forehead. “Me? I’m looking for a dangerous type.”</p>
+
+	<p>A few people in the mezzanine laughed. A confused Barack blinked once and glanced toward the bandstand, where he saw Questlove was looking straight down at his snare drum. Huh. Eventually, he looked back at Jimmy and instead nodded slowly. “Well, uh, Jimmy, look,” Barack said. “We’ve got some tough negotiations coming up with Boehner and the Congress. So you could say that if taking on the, um, status quo for American families makes somebody dangerous, I suppose I’m guilty as charged.”</p>
+
+	<p>Jimmy didn’t laugh at the line. His zingers always worked, why not now? He just kept staring, with his eyes crinkling at the corners. “No, I mean <i>dangerous</i>,” he said, leaning forward until his tie touched the blotter. “Like… like, um, a guy who just walks into a room and doesn’t care who’s watching, doesn’t play by anybody’s rules. A real, as the children say these days, gangster,” He bit the corner of his bottom lip, let out a small giggle, and slapped the desk with his hands. “Come on, Barry. You ever feel like that? Wild…? So… untamable?”</p>
+
+	<p>Barack paused with his hands half-raised. He looked down at his charcoal suit, then at his white shirt, trying to figure out which sketch Jimmy was setting up. Without any good ideas over what was happening, Barack did recall, however, that he’d sat through plenty of odd premises on late-night TV over the past year. Maybe this was one of them? “I mean, Jimmy, most nights I’m in bed by eleven reading, um, memos,” Barack said, giving a chuckle of his own. “Or uh, books, lots of them. But Michelle would tell you ‘untamable’ isn’t the word she’d pick. Maybe, um, ‘stubborn’ would be the right word. But we’re working out on our compromises.”</p>
+
+	<p>“She’s a lucky woman,” Jimmy murmured, sliding closer to the edge of his chair. “<i>Real</i> lucky. You two—you’ve got that whole thing going on. The-the grey hair at your temples, the low voice… very mysterious, actually. Think of it, Special Agent Barack Obama.” He propped his cheek on his fist again, as his eyes dropped to Barack’s hands and drifted back up. “I bet you’re terrible at following orders.”</p>
+
+	<p>Barack frowned slightly. This bit, if it was a bit, was not only bad enouugh, but had also stretched out long enough that the room felt so weirdly still. Nobody in the audience was clapping along, and he was starting to get worried. He could see one of the Secret Service guys had two fingers pressed to his earpiece, looking toward the booth. When Barack followed their gaze up to the monitor hanging below the lighting rig, he saw it. Above Camera Two, the red tally light was very solid. In the lower right corner of the screen, just right next to the silver NBC peacock, sat a crisp white box with four black letters inside it: <strong>LIVE</strong>.</p>
+
+	<p>He checked his watch; it was twelve-forty in the morning. He’d assumed they were banking an episode for Monday, probably pushed late because of his stop at the UN earlier in the evening. But everybody knew <i>Late Night</i> taped at five-thirty in the afternoon, and that was why he’d agreed to come uptown after dinner instead of flying straight home. Barack leaned forward in the armchair, squinting past the lights toward the floor director, and then back at Jimmy, who was still grinning at him like a kid on a porch swing. That bastard.</p>
+
+	<p>“Wait a second,” Barack said, raising two fingers toward Camera Two. “Hold on. Why is that light on? W-why does that monitor say live?”
+
+	</p><p>Jimmy kept his chin on his knuckles, looking thrilled with how the night was going. Of course he was loving it.</p>
+
+	<p>Barack glanced back toward the wings, then looked across the desk at Jimmy again. “We are?”</p>
+
+	<p>“Yeah,” Jimmy said, leaning in another inch. “We <i>are</i>.”</p>
+
+	<p>Nonchalantly, he smoothed his pant leg, cleared his throat, and turned toward Camera Two. “Well,” Barack said. “Good evening, everybody. Let’s talk about the, um, fiscal cliff.”</p>`
+  },
+  {
     id: "big_win",
     condition: (ev) => ev >= 333,
     image: "https://media.gettyimages.com/id/88585410/pt/foto/us-president-barack-obama-holds-up-his-hand-like-a-telephone-as-he-tells-a-story-about-talking.jpg?s=612x612&w=0&k=20&c=toxhJS76umHKzbNb5ClBi6RMZ8aiBgUe0zQANYf0Zag=",
@@ -30844,8 +30883,556 @@ const bonusSlides = [
 	`
   },
   {
+    id: "reddit_ama_2013",
+    condition: (ev) => ev >= 270 && ev < 333 && (window.confrontationScore >= 1 && window.confrontationScore < 4),
+    image: "https://pyxis.nymag.com/v1/imgs/a65/5c6/3892a5995ef8935d6f316414efda33d244-29-barack-obama-reddit.2x.rsocial.w600.jpg",
+    html: `<style>
+	  .rdt-wrapper {
+		background-color: #ffffff;
+		color: #222222;
+		font-family: verdana, arial, helvetica, sans-serif;
+		font-size: 12px;
+		line-height: 1.45;
+		border: 1px solid #d7d7d7;
+		text-align: left;
+	  }
+	  .rdt-sr-bar {
+		background-color: #f0f0f0;
+		border-bottom: 1px solid #808080;
+		padding: 3px 8px;
+		font-size: 9px;
+		text-transform: uppercase;
+		color: #444;
+		white-space: nowrap;
+		overflow: hidden;
+	  }
+	  .rdt-header {
+		background-color: #cee3f8;
+		border-bottom: 1px solid #5f99cf;
+		padding: 8px 12px 0 12px;
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+	  }
+	  .rdt-header-left {
+		display: flex;
+		align-items: baseline;
+		gap: 12px;
+	  }
+	  .rdt-logo {
+		font-family: Arial, sans-serif;
+		font-weight: bold;
+		font-size: 18px;
+		color: #000;
+		letter-spacing: -0.5px;
+		padding-bottom: 6px;
+	  }
+	  .rdt-logo span { color: #ff4500; }
+	  .rdt-sub-name {
+		font-weight: bold;
+		font-size: 13px;
+		color: #000;
+		padding-bottom: 6px;
+	  }
+	  .rdt-tabs {
+		display: flex;
+		gap: 3px;
+	  }
+	  .rdt-tab {
+		background: #eff7ff;
+		color: #369;
+		font-weight: bold;
+		font-size: 11px;
+		padding: 3px 8px;
+		border: 1px solid #5f99cf;
+		border-bottom: none;
+	  }
+	  .rdt-tab.active {
+		background: #fff;
+		color: #ff4500;
+		margin-bottom: -1px;
+		padding-bottom: 4px;
+	  }
+	  .rdt-body {
+		padding: 12px 16px 20px 16px;
+	  }
+	  .rdt-post {
+		display: flex;
+		gap: 10px;
+		margin-bottom: 14px;
+	  }
+	  .rdt-vote-col {
+		width: 42px;
+		text-align: center;
+		color: #c6c6c6;
+		font-weight: bold;
+		font-size: 12px;
+		flex-shrink: 0;
+	  }
+	  .rdt-arrow-up { color: #ff8b60; font-size: 14px; line-height: 1; }
+	  .rdt-score { color: #ff8b60; margin: 2px 0; }
+	  .rdt-arrow-down { color: #c6c6c6; font-size: 14px; line-height: 1; }
+	  .rdt-post-title {
+		font-size: 16px;
+		color: #0000ff;
+		font-weight: normal;
+		margin: 0 0 3px 0;
+	  }
+	  .rdt-domain {
+		color: #888;
+		font-size: 10px;
+		margin-left: 4px;
+	  }
+	  .rdt-tagline {
+		color: #888;
+		font-size: 10px;
+		margin-bottom: 6px;
+	  }
+	  .rdt-user { color: #369; font-weight: bold; }
+	  .rdt-op {
+		background-color: #0055df;
+		color: #fff;
+		font-weight: bold;
+		padding: 0 3px;
+		border-radius: 2px;
+		font-size: 10px;
+		margin-left: 2px;
+	  }
+	  .rdt-selftext {
+		background: #fafafa;
+		border: 1px solid #369;
+		border-radius: 5px;
+		padding: 10px 12px;
+		font-size: 12px;
+		color: #222;
+		max-width: 680px;
+	  }
+	  .rdt-selftext p { margin: 0 0 8px 0; }
+	  .rdt-selftext p:last-child { margin-bottom: 0; }
+	  .rdt-links {
+		margin-top: 6px;
+		font-size: 10px;
+		font-weight: bold;
+		color: #888;
+	  }
+	  .rdt-links span { margin-right: 8px; }
+	  .rdt-sort-bar {
+		border-bottom: 1px dotted #ccc;
+		padding-bottom: 5px;
+		margin: 14px 0 12px 0;
+		font-size: 11px;
+		color: #666;
+	  }
+	  .rdt-comment {
+		margin-bottom: 12px;
+		display: flex;
+		gap: 8px;
+	  }
+	  .rdt-c-arrows {
+		width: 14px;
+		text-align: center;
+		font-size: 11px;
+		line-height: 1.1;
+		color: #c6c6c6;
+		flex-shrink: 0;
+		padding-top: 2px;
+	  }
+	  .rdt-c-content { flex: 1; }
+	  .rdt-c-meta {
+		font-size: 10px;
+		color: #888;
+		margin-bottom: 3px;
+	  }
+	  .rdt-c-text {
+		font-size: 12px;
+		color: #111;
+		margin-bottom: 3px;
+		max-width: 680px;
+	  }
+	  .rdt-c-actions {
+		font-size: 10px;
+		color: #888;
+		font-weight: bold;
+	  }
+	  .rdt-c-actions span { margin-right: 7px; }
+	  .rdt-child {
+		margin-top: 10px;
+		padding-left: 14px;
+		border-left: 1px dotted #ccc;
+	  }
+	  .rdt-gold {
+		display: inline-block;
+		width: 10px;
+		height: 10px;
+		background: radial-gradient(circle at 35% 35%, #fff3a1, #d4a017);
+		border: 1px solid #b58900;
+		border-radius: 50%;
+		vertical-align: middle;
+		margin-left: 3px;
+	  }
+	</style>
+
+	<div class="rdt-wrapper">
+	  <div class="rdt-sr-bar">
+		<b>MY SUBREDDITS</b> &nbsp;|&nbsp; FRONT - ALL - RANDOM &nbsp;|&nbsp; PICS - POLITICS - FUNNY - IAMA - ASKREDDIT - TODAYILEARNED - WORLDNEWS
+	  </div>
+
+	  <div class="rdt-header">
+		<div class="rdt-header-left">
+		  <div class="rdt-logo">reddit<span>.</span></div>
+		  <div class="rdt-sub-name">r/IAmA</div>
+		  <div class="rdt-tabs">
+			<div class="rdt-tab active">comments</div>
+			<div class="rdt-tab">related</div>
+		  </div>
+		</div>
+	  </div>
+
+	  <div class="rdt-body">
+		<div class="rdt-post">
+		  <div class="rdt-vote-col">
+			<div class="rdt-arrow-up">▲</div>
+			<div class="rdt-score">8412</div>
+			<div class="rdt-arrow-down">▼</div>
+		  </div>
+		  <div style="flex:1;">
+			<div class="rdt-post-title">
+			  I am Barack Obama, President of the United States. AMA.
+			  <span class="rdt-domain">(self.IAmA)</span>
+			</div>
+			<div class="rdt-tagline">
+			  submitted 18 hours ago by <span class="rdt-user">PresidentObama</span><span class="rdt-op">[S]</span>
+			</div>
+			<div class="rdt-selftext">
+			  <p>Hey everybody. Back for round two this time... I've heard the servers have recovered since the last time I was here.</p>
+			  <p>Really, ask me whatever's on your mind. But let's keep it civil, mostly.</p>
+			  <p>Proof: <span style="color:#369; text-decoration:underline;">http://whitehouse.gov/blog/2013/01/ama</span></p>
+			</div>
+			<div class="rdt-links">
+			  <span>14928 comments</span><span>share</span><span>save</span><span>hide</span><span>report</span>
+			</div>
+		  </div>
+		</div>
+
+		<div class="rdt-sort-bar">
+		  sorted by: <b>best</b> &nbsp;▾
+		</div>
+
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">anachronisticmoth</span> 3812 points 17 hours ago <span class="rdt-gold"></span> x2
+			</div>
+			<div class="rdt-c-text">
+			  <p>Mr. President, thanks for doing another one of these! Serious question: what is the actual plan if Boehner refuses to budge on the debt ceiling again? Last time the markets lost their minds LOL, and my 401(k) took months to recover. Also are we actually doing the platinum coin thing or what</p>
+			  <p class="rdt-edit-note">EDIT: holy crap thanks for the gold kind stranger!! never thought I'd get gilded asking about treasury debt</p>
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+			<div class="rdt-child">
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div style="color:#ff8b60;">▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">PresidentObama</span><span class="rdt-op">[S]</span> 4904 points 16 hours ago <span class="rdt-gold"></span>
+				  </div>
+				  <div class="rdt-c-text">
+					First of all, sorry about your 401(k). Second, let me be clear: I am not negotiating over whether America pays its bills. If Congress, um, wants to have a debate about tax rates or spending cuts, my door is open, we've got plenty of chairs, and everyone knows I even make decent coffee. What we're not going to do is hold the global economy hostage just to be on cable news, like some have attempted.
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+				  <div class="rdt-child">
+					<div class="rdt-comment">
+					  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+					  <div class="rdt-c-content">
+						<div class="rdt-c-meta">
+						  [–] <span class="rdt-user">EndTheFed94</span> -42 points 16 hours ago
+						</div>
+						<div class="rdt-c-text">
+						  STOP PRINTING FIAT PAPER AND AUDIT THE FED!! YOU PEOPLE ARE DESTROYING THE DOLLAR WAKE UP SHEEPLE 
+						</div>
+						<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+
+						<div class="rdt-child">
+						  <div class="rdt-comment">
+							<div class="rdt-c-arrows"><div style="color:#ff8b60;">▲</div><div>▼</div></div>
+							<div class="rdt-c-content">
+							  <div class="rdt-c-meta">
+								[–] <span class="rdt-user">PresidentObama</span><span class="rdt-op">[S]</span> 2190 points 15 hours ago
+							  </div>
+							  <div class="rdt-c-text">
+								Thanks for stopping by, Congressman.
+							  </div>
+							  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+							</div>
+						  </div>
+						</div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">TheVeryLastUsername</span> 2415 points 17 hours ago
+			</div>
+			<div class="rdt-c-text">
+			  Would you rather fight one horse-sized Mitt Romney or a hundred duck-sized Joe Bidens?
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+			<div class="rdt-child">
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div style="color:#ff8b60;">▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">PresidentObama</span><span class="rdt-op">[S]</span> 6320 points 16 hours ago <span class="rdt-gold"></span> x3
+				  </div>
+				  <div class="rdt-c-text">
+					That's a, uh, good question. Look, I spent a good time on stage with Mitt, and I already know how to handle one of him. A hundred duck-sized Joes, on the other hand, that would be terrible. Wow, no, that would be horrible. Give me the horse.
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">homebrewer_dan</span> 944 points 16 hours ago
+			</div>
+			<div class="rdt-c-text">
+			  Okay so. Last time you released the White House Honey Ale recipe and my buddy and I brewed a five-gallon batch in his garage. Came out surprisingly solid actually, only blew up one airlock. You guys working on anything new in the kitchen or was that a one-off campaign thing?
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+			<div class="rdt-child">
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div style="color:#ff8b60;">▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">PresidentObama</span><span class="rdt-op">[S]</span> 1652 points 15 hours ago
+				  </div>
+				  <div class="rdt-c-text">
+					Glad the garage survived. Michelle's actually been pushing the chefs to experiment with, well, uh, a lot of things. I think she's testing out a chili-lime cider using stuff from the South Lawn garden, but I'm sticking to the honey porter myself.
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">KanyeWestSideStory</span> 1620 points 17 hours ago
+			</div>
+			<div class="rdt-c-text">
+			  Okay nobody ever asks this in press briefings so I'm shooting my shot here: how good is the White House basketball court actually?? Like is it regulation or just a half court they painted over a tennis court, and have you ever dunked on Arne Duncan. Please answer I have a $20 bet with my roommate
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+			<div class="rdt-child">
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">PeterWithTheHat</span> 498 points 16 hours ago
+				  </div>
+				  <div class="rdt-c-text">
+					it's a modified tennis court with removable hoops, he mentioned it in an espn interview a couple years back. pay up
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+				  <div class="rdt-child">
+					<div class="rdt-comment">
+					  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+					  <div class="rdt-c-content">
+						<div class="rdt-c-meta">
+						  [–] <span class="rdt-user">KanyeWestSideStory</span> 188 points 16 hours ago
+						</div>
+						<div class="rdt-c-text">
+						  dammit
+						</div>
+						<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">crustyFungus03</span> 1932 points 17 hours ago
+			</div>
+			<div class="rdt-c-text">
+			  With Colorado and Washington legalizing recreational marijuana on election night, is the DEA finally going to back off state-legal dispensaries, or are we doing another four years of raids?
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+			<div class="rdt-child">
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div style="color:#ff8b60;">▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">PresidentObama</span><span class="rdt-op">[S]</span> 1410 points 16 hours ago
+				  </div>
+				  <div class="rdt-c-text">
+					We've got bigger fish to fry than going after folks in Washington and, uh, Colorado who are following state law. That said, I still have to uphold federal law, and it isn't top of my priority list while we're trying to pass an immigration bill and keep job growth moving. But everybody take a breath. We'll find, um, a solution.
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+		
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">StaticPeach5815</span> 489 points 16 hours ago
+			</div>
+			<div class="rdt-c-text">
+			  hi mr president obama my grandson set this website up for me. i voted for you in ohio even though the ladies at my church were very mad about it. please fix the potholes on state route 42 near london ohio before winter gets worse. god bless you and michelle and that cute little dog bo. SENT FROM MY IPAD
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+			<div class="rdt-child">
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">BobertAfterHours</span> 192 points 15 hours ago
+				  </div>
+				  <div class="rdt-c-text">
+					someone get this woman a direct line to ODOT immediately
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">xX_DarkSephiroth98_Xx</span> 112 points 16 hours ago
+			</div>
+			<div class="rdt-c-text">
+			  why did u kill bin laden without letting him get a trial or anything?? seems kinda sus ngl also can u pardon my cousin dave he only stole copper wire from an abandoned kmart in toledo. who even goes to toledo these days.
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+			<div class="rdt-child">
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">lastknownsandwich</span> 304 points 15 hours ago
+				  </div>
+				  <div class="rdt-c-text">
+					bro delete this right now
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+				</div>
+			  </div>
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">OliveBranch22</span> 95 points 15 hours ago
+				  </div>
+				  <div class="rdt-c-text">
+					State burglary charges in Ohio cannot be pardoned by the President, also what is wrong with you
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">BaudrillardistNo549</span> 74 points 15 hours ago
+			</div>
+			<div class="rdt-c-text">
+			  Mr president why do all the clouds look so weird over wyoming lately?? Im not saying its haarp im just saying my dog wont go outside after 4pm and she normally loves squirrels. Think about it. Perchance
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+		  </div>
+		</div>
+
+		<div class="rdt-comment">
+		  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+		  <div class="rdt-c-content">
+			<div class="rdt-c-meta">
+			  [–] <span class="rdt-user">3PlasticOrchid1</span> -38 points 16 hours ago (comment score below threshold)
+			</div>
+			<div class="rdt-c-text">
+			  How do you even sleep at night knowing half the country thinks you're a socialist fraud?? bet you didn't even write this yourself lol hi intern
+			</div>
+			<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+
+			<div class="rdt-child">
+			  <div class="rdt-comment">
+				<div class="rdt-c-arrows"><div style="color:#ff8b60;">▲</div><div>▼</div></div>
+				<div class="rdt-c-content">
+				  <div class="rdt-c-meta">
+					[–] <span class="rdt-user">PresidentObama</span><span class="rdt-op">[S]</span> 3115 points 15 hours ago
+				  </div>
+				  <div class="rdt-c-text">
+					Usually about five hours. You?
+				  </div>
+				  <div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>give gold</span><span>reply</span></div>
+
+				  <div class="rdt-child">
+					<div class="rdt-comment">
+					  <div class="rdt-c-arrows"><div>▲</div><div>▼</div></div>
+					  <div class="rdt-c-content">
+						<div class="rdt-c-meta">
+						  [–] <span class="rdt-user">c0pperfield</span> 512 points 15 hours ago
+						</div>
+						<div class="rdt-c-text">
+						  ☐ Not told &nbsp; ☑ Told &nbsp; ☑ TOLDASAURUS REX
+						</div>
+						<div class="rdt-c-actions"><span>permalink</span><span>save</span><span>parent</span><span>reply</span></div>
+					  </div>
+					</div>
+				  </div>
+				</div>
+			  </div>
+			</div>
+		  </div>
+		</div>
+
+	  </div>
+	</div>`
+  },
+  {
     id: "rick_and_morty",
-    condition: (ev) => ev >= 270 && ev < 333 && (window.confrontationScore >= 1),
+    condition: (ev) => ev >= 270 && ev < 333 && (window.confrontationScore >= 3),
     image: "https://file.garden/aNtAfG887DiA_7lO/2012LBM/ram.webp",
     html: `<div style="background: #fffeef; color: #000; padding: 20px; display: inline-block; border:2px solid #00B0E6; box-shadow: 0 0 7px #00B0E6; border-radius: 8px; font-family: Helvetica Neue, Arial, sans-serif; line-height: 1.5; max-width: 800px; text-align: left;">
 
@@ -32024,8 +32611,428 @@ const bonusSlides = [
 	</div>`
   },
   {
+    id: "we_the_people",
+    condition: (ev) => ev >= 333 && ev < 379 && (window.confrontationScore >= 0 && window.confrontationScore < 3),
+    image: "https://cdn.mos.cms.futurecdn.net/v2/t:1,l:0,cw:625,ch:468,q:80,w:625/LMzX4F9HCo5ahbYFUr2dVc.jpg",
+    html: `<style>
+	  .wtp-wrapper {
+		background-color: #e9edf1;
+		color: #333333;
+		font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+		font-size: 12.5px;
+		line-height: 1.5;
+		border: 1px solid #bfc8d1;
+		text-align: left;
+	  }
+	  .wtp-top-strip {
+		background-color: #0b2240;
+		color: #cfd9e6;
+		font-size: 10px;
+		letter-spacing: 0.8px;
+		text-transform: uppercase;
+		padding: 5px 18px;
+		display: flex;
+		justify-content: space-between;
+	  }
+	  .wtp-header {
+		background: linear-gradient(to bottom, #ffffff 0%, #f4f6f8 100%);
+		border-bottom: 1px solid #c5cdd6;
+		padding: 14px 20px;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: 10px;
+	  }
+	  .wtp-brand {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	  }
+	  .wtp-crest {
+		width: 38px;
+		height: 38px;
+		object-fit: contain;
+	  }
+	  .wtp-title-main {
+		font-family: Georgia, "Times New Roman", serif;
+		font-size: 21px;
+		color: #0b2240;
+		line-height: 1.1;
+	  }
+	  .wtp-title-sub {
+		font-size: 11px;
+		color: #5b6775;
+		text-transform: uppercase;
+		letter-spacing: 0.6px;
+	  }
+	  .wtp-nav {
+		background: linear-gradient(to bottom, #2c5b8e 0%, #1a3f68 100%);
+		border-top: 1px solid #3c6ea3;
+		border-bottom: 2px solid #0e2540;
+		padding: 0 20px;
+		display: flex;
+		flex-wrap: wrap;
+	  }
+	  .wtp-nav span {
+		color: #ffffff;
+		font-size: 11.5px;
+		font-weight: bold;
+		padding: 8px 14px;
+		border-right: 1px solid #224c7a;
+		text-shadow: 0 -1px 0 rgba(0,0,0,0.4);
+	  }
+	  .wtp-nav span.active {
+		background: #132f4f;
+	  }
+	  .wtp-main-grid {
+		display: grid;
+		grid-template-columns: minmax(0, 2.2fr) minmax(200px, 0.9fr);
+		gap: 16px;
+		padding: 16px 18px 20px 18px;
+		align-items: start;
+	  }
+	  .wtp-col-left {
+		display: flex;
+		flex-direction: column;
+		gap: 14px;
+	  }
+	  .wtp-page-intro {
+		background: #ffffff;
+		border: 1px solid #cfd6de;
+		border-radius: 4px;
+		padding: 12px 15px;
+		box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+	  }
+	  .wtp-page-intro h2 {
+		font-family: Georgia, serif;
+		font-size: 17px;
+		color: #0b2240;
+		margin: 0 0 4px 0;
+		font-weight: normal;
+	  }
+	  .wtp-page-intro p {
+		margin: 0;
+		font-size: 12px;
+		color: #555;
+	  }
+	  .wtp-petition {
+		background: #ffffff;
+		border: 1px solid #c9d1da;
+		border-radius: 4px;
+		box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+		overflow: hidden;
+	  }
+	  .wtp-p-head {
+		background: linear-gradient(to bottom, #ffffff 0%, #f5f7f9 100%);
+		border-bottom: 1px solid #dde3ea;
+		padding: 12px 15px;
+	  }
+	  .wtp-p-title {
+		font-family: Georgia, serif;
+		font-size: 15.5px;
+		color: #164b82;
+		margin: 0 0 5px 0;
+		font-weight: bold;
+		line-height: 1.3;
+	  }
+	  .wtp-p-meta {
+		font-size: 11px;
+		color: #666;
+		display: flex;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		gap: 8px;
+		align-items: center;
+	  }
+	  .wtp-meter-wrap {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		margin-top: 8px;
+	  }
+	  .wtp-meter-bar {
+		flex: 1;
+		height: 10px;
+		background: #e1e6ec;
+		border: 1px solid #c2cbd4;
+		border-radius: 2px;
+		overflow: hidden;
+	  }
+	  .wtp-meter-fill {
+		height: 100%;
+		width: 100%;
+		background: linear-gradient(to bottom, #4b86be 0%, #2c6296 100%);
+	  }
+	  .wtp-meter-text {
+		font-size: 11px;
+		font-weight: bold;
+		color: #244f7a;
+		white-space: nowrap;
+	  }
+	  .wtp-resp-box {
+		padding: 12px 15px 14px 15px;
+		background: #ffffff;
+	  }
+	  .wtp-resp-bar {
+		background: #eef3f7;
+		border: 1px solid #d5dfe9;
+		border-radius: 3px;
+		padding: 5px 10px;
+		font-size: 11px;
+		font-weight: bold;
+		color: #1a446e;
+		margin-bottom: 10px;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	  }
+	  .wtp-resp-title {
+		font-family: Georgia, serif;
+		font-size: 14px;
+		font-weight: bold;
+		color: #222;
+		margin: 0 0 6px 0;
+	  }
+	  .wtp-resp-box p {
+		margin: 0 0 8px 0;
+		font-size: 12.5px;
+		color: #2d2d2d;
+	  }
+	  .wtp-resp-box p:last-child {
+		margin-bottom: 0;
+	  }
+	  .wtp-sidebar {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+	  }
+	  .wtp-side-box {
+		background: #ffffff;
+		border: 1px solid #c9d1da;
+		border-radius: 4px;
+		padding: 12px 14px;
+		box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+	  }
+	  .wtp-side-hdr {
+		font-family: Georgia, serif;
+		font-size: 13.5px;
+		color: #0b2240;
+		border-bottom: 1px solid #e1e6ec;
+		padding-bottom: 5px;
+		margin: 0 0 8px 0;
+	  }
+	  .wtp-btn {
+		display: block;
+		text-align: center;
+		background: linear-gradient(to bottom, #3b74ad 0%, #225182 100%);
+		border: 1px solid #193e66;
+		border-radius: 3px;
+		color: #ffffff;
+		font-weight: bold;
+		font-size: 11.5px;
+		padding: 7px 10px;
+		text-shadow: 0 -1px 0 rgba(0,0,0,0.35);
+		margin-bottom: 6px;
+	  }
+	  .wtp-btn-secondary {
+		display: block;
+		text-align: center;
+		background: linear-gradient(to bottom, #f8f9fa 0%, #e4e8ec 100%);
+		border: 1px solid #bfc7d0;
+		border-radius: 3px;
+		color: #333;
+		font-weight: bold;
+		font-size: 11.5px;
+		padding: 6px 10px;
+	  }
+	  .wtp-issue-list {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		font-size: 11.5px;
+	  }
+	  .wtp-issue-list li {
+		padding: 4px 0;
+		border-bottom: 1px dotted #dde3ea;
+		color: #164b82;
+	  }
+	  .wtp-issue-list li:last-child {
+		border-bottom: none;
+	  }
+	  .wtp-footer {
+		background: #0b2240;
+		color: #aab8c8;
+		font-size: 10.5px;
+		padding: 11px 20px;
+		text-align: center;
+	  }
+	  @media (max-width: 720px) {
+		.wtp-main-grid {
+		  grid-template-columns: 1fr;
+		}
+	  }
+	</style>
+
+	<div class="wtp-wrapper">
+	  <div class="wtp-top-strip">
+		<span>The White House &bull; Washington</span>
+		<span>petitions.whitehouse.gov</span>
+	  </div>
+
+	  <div class="wtp-header">
+		<div class="wtp-brand">
+		  <img class="wtp-crest" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Seal_of_the_President_of_the_United_States.svg/120px-Seal_of_the_President_of_the_United_States.svg.png" alt="White House Seal">
+		  <div>
+			<div class="wtp-title-main">We the People</div>
+			<div class="wtp-title-sub">Your Voice in Our Government</div>
+		  </div>
+		</div>
+	  </div>
+
+	  <div class="wtp-nav">
+		<span>Open Petitions</span>
+		<span class="active">Responses</span>
+		<span>Create a petition</span>
+		<span>How &amp; why</span>
+	  </div>
+
+	  <div class="wtp-main-grid">
+		<div class="wtp-col-left">
+		  <div class="wtp-page-intro">
+			<h2>Official White House responses</h2>
+			<p>Petitions that meet the signature threshold are reviewed by administration staff. Archived responses from January 2013.</p>
+		  </div>
+
+		  <div class="wtp-petition">
+			<div class="wtp-p-head">
+			  <div class="wtp-p-title">Secure resources and funding, and begin construction of a Death Star by 2016.</div>
+			  <div class="wtp-p-meta">
+				<span>Created Nov 14, 2012 &bull; John D. (Denver, CO)</span>
+				<span>Issues: Budget &amp; Taxes, Science &amp; Space</span>
+			  </div>
+			  <div class="wtp-meter-wrap">
+				<div class="wtp-meter-bar"><div class="wtp-meter-fill"></div></div>
+				<div class="wtp-meter-text">34,435 Signatures</div>
+			  </div>
+			</div>
+			<div class="wtp-resp-box">
+			  <div class="wtp-resp-bar">
+				<span>Official response</span>
+				<span>Office of Management and Budget &bull; Jan 11, 2013</span>
+			  </div>
+			  <div class="wtp-resp-title">This Isn't the Petition Response You're Looking For</div>
+			  <p>The Administration shares your desire for job creation and a strong national defense, but a Death Star currently isn't on the horizon. Our analysts estimate construction would cost more than $850,000,000,000,000,000, and we are working to reduce the deficit, not expand it.</p>
+			  <p>The Administration also does not support blowing up planets. Even without a Death Star, NASA already has an International Space Station in orbit doing real science and engineering.</p>
+			</div>
+		  </div>
+
+		  <div class="wtp-petition">
+			<div class="wtp-p-head">
+			  <div class="wtp-p-title">Peacefully grant the State of Texas to withdraw from the United States of America and create its own NEW government.</div>
+			  <div class="wtp-p-meta">
+				<span>Created Nov 9, 2012 &bull; Micah H. (Arlington, TX)</span>
+				<span>Issues: Government Reform</span>
+			  </div>
+			  <div class="wtp-meter-wrap">
+				<div class="wtp-meter-bar"><div class="wtp-meter-fill"></div></div>
+				<div class="wtp-meter-text">125,746 Signatures</div>
+			  </div>
+			</div>
+			<div class="wtp-resp-box">
+			  <div class="wtp-resp-bar">
+				<span>Official response</span>
+				<span>Office of Public Engagement &bull; Jan 12, 2013</span>
+			  </div>
+			  <div class="wtp-resp-title">Our States Remain United</div>
+			  <p>Our founding fathers established the Constitution to form "a more perfect Union" through the hard and frustrating, but necessary, work of self-government. They did not provide a right to walk away from it, and in 1869 the Supreme Court confirmed that the Constitution created a perpetual union.</p>
+			  <p>Whether you voted for the President in November or supported his opponent, our economy works best when all fifty states pull together. Let's keep working on the challenges ahead as one country.</p>
+			</div>
+		  </div>
+
+		  <div class="wtp-petition">
+			<div class="wtp-p-head">
+			  <div class="wtp-p-title">Deport British citizen Piers Morgan for attacking the Second Amendment.</div>
+			  <div class="wtp-p-meta">
+				<span>Created Dec 21, 2012 &bull; Kurt N. (Austin, TX)</span>
+				<span>Issues: Civil Rights, Media</span>
+			  </div>
+			  <div class="wtp-meter-wrap">
+				<div class="wtp-meter-bar"><div class="wtp-meter-fill"></div></div>
+				<div class="wtp-meter-text">109,320 Signatures</div>
+			  </div>
+			</div>
+			<div class="wtp-resp-box">
+			  <div class="wtp-resp-bar">
+				<span>Official response</span>
+				<span>White House Press Office &bull; Jan 15, 2013</span>
+			  </div>
+			  <div class="wtp-resp-title">Why We Can't Deport People for Speech</div>
+			  <p>Let's not let arguments over the Second Amendment obscure the First. The Constitution protects free speech in the United States, including television commentary, and we should not use immigration law to punish people for expressing opinions on the air.</p>
+			</div>
+		  </div>
+
+		  <div class="wtp-petition">
+			<div class="wtp-p-head">
+			  <div class="wtp-p-title">Make Unlocking Cell Phones Legal.</div>
+			  <div class="wtp-p-meta">
+				<span>Created Jan 24, 2013 &bull; Sina K. (San Francisco, CA)</span>
+				<span>Issues: Technology, Consumer Protection</span>
+			  </div>
+			  <div class="wtp-meter-wrap">
+				<div class="wtp-meter-bar"><div class="wtp-meter-fill"></div></div>
+				<div class="wtp-meter-text">114,322 Signatures</div>
+			  </div>
+			</div>
+			<div class="wtp-resp-box">
+			  <div class="wtp-resp-bar">
+				<span>Official response</span>
+				<span>National Economic Council &bull; Mar 4, 2013</span>
+			  </div>
+			  <div class="wtp-resp-title">It's Time to Legalize Cell Phone Unlocking</div>
+			  <p>The White House agrees with the more than 114,000 of you who signed this petition. If you have paid for your mobile device and aren't bound by a service agreement or other obligation, you should be able to use it on another network. We agree that consumers shouldn't have to buy a new phone every time they switch carriers.</p>
+			</div>
+		  </div>
+		</div>
+
+		<div class="wtp-sidebar">
+		  <div class="wtp-side-box">
+			<h3 class="wtp-side-hdr">Participate</h3>
+			<div class="wtp-btn">Create a petition</div>
+			<div class="wtp-btn-secondary">Sign In to WhiteHouse.gov</div>
+		  </div>
+
+		  <div class="wtp-side-box">
+			<h3 class="wtp-side-hdr">Signature Threshold</h3>
+			<p style="margin:0; font-size:11.5px; color:#444;">
+			  As of January 15, 2013, new petitions must collect <strong>100,000</strong> signatures within 30 days to receive an official response from the Administration. Petitions created prior to Jan 15 remain at the 25,000-signature threshold.
+			</p>
+		  </div>
+
+		  <div class="wtp-side-box">
+			<h3 class="wtp-side-hdr">Browse by Issue</h3>
+			<ul class="wtp-issue-list">
+			  <li>Budget &amp; Taxes</li>
+			  <li>Civil Rights &amp; Liberties</li>
+			  <li>Economy &amp; Jobs</li>
+			  <li>Foreign Policy</li>
+			  <li>Government Reform</li>
+			  <li>Health Care</li>
+			  <li>Science &amp; Space</li>
+			  <li>Technology &amp; Innovation</li>
+			</ul>
+		  </div>
+		</div>
+	  </div>
+
+	  <div class="wtp-footer">
+		WhiteHouse.gov &bull; We the People &bull; Privacy Policy &bull; Terms of Participation
+	  </div>
+	</div>`
+  },
+  {
     id: "ao3_fanfic",
-    condition: (ev) => ev >= 333 && ev < 379 && (window.confrontationScore < 3),
+    condition: (ev) => ev >= 333 && ev < 379 && (window.confrontationScore < 2),
     image: "https://i.pinimg.com/736x/31/f9/99/31f999a39b972110860bd1029d6287dc.jpg",
     html: `<style>
   .ao3-wrapper {
@@ -32719,6 +33726,387 @@ const bonusSlides = [
       </td>
     </tr>
   </table>
+</div>`
+  },
+  {
+    id: "rahm_bound_and_gagged",
+    condition: (ev, opEV) => ev >= 200 && ev < 270 && opEV >= 270 && (window.liberalismScore < 4) && (window.confrontationScore < 6),
+    image: "https://pyxis.nymag.com/v1/imgs/b46/003/c68deaa5059d7bc6dbc1d0e8cf9952dfdc-31-rahm-emanuel.rsquare.w330.jpg",
+    html: `<style>
+  .amz-wrapper {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.45;
+    border: 1px solid #cccccc;
+    text-align: left;
+  }
+  .amz-navbar {
+    background-color: #232f3e;
+    color: #ffffff;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .amz-logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: -0.5px;
+    line-height: 1;
+  }
+  .amz-logo span {
+    color: #ff9900;
+    font-size: 11px;
+    display: block;
+    letter-spacing: 0.4px;
+  }
+  .amz-search {
+    flex: 1;
+    min-width: 180px;
+    max-width: 440px;
+    display: flex;
+    background: #ffffff;
+    border-radius: 3px;
+    overflow: hidden;
+    height: 28px;
+  }
+  .amz-search-dept {
+    background: #f3f3f3;
+    color: #555;
+    font-size: 11px;
+    padding: 0 8px;
+    display: flex;
+    align-items: center;
+    border-right: 1px solid #cdcdcd;
+  }
+  .amz-search-input {
+    flex: 1;
+    color: #333;
+    font-size: 12px;
+    padding: 0 8px;
+    display: flex;
+    align-items: center;
+  }
+  .amz-search-btn {
+    background: #febd69;
+    color: #111;
+    font-weight: bold;
+    font-size: 11px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+  }
+  .amz-subnav {
+    background: #fafafa;
+    border-bottom: 1px solid #e7e7e7;
+    padding: 6px 16px;
+    font-size: 11px;
+    color: #555;
+  }
+  .amz-main {
+    padding: 18px 20px;
+  }
+  .amz-product-grid {
+    display: grid;
+    grid-template-columns: 185px minmax(0, 1fr) 210px;
+    gap: 20px;
+    align-items: start;
+    border-bottom: 1px solid #e7e7e7;
+    padding-bottom: 20px;
+    margin-bottom: 18px;
+  }
+  .amz-cover {
+    background: linear-gradient(160deg, #1b1b1e 0%, #2c1010 55%, #111114 100%);
+    color: #f4f1ea;
+    border: 1px solid #222;
+    box-shadow: 4px 5px 12px rgba(0,0,0,0.28);
+    padding: 14px 12px 12px 14px;
+    min-height: 265px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .amz-cover-author {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #d9b066;
+    font-weight: bold;
+  }
+  .amz-cover-title {
+    font-family: Arial, sans-serif;
+    font-size: 21px;
+    line-height: 1.05;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 8px 0 6px 0;
+    color: #ffffff;
+  }
+  .amz-cover-sub {
+    font-size: 10px;
+    line-height: 1.3;
+    color: #d0cdc6;
+  }
+  .amz-cover-photo {
+    width: 100%;
+    height: 105px;
+    object-fit: cover;
+    object-position: top;
+    margin-top: 10px;
+    filter: grayscale(100%) contrast(1.15);
+    border: 1px solid #444;
+  }
+  .amz-book-title {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+    margin: 0 0 4px 0;
+    line-height: 1.2;
+    color: #111;
+  }
+  .amz-byline {
+    font-size: 12.5px;
+    color: #555;
+    margin-bottom: 6px;
+  }
+  .amz-link {
+    color: #0066c0;
+  }
+  .amz-stars-row {
+    font-size: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e7e7e7;
+    margin-bottom: 10px;
+  }
+  .amz-stars {
+    color: #e47911;
+    letter-spacing: 1px;
+  }
+  .amz-formats {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 10px 0 12px 0;
+  }
+  .amz-fmt {
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 5px 10px;
+    font-size: 11.5px;
+    background: #fff;
+  }
+  .amz-fmt.selected {
+    border: 2px solid #e77600;
+    background: #fef8f2;
+    font-weight: bold;
+  }
+  .amz-fmt span {
+    display: block;
+    color: #b12704;
+    font-weight: bold;
+  }
+  .amz-flap {
+    font-size: 12.5px;
+    color: #222;
+  }
+  .amz-flap p {
+    margin: 0 0 9px 0;
+  }
+  .amz-buybox {
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    padding: 12px 14px;
+    background: #ffffff;
+  }
+  .amz-price {
+    color: #b12704;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+  .amz-stock {
+    color: #008a00;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  .amz-btn-cart {
+    display: block;
+    text-align: center;
+    background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+    border: 1px solid #a88734;
+    border-radius: 3px;
+    padding: 7px 10px;
+    font-size: 12px;
+    color: #111;
+    margin-bottom: 7px;
+  }
+  .amz-btn-buy {
+    display: block;
+    text-align: center;
+    background: linear-gradient(to bottom, #f6c88f, #ed9220);
+    border: 1px solid #ca7c1b;
+    border-radius: 3px;
+    padding: 7px 10px;
+    font-size: 12px;
+    color: #111;
+    margin-bottom: 10px;
+  }
+  .amz-meta-small {
+    font-size: 11px;
+    color: #555;
+    line-height: 1.4;
+  }
+  .amz-section {
+    border-bottom: 1px solid #e7e7e7;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+  }
+  .amz-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+  }
+  .amz-sec-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: #c60;
+    margin: 0 0 8px 0;
+  }
+  .amz-editorial p {
+    margin: 0 0 8px 0;
+    font-size: 12.5px;
+  }
+  .amz-review {
+    margin-bottom: 14px;
+    font-size: 12.5px;
+  }
+  .amz-review:last-child {
+    margin-bottom: 0;
+  }
+  .amz-rev-hdr {
+    font-weight: bold;
+    margin-bottom: 2px;
+  }
+  .amz-rev-meta {
+    font-size: 11px;
+    color: #666;
+    margin-bottom: 4px;
+  }
+  .amz-verified {
+    color: #c45500;
+    font-weight: bold;
+  }
+  @media (max-width: 760px) {
+    .amz-product-grid {
+      grid-template-columns: 1fr;
+    }
+    .amz-cover {
+      max-width: 200px;
+    }
+  }
+</style>
+
+<div class="amz-wrapper">
+  <div class="amz-navbar">
+    <div class="amz-logo">amazon<span>books</span></div>
+    <div class="amz-search">
+      <div class="amz-search-dept">Books</div>
+      <div class="amz-search-input">bound and gagged rahm emanuel</div>
+      <div class="amz-search-btn">Go</div>
+    </div>
+    <div style="font-size:11px; color:#ccc;">Orders &amp; Cart (0)</div>
+  </div>
+
+  <div class="amz-subnav">
+    Books &rsaquo; Politics &amp; Social Sciences &rsaquo; Politics &amp; Government &rsaquo; United States
+  </div>
+
+  <div class="amz-main">
+    <div class="amz-product-grid">
+      <div class="amz-cover">
+        <div>
+          <div class="amz-cover-author">Rahm Emanuel</div>
+          <div class="amz-cover-title">Bound and Gagged</div>
+          <div class="amz-cover-sub">How Washington and an Ungrateful Public Silenced Barack Obama&mdash;and Why We Need Fighters Next</div>
+        </div>
+        <img class="amz-cover-photo" src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Rahm_Emanuel%2C_Gesticulating_%2817023849126%29_%28cropped%29.jpg" alt="Rahm Emanuel">
+      </div>
+
+      <div>
+        <h1 class="amz-book-title">Bound and Gagged: How Washington and an Ungrateful Public Silenced Barack Obama&mdash;and Why We Need Fighters Next <span style="color:#555; font-size:14px;">Hardcover &ndash; September 15, 2015</span></h1>
+        <div class="amz-byline">by <span class="amz-link">Rahm Emanuel</span> (Author)</div>
+        <div class="amz-stars-row">
+          <span class="amz-stars">★★★☆☆</span> <span class="amz-link">418 customer reviews</span> &nbsp;|&nbsp; #14 in Political Commentary
+        </div>
+
+        <div class="amz-formats">
+          <div class="amz-fmt selected">Hardcover <span>$17.82</span></div>
+          <div class="amz-fmt">Kindle <span>$13.99</span></div>
+          <div class="amz-fmt">Audiobook <span>$21.50</span></div>
+        </div>
+
+        <div class="amz-flap">
+          <p>Barack Obama did not lose in 2012 because his ideas failed. According to former White House Chief of Staff Rahm Emanuel, he actually lost because an impatient electorate, a panicked press corps, and weak-kneed allies spent four years censoring the president, second-guessing every hard decision of his, and tying his hands whenever the fight got ugly. This is what doomed the President, Rahm tells us, and why America has failed since Day One.</p>
+          <p>Drawing on two years inside the West Wing and four years watching the aftermath from Chicago City Hall, Emanuel argues that the country talked itself into believing competence was arrogance, and that compromise was surrender. More urgently, he lays out what it actually takes to survive Washington when the cameras turn against you —, and why the Democratic Party cannot afford another polite nominee in 2016.</p>
+          <p><i>"Somebody has to walk into the room and tell the truth without checking all these focus groups first,"</i> Emanuel writes. <i>"And starting this fall in Iowa and New Hampshire, I'm not going to shut up about it."</i></p>
+        </div>
+      </div>
+
+      <div class="amz-buybox">
+        <div class="amz-price">$17.82</div>
+        <div class="amz-meta-small" style="margin-bottom:6px;">List Price: <s>$28.00</s> (Save 36%)<br>&amp; <b>FREE Shipping</b> on orders over $35.</div>
+        <div class="amz-stock">In Stock.</div>
+        <div class="amz-btn-cart">Add to Cart</div>
+        <div class="amz-btn-buy">Buy now with 1-Click</div>
+        <div class="amz-meta-small">
+          Ships from and sold by Amazon.com.<br>
+          Publisher: Little, Brown and Company (Sept 15, 2015)<br>
+          Pages: 342
+        </div>
+      </div>
+    </div>
+
+    <div class="amz-section amz-editorial">
+      <h3 class="amz-sec-title">Editorial reviews</h3>
+      <p><b>From Kirkus Reviews:</b> "Less a postmortem on 2012 than a 342-page campaign brochure, Rahm Emanuel spends three chapters arguing that Americans unfairly muzzled Obama, but nine chapters explaining why "the Rahm Emanuel" would never have let it happen to him."</p>
+      <p><b>Chicago Tribune:</b> "Though Rahm insists next month's book stops in Cedar Rapids, Des Moines, Manchester, and many other towns in Iowa are purely promotional, few Democrats in Washington are treating this as anything short of a presidential exploratory tour."</p>
+      <p><b>Jacket Endorsement:</b> "Rahm certainly remembers things his own way." &mdash; <i>Barack Obama</i></p>
+    </div>
+
+    <div class="amz-section">
+      <h3 class="amz-sec-title">Top Customer Reviews</h3>
+
+      <div class="amz-review">
+        <div class="amz-rev-hdr"><span class="amz-stars">★★★★★</span> Finally somebody tells the truth</div>
+        <div class="amz-rev-meta">By ChicagoWard42 on September 18, 2015 &bull; <span class="amz-verified">Verified Purchase</span></div>
+        <div>Say what you want about Rahm, at least he actually knows how to count votes. Chapter 4 (where he describes screaming at a senator in the Capitol basement) is worth the seventeen bucks alone, man is just crazy. I'm with him, and everyone else should be too. RAHM 2016</div>
+      </div>
+
+      <div class="amz-review">
+        <div class="amz-rev-hdr"><span class="amz-stars">★☆☆☆☆</span> You literally quit in 2010??</div>
+        <div class="amz-rev-meta">By M. Kowalski on September 16, 2015 &bull; <span class="amz-verified">Verified Purchase</span></div>
+        <div>Incredible nerve charging $28 list price to lecture everyone about how Obama was "censored" in 2012 when you bailed on the White House two years before the election to go run for mayor. Also the audiobook is somehow even louder than the print version.</div>
+      </div>
+
+      <div class="amz-review">
+        <div class="amz-rev-hdr"><span class="amz-stars">★★☆☆☆</span> Just announce already</div>
+        <div class="amz-rev-meta">By policy_wonk_dc on September 22, 2015 &bull; <span class="amz-verified">Verified Purchase</span></div>
+        <div>There are a couple decent anecdotes about the 2009 stimulus, generally speaking, but mostly things he already leaked to the likes of Politico five years ago. The rest is him auditioning for New Hampshire and other states in the Dem primary calendar. It's actually ridiculous how he just uses Obama's name exclusively to embellish his own reputation.</div>
+      </div>
+
+      <div class="amz-review">
+        <div class="amz-rev-hdr"><span class="amz-stars">★★★☆☆</span> Arrived with a bent corner</div>
+        <div class="amz-rev-meta">By Linda H. on October 2, 2015 &bull; <span class="amz-verified">Verified Purchase</span></div>
+        <div>Bought for my husband who reads political books, but he got about halfway through and left it on the table. UPS left the box in a puddle by the garage even though there is a covered awning a few feet to the left - not good!</div>
+      </div>
+    </div>
+  </div>
 </div>`
   },
 
@@ -34939,7 +36327,7 @@ const NOMINEE_MODIFICATIONS = {
       "Mid-Atlantic": 0.943,
       "New England": 0.930,
       "West Coast": 0.954,
-      "Mountain West": 0.934
+      "Mountain West": 0.940
     },
     stateMultipliers: {
       "GA": 1.09,
@@ -34969,20 +36357,24 @@ const NOMINEE_MODIFICATIONS = {
   },
   "Jon Huntsman": {
     regionalMultipliers: {
-      "New England": 1.035,
-      "Mid-Atlantic": 1.020,
-      "West Coast": 1.021,
-      "Mountain West": 1.053,
-      "Deep South": 0.940,
-      "Upper South": 0.950,
-      "Appalachia": 0.930
+      "New England": 1.040,
+      "Mid-Atlantic": 1.025,
+      "West Coast": 1.025,
+      "Mountain West": 1.045,
+      "Deep South": 0.945,
+      "Upper South": 0.960,
+      "Appalachia": 0.935
     },
     stateMultipliers: {
       "UT": 1.30,
       "ID": 1.15,
-      "NH": 1.025,
+      "NH": 1.030,
+	  "FL": 1.020,
+      "VA": 1.030,
+      "NC": 1.015,
+      "CO": 1.035,
+      "NV": 1.030,
       "SC": 0.98,
-      "UT": 0.90,
       "DC": 0.03
     }
   },
@@ -34996,9 +36388,11 @@ const NOMINEE_MODIFICATIONS = {
     },
     stateMultipliers: {
       "TX": 1.03,
-      "NH": 1.025,
-      "ME": 1.01,
       "AK": 1.15,
+	  "NH": 1.03,
+      "ME": 1.015,
+      "CO": 1.025,
+      "NV": 1.025,	  
       "UT": 0.90,
       "DC": 0.015
     }
@@ -35008,7 +36402,7 @@ const NOMINEE_MODIFICATIONS = {
       "Southwest": 1.028,
       "Deep South": 1.035,
       "Upper South": 1.032,
-      "New England": 0.922,
+      "New England": 0.923,
       "Mid-Atlantic": 0.922,
       "West Coast": 0.921
     },
