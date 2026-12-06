@@ -27611,10 +27611,10 @@ function generateTimelineSlide(victoryType, playerEV, opLast) {
   usedVPs.add(vp16);
 
   // mid-term shenanigans ooh-la-la
-  const baseTurnover = winner16 === "Donald Trump" && con >= 6 ? 0.15 : 0.03;
+  const baseTurnover = (winner16 === "Donald Trump" && con >= 6) ? 0.04 : 0.008;
   let modifiedTurnover = baseTurnover;
-  if (lunarbears >= 3) modifiedTurnover += 0.08;
-  if (wasntme >= 1) modifiedTurnover += 0.03;
+  if (lunarbears >= 3) modifiedTurnover += 0.015;
+  if (wasntme >= 1) modifiedTurnover += 0.005;
 
   if (Math.random() < modifiedTurnover) {
     let last = rawTimeline[rawTimeline.length - 1];
@@ -27636,18 +27636,20 @@ function generateTimelineSlide(victoryType, playerEV, opLast) {
     const reasonRoll = Math.random();
 
     if (winner16 === "Donald Trump" && con >= 6) {
-      if (reasonRoll < 0.45) {
+      if (reasonRoll < 0.65) {
         last.reason = "Resigned";
-      } else if (reasonRoll < 0.90) {
+      } else if (reasonRoll < 0.95) {
         last.reason = "Impeached and removed";
       } else {
         last.reason = "Died in office";
       }
     } else {
-      if (reasonRoll < 0.60) {
+      if (reasonRoll < 0.80) {
         last.reason = "Resigned";
-      } else if (reasonRoll < 0.95) {
+      } else if (reasonRoll < 0.95 && con >= 3) {
         last.reason = "Impeached and removed";
+      } else if (reasonRoll < 0.95) {
+        last.reason = "Resigned";
       } else {
         last.reason = "Died in office";
       }
