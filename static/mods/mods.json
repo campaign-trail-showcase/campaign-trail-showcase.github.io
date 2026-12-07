@@ -274,14 +274,6 @@
     "awards": "",
     "awardimageurls": ""
   },
-  {  
-    "value": "1880",
-    "text": "1880",
-    "mode": "new",
-    "tags": "Historical",
-    "awards": "",
-    "awardimageurls": ""
-  },
   {
     "value": "1884 Hyperion",
     "text": "1884 Hyperion",
@@ -3793,6 +3785,14 @@
     "text": "2026 Texas Senate",
     "mode": "new",
     "tags": "Historical State",
+    "awards": "",
+    "awardimageurls": ""
+  },  
+  {  
+    "value": "1880",
+    "text": "1880",
+    "mode": "new",
+    "tags": "Historical",
     "awards": "",
     "awardimageurls": ""
   }
