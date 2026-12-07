@@ -40,8 +40,7 @@ campaignTrail_temp.election_json = [
             "creator": "Big Taco",
             "is_historical": true,
             "display_year": "1880",
-            "recommended_reading_enabled": true,
-            "site_description": ""
+            "recommended_reading_enabled": true
         }
     }
 ]
