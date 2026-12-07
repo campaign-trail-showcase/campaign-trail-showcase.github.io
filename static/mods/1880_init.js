@@ -1,4 +1,4 @@
-﻿campaignTrail_temp.global_parameter_json = [
+campaignTrail_temp.global_parameter_json = [
     {
         "model": "campaign_trail.global_parameter",
         "pk": 1,
@@ -148,7 +148,7 @@ campaignTrail_temp.candidate_json = [
             "electoral_victory_message": "n/a",
             "electoral_loss_message": "n/a",
             "no_electoral_majority_message": "n/a",
-            "description_as_running_mate": "</p> Chester Arthur is a machine politician and stalwart. Formerly serving as the Collector for the Port of New York and current Chair of the New York Republican party a crucial role given New York's electoral standing. Arthur will be valuable in winning over the support of the Stalwarts and Roscoe Conkling's New York machine.<br><br>While Arthur would be a nice balancing act, he could serve to undercut your appeal and would alarm some Half-Breeds. In addition, the two of you have an icy relationship. Despite it all, is it worth the risk of losing New York and Conkling? </p>",
+            "description_as_running_mate": "<p>Chester Arthur is a machine politician and stalwart. Formerly serving as the Collector for the Port of New York and current Chair of the New York Republican party a crucial role given New York's electoral standing. Arthur will be valuable in winning over the support of the Stalwarts and Roscoe Conkling's New York machine.<br><br>While Arthur would be a nice balancing act, he could serve to undercut your appeal and would alarm some Half-Breeds. In addition, the two of you have an icy relationship. Despite it all, is it worth the risk of losing New York and Conkling? </p>",
             "candidate_score": 0,
             "running_mate": true
         }
