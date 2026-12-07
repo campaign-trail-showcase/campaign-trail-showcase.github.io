@@ -272,7 +272,8 @@
     "mode": "",
     "tags": "Althist",
     "awards": "",
-    "awardimageurls": ""
+    "awardimageurls": "",
+    "creators": [ "TacoMakesThings" ]
   },
   {
     "value": "1884 Hyperion",
@@ -3110,6 +3111,7 @@
     "awardimageurls": "",
     "creators": [
       "CatBoxXD",
+      "General_Rise8708",
       "theanswerisme",
       "theMcCain"
     ]
@@ -3120,7 +3122,8 @@
     "mode": "",
     "tags": "Historical",
     "awards": "",
-    "awardimageurls": ""
+    "awardimageurls": "",
+    "creators": [ "TacoMakesThings" ]
   },
   {
     "value": "1988 - Phantasy Star",
@@ -3754,7 +3757,8 @@
     "mode": "new",
     "tags": "Althist",
     "awards": "",
-    "awardimageurls": ""
+    "awardimageurls": "",
+    "creators": [ "General_Rise8708" ]
   },
   {
     "value": "1996 Israel",
@@ -3794,6 +3798,7 @@
     "mode": "new",
     "tags": "Historical",
     "awards": "",
-    "awardimageurls": ""
+    "awardimageurls": "",
+    "creators": [ "General_Rise8708", "TacoMakesThings" ]
   }
 ]
