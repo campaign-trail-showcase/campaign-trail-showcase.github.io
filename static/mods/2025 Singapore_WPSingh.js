@@ -11218,7 +11218,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6020,
             "candidate": 301,
-            "answer_feedback": "<p style=\"font-size: 11.5px;\">The SDA is upset over your response and will contest Pasir Ris-Changi GRC, and halt their operations in Punggol GRC. Expect a three-cornered fight in Pasir Ris-Changi, but you are still favored to come in second over the SDA. On the same day, SDP leader Chee Soon Juan announces his contest in Sembawang West SMC to everyone’s shock.</p>\n\n"
+            "answer_feedback": "The SDA is upset over your response and will contest Pasir Ris-Changi GRC, and halt their operations in Punggol GRC. Expect a three-cornered fight in Pasir Ris-Changi, but you are still favored to come in second over the SDA. On the same day, SDP leader Chee Soon Juan announces his contest in Sembawang West SMC to everyone’s shock.\n\n"
         }
     },
     {
@@ -11826,7 +11826,7 @@ campaignTrail_temp.running_mate_last_name = "Singh";
 			<button id="final_result_button">${footerText}</button>
        </div>
     </div>
-
+    
     <div class="overlay" id="election_night_overlay"></div>
     <div class="overlay_window" id="election_night_window">
         <div class="overlay_window_content" id="election_night_content">
@@ -13955,6 +13955,7 @@ endingPicker = (out, totv, aa, quickstats) => {
 
         let html = `
         <style>
+            
 
             #final_results_description,
             #final_results_description h3,
@@ -13972,6 +13973,8 @@ endingPicker = (out, totv, aa, quickstats) => {
             #final_results_description button {
             margin-left: 15px;
             }
+        </style>
+
 
         `;
 
@@ -17464,3 +17467,11 @@ function hoverSetup() {
 
 //Transition done with just normal styling. Also I recommend adjusting the styling used depending on your maps color scheme.
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+const overlayStyle = document.createElement('style');
+overlayStyle.innerHTML = `
+  .overlay_window {
+    height: auto;
+  }
+`;
+document.head.appendChild(overlayStyle);
