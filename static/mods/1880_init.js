@@ -547,4 +547,13 @@ corrr = `
 `;
 
 
+campaignTrail_temp.achievements = {
+    "Triumph for Equality" : {
+        "image" : "https://file.garden/aXK3gLDTlFOQKNZm/Equality?v=1796781731087",
+        "description" : "Win the election with Blanche Bruce as your running mate.",
+        "cannotBeCheated" : true
+    }
+}
+
+
 //#endcode
