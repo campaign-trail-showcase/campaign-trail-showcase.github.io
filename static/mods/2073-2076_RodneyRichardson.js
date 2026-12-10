@@ -90286,6 +90286,7 @@ else if(DemocratOpponent == 3){
 <p>Clock says about 2 mikes more. 0940 hours. </p>
 <p>Clock’s about to run out of batteries. Seems like it’s about to fail.</p>
 <p>Terrible.</p>
+<p>~ President Bruce Vernon</p>
 </div>`)
     e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/acbbY0-xLQzlfbzi/ENDINGPICTURES/2076-REPUBLICAN/HonorCourageCommitmentAVernon.png'})])
   }
@@ -90349,6 +90350,7 @@ else if(DemocratOpponent == 3){
 <p>It’d be home.</p>
 <p>And I’m not gonna be at home.</p>
 <p>Awful.</p>
+<p>~ President Bruce Vernon</p>
 </div>`)
     e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/acbbY0-xLQzlfbzi/ENDINGPICTURES/2076-REPUBLICAN/PayingTheBills.png'})])
   }
@@ -90567,6 +90569,7 @@ else if(DemocratOpponent == 5){
 <p>The plants should’ve been taken away.</p>
 <p>Yeah.</p>
 <p>Should have. Could have. Would have.</p>
+<p>~ President Daniel Sinclair</p>
 </div>`)
     e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/acbbY0-xLQzlfbzi/ENDINGPICTURES/2076-REPUBLICAN/WhyNotMe.png'})])
   }
