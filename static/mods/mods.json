@@ -3473,7 +3473,7 @@
   {
     "value": "2025 Singapore",
     "text": "2025 Singapore",
-    "mode": "",
+    "mode": "new",
     "tags": "Historical International",
     "awards": "",
     "awardimageurls": ""
@@ -3703,7 +3703,7 @@
   {
     "value": "2000Lion",
     "text": "2000Lion",
-    "mode": "new",
+    "mode": "",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": "",
@@ -3714,7 +3714,7 @@
   {
     "value": "1976 - Make Him Proud",
     "text": "1976: Make Him Proud",
-    "mode": "new",
+    "mode": "",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": ""
@@ -3722,7 +3722,7 @@
   {
     "value": "Clinton 2020",
     "text": "The Post-Trump Era: Clinton 2020",
-    "mode": "new",
+    "mode": "",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": ""
@@ -3730,7 +3730,7 @@
   {
     "value": "2073-2076",
     "text": "A Steady Hand",
-    "mode": "new",
+    "mode": "",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": ""
