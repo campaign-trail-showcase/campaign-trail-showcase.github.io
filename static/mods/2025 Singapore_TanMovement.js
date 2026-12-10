@@ -9408,39 +9408,6 @@ campaignTrail_temp.answer_score_state_json = [
             "affected_candidate": 301,
             "state_multiplier": -0.02
         }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 51028,
-        "fields": {
-            "answer": 50867,
-            "state": 42711,
-            "candidate": 50007,
-            "affected_candidate": 302,
-            "state_multiplier": 0.18
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 51029,
-        "fields": {
-            "answer": 50862,
-            "state": 42711,
-            "candidate": 50007,
-            "affected_candidate": 302,
-            "state_multiplier": 0.18
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 51030,
-        "fields": {
-            "answer": 6079,
-            "state": 42711,
-            "candidate": 50007,
-            "affected_candidate": 302,
-            "state_multiplier": 0.18
-        }
     }
 ];
 
@@ -11112,6 +11079,10 @@ cyoAdventure = function (a) {
     if (campaignTrail_temp.player_answers?.includes(6047)) {
         ctsAchievement("Shits and Giggles");
     }
+    if (campaignTrail_temp.player_answers?.includes(6047)) {
+        ctsAchievement("Elevator Technician");
+    }
+
 
     if (ans === 6001) {
     e.global_parameter_json[0].fields.question_count = 1;
@@ -12161,10 +12132,7 @@ endingPicker = (out, totv, aa, quickstats) => {
     if (JeremyResult < 29.25 && !(campaignTrail_temp.player_answers?.includes(6001) || campaignTrail_temp.player_answers?.includes(6079))) {
         ctsAchievement("GOAT Sze Kee");
     }
-    let KayuResult = campaignTrail_temp.final_state_results.find((x) => x.state === 42571);
-    if (KayuResult?.result?.[0]?.candidate && KayuResult.result[0].candidate == 50008 && quickstats[0] > 0) {
-        ctsAchievement("Dynamic Duo");
-    }
+
     
 
 

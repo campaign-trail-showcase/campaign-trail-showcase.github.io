@@ -1818,10 +1818,10 @@
           "description" : "As Jeremy Tan, give Lim Tean one last beating.",
           "cannotBeCheated" : true
       },
-      "Dynamic Duo" : {
-          "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachfren.png",
-          "description" : "As Jeremy Tan, help a good friend win.",
-          "cannotBeCheated" : false
+      "Elevator Engineer" : {
+          "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachlift.png",
+          "description" : "As Jeremy Tan, learn to lift yourself up.",
+          "cannotBeCheated" : true
       },
       "Shits and Giggles" : {
           "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachnotforyou.png",
