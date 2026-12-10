@@ -9640,7 +9640,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 42581,
             "candidate": 301,
             "affected_candidate": 303,
-            "state_multiplier": -0.15
+            "state_multiplier": 0.15
         }
     },
     {
@@ -9651,7 +9651,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 42591,
             "candidate": 301,
             "affected_candidate": 303,
-            "state_multiplier": -0.15
+            "state_multiplier": 0.15
         }
     },
     {
@@ -13936,12 +13936,12 @@ endingPicker = (out, totv, aa, quickstats) => {
     }
 
     const pppTampinesPct = getCandStatePct(42511, 50004);
-    if (pppTampinesPct < 0.5) {
+    if (pppTampinesPct > 0 && pppTampinesPct < 0.5) {
         ctsAchievement("Be Humble");
     }
     
     if (!isStateWinner(42511, 301) && getCandStatePct(42511, 50004) > 4) {
-        ctsAchievement("I’m Straight");
+        ctsAchievement("I'm Straight");
     }
 
     if (getCandStatePct(42551, 301) > 40) {
@@ -13972,7 +13972,7 @@ endingPicker = (out, totv, aa, quickstats) => {
             #final_results_description button {
             margin-left: 15px;
             }
-        </style>
+
         `;
 
         html += `<div style="text-align: left;">`;
@@ -14685,7 +14685,7 @@ endingConstructor = (a = 1) => {
     e.image = ["https://file.garden/aftBfT23iVucvcGE/wpendings/eta.png","https://file.garden/aftBfT23iVucvcGE/wpendings/contesthalf.png"]
 
     e.pages = [`<h3> Blue Wave </h3>
-<div style='overflow-y:scroll;height:300px;'></div><p> As election night began, first came the irrelevant results. Marymount, Radin Mas and Jurong Central looked surprisingly good for the opposition, but nothing spectacular. Besides, once the results turned to the East, you knew there would be swathes of blue.
+<div style='overflow-y:scroll;height:300px;'><p> As election night began, first came the irrelevant results. Marymount, Radin Mas and Jurong Central looked surprisingly good for the opposition, but nothing spectacular. Besides, once the results turned to the East, you knew there would be swathes of blue.
 
 <p> But with more results from the West coming in, everything didn’t look that bad after all. Maybe the WP would be in for an acceptable night. Maybe some gains too. Aljunied and Hougang had been called for the WP soon, and all eyes were on Sengkang. The call soon came in.
 
@@ -15260,6 +15260,7 @@ cyoAdventure = function (a) {
     if (campaignTrail_temp.question_number == 23 && ManpowerStrain <= 2 && Woke >= 1 && Jeremy > 0) {
         questionSwapper(12243, 12245);
     }
+    refreshSurrogates(); 
 }
 // This music player was made
 // for 2028: An Old Cycle.
@@ -16227,6 +16228,7 @@ let observerRunning = false;
   let processedNodes = new Set();
 
   async function handleMutations(mutationsList, observer) {
+      await handleFooter(); 
       if (observerRunning) return;
       observerRunning = true;
 
@@ -16286,7 +16288,7 @@ function ctsAchievement(achievement, difficultyChecker = true) {
         unlockAchievement(achievement);
     }
 }
-
+//#endcode
 campaignTrail_temp.jet_data = [{
     "nicknames": {
         "300": "PAP",
@@ -16700,183 +16702,211 @@ campaignTrail_temp.jet_data = [{
 }
 ]
 
-// [JETS_CYOA_CAMPAIGN_DATA_START]
-;(() => {
-    const styleEl = document.createElement("style");
-        styleEl.textContent = `
-        #gameStatsPopup {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            width: 320px;
-            background-color: #222449;
-            border: 2px solid #727C96;
-            border-radius: 2px;
-            padding: 10px 12px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
-            z-index: 10000;
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            font-size: 14px;
-            color: #fff;
-            cursor: move;
-        }
-        #gameStatsContent { pointer-events: none; }
-        #gameStatsPopup h3 {
-            margin: 0 0 8px;
-            font-weight: bold;
-            border-bottom: 1px solid #ccc;
-            padding-bottom: 4px;
-            font-size: 16px;
-        }
-        .stats-list { line-height: 1.5; }
-        #btn_game_stats { margin-left: 1.5em; }
-    `;
-    document.head.appendChild(styleEl);
+// Custom Variable Tracker - Partially based off W One
+let savedX = null;
+let savedY = null;
+const menmap = {
+"0": `The WP's Manpower Problem: <i><span style="color: #00ff6a;">Miniscule</i></span>. (<span style="color:#00ff6a;">0</span>)`,
+"1": `The WP's Manpower Problem: <i><span style="color: #e9ec34;">Small</i></span>. (<span style="color:#e9ec34;">1</span>)`,
+"2": `The WP's Manpower Problem: <i><span style="color: #ff7b00;">Sizeable</i></span>. (<span style="color:#ff7b00;">2</span>)`,
+"3": `The WP's Manpower Problem: <i><span style="color: #ff0000;">Concerning</i></span>. (<span style="color:#ff0000;">3</span>)`,
+"4": `The WP's Manpower Problem: <i><span style="color: #470000;">Severe</i></span>. (<span style="color:#470000;">4</span>)`,
+};
+const econmap = {
+"0": `The WP's Economic Position: <i><span style="color: #ff4d4d;">Social Democratic</i></span>. (<span style="color:#ff4d4d;">0</span>)`,
+"1": `The WP's Economic Position: <i><span style="color: #ffadad;">Barely Center-Left</i></span>. (<span style="color:#ffadad;">1</span>)`,
+"2": `The WP's Economic Position: <i><span style="color: #ffffff;">Centrist</i></span>. (<span style="color:#ffffff;">2</span>)`,
+};
+const wokemap = {
+"-2": `The WP's Social Positions: <i><span style="color: #0400db;">Very Conservative</i></span>. (<span style="color:#0400db;">-2</span>)`,
+"-1": `The WP's Social Positions: <i><span style="color: #0400db;">Very Conservative</i></span>. (<span style="color:#0400db;">-1</span>)`,
+"0": `The WP's Social Positions: <i><span style="color: #4237d1;">Conservative</i></span>. (<span style="color:#4237d1;">0</span>)`,
+"1": `The WP's Social Positions: <i><span style="color: #e6e6e6;">Moderate</i></span>. (<span style="color:#0400db;">1</span>)`,
+"2": `The WP's Social Positions: <i><span style="color: #ff8e8e;">Liberal</i></span>. (<span style="color:#ff8e8e;">2</span>)`,
+"3": `The WP's Social Positions: <i><span style="color: #ff8e8e;">Liberal</i></span>. (<span style="color:#ff8e8e;">3</span>)`,
+"4": `The WP's Social Positions: <i><span style="color: #ff0000;">Progressive</i></span>. (<span style="color:#ff0000;">4</span>)`,
+"5": `The WP's Social Positions: <i><span style="color: #ff0000;">Progressive</i></span>. (<span style="color:#ff0000;">5</span>)`,
+"6": `The WP's Social Positions: <i><span style="
+    background: linear-gradient(90deg, red, orange, yellow, lime, cyan, blue, violet);
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+">True Woke. (6)</span>`,
+};
+const JalanKayumap = {
+"0": `The opposition in Jalan Kayu: <i><span style="color: #CC5D3A;">Red Dot United</i></span>.`,
+"1": `The opposition in Jalan Kayu: <i><span style="color: #459ED6;">The Workers Party</i></span>.`,
+};
 
-    const bold = (text, color) =>
-        `<span style="color: ${color}; font-weight: bold">${text}</span>`;
+function openSurrogates() {
+    let questions = document.querySelector(".inner_window_question");
 
-    function matchTier(value, tiers) {
-        for (const [max, text, color] of tiers) {
-            if (value <= max) return [text, color];
-        }
-        const fallback = tiers.at(-1);
-        return [fallback?.[1] || "", fallback?.[2] || "#e6e6e6"];
+    // Check if the menu already exists
+    let popOutMenu = document.getElementById('popOutMenu');
+    if (!popOutMenu) {
+        popOutMenu = document.createElement('div');
+        popOutMenu.id = 'popOutMenu';
+        popOutMenu.style.position = 'absolute'; // Change to absolute for relative positioning
+        popOutMenu.style.width = '500px';
+        popOutMenu.style.height = '500px';
+        popOutMenu.style.backgroundColor = '#fff';
+        popOutMenu.style.boxShadow = '0 0 10px rgba(0, 0, 0, 0.1)';
+        popOutMenu.style.zIndex = '1000';
+        popOutMenu.style.backgroundImage = 'url("https://file.garden/aftBfT23iVucvcGE/variabletrackers/wpvariabletracker.png")';
+        popOutMenu.style.backgroundSize = 'cover';
+        popOutMenu.style.backgroundPosition = 'center';
+        popOutMenu.style.alignItems = 'center';     
+
+
+        //<b><span style="color: #D9321E;">
+        var overviewtxt  = ""
+
+        mParadetext = `${menmap[String(ManpowerStrain)]}`;
+        TariffText = `${econmap[String(Jeremy)]}`;
+        OppoDistrustText = `${wokemap[String(Woke)]}`;
+        JalanKayuText = `${JalanKayumap[String(JKayu)]}`;
+        overviewtxt += "• "+ `${mParadetext}` + "<br>";
+        overviewtxt += "• "+ `${TariffText}` + "<br>";
+        overviewtxt += "• "+ `${OppoDistrustText}` + "<br>";
+        overviewtxt += "• "+ `${JalanKayuText}` + "<br>";
+		const ovsubtxt = document.createElement('p');
+        ovsubtxt.innerHTML = overviewtxt;
+        ovsubtxt.style.color = '#333333';   
+        ovsubtxt.style.textAlign = 'left';
+        ovsubtxt.style.position = "absolute";
+        ovsubtxt.style.lineHeight = '1.3';
+        ovsubtxt.style.top = "320px";  
+        ovsubtxt.style.fontSize = '18px';  
+        ovsubtxt.style.left = "34px"; 
+        popOutMenu.appendChild(ovsubtxt);
+
+        const closeButton = document.createElement('button');
+        closeButton.id = "closeButton"; 
+     
+
+        closeButton.style.position = "absolute";
+		closeButton.style.visbility = "hidden";
+        closeButton.style.top = "6px";  
+        closeButton.style.right = "0px";
+
+        closeButton.onclick = closeSurrogates;
+        popOutMenu.appendChild(closeButton);
+
+        document.body.appendChild(popOutMenu);
+
+        makeDraggable(popOutMenu);
+    } 
+
+    if (savedX !== null && savedY !== null) {
+        popOutMenu.style.left = savedX + 'px';
+        popOutMenu.style.top = savedY + 'px';
+    }
+    else {
+        const buttonRect = event.target.getBoundingClientRect();
+        popOutMenu.style.left = buttonRect.right + 353 + 'px'; 
+        popOutMenu.style.top = buttonRect.top - 292 + 'px'; 
+        savedX = popOutMenu.getBoundingClientRect().left;
+        savedY = popOutMenu.getBoundingClientRect().top;
     }
 
-      const STATS = [
-    {
-            getValue: () => ManpowerStrain,
-            label: `The WP's Manpower Problem`,
-            tiers: [
-                [0, `Miniscule`, "#00ff6a"],
-                [1, `Small`, "#e9ec34"],
-                [2, `Sizeable`, "#ff7b00"],
-                [3, `Concerning`, "#ff0000"],
-                [Infinity, `Severe`, "#470000"],
-            ],
-        },
-    {
-            getValue: () => Jeremy,
-            label: `The WP's Economic Position`,
-            tiers: [
-                [0, `Social Democratic`, "#ff4d4d"],
-                [1, `Barely Center-Left`, "#ffadad"],
-                [Infinity, `Centrist`, "#ffffff"],
-            ],
-        },
-    {
-            getValue: () => JKayu,
-            label: `The opposition in Jalan Kayu`,
-            tiers: [
-                [0, `Red Dot United`, "#CC5D3A"],
-                [Infinity, `The Workers Party`, "#459ED6"],
-            ],
-        },
-    {
-            getValue: () => Woke,
-            label: `The WP's Social Positions`,
-            tiers: [
-                [-1, `Very Conservative`, "#0400db"],
-                [0, `Conservative`, "#4237d1"],
-                [1, `Moderate`, "#e6e6e6"],
-                [2, `Liberal`, "#ff8e8e"],
-                [4, `Progressive.`, "#ff0000"],
-                [Infinity, `True Woke`, "#910404"],
-            ],
-        }
-    ];
+    // Display the menu
+    popOutMenu.style.display = 'block';
+}
 
-    function updateGameStatsPopup() {
-        const content = document.getElementById("gameStatsContent");
-        if (!content) return;
+function closeSurrogates() {
+    const popOutMenu = document.getElementById('popOutMenu');
+    if (popOutMenu) {
+        savedX = popOutMenu.getBoundingClientRect().left;
+        savedY = popOutMenu.getBoundingClientRect().top;
 
-        const lines = STATS.map(({ getValue, tiers, label }) => {
-            const value = Number(getValue?.());
-            const score = Number.isFinite(value) ? value : 0;
-            const [text, color] = matchTier(score, tiers);
-            return `• ${label}: ${bold(text, color)} (${score})`;
-        });
+        popOutMenu.remove();
+    }
+}
 
-        content.innerHTML = `
-            <h3>Campaign Data</h3>
-            <div class="stats-list">${lines.join("<br>")}</div>
-        `;
+function refreshSurrogates() {
+    const popOutMenu = document.getElementById('popOutMenu');
+    if (popOutMenu) {
+        popOutMenu.remove();
+        openSurrogates();
+    }
+}
+
+function makeDraggable(element) {
+    let isDragging = false;
+    let offsetX, offsetY;
+
+    element.onmousedown = function(event) {
+        isDragging = true;
+        offsetX = event.clientX - element.getBoundingClientRect().left;
+        offsetY = event.clientY - element.getBoundingClientRect().top;
+
+        document.onmousemove = function(event) {
+            if (isDragging) {
+                const newX = event.clientX - offsetX;
+                const newY = event.clientY - offsetY;
+
+                // Update the position of the element
+                element.style.left = newX + 'px';
+                element.style.top = newY + 'px';
+
+                // Save the position in global variables
+                savedX = newX;
+                savedY = newY;
+            }
+        };
+
+        document.onmouseup = function() {
+            isDragging = false;
+            document.onmousemove = null;
+            document.onmouseup = null;
+        };
+    };
+}
+
+e.initDC = false
+
+function addHeadquarterButton() {
+    // Check if the button already exists
+    if (document.getElementById('headquarter_button')) {
+        return;
     }
 
-    function createGameStatsPopup() {
-        if (document.getElementById("gameStatsPopup")) return;
-
-        const popup = document.createElement("div");
-        popup.id = "gameStatsPopup";
-        popup.style.display = "none";
-        popup.innerHTML = '<div id="gameStatsContent"></div>';
-        document.body.appendChild(popup);
-
-        makePopupDraggable(popup);
-        updateGameStatsPopup();
+    // Find the reference button by its ID
+    const refButton = document.getElementById('view_electoral_map');
+    if (!refButton) {
+        return;
     }
 
-    function makePopupDraggable(el) {
-        let offsetX, offsetY;
+    // Create a new button element
+    const newButton = document.createElement('button');
 
-        function onMouseMove(e) {
-            const maxX = window.innerWidth - el.offsetWidth;
-            const maxY = window.innerHeight - el.offsetHeight;
-            el.style.left   = `${Math.max(0, Math.min(e.clientX - offsetX, maxX))}px`;
-            el.style.top    = `${Math.max(0, Math.min(e.clientY - offsetY, maxY))}px`;
-            el.style.bottom = "auto";
-            el.style.right  = "auto";
-        }
+    newButton.id = 'headquarter_button';
 
-        function onMouseUp() {
-            document.removeEventListener("mousemove", onMouseMove);
-            document.removeEventListener("mouseup", onMouseUp);
-        }
+    newButton.style.marginLeft = '1.5em';
 
-        el.addEventListener("mousedown", (e) => {
-            const rect = el.getBoundingClientRect();
-            offsetX = e.clientX - rect.left;
-            offsetY = e.clientY - rect.top;
-            document.addEventListener("mousemove", onMouseMove);
-            document.addEventListener("mouseup", onMouseUp);
-        });
-    }
+    newButton.innerHTML = 'WP Headquarters';
 
-    function toggleGameStatsPopup() {
-        const popup = document.getElementById("gameStatsPopup");
-        if (!popup) return;
-        const showing = popup.style.display === "none";
-        popup.style.display = showing ? "block" : "none";
-        if (showing) updateGameStatsPopup();
-    }
+    // Attach the click event listener
+    newButton.addEventListener('click', openSurrogates);
 
-    function injectGameStatsButton() {
-        if (document.getElementById("btn_game_stats")) return;
-        const anchor = document.getElementById("view_electoral_map");
-        if (!anchor) return;
+    // Insert the new button next to the reference button
+    refButton.insertAdjacentElement('afterend', newButton);
+}
 
-        const btn = document.createElement("button");
-        btn.id = "btn_game_stats";
-        btn.textContent = "Campaign Data";
-        btn.addEventListener("click", (e) => {
-            e.preventDefault();
-            toggleGameStatsPopup();
-        });
-        anchor.insertAdjacentElement("afterend", btn);
-    }
+async function handleFooter() {
+    var gameWindow = document.getElementById('game_window');
+    addHeadquarterButton()
+};
 
-    createGameStatsPopup();
-
-    const gameWindow = document.getElementById("game_window");
-    if (gameWindow) {
-        new MutationObserver(() => {
-            injectGameStatsButton();
-            updateGameStatsPopup();
-        }).observe(gameWindow, { childList: true, subtree: true });
-    }
-})();
-// [JETS_CYOA_CAMPAIGN_DATA_END]
+var element = document.getElementById('controlElement');
+if (!element) {
+	let singleObserver = new MutationObserver(handleMutations);
+	singleObserver.observe(document.documentElement, { childList: true, subtree: true });
+	var controlElement = document.createElement('div');
+	controlElement.style.display = 'none';
+	controlElement.id = 'controlElement';
+	document.body.appendChild(controlElement);
+}
 
 
 // Marine Parade drop out map

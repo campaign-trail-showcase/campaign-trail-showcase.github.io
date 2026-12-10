@@ -10361,6 +10361,8 @@ cyoAdventure = function (a) {
     if (campaignTrail_temp.question_number == 23 && Gigene > 0) {
         questionSwapper(12233, 12234);
     }
+
+    refreshSurrogates();
 }
 
 // This music player was made
@@ -10653,7 +10655,7 @@ function setupMusicPlayer() {
 
   const defaultSongs = [
     ["Rockstar", "LISA", "https://t2.genius.com/unsafe/376x376/https%3A%2F%2Fimages.genius.com%2Fbed5a1209c80d17046c9be429fbbbf46.1000x1000x1.png", "https://audio.jukehost.co.uk/019eb2eb-c5cb-73b5-984f-e6cfae72eb2b"],
-    ["Love At First Light", "Olivia Ong, Natanya Tan", "https://file.garden/aftBfT23iVucvcGE/ndp2012.png", "https://audio.jukehost.co.uk/01a02e01-ff6f-73c8-a0c4-85cc7c420402"],
+    ["Love At First Light", "Olivia Ong, Natanya Tan", "https://file.garden/aftBfT23iVucvcGE/ndp2012.png", "https://audio.jukehost.co.uk/01a1d040-0e1b-713f-9728-db1067548d47"],
     ["Helmet", "Steve Lacy", "https://t2.genius.com/unsafe/376x376/https%3A%2F%2Fimages.genius.com%2Ff9df34a71e0b3e7adaaf07a8052b8260.1000x1000x1.png", "https://audio.jukehost.co.uk/01a024af-0d2d-715c-9ed3-819955b66d6b"],
     ["Chains and Whips", "Clipse", "https://t2.genius.com/unsafe/376x376/https%3A%2F%2Fimages.genius.com%2F29ebd03ce6acbf09ef02647d0c97bc90.1000x1000x1.png", "https://audio.jukehost.co.uk/019eb2eb-c736-733d-874b-ab7defb607a0"],
     ["Whiplash", "aespa", "https://t2.genius.com/unsafe/376x376/https%3A%2F%2Fimages.genius.com%2Faafa2f1dce342f4766a8692b226fcd8d.1000x1000x1.png", "https://audio.jukehost.co.uk/019eb2eb-c67c-73c1-8504-9c67ebf01316"],
@@ -11312,8 +11314,10 @@ let observerRunning = false;
   let processedNodes = new Set();
 
   async function handleMutations(mutationsList, observer) {
+      await handleFooter();          
       if (observerRunning) return;
       observerRunning = true;
+      observer.disconnect();
 
       observer.disconnect();
 
@@ -14504,212 +14508,205 @@ function hoverSetup() {
 function switcheroo() {
 
 }
+// Custom Variable Tracker - Partially based off W One
+let savedX = null;
+let savedY = null;
+const econmap = {
+"0": `The SDP's economic policy is <i><span style="color: #09c3fc;">Moderate</i></span>. (<span style="color:#09c3fc;">0</span>)`,
+"1": `The SDP's economic policy is <i><span style="color: #b07eff;">Social Democratic</i></span>. (<span style="color:#b07eff;">1</span>)`,
+"2": `The SDP's economic policy is <i><span style="color: #f58383;">Democratic Socialist</i></span>. (<span style="color:#f58383;">2</span>)`,
+"3": `The SDP's economic policy is <i><span style="color: #ff0000;">Socialist</i></span>. (<span style="color:#ff0000;">3</span>)`,
 
-// [JETS_CYOA_CAMPAIGN_DATA_START]
-;(() => {
-    const styleEl = document.createElement("style");
-    styleEl.textContent = `
-        #gameStatsPopup {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            width: 320px;
-            background-color: #121212;
-            border: 2px solid #404040;
-            border-radius: 2px;
-            padding: 10px 12px;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
-            z-index: 10000;
-            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-            font-size: 14px;
-            color: #e5e7eb;
-            cursor: move;
-        }
-        #gameStatsContent { pointer-events: none; }
-        #gameStatsPopup h3 {
-            margin: 0 0 8px;
-            font-weight: bold;
-            border-bottom: 1px solid #404040;
-            padding-bottom: 4px;
-            font-size: 16px;
-        }
-        .stats-list { line-height: 1.5; }
-        #btn_game_stats { margin-left: 1.5em; }
-    `;
-    document.head.appendChild(styleEl);
+};
+const healthmap = {
+"-1": `The SDP's healthcare policy is <i><span style="color: #3733fa;">Surprisingly Pro-Private</i></span>. (<span style="color:#3733fa;">-1</span>)`,
+"0": `The SDP's healthcare policy is <i><span style="color: #ffffff;">Moderate</i></span>. (<span style="color:#ffffff;">0</span>)`,
+"1": `The SDP's healthcare policy is <i><span style="color: #ff9898;">Progressive</i></span>. (<span style="color:#ff9898;">1</span>)`,
+"2": `The SDP's healthcare policy is <i><span style="color: #eb2323;">Single-Payer</i></span>. (<span style="color:#eb2323;">2</span>)`,
+"3": `The SDP's healthcare policy is <i><span style="color: #22c55e;">Socialized</i></span>. (<span style="color:#22c55e;">3</span>)`,
+};
+const socmap = {
+"0": `The SDP's social policy is <i><span style="color: #d6d6d6;">Moderate</i></span>. (<span style="color:#d6d6d6;">0</span>)`,
+"1": `The SDP's social policy is <i><span style="color: #ff8f8f;">Liberal</i></span>. (<span style="color:#ff8f8f;">1</span>)`,
+"2": `The SDP's social policy is <i><span style="color: #f74141;">Progressive</i></span>. (<span style="color:#f74141;">2</span>)`,
+"3": `The SDP's social policy is <i><span style="color: #00ff5e;">Wake Up Singapore</i></span>. (<span style="color:#00ff5e;">3</span>)`,
+};
+const debatemap = {
+"0": `You are <i><span style="color: #ef4444;">Not Invited</i></span> To The Debate. `,
+"1": `You are <i><span style="color: #0dff2d;">Invited</i></span> To The Debate. `,
+};  
 
-    const cyoaTitle = "Campaign Data";
+function openSurrogates() {
+    let questions = document.querySelector(".inner_window_question");
 
-    const bold = (text, color) =>
-        `<span style="color: ${color}; font-weight: bold">${text}</span>`;
+    // Check if the menu already exists
+    let popOutMenu = document.getElementById('popOutMenu');
+    if (!popOutMenu) {
+        popOutMenu = document.createElement('div');
+        popOutMenu.id = 'popOutMenu';
+        popOutMenu.style.position = 'absolute'; // Change to absolute for relative positioning
+        popOutMenu.style.width = '500px';
+        popOutMenu.style.height = '500px';
+        popOutMenu.style.backgroundColor = '#fff';
+        popOutMenu.style.boxShadow = '0 0 10px rgba(0, 0, 0, 0.1)';
+        popOutMenu.style.zIndex = '1000';
+        popOutMenu.style.backgroundImage = 'url("https://file.garden/aftBfT23iVucvcGE/variabletrackers/csjinsta2.png")';
+        popOutMenu.style.backgroundSize = 'cover';
+        popOutMenu.style.backgroundPosition = 'center';
+        popOutMenu.style.alignItems = 'center';     
 
-    const escapeHtml = (text) =>
-        String(text ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
-    function matchTier(value, tiers) {
-        for (const [max, text, color] of tiers) {
-            if (value <= max) return [text, color];
-        }
-        const fallback = tiers.at(-1);
-        return [fallback?.[1] || "", fallback?.[2] || "#e6e6e6"];
+        //<b><span style="color: #D9321E;">
+        var overviewtxt  = ""
+        const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+        econtext = `${econmap[String(clamp(SDPEcon, 0, 3))]}`;
+        healtext   = `${healthmap[String(clamp(SDPHealth, -1, 3))]}`;
+        soctext   = `${socmap[String(clamp(SDPSocial, 0, 3))]}`;
+        debtext  = `${debatemap[String(clamp(Debate, 0, 1))]}`;
+        overviewtxt += "• "+ `${econtext}` + "<br>";
+        overviewtxt += "• "+ `${healtext}` + "<br>";
+        overviewtxt += "• "+ `${soctext}` + "<br>";
+        overviewtxt += "• "+ `${debtext}` + "<br>";
+		const ovsubtxt = document.createElement('p');
+        ovsubtxt.innerHTML = overviewtxt;
+        ovsubtxt.style.color = '#ffffff'; 
+        ovsubtxt.style.fontSize = '15px';  
+        ovsubtxt.style.textAlign = 'left';
+        ovsubtxt.style.position = "absolute";
+        ovsubtxt.style.lineHeight = '1.3';
+        ovsubtxt.style.top = "290px";  
+        ovsubtxt.style.left = "80px"; 
+        popOutMenu.appendChild(ovsubtxt);
+
+        const closeButton = document.createElement('button');
+        closeButton.id = "closeButton"; 
+     
+
+        closeButton.style.position = "absolute";
+		closeButton.style.visbility = "hidden";
+        closeButton.style.top = "6px";  
+        closeButton.style.right = "0px";
+
+        closeButton.onclick = closeSurrogates;
+        popOutMenu.appendChild(closeButton);
+
+        document.body.appendChild(popOutMenu);
+
+        makeDraggable(popOutMenu);
+    } 
+
+    if (savedX !== null && savedY !== null) {
+        popOutMenu.style.left = savedX + 'px';
+        popOutMenu.style.top = savedY + 'px';
+    }
+    else {
+        const buttonRect = event.target.getBoundingClientRect();
+        popOutMenu.style.left = buttonRect.right + 353 + 'px'; 
+        popOutMenu.style.top = buttonRect.top - 292 + 'px'; 
+        savedX = popOutMenu.getBoundingClientRect().left;
+        savedY = popOutMenu.getBoundingClientRect().top;
     }
 
-    // parts wrapped in asterisks (*word*) are colored, while unmarked parts stay plain
-    // if the text has no asterisks, the whole sentence is colored
-    function highlight(text, color) {
-        const parts = String(text || "").split("*");
-        if (parts.length <= 1) return bold(text || "", color);
-        let out = "";
-        for (let i = 0; i < parts.length; i++) {
-            const seg = parts[i];
-            if (!seg) continue;
-            if (i % 2 === 1) {
-                out += bold(seg, color);
-            } else {
-                out += escapeHtml(seg);
+    // Display the menu
+    popOutMenu.style.display = 'block';
+}
+
+function closeSurrogates() {
+    const popOutMenu = document.getElementById('popOutMenu');
+    if (popOutMenu) {
+        savedX = popOutMenu.getBoundingClientRect().left;
+        savedY = popOutMenu.getBoundingClientRect().top;
+
+        popOutMenu.remove();
+    }
+}
+
+function refreshSurrogates() {
+    const popOutMenu = document.getElementById('popOutMenu');
+    if (popOutMenu) {
+        popOutMenu.remove();
+        openSurrogates();
+    }
+}
+
+function makeDraggable(element) {
+    let isDragging = false;
+    let offsetX, offsetY;
+
+    element.onmousedown = function(event) {
+        isDragging = true;
+        offsetX = event.clientX - element.getBoundingClientRect().left;
+        offsetY = event.clientY - element.getBoundingClientRect().top;
+
+        document.onmousemove = function(event) {
+            if (isDragging) {
+                const newX = event.clientX - offsetX;
+                const newY = event.clientY - offsetY;
+
+                // Update the position of the element
+                element.style.left = newX + 'px';
+                element.style.top = newY + 'px';
+
+                // Save the position in global variables
+                savedX = newX;
+                savedY = newY;
             }
-        }
-        return out;
+        };
+
+        document.onmouseup = function() {
+            isDragging = false;
+            document.onmousemove = null;
+            document.onmouseup = null;
+        };
+    };
+}
+
+e.initDC = false
+
+function addHeadquarterButton() {
+    // Check if the button already exists
+    if (document.getElementById('headquarter_button')) {
+        return;
     }
 
-     const STATS = [
-    {
-            getValue: () => SDPEcon,
-            label: `The SDP's economic policy is`,
-            showLabel: true,
-            tiers: [
-                [0, `Moderate.`, "#09c3fc"],
-                [1, `Social Democratic.`, "#b07eff"],
-                [2, `Democratic Socialist`, "#f58383"],
-                [Infinity, `Socialist.`, "#ff0000"],
-            ],
-        },
-    {
-            getValue: () => SDPHealth,
-            label: `The SDP's healthcare policy is`,
-            showLabel: true,
-            tiers: [
-                [-1, `Surprisingly Pro-Private.`, "#3733fa"],
-                [0, `Moderate.`, "#ffffff"],
-                [1, `Progressive.`, "#ff9898"],
-                [2, `Single-Payer.`, "#eb2323"],
-                [Infinity, `Fully Single-Payer.`, "#22c55e"],
-            ],
-        },
-    {
-            getValue: () => SDPSocial,
-            label: `The SDP's social policy is`,
-            showLabel: true,
-            tiers: [
-                [0, `Moderate.`, "#d6d6d6"],
-                [1, `Liberal.`, "#ff8f8f"],
-                [2, `Very Liberal.`, "#f74141"],
-                [Infinity, `Wake Up Singapore.`, "#00ff5e"],
-            ],
-        },
-    {
-            getValue: () => Debate,
-            label: `You are`,
-            showLabel: true,
-            tiers: [
-                [0, `Not Invited To The Debate.`, "#ef4444"],
-                [Infinity, `Invited To The Debate.`, "#0dff2d"],
-            ],
-        }
-    ];
-
-    function updateGameStatsPopup() {
-        const content = document.getElementById("gameStatsContent");
-        if (!content) return;
-
-        const lines = STATS.map(({ getValue, tiers, label, showLabel }) => {
-            const value = Number(getValue?.());
-            const score = Number.isFinite(value) ? value : 0;
-            const [text, color] = matchTier(score, tiers);
-            const prefix = showLabel && label ? escapeHtml(label) + ": " : "";
-            return "• " + prefix + highlight(text, color) + " " + bold("(" + score + ")", color);
-        });
-
-        content.innerHTML = `
-            <h3>${cyoaTitle}</h3>
-            <div class="stats-list">${lines.join("<br>")}</div>
-        `;
+    // Find the reference button by its ID
+    const refButton = document.getElementById('view_electoral_map');
+    if (!refButton) {
+        return;
     }
 
-    function createGameStatsPopup() {
-        if (document.getElementById("gameStatsPopup")) return;
+    // Create a new button element
+    const newButton = document.createElement('button');
 
-        const popup = document.createElement("div");
-        popup.id = "gameStatsPopup";
-        popup.style.display = "none";
-        popup.innerHTML = '<div id="gameStatsContent"></div>';
-        document.body.appendChild(popup);
+    newButton.id = 'headquarter_button';
 
-        makePopupDraggable(popup);
-        updateGameStatsPopup();
-    }
+    newButton.style.marginLeft = '1.5em';
 
-    function makePopupDraggable(el) {
-        let offsetX, offsetY;
+    newButton.innerHTML = 'Instagram';
 
-        function onMouseMove(e) {
-            const maxX = window.innerWidth - el.offsetWidth;
-            const maxY = window.innerHeight - el.offsetHeight;
-            el.style.left   = `${Math.max(0, Math.min(e.clientX - offsetX, maxX))}px`;
-            el.style.top    = `${Math.max(0, Math.min(e.clientY - offsetY, maxY))}px`;
-            el.style.bottom = "auto";
-            el.style.right  = "auto";
-        }
+    // Attach the click event listener
+    newButton.addEventListener('click', openSurrogates);
 
-        function onMouseUp() {
-            document.removeEventListener("mousemove", onMouseMove);
-            document.removeEventListener("mouseup", onMouseUp);
-        }
+    // Insert the new button next to the reference button
+    refButton.insertAdjacentElement('afterend', newButton);
+}
 
-        el.addEventListener("mousedown", (e) => {
-            const rect = el.getBoundingClientRect();
-            offsetX = e.clientX - rect.left;
-            offsetY = e.clientY - rect.top;
-            document.addEventListener("mousemove", onMouseMove);
-            document.addEventListener("mouseup", onMouseUp);
-        });
-    }
+async function handleFooter() {
+    var gameWindow = document.getElementById('game_window');
+    addHeadquarterButton()
+};
 
-    function toggleGameStatsPopup() {
-        const popup = document.getElementById("gameStatsPopup");
-        if (!popup) return;
-        const showing = popup.style.display === "none";
-        popup.style.display = showing ? "block" : "none";
-        if (showing) updateGameStatsPopup();
-    }
+var element = document.getElementById('controlElement');
+if (!element) {
+	let singleObserver = new MutationObserver(handleMutations);
+	singleObserver.observe(document.documentElement, { childList: true, subtree: true });
+	var controlElement = document.createElement('div');
+	controlElement.style.display = 'none';
+	controlElement.id = 'controlElement';
+	document.body.appendChild(controlElement);
+}
 
-    function injectGameStatsButton() {
-        if (document.getElementById("btn_game_stats")) return;
-        const anchor = document.getElementById("view_electoral_map");
-        if (!anchor) return;
-
-        const btn = document.createElement("button");
-        btn.id = "btn_game_stats";
-        btn.textContent = "Campaign Data";
-        btn.addEventListener("click", (e) => {
-            e.preventDefault();
-            toggleGameStatsPopup();
-        });
-        anchor.insertAdjacentElement("afterend", btn);
-    }
-
-    createGameStatsPopup();
-
-    const gameWindow = document.getElementById("game_window");
-    if (gameWindow) {
-        new MutationObserver(() => {
-            injectGameStatsButton();
-            updateGameStatsPopup();
-        }).observe(gameWindow, { childList: true, subtree: true });
-    }
-})();
-// [JETS_CYOA_CAMPAIGN_DATA_END]
-//#endcode
 
 campaignTrail_temp.jet_data = [{
     "nicknames": {
@@ -14949,3 +14946,10 @@ campaignTrail_temp.jet_data = [{
 }
 ]
 
+const overlayStyle = document.createElement('style');
+overlayStyle.innerHTML = `
+  .overlay_window {
+    height: auto;
+  }
+`;
+document.head.appendChild(overlayStyle);

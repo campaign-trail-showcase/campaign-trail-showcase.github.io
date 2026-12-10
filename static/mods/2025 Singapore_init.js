@@ -4,12 +4,13 @@
           "pk": 21,
           "fields": {
               "year": 2025,
-              "summary": "<div style='overflow-y:scroll;height:180px;padding-right:7px'><p> Ever since the independence of Singapore in 1965, the small city-state has been ruled by the People's Action Party. The PAP dominates parliament, with supermajorities every election since full internal self-government in 1959. The opposition's power is little, as the PAP dominate much of the political scene. However, with a rising cost of living being a major concern for most Singaporeans, the opposition finally have an opportunity make significant gains. </p></p> Prime Minister Lawrence Wong hopes to secure a mandate in his first election since his swearing-in last year in the first test of the public's confidence in him. </p></p> The opposition are composed of many parties. However, the main opposition party, is Leader of the Opposition  Pritam Singh's Workers Party. The WP gained a GRC in 2020 and hopes to further their gains. </p><p><b>This scenario is a work of speculative fiction that is not reflective of the team's political beliefs, and should not be taken out of the context of The Campaign Trail for the purposes of information manipulation. As a fictional scenario, it should not be interpreted as a false statement of fact under the Protection from Online Falsehoods Manipulation Act 2019.</b></p></div>",
-              "image_url": "https://file.garden/ahQjEkNAD3B-mQv2/SG%202025%20Mod/Timeline23-ezgif.com-optimize.gif",
+              "summary": "<div style='overflow-y:scroll;height:180px;padding-right:7px'><p> Ever since the independence of Singapore in 1965, the small city-state has been ruled by the People's Action Party. The PAP dominates parliament, with supermajorities every election since full internal self-government in 1959. The opposition's power is little, as the PAP dominate much of the political scene. However, with a rising cost of living being a major concern for most Singaporeans, the opposition finally have an opportunity make significant gains. </p><p> Prime Minister Lawrence Wong hopes to secure a mandate in his first election since his swearing-in last year in the first test of the public's confidence in him. </p><p> The opposition are composed of many parties. However, the main opposition party, is Leader of the Opposition  Pritam Singh's Workers Party. The WP gained a GRC in 2020 and hopes to further their gains. </p><p><b>This scenario is a work of speculative fiction that is not reflective of the team's political beliefs, and should not be taken out of the context of The Campaign Trail for the purposes of information manipulation. As a fictional scenario, it should not be interpreted as a false statement of fact under the Protection from Online Falsehoods Manipulation Act 2019.</b></p></div>",
+              "image_url": "https://file.garden/ahQjEkNAD3B-mQv2/SG%202025%20Mod/SG%202025%20JT%20Gif%20Fixed",
               "winning_electoral_vote_number": 49,
               "advisor_url": "https://file.garden/aftBfT23iVucvcGE/advisor.png",
               "recommended_reading": "<div style='overflow-y:scroll;height:300px;'><ul><li><a href=https://www.channelnewsasia.com/commentary/singapore-election-ge2025-ips-survey-voter-pattern-5330156>What were voters really saying in GE2025?</a></li><li><a href=https://www.ricemedia.co/did-we-hope-for-too-much/>Did we hope for too much?</a></li><li><a href=https://www.theonlinecitizen.com/2025/05/04/why-fringe-parties-dont-need-to-be-excluded-the-voters-are-doing-it-themselves/>Why fringe parties don’t need to be excluded — the voters are doing it themselves\n</a></li><li><a href=https://www.blackbox.com.sg/perspectives/ge2025-how-the-pap-clinched-a-convincing-win-and-what-the-data-tells-us>How the PAP clinched a convincing win and what the data tells us</a></li><li><a href=https://www.jom.media/ge-2025/lawrences-stunning-success/>Lawrence's Stunning Success</a></li></ul><br><b>Mod Notes &amp; Real-Life Variations:</b><ul><li><b>No NCMP Seats:</b> This mod does not allocate Non-Constituency Member of Parliament (NCMP) seats for the opposition should they fall below 12 seats in total. Coding this process would be incredibly complex and tedious without significantly altering gameplay.</li><li><b>Campaign Polling:</b> In reality, election polling—especially during the campaign period—is restricted in Singapore. It has been included here purely for entertainment and gameplay tracking.</li><li><b>Electoral Maps:</b> Real-world boundary maps are typically unreleased until roughly 2 months before the election, but keeping a static map is necessary for practical game design.</li><li><b>Streamlined Opposition:</b> This mod excludes certain minor opposition parties or independent candidates who initially announced intentions to contest specific constituencies but ultimately did not run.</li></ul></div>",            "display_year": "2025",
-              "recommended_reading_enabled": true
+              "recommended_reading_enabled": true,
+              "site_description": "<p> Ever since the independence of Singapore in 1965, the small city-state has been ruled by the People's Action Party. The PAP dominates parliament, with supermajorities every election since full internal self-government in 1959. The opposition's power is little, as the PAP dominate much of the political scene. However, with a rising cost of living being a major concern for most Singaporeans, the opposition finally have an opportunity make significant gains. </p><p> Prime Minister Lawrence Wong hopes to secure a mandate in his first election since his swearing-in last year in the first test of the public's confidence in him. </p><p> The opposition are composed of many parties. However, the main opposition party, is Leader of the Opposition  Pritam Singh's Workers Party. The WP gained a GRC in 2020 and hopes to further their gains. </p><p><b>This scenario is a work of speculative fiction that is not reflective of the team's political beliefs, and should not be taken out of the context of The Campaign Trail for the purposes of information manipulation. As a fictional scenario, it should not be interpreted as a false statement of fact under the Protection from Online Falsehoods Manipulation Act 2019.</b></p>"
           }
       }
   ];
@@ -1428,7 +1429,7 @@
   tooltipList = [
       {searchString: "Lee Kuan Yew", explanationText: "<img src=https://media.theindependent.sg/wp-content/uploads/2014/02/LKY.jpg> The Founder. Prime Minister of Singapore from 1959 to 1990."},
       {searchString: "Goh Chok Tong", explanationText: "<img src=https://static1.straitstimes.com.sg/s3fs-public/articles/2020/12/18/af_esm_181220.jpg?VersionId=_2psEIquYv8j6C8FmMsQHeC5bW.xQmDM> 2nd Prime Minister of Singapore from 1990 to 2004."},
-    {searchString: "Lee Hsien Loong", explanationText: "<img src=https://dam.mediacorp.sg/image/upload/s--EFPIs_2x--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/tdy/image/2023/11/05/20231105_llt_pap_convention_pm_lee_1.jpg?itok=hBFlpk_3> 3rd Prime Minister of Singapore from 2004 to 2024."},
+      {searchString: "Lee Hsien Loong", explanationText: "<img src=https://dam.mediacorp.sg/image/upload/s--EFPIs_2x--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/tdy/image/2023/11/05/20231105_llt_pap_convention_pm_lee_1.jpg?itok=hBFlpk_3> 3rd Prime Minister of Singapore from 2004 to 2024."},
       {searchString: "4G leadership", explanationText: "<img src=https://static.mothership.sg/1/2019/04/4G.jpg> 4th Generation Leadership. Lawrence Wong's first Cabinet and team."},
       {searchString: "National Day Rally", explanationText: "<img src=https://dam.mediacorp.sg/image/upload/s--wPRskVqR--/c_crop,h_900,w_1600,x_0,y_80/c_fill,g_auto,h_468,w_830/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2024/08/18/WAL_8251_0.JPG?itok=5h_ZhRM9> An annual speech in August right after Singapore’s National Day. Used by Prime Ministers to promote new policies or a new direction for the coming year."},
       {searchString: "CDC vouchers", explanationText: "<img src=https://files.ask.gov.sg/pa-cdc-decal.png> A government initiative which provides vouchers to all Singaporean households which can be used to help with daily expenses and increases traffic in local small businesses. Generally popular."},
@@ -1800,6 +1801,36 @@
       "Bankrupted Again" : {
           "image" : "https://file.garden/aftBfT23iVucvcGE/sdpach/bankrupt.png",
           "description" : "As the SDP, lose some money to the Prime Minister",
+          "cannotBeCheated" : true
+      },
+      "Full Time Pay, Part Time Job" : {
+          "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachretirednottired.png",
+          "description" : "As Jeremy Tan, win.",
+          "cannotBeCheated" : true
+      },
+      "GOAT Sze Kee" : {
+          "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachgoatszekee.png",
+          "description" : "As Jeremy Tan, do worse than the mosquitoes.",
+          "cannotBeCheated" : true
+      },
+      "Take Back What Belongs to You" : {
+          "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachloltean.png",
+          "description" : "As Jeremy Tan, give Lim Tean one last beating.",
+          "cannotBeCheated" : true
+      },
+      "Dynamic Duo" : {
+          "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachfren.png",
+          "description" : "As Jeremy Tan, help a good friend win.",
+          "cannotBeCheated" : false
+      },
+      "Shits and Giggles" : {
+          "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachnotforyou.png",
+          "description" : "As Jeremy Tan, do 2015 again.",
+          "cannotBeCheated" : true
+      },
+      "Phone Rings, Door Chimes" : {
+          "image" : "https://file.garden/aftBfT23iVucvcGE/jremyach/jeremyachttnw.png",
+          "description" : "As Jeremy Tan, be something that never was.",
           "cannotBeCheated" : true
       }
   }
