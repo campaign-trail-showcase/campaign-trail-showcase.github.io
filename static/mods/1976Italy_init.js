@@ -548,220 +548,60 @@ HistPVP=["38.8%","34.5%","9.7%","6.2%","10.8%"];
 (function () {
   'use strict';
 
-  const METHOD_VALUE = {
-    DHONDT: "5",
-  };
-
-  const DESCRIPTIONS = {
-    [METHOD_VALUE.DHONDT]: `<p><strong>D'Hondt method</strong></p><p>The D’Hondt method is a “highest averages” system that allocates seats one by one. A candidate’s total vote is divided by the number of seats they have already won, plus one (divisors: 1, 2, 3, etc.). The seat goes to the candidate with the highest average in each round.</p><p>Each Italian region or electoral district is allocated a number of seats proportional to the overall population. In the Italian Senate, D'Hondt is only used within that district, with no national rounding, while for the Chamber of Deputies there is a single national list.</p><p>This method tends to slightly favor larger parties and coalitions over smaller, more fragmented ones. It is named after Victor D'Hondt and, in the U.S., Thomas Jefferson.</p>`,
-  };
-
-  function updateDescription(value) {
-    const descBox = document.getElementById("opponent_selection_description_window");
-    if (descBox) {
-      descBox.innerHTML = DESCRIPTIONS[value] || DESCRIPTIONS[METHOD_VALUE.DHONDT];
-    }
-  }
-
-  function forceDhondtSelection() {
-    const select = document.getElementById("game_type_id");
-    if (!select) return;
-
-    // Remove all existing options and replace with just D'Hondt
-    select.innerHTML = "";
-
-    const opt = document.createElement("option");
-    opt.value = METHOD_VALUE.DHONDT;
-    opt.textContent = "D’Hondt";
-    select.appendChild(opt);
-
-    select.value = METHOD_VALUE.DHONDT;
-
-    // update header
-    if (select.form) {
-      const h3 = select.form.querySelector("h3");
-      if (h3) h3.textContent = "How would you like electoral votes to be allocated?";
-    }
-
-    select.addEventListener("change", () => {
-      select.value = METHOD_VALUE.DHONDT;
-      updateDescription(METHOD_VALUE.DHONDT);
-    });
-
-    updateDescription(METHOD_VALUE.DHONDT);
-    select.dataset.enhanced = "true";
-  }
-
-  window.modifySelector = forceDhondtSelection;
-})();
-
-// the actual D'Hondt setup
-(() => {
-  const METHOD = {
-    DHONDT: 5,
-  };
+  const DHONDT_ID = 5;
 
   function dHondt(votes, seats) {
     const n = votes.length;
     const alloc = Array(n).fill(0);
-    if (seats <= 0) return alloc;
+    if (seats <= 0 || n === 0) return alloc;
+
     for (let s = 0; s < seats; s++) {
-      let best = -1, bestScore = -Infinity;
+      let best = 0;
+      let bestScore = -Infinity;
       for (let i = 0; i < n; i++) {
         const score = votes[i] / (alloc[i] + 1);
-        if (score > bestScore) { bestScore = score; best = i; }
+        if (score > bestScore) {
+          bestScore = score;
+          best = i;
+        }
       }
       alloc[best]++;
     }
     return alloc;
   }
 
-  const __origA = window.A;
-  if (typeof __origA !== "function") return;
+  function dhondtMethod(ctx) {
+    const { stateResults, stateFieldsByPk } = ctx;
+    for (const st of stateResults) {
+      const sf = stateFieldsByPk.get(st.state);
+      const seats = Number(sf?.electoral_votes || 0);
 
-  window.A = function patchedA(t) {
-    const out = __origA.apply(this, arguments);
-
-    try {
-      const e = window.campaignTrail_temp || window.e;
-      if (!e || e.primary) return out;
-
-      e.game_type_id = METHOD.DHONDT;
-
-      const stateFieldsByPk = new Map((e.states_json || []).map((s) => [s.pk, s.fields]));
-      for (const st of out) {
-        const sf = stateFieldsByPk.get(st.state);
-        const seats = Number(sf?.electoral_votes || 0);
-        if (seats <= 0) continue;
-
-        const weights = st.result.map((r) => Math.max(0, Number(r.votes) || 0));
-        const alloc = dHondt(weights, seats);
-
-        for (let i = 0; i < st.result.length; i++) {
-          st.result[i].electoral_votes = alloc[i];
-        }
+      if (seats <= 0) {
+        for (const r of st.result) r.electoral_votes = 0;
+        continue;
       }
-    } catch (err) {
-      console.error("[AltVoting] Error:", err);
-      return out;
-    }
 
-    return out;
-  };
+      const weights = st.result.map((r) => Math.max(0, Number(r.votes) || 0));
+      const alloc = dHondt(weights, seats);
 
-  const __origGetLatestRes = window.getLatestRes;
-  window.getLatestRes = function patchedGetLatestRes(t) {
-    const e = window.campaignTrail_temp || window.e;
-    e.game_type_id = METHOD.DHONDT;
-
-    const activeCandidates = e.candidate_json.filter(
-      (candidate) => e.opponents_list.includes(candidate.pk) || candidate.pk === e.candidate_id
-    );
-
-    const candidateTotals = new Map();
-    activeCandidates.forEach(cand => {
-      candidateTotals.set(cand.pk, { popvs: 0, evvs: 0 });
-    });
-
-    let total_v = 0;
-
-    for (const state of t) {
-      for (const candidateResult of state.result) {
-        const candidatePk = candidateResult.candidate;
-        const totals = candidateTotals.get(candidatePk);
-
-        if (totals) {
-          totals.popvs += (candidateResult.votes || 0);
-          totals.evvs += (candidateResult.electoral_votes || 0);
-        }
-        total_v += (candidateResult.votes || 0);
+      for (let i = 0; i < st.result.length; i++) {
+        st.result[i].electoral_votes = alloc[i];
       }
     }
+  }
 
-    const finalCandidates = activeCandidates.map(candidate => {
-      const totals = candidateTotals.get(candidate.pk) || { popvs: 0, evvs: 0 };
-      candidate.popvs = totals.popvs;
-      candidate.evvs = totals.evvs;
-      candidate.pvp = total_v > 0 ? (totals.popvs / total_v) : 0;
-      return candidate;
-    });
-
-    const sortedCandidates = finalCandidates.sort((a, b) => b.pvp - a.pvp);
-
-    window.nn2 = sortedCandidates;
-    window.nn3 = sortedCandidates.map(c => c.evvs || 0);
-
-    return [sortedCandidates, window.answerEffects];
-  };
+  campaignTrail_temp.default_game_type = DHONDT_ID;
+  campaignTrail_temp.game_types = [
+    {
+      id: DHONDT_ID,
+      name: 'D’Hondt',
+      desc: `<p><strong>D'Hondt method</strong></p><p>The D’Hondt method is a “highest averages” system that allocates seats one by one. A candidate’s total vote is divided by the number of seats they have already won, plus one (divisors: 1, 2, 3, etc.). The seat goes to the candidate with the highest average in each round.</p><p>Each Italian region or electoral district is allocated a number of seats proportional to the overall population. In the Italian Senate, D'Hondt is only used within that district, with no national rounding, while for the Chamber of Deputies there is a single national list.</p><p>This method tends to slightly favor larger parties and coalitions over smaller, more fragmented ones. It is named after Victor D'Hondt and, in the U.S., Thomas Jefferson.</p>`,
+      active: true,
+      fn: dhondtMethod,
+    },
+  ];
 })();
   
-// This is a catch-all mutation observer so that
-// we keep one having them all run at once
-// taken from 2012LBM
-(function () {
-  'use strict';
-
-  if (window.glorble) {
-    window.glorble.disconnect();
-  }
-
-  window.glorbleTasks = [];
-
-  const initialTasks = () => {
-    const gameTypeSelect = document.getElementById("game_type_id");
-    if (gameTypeSelect?.dataset.enhanced !== "true" && typeof window.modifySelector === 'function') {
-      window.modifySelector();
-    }
-
-    if (document.querySelector(".inner_window_question")) {
-      return true;
-    }
-    return false;
-  };
-
-  window.glorbleTasks.push(initialTasks);
-
-  let scheduled = false;
-
-  const runTasks = () => {
-    scheduled = false;
-    const tasks = window.glorbleTasks;
-
-    if (tasks.length === 0) {
-      if (window.glorble) window.glorble.disconnect();
-      return;
-    }
-
-    for (let i = tasks.length - 1; i >= 0; i--) {
-      try {
-        if (tasks[i]() === true) tasks.splice(i, 1);
-      } catch (e) {
-        console.error("glorble task failed:", e);
-      }
-    }
-
-    if (tasks.length === 0 && window.glorble) {
-      window.glorble.disconnect();
-    }
-  };
-
-  const handleMutations = () => {
-    if (scheduled || window.glorbleTasks.length === 0) return;
-    scheduled = true;
-    requestAnimationFrame(runTasks);
-  };
-
-  const targetNode = document.getElementById("game_window");
-
-  if (targetNode) {
-    window.glorble = new MutationObserver(handleMutations);
-    window.glorble.observe(targetNode, { childList: true, subtree: true });
-    handleMutations();
-  } else {
-    console.warn("Zoinks! Glorble could not find game_window.");
-  }
-})();
-
 campaignTrail_temp.modBoxTheme = {
      "header_color": "#106100",
      "header_text_color": "#ffffff",
