@@ -296,7 +296,7 @@ campaignTrail_temp.answers_json = [
         "pk": 6004,
         "fields": {
             "question": 1201,
-            "description": "I think that it’s important to focus the campaign on the singular issue of Bitcoin, and run focused on that. I can talk about what I have expertise in, and I don’t need to pretend to know everything about every policy.C vouchers to support our low income Singaporeans."
+            "description": "I think that it’s important to focus the campaign on the singular issue of Bitcoin, and run focused on that. I can talk about what I have expertise in, and I don’t need to pretend to know everything about every policy."
         }
     },
     {
