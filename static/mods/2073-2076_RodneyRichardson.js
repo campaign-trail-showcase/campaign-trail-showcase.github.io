@@ -88699,11 +88699,11 @@ if(VictoryinAnchorage == 1 && GetReplacedFormally == 0 && FannedTheFlames == -1)
  <h1 style="text-align:center">The Orientals</h1>
 <h2 style="text-align:center">Prepared by: Special Service Division, Services of Supply</h2>
 <h2 style="text-align:center">United States Army</h2>
-<h4 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
+<h3 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
 <p>"America did not ask to be attacked....</p>
 <p>We are a strong, good, and innocent people. We ask for peace... We must remember the Alamo. We must remember Pearl Harbor. </p>
 <p>We must now remember Anchorage...</p>
-<h4 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
+<h3 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
 <p>It's not that hard to tell them apart...</p>
 <p>According to <b>'</b>credible experts from the very well-attested fields of... from institutions such as<b>'</b>... America should know that all Chinese are driven by...</p>
 <p>^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^</p>
@@ -89478,11 +89478,11 @@ if(FannedTheFlames == -1){ // Teaching about the dangers of racism. Racism is si
  <h1 style="text-align:center">The Orientals</h1>
 <h2 style="text-align:center">Prepared by: Special Service Division, Services of Supply</h2>
 <h2 style="text-align:center">United States Army</h2>
-<h4 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
+<h3 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
 <p>"America did not ask to be attacked....</p>
 <p>We are a strong, good, and innocent people. We ask for peace... We must remember the Alamo. We must remember Pearl Harbor. </p>
 <p>We must now remember Anchorage...</p>
-<h4 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
+<h3 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
 <p>It's not that hard to tell them apart...</p>
 <p>According to <b>'</b>credible experts from the very well-attested fields of... from institutions such as<b>'</b>... America should know that all Chinese are driven by...</p>
 <p>^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^</p>
@@ -89637,11 +89637,11 @@ if(FannedTheFlames == -1){ // Teaching about the dangers of racism. Racism is si
  <h1 style="text-align:center">The Orientals</h1>
 <h2 style="text-align:center">Prepared by: Special Service Division, Services of Supply</h2>
 <h2 style="text-align:center">United States Army</h2>
-<h4 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
+<h3 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
 <p>"America did not ask to be attacked....</p>
 <p>We are a strong, good, and innocent people. We ask for peace... We must remember the Alamo. We must remember Pearl Harbor. </p>
 <p>We must now remember Anchorage...</p>
-<h4 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
+<h3 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
 <p>It's not that hard to tell them apart...</p>
 <p>According to <b>'</b>credible experts from the very well-attested fields of... from institutions such as<b>'</b>... America should know that all Chinese are driven by...</p>
 <p>^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^</p>
@@ -90132,11 +90132,11 @@ if(UseRedScareTactic == "HorrorsofRacism" && PeaceTracker > -99 && DemocratOppon
  <h1 style="text-align:center">The Orientals</h1>
 <h2 style="text-align:center">Prepared by: Special Service Division, Services of Supply</h2>
 <h2 style="text-align:center">United States Army</h2>
-<h4 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
+<h3 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
 <p>"America did not ask to be attacked....</p>
 <p>We are a strong, good, and innocent people. We ask for peace... We must remember the Alamo. We must remember Pearl Harbor. </p>
 <p>We must now remember Anchorage...</p>
-<h4 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
+<h3 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
 <p>It's not that hard to tell them apart...</p>
 <p>According to <b>'</b>credible experts from the very well-attested fields of... from institutions such as<b>'</b>... America should know that all Chinese are driven by...</p>
 <p>^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^</p>
@@ -90286,6 +90286,7 @@ else if(DemocratOpponent == 3){
 <p>Clock says about 2 mikes more. 0940 hours. </p>
 <p>Clock’s about to run out of batteries. Seems like it’s about to fail.</p>
 <p>Terrible.</p>
+<p>~ President Bruce Vernon</p>
 </div>`)
     e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/acbbY0-xLQzlfbzi/ENDINGPICTURES/2076-REPUBLICAN/HonorCourageCommitmentAVernon.png'})])
   }
@@ -90349,6 +90350,7 @@ else if(DemocratOpponent == 3){
 <p>It’d be home.</p>
 <p>And I’m not gonna be at home.</p>
 <p>Awful.</p>
+<p>~ President Bruce Vernon</p>
 </div>`)
     e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/acbbY0-xLQzlfbzi/ENDINGPICTURES/2076-REPUBLICAN/PayingTheBills.png'})])
   }
@@ -90567,6 +90569,7 @@ else if(DemocratOpponent == 5){
 <p>The plants should’ve been taken away.</p>
 <p>Yeah.</p>
 <p>Should have. Could have. Would have.</p>
+<p>~ President Daniel Sinclair</p>
 </div>`)
     e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/acbbY0-xLQzlfbzi/ENDINGPICTURES/2076-REPUBLICAN/WhyNotMe.png'})])
   }
