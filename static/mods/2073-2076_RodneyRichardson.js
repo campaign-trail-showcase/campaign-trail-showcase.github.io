@@ -88699,11 +88699,11 @@ if(VictoryinAnchorage == 1 && GetReplacedFormally == 0 && FannedTheFlames == -1)
  <h1 style="text-align:center">The Orientals</h1>
 <h2 style="text-align:center">Prepared by: Special Service Division, Services of Supply</h2>
 <h2 style="text-align:center">United States Army</h2>
-<h4 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
+<h3 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
 <p>"America did not ask to be attacked....</p>
 <p>We are a strong, good, and innocent people. We ask for peace... We must remember the Alamo. We must remember Pearl Harbor. </p>
 <p>We must now remember Anchorage...</p>
-<h4 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
+<h3 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
 <p>It's not that hard to tell them apart...</p>
 <p>According to <b>'</b>credible experts from the very well-attested fields of... from institutions such as<b>'</b>... America should know that all Chinese are driven by...</p>
 <p>^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^</p>
@@ -89478,11 +89478,11 @@ if(FannedTheFlames == -1){ // Teaching about the dangers of racism. Racism is si
  <h1 style="text-align:center">The Orientals</h1>
 <h2 style="text-align:center">Prepared by: Special Service Division, Services of Supply</h2>
 <h2 style="text-align:center">United States Army</h2>
-<h4 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
+<h3 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
 <p>"America did not ask to be attacked....</p>
 <p>We are a strong, good, and innocent people. We ask for peace... We must remember the Alamo. We must remember Pearl Harbor. </p>
 <p>We must now remember Anchorage...</p>
-<h4 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
+<h3 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
 <p>It's not that hard to tell them apart...</p>
 <p>According to <b>'</b>credible experts from the very well-attested fields of... from institutions such as<b>'</b>... America should know that all Chinese are driven by...</p>
 <p>^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^</p>
@@ -89637,11 +89637,11 @@ if(FannedTheFlames == -1){ // Teaching about the dangers of racism. Racism is si
  <h1 style="text-align:center">The Orientals</h1>
 <h2 style="text-align:center">Prepared by: Special Service Division, Services of Supply</h2>
 <h2 style="text-align:center">United States Army</h2>
-<h4 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
+<h3 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
 <p>"America did not ask to be attacked....</p>
 <p>We are a strong, good, and innocent people. We ask for peace... We must remember the Alamo. We must remember Pearl Harbor. </p>
 <p>We must now remember Anchorage...</p>
-<h4 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
+<h3 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
 <p>It's not that hard to tell them apart...</p>
 <p>According to <b>'</b>credible experts from the very well-attested fields of... from institutions such as<b>'</b>... America should know that all Chinese are driven by...</p>
 <p>^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^</p>
@@ -90132,11 +90132,11 @@ if(UseRedScareTactic == "HorrorsofRacism" && PeaceTracker > -99 && DemocratOppon
  <h1 style="text-align:center">The Orientals</h1>
 <h2 style="text-align:center">Prepared by: Special Service Division, Services of Supply</h2>
 <h2 style="text-align:center">United States Army</h2>
-<h4 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
+<h3 style="text-align:center">Soldiers, sailors, airmen, and fellow Americans:</h3>
 <p>"America did not ask to be attacked....</p>
 <p>We are a strong, good, and innocent people. We ask for peace... We must remember the Alamo. We must remember Pearl Harbor. </p>
 <p>We must now remember Anchorage...</p>
-<h4 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
+<h3 style="text-align:center"><u>KNOW YOUR ENEMY:</u></h3>
 <p>It's not that hard to tell them apart...</p>
 <p>According to <b>'</b>credible experts from the very well-attested fields of... from institutions such as<b>'</b>... America should know that all Chinese are driven by...</p>
 <p>^^^^^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^</p>
