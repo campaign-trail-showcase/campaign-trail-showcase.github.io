@@ -23,7 +23,6 @@ campaignTrail_temp.global_parameter_json = [
     }
 ]
 
-
 campaignTrail_temp.election_json = [
     {
         "model": "campaign_trail.election",
@@ -40,11 +39,11 @@ campaignTrail_temp.election_json = [
             "creator": "Big Taco",
             "is_historical": true,
             "display_year": "1880",
-            "recommended_reading_enabled": true
+            "recommended_reading_enabled": true,
+            "site_description": ""
         }
     }
 ]
-
 
 campaignTrail_temp.temp_election_list = [
     {
@@ -55,9 +54,7 @@ campaignTrail_temp.temp_election_list = [
     }
 ]
 
-
 campaignTrail_temp.credits = "TacoMakesThings and General_Rise8708"
-
 
 campaignTrail_temp.candidate_json = [
     {
@@ -147,7 +144,7 @@ campaignTrail_temp.candidate_json = [
             "electoral_victory_message": "n/a",
             "electoral_loss_message": "n/a",
             "no_electoral_majority_message": "n/a",
-            "description_as_running_mate": "<p>Chester Arthur is a machine politician and stalwart. Formerly serving as the Collector for the Port of New York and current Chair of the New York Republican party a crucial role given New York's electoral standing. Arthur will be valuable in winning over the support of the Stalwarts and Roscoe Conkling's New York machine.<br><br>While Arthur would be a nice balancing act, he could serve to undercut your appeal and would alarm some Half-Breeds. In addition, the two of you have an icy relationship. Despite it all, is it worth the risk of losing New York and Conkling? </p>",
+            "description_as_running_mate": "<p> Chester Arthur is a machine politician and stalwart. Formerly serving as the Collector for the Port of New York and current Chair of the New York Republican party a crucial role given New York's electoral standing. Arthur will be valuable in winning over the support of the Stalwarts and Roscoe Conkling's New York machine.<br><br>While Arthur would be a nice balancing act, he could serve to undercut your appeal and would alarm some Half-Breeds. In addition, the two of you have an icy relationship. Despite it all, is it worth the risk of losing New York and Conkling? </p>",
             "candidate_score": 0,
             "running_mate": true
         }
@@ -338,7 +335,6 @@ campaignTrail_temp.candidate_json = [
     }
 ]
 
-
 campaignTrail_temp.running_mate_json = [
     {
         "model": "campaign_trail.running_mate",
@@ -374,7 +370,6 @@ campaignTrail_temp.running_mate_json = [
     }
 ]
 
-
 campaignTrail_temp.opponents_default_json = [
     {
         "election": 5,
@@ -385,7 +380,6 @@ campaignTrail_temp.opponents_default_json = [
         ]
     }
 ]
-
 
 campaignTrail_temp.opponents_weighted_json = [
     {
@@ -398,7 +392,6 @@ campaignTrail_temp.opponents_weighted_json = [
     }
 ]
 
-
 campaignTrail_temp.modBoxTheme = {
     "header_color": "#700016",
     "header_text_color": "#ffffff",
@@ -409,7 +402,6 @@ campaignTrail_temp.modBoxTheme = {
     "secondary_hover_color": "#a5c7df",
     "ui_text_color": "#000000"
 }
-
 
 jet_data = {
     "headerColor": "#700016",
@@ -422,39 +414,27 @@ jet_data = {
     "customQuote": ""
 }
 
-
 //#startcode
-
-
-
 
 
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#700016";
 
-
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#bfe6ff";
-
 
 document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
 
-
 $("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
-
 
 $(".container")[0].style.backgroundColor = "#ffffff";
 
-
 document.getElementById("header").src = "https://file.garden/aXK3gLDTlFOQKNZm/Screenshot%202026-10-10%20at%2010.30.52%E2%80%AFAM.png?v=1791646259900";
 
-
 document.body.background = "https://www.jetsimon.com/public/static/images/background.jpg";
-
 
 document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#e8fbff!important;}</style>";
 e.difficulty_level_json = [{"model":"campaign_trail.difficulty_level","pk":1,"fields":{"name":"Noob","multiplier":1.5}},{"model":"campaign_trail.difficulty_level","pk":2,"fields":{"name":"Babymode","multiplier":1.4}},{"model":"campaign_trail.difficulty_level","pk":3,"fields":{"name":"Cakewalk","multiplier":1.3}},{"model":"campaign_trail.difficulty_level","pk":4,"fields":{"name":"Very Easy","multiplier":1.2}},{"model":"campaign_trail.difficulty_level","pk":5,"fields":{"name":"Easy","multiplier":1.1}},{"model":"campaign_trail.difficulty_level","pk":6,"fields":{"name":"Quite Easy","multiplier":1.05}},{"model":"campaign_trail.difficulty_level","pk":7,"fields":{"name":"Normal","multiplier":1.00}},{"model":"campaign_trail.difficulty_level","pk":8,"fields":{"name":"Challenging","multiplier":0.95}},{"model":"campaign_trail.difficulty_level","pk":9,"fields":{"name":"Hard","multiplier":0.9}},{"model":"campaign_trail.difficulty_level","pk":10,"fields":{"name":"Very Hard","multiplier":0.85}},{"model":"campaign_trail.difficulty_level","pk":11,"fields":{"name":"Impossible","multiplier":0.8}},{"model":"campaign_trail.difficulty_level","pk":12,"fields":{"name":"Unthinkable","multiplier":0.7}},{"model":"campaign_trail.difficulty_level","pk":13,"fields":{"name":"Blowout","multiplier":0.6}},{"model":"campaign_trail.difficulty_level","pk":14,"fields":{"name":"Disaster","multiplier":0.5}},{"model":"campaign_trail.difficulty_level","pk":15,"fields":{"name":"Sabatoge","multiplier":0.001}}]
 e=campaignTrail_temp
-
 
 var changeGameDisp = (hide) => {
   disp = "";
@@ -463,7 +443,6 @@ var changeGameDisp = (hide) => {
   }
   document.getElementsByClassName("inner_window_w_desc")[0].style.display = disp
 };
-
 
 e.creditsPage = () => {
   credits_html = `
@@ -481,7 +460,7 @@ e.creditsPage = () => {
     <p>TacoMakesThings</p><br>
     <h3>Credits Code</h3>
     <p>DecstarG</p><br>
-   <h3>Historical Research</h3>
+    <h3>Historical Research</h3>
     <p>Meerkat Historian</p><br>
    `
   changeGameDisp(true);
@@ -501,7 +480,6 @@ e.creditsPage = () => {
     newMenu.id = "SOTUmenu";
     newMenu.style = `height:260px;background-color:#2d2d2d;color:white;overflow-y: scroll;`;
 
-
     newMenu.innerHTML = credits_html;
     let z = document.getElementById("game_window");
     var backButton = document.createElement("button");
@@ -519,24 +497,20 @@ e.creditsPage = () => {
     z.appendChild(newMenu);
     z.appendChild(backButton);
 
-
 }
-
 
 e.credits = "<button onclick='e.creditsPage()'>Credits</button>"
 quotes = ["'The ideal college is Mark Hopkins on one end of a log and a student on the other.' - James A. Garfield", "'I do not care to die, but I pray to God I may never leave this field.' - Winfield Scott Hancock", "'He serves his party best who serves his country best.' - Rutherford B. Hayes", "'The office of the Vice-President is a greater honor than I ever dreamed of attaining.' - Chester A. Arthur", "'I still trust the people.' - Samuel Tilden", "Hancock the Superb","'Then drop it as you would a red hot shoe from a forge' - Roscoe Conkling", "'To perpetuate the Union and to abolish slavery were the work of war. To educate the uneducated is the appropriate work of peace.' -Rutherford B. Hayes" , "'We are serving no one man; we are serving our country.' -Winfield Scott Hancock" , "'Of course I deprecate war, but if it is brought to my door, the bringer will find me at home.' - James Garfield"]
 customquote = quotes[Math.floor((Math.random() * quotes.length))]
 
-
 const specialQuote = "'Next in importance to freedom and justice is popular education, without which neither freedom nor justice can be permanently maintained' - James A. Garfield";
-                                
+				
 // 1% chance for funny quote
 if (Math.random() < 0.01) {
   customquote = specialQuote; // specialQuote should be defined somewhere
 } else {
   customquote = quotes[Math.floor(Math.random() * quotes.length)];
 }
-
 
 // Now safe to build HTML
 corrr = `
@@ -551,9 +525,12 @@ campaignTrail_temp.achievements = {
     "Triumph for Equality" : {
         "image" : "https://file.garden/aXK3gLDTlFOQKNZm/Equality?v=1796781731087",
         "description" : "Win the election with Blanche Bruce as your running mate.",
-        "cannotBeCheated" : true
-    }
-}
-
+        "cannotBeCheated" : false
+    },
+  }
 
 //#endcode
+
+
+
+
