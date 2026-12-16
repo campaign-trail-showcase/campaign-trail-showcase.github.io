@@ -10,14 +10,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 201002,
         "fields": {
-            "description": "(January 28th, 2009) Now that <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"You wish McCain had won instead. This guy is too young, too ambitious.\">Barack Obama</span> has been inaugurated, he and the Washington Democrats hope to pass the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The American Recovery and Reinvestment Act of 2009; Obama's $787 billion stimulus. It's a mix of tax cuts, state aid and spending on roads and other projects, all meant to get people working again. Critics say Washington is spending money it doesn't have, and that nobody will ever see the jobs.\">ARRA</span>, meant to pull the country out of the worst recession in decades. You were never one to support what you perceive as massive spending bills and adding hundreds of billions to <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Over $13 trillion that the country owes. You've been saying it's a problem for years, but nobody listens.\">the national debt</span>; however, perhaps this sort of economic crisis has changed your mind?"
+            "description": "(January 28th, 2009) Now that <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"You wish McCain had won instead. This guy is too young, too ambitious.\">Barack Obama</span> has been inaugurated, he and the Washington Democrats hope to pass the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The American Recovery and Reinvestment Act of 2009, Obama's $787 billion stimulus. It's a mix of tax cuts, state aid, and spending on roads and other projects, all meant to get people working again. Critics say Washington is spending money it doesn't have, and that nobody will ever see the jobs.\">ARRA</span>, meant to pull the country out of the worst recession in decades. You were never one to support what you perceive as massive spending bills and adding hundreds of billions to <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Over $13 trillion that the country owes. You've been saying it's a problem for years, but nobody listens.\">the national debt</span>; however, perhaps this sort of economic crisis has changed your mind?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 201003,
         "fields": {
-            "description": "(May 15th, 2009) As the term of President Obama continues, it is becoming clear that the president is not compromising on his ambitious agenda. First, the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The American Recovery and Reinvestment Act of 2009; Obama's $787 billion stimulus. It's a mix of tax cuts, state aid and spending on roads and other projects, all meant to get people working again. Critics say Washington is spending money it doesn't have, and that nobody will ever see the jobs.\">ARRA</span>, then the failed <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Employee Free Choice Act; The union-backed bill that would have let workers form a union by signing cards, with no secret ballot vote. Business groups and conservatives fought it hard, and it died without ever coming up for a vote.\">EFCA</span>, and now the president wants Democrats to pass the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"American Clean Energy and Security Act; A big climate bill, known as “cap and trade”. It's meant to cut greenhouse gases by making them cost money. Critics say it just makes everything cost more, from gas to electricity.\">ACES</span>, despite sharp opposition from not just Republicans, but now the majority of the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The last real Democrats from the South, not like those moderate posers.\">Blue Dogs</span> as well. Will you join this revolt to stop the climate bill?"
+            "description": "(May 15th, 2009) As the term of President Obama continues, it is becoming clear that the president is not compromising on his ambitious agenda. First, the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The American Recovery and Reinvestment Act of 2009; Obama's $787 billion stimulus. It's a mix of tax cuts, state aid, and spending on roads and other projects, all meant to get people working again. Critics say Washington is spending money it doesn't have, and that nobody will ever see the jobs.\">ARRA</span>, then the failed <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"Employee Free Choice Act; The union-backed bill that would have let workers form a union by signing cards, with no secret ballot vote. Business groups and conservatives fought it hard, and it died without ever coming up for a vote.\">EFCA</span>, and now the president wants Democrats to pass the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"American Clean Energy and Security Act; A big climate bill, known as “cap and trade”. It's meant to cut greenhouse gases by making them cost money. Critics say it just makes everything cost more, from gas to electricity.\">ACES</span>, despite sharp opposition from not just Republicans, but now the majority of the <span class=\"mytooltip\" tabindex=\"0\" data-tooltip=\"The last real Democrats from the South, not like those moderate posers.\">Blue Dogs</span> as well. Will you join this revolt to stop the climate bill?"
         }
     },
     {
@@ -390,7 +390,7 @@ campaignTrail_temp.answers_json = [
         "pk": 2010131,
         "fields": {
             "question": 201013,
-            "description": "I’m a congressman from Mississippi. I’ll leave Arizona’s business to Arizona."
+            "description": "I’m a congressman from Mississippi. Quite frankly, I’ll leave Arizona’s business to Arizona."
         }
     },
     {
@@ -422,7 +422,7 @@ campaignTrail_temp.answers_json = [
         "pk": 2010141,
         "fields": {
             "question": 201014,
-            "description": "My opinion of Speaker Pelosi is way different from what it was two years ago. In 2011, I promised you that I would vote for a new, different speaker."
+            "description": "My opinion of Speaker Pelosi is way different from what it was two years ago. In 2011, I promise you that I will vote for a new, different speaker."
         }
     },
     {
