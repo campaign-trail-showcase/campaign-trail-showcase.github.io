@@ -210,10 +210,10 @@ campaignTrail_temp.running_mate_json = [
     }
 ]
 
-campaignTrail_temp.credits = "<button onclick='credits()'>OldBox &</button>"
+campaignTrail_temp.credits = "<button onclick='credits()'>Atlantisse &</button>"
 
 credits = function() {
-  credits = [ "OldBox : Developer", "Github Assistance: StrawberryMaster", "Banner: _mango"]
+  credits = [ "Atlantisse (formerly OldBox) : Developer", "Github Assistance: StrawberryMaster", "Banner: _mango"]
   text = "CREDITS:\n\n"
   for (i in credits) {
       text += credits[i] + "\n"
