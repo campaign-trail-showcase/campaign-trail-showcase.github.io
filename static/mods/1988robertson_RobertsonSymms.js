@@ -1757,7 +1757,7 @@ construct = (a = 1) => {
             e.executable.push([1, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/wave.jpg'})])
     }
 
-    else if ((winner == 152) && toughOnCrime == 5 && religiousRhetoric > 6) { // LOS ANGELES RIOTS SPARK NATIONWIDE RIOTS (1991)
+    else if ((winner == 152) && toughOnCrime == 5 && religiousRhetoric > 4) { // LOS ANGELES RIOTS SPARK NATIONWIDE RIOTS (1991)
         ctsAchievement("ultimatum");
             e.pages.push(`<h2>Cities Across America Are Ablaze / Robertson Declares Martial Law In Nation's Modern Use / 1991</h2>
                 <p>The cities of America are on fire due to the ruling that acquitted the officers that violently beat Rodney King that would be taped and seared into the memories of Angelenos, inflaming existing racial tensions to an extreme degree. Sparking a city-wide riot that would be one of the most violent moments in the state's history. Though other cities would see a similar discontent at the clear preferential treatment that allowed the officers to be acquitted, though most wouldn't be as violent or last as long as that of the LA Riots.</p>
@@ -1768,7 +1768,7 @@ construct = (a = 1) => {
             e.executable.push([1, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/ultimat.jpg'})])
     }
 
-    else if (religiousRhetoric == 8 && rhet > 9) { // SUPREME COURT RULES ON TRANSGENDER RIGHTS (2023)
+    else if (religiousRhetoric == 8 && rhet > 7) { // SUPREME COURT RULES ON TRANSGENDER RIGHTS (2023)
         ctsAchievement("big deal");
             e.pages.push(`<h2>Joe Biden Establishes A Transgender Day Of Remembrance / Supreme Court Deems Restriction On Healthcare Unconstitutional / 2023</h2>
                 <p>Another historic ruling, one that supports the dignity of a marginalized group, has the streets of New York City, San Francisco, Chicago, and Orlando with joy and hope. Like with the ruling that allowed the essential ability for same-sex couples to marry, this ruling has given access to critical healthcare that has been at the core of a targeted campaign to limit and harm transgender people from being able to pursue gender-affirming care and other procedures to affirm their identity.</p>
@@ -1784,7 +1784,7 @@ construct = (a = 1) => {
 
     else if (winner == 152) {
 
-        if (popu > 9 && religiousRhetoric > 4) { // PRAYER AMENDMENT FAILED TO RATIFY (1997)
+        if (popu > 9 && religiousRhetoric > 3) { // PRAYER AMENDMENT FAILED TO RATIFY (1997)
             e.pages.push(`<h2>In Narrow Vote, Texas Reverts Support For Prayer Amendment / Is Public Prayer Dead? / 1997</h2>
                 <p>In major news for the pathway to the 28th Amendment, the state of Texas has gone back and rescinded its ratification in a close vote in the legislature.</p>
                 <p>When the president, Pat Robertson, was elected to the highest office in the land it gave a feeling of vindication to those within evangelical circles. True to that, they felt their policies in the mold of Christianity has proven to be palatable to the median American. While it was early to take the victory lap, it definitely felt as if this was the case. A slew of executive orders were signed that made it clear that, whether or not the other branches of government didn't sign on they would get their goal of a 'Christian government' in place.</p>
@@ -1797,7 +1797,7 @@ construct = (a = 1) => {
             e.executable.push([1, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image4.jpg'})])
         }
 
-        else if (rhet > 4) { // LGBTQ ACTIVISTS PROTEST DISCRIMINATION LAW (2003)
+        else if (rhet > 5 && religiousRhetoric > 3) { // LGBTQ ACTIVISTS PROTEST DISCRIMINATION LAW (2003)
             e.pages.push(`<h2>Gay Rights Organizations March On / History Of Anti-LGBT Discrimination / 2003</h2>
                 <p>A significant march across America is set to be underway this weekend, as per confirmation from the various gay rights groups that made announcements regarding their participation. This comes in light of the administration's continued support for the 'anti-social laws' that have been used to discriminate against gay people among other minorities since its passing in 1990.</p>
                 <p>During the presidential campaign of 1988, law and order was a key component that voters were looking at what the candidates were offering. The Republican candidate Pat Robertson took a hardline stance, even more so than typical conservative rhetoric and it seemed to have resonated largely with voters winning the election and putting forward his agenda.</p>
@@ -1808,7 +1808,7 @@ construct = (a = 1) => {
             e.executable.push([1, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image5.jpg'})])
         }
 
-        else if (estab > 2 && newWorldOrder > 3) { // UNITED NATIONS SCOFFS AT JUBILEE PROPOSAL (1990)
+        else if (estab > 2 && newWorldOrder > 2) { // UNITED NATIONS SCOFFS AT JUBILEE PROPOSAL (1990)
             e.pages.push(`<h2>United Nations General Assembly / President Robertson's Speech Met With A Thud / 1990</h2>
                 <p>Yesterday's United Nations General Assembly left many of its attendants perplexed. Not by any saber-rattling, but instead from a confusing tirade from the President of the United States.</p>
                 <p>Indeed as Americans elected the evangelical preacher Pat Robertson to the highest office, many of the United States' allies feared for the worst. Considerable given his penchant use of rhetoric that antagonizes those receiving his words. Surprisingly, his foreign policy has been restrained for the most part. Perhaps due to keeping much of Reagan's cabinet going into his own. This has led to the perception of the administration itself really driving the country's geopolitical goals in its entirety instead of the Commander-in-Chief.</p>
@@ -1822,7 +1822,7 @@ construct = (a = 1) => {
             e.executable.push([1, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image6.jpg'})])
         }
 
-        else if (reaganAdmin > 4) { // CONSERVATIVES PROTEST AGAINST LGBTQ FEDERAL HOLIDAY (2023)
+        else if (reaganAdmin > 3 && popu > 9) { // CONSERVATIVES PROTEST AGAINST LGBTQ FEDERAL HOLIDAY (2023)
             e.pages.push(`<h2>Second Year Of Pride Month / Conservatives Advocate Boycott Of Goods And Services / 2023</h2>
                 <p>As the United States celebrates its second year of Pride Month, a slew of conservative pundits and alternative media personalities have supported a boycott of businesses that acknowledge the recognized holiday. This has brought a conversation, at least on internet channels, regarding the qualifications of recognizing a holiday.</p>
                 <p>Put forward by Democratic lawmakers, it passed through the halls of Congress with approval from both chambers. Though not without any controversial moments as Senator Mike Braun would filibuster when it was first introduced in the Senate. When asked for his reasoning Bruan simply stated that coddling protected groups should not be the purpose of the government. He would come under fire for this comment, with some particularly looking back on previous attempts by conservative lawmakers to block federal holidays like MLK Jr. Day during the 80s.</p>
@@ -1852,7 +1852,7 @@ construct = (a = 1) => {
 
     else if (winner == 153) {
 
-    if (popu > 9 && religiousRhetoric > 5) { // DEMOCRATS THREATENS FUNDING FOR RELIGIOUS INSTITUTIONS (2008)
+    if (popu > 9 && religiousRhetoric > 4) { // DEMOCRATS THREATENS FUNDING FOR RELIGIOUS INSTITUTIONS (2008)
             e.pages.push(`<h2>In A Bold Move, Democrats Threaten Religious Institutions' Funding / Senate Democrats Split / 2008</h2>
                 <p>Conservative advocacy groups are up in arms in recent news, due in part to suggestions from a subset of Democratic lawmakers in stripping exemptions that religious organizations have been able to coast off of. Claiming that this would slip into further authoritarian tendencies from the federal government if the threat does indeed go through.</p>
                 <p>Perhaps the biggest source of this move, at least according to watch dog organizations, is that of the John Ashcroft Administration implementing reforms to how assistance is primarily given. With a focus on private institutions and particularly religious institutions, given a huge sum of the work that the administration believed would best tackle charitable assistance. Believing that through the benevolence of the private sector, the bureaucracy of the government would be able to tackle more pressing matters.</p>
@@ -1863,7 +1863,7 @@ construct = (a = 1) => {
             e.executable.push([1, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image1.jpg'})])
     }
 
-    else if (trickleDown > 4 && reag > 3) { // SCHOOL VOUCHERS AND THEIR INEFFECTIVENESS (2011)
+    else if (trickleDown > 3 && reag > 3) { // SCHOOL VOUCHERS AND THEIR INEFFECTIVENESS (2011)
             e.pages.push(`<h2>The Education Experiment / Private Schools Show No Noticeable Difference From Public Schools / 2011</h2>
                 <p>In districts across the United States, there has been a call for more substantive action in regards to the educational needs of children. What seemed like common sense policy, in the way of expanding the use school vouchers, has turned into a game of winners and losers. With the well-off able to help their children with their specific needs and those that are in poverty unable to give their children opportunities outside of their neighborhood. This problem has been raised all across America and people want a substantive solution.</p>
                 <p>During the 1990s in the United States there was a conversation going on in what should best be done to lift children's educational prospects. While Democrats largely pointed towards a targeted bill at raising the standards of education alongside increases in spending, Republicans focused on a more free market solution. They, alongside school choice advocates, pushed the belief that due to government interference in children's educations, it led to the decrease in a number of national scores. If instead of governments controlling all facets of life, but instead let the curriculum and parents dictate their child's pathway to graduating, you would see a considerable rise.</p>
@@ -1873,7 +1873,7 @@ construct = (a = 1) => {
             e.executable.push([1, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image2.jpg'})])
     }
 
-    else if (popu > 14) { // RELIGIOUS AFFILIATION HITS NEW LOW (2022)
+    else if (popu > 9 && newWorldOrder > 3) { // RELIGIOUS AFFILIATION HITS NEW LOW (2022)
             e.pages.push(`<h2>Religious Turnaround / Why Are Americans Becoming Less Religious? / 2022</h2>
                 <p>A recent poll from Pew Research has sparked some interesting discussions on internet spaces and it's clear to see why. As per the poll's findings, 30% of young adults in the United States identify with a religion. With a massive decrease in Christian identification comparing the previous generations. As many are saying, this might be a start of the 'Irreligious Generation' which has been the trend in countries within the western world.</p>
                 <p>When trying to understand how it came to this, we first have to understand the grasp that Christian organizations have had on a number of institutions such as hospitals, schools, charities and other assorted assemblies. While these private organizations were free to use it as they themselves see fit, this has been the source of controversy. Many pro-choice activists reprimanded these Christian hopsitals that intentionally turned down operating on abortions, gay activists criticized the actions charities took in rejecting any aid to queer people within Africa and various other activities that have damaged the face of organized religion.</p>
@@ -1883,7 +1883,7 @@ construct = (a = 1) => {
             e.executable.push([1, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image7.jpg'})])
     }
 
-    else if (rhet > 5) { // BEWARE OF CATGIRLS (2024)
+    else if (rhet > 4 && religiousRhetoric > 3) { // BEWARE OF CATGIRLS (2024)
             e.pages.push(`<h2>Nyaaaa~ In Public / Internet Phenomenon Hits Reality For Republicans / 2024</h2>
                 <p>"The catgirls are taking over America!" Or so conservative pundits and influencers are claiming is the case nationwide. Though there has been a viral trend in social media of catgirls appearing in public spaces doing silly activities. This has sparked an electric debate on social media on how this perception affects people's 'social cohesion' and what can be done about it, or at least that's what conservative news sites are attempting to make into a thing.</p>
                 <p>Catgirls (in addition to catboys) is a subculture within internet spaces that has individuals potray themselves with cat-esque features such as a tail and ears among others. They will also speak on occasion with cat speak like "meow", though they also speak in a strange basic version of English alongside some emoticons.</p>
@@ -1917,7 +1917,7 @@ construct = (a = 1) => {
 // // SPECIAL CONDITIONS
 // //
 
-    if ((cand == 3 && winner == 153) && quickstats[0] > 402 && akResult.result[0].candidate == 153) { // HOW ALASKA BECAME A DEMOCRATIC STRONGHOLD (2024)
+    if ((cand == 3 && winner == 153) && boldVision > 5 && akResult.result[0].candidate == 153) { // HOW ALASKA BECAME A DEMOCRATIC STRONGHOLD (2024)
         ctsAchievement("fish");
             e.pages.push(`<h2>Mary Peltola Ascends To Be Alaska's Next Senator / The Progression Of A Democratic Alaska / 2024</h2>
                 <p>While many political analysts will look at this race as a shocking upset from Peltola, those on the ground were more than enthusiastic for her and the Democrats heading into 2024. The state has always had an independent streak, and thats been proven over the years as Democrat, Republican, and Independents have served in the Congress and governor's seat at least once. Though at the presidential level it has always been more towards the Republicans, but there was an increasing tilt towards the Democrats as each cycle went on.</p>
@@ -1928,7 +1928,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/fi.jpg'})])
     }
 
-    else if ((cand == 3 && winner == 153) && boldVision == 9 && newWorldOrder > 5) { // GARY HART PARTNERS WITH SEGA (1993)
+    else if ((cand == 3 && winner == 153) && boldVision > 2 && newWorldOrder > 3) { // GARY HART PARTNERS WITH SEGA (1993)
         ctsAchievement("sega democrat");
             e.pages.push(`<h2>Gotta Go Fast! / SEGA Announces Special Celebration For Sonic CD Release With President / 1993</h2>
                 <p>SEGA's Sonic the Hedgehog franchise has captivated the minds of young children in the West, especially in the United States as millions of copies have been sold through retailers and bringing the SEGA Genesis to an equal and perhaps even better standing against Nintendo's SNES. Alongisde a cartoon series being in production and a movie being greenlit, its a great decade to be the blue blur.</p>
@@ -1939,7 +1939,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/sega.jpg'})])
     }
 
-    else if ((cand == 3 && winner == 153) && boldVision < 5 && reaganAdmin > 9 && trickleDown > 5) { // GARY HART UNVEILS AMBITIOUS INVESTMENT BILL (1995)
+    else if ((cand == 3 && winner == 153) && boldVision < 5 && trickleDown > 3) { // GARY HART UNVEILS AMBITIOUS INVESTMENT BILL (1995)
         ctsAchievement("technology");
             e.pages.push(`<h2>"An Investment Into The 21st Century" / What To Know Of The Extensive Investment Bill By Hart Administration / 1995</h2>
                 <p>The Further Business and Public Investment in America Act has passed with a healthy majority. A piece of legislation that entails massive investments into the country's industrial capacity, infrastructure development, and capacities for investment for private enterprise to grow and prosper in the United States. Nearly to the tune of $80 billion, this is perhaps the most expansive projects bill that the Congress has passed since the New Deal. Something that even the most centrist of Democrats can't help but mention in passing.</p>
@@ -2081,7 +2081,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/germa.jpg'})])
     }
 
-    else if ((cand == 2 && winner == 153) && redDawn > 2 && newWorldOrder > 4 && quickstats[0] >= 380 && gaResult.result[0].candidate == 153) { // SAM NUNN VERSUS ARLEN SPECTER (2000)
+    else if ((cand == 2 && winner == 153) && meansTesting > 4 && gaResult.result[0].candidate == 153) { // SAM NUNN VERSUS ARLEN SPECTER (2000)
         ctsAchievement("normal");
             e.pages.push(`<h2>The Election With No Stakes / Bill Clinton's Term Leaves A Lot To Be Desired / 2000</h2>
                 <p>Citizens of the United States are in a state of euphoria at the end of Bill Clinton's presidency especially in the wake of the attempted impeachment. Though there are lots of achievments under the administration, some feel like there needs to be a change of pace. Some say that 8 years is enough for Democrats. Others say that Republicans do not have the credibility to be in office due to the excessive investigations.</p>
@@ -2092,7 +2092,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/norm.jpg'})])
     }
 
-    else if ((cand == 2 && winner == 153) && meansTesting > 6 && reaganAdmin > 8) { // BLUE DOGS RESURGES (2024)
+    else if ((cand == 2 && winner == 153) && meansTesting > 4 && reaganAdmin > 5) { // BLUE DOGS RESURGES (2024)
         ctsAchievement("lots of dogs");
             e.pages.push(`<h2>The Dogs Are Coming Back / A Look Into The New Breed Of Democrats That'll Be In Government / 2024</h2>
                 <p>The successes of Democrats in this presidential race cannot be understated. As they were reeling from the beating they took in 2020, which gave the Republicans their majority in the Senate there was a fear of the achievments done under Elizabeth Warren's presidency would be repealed or watered down. There certainly were attempts, especially in budget battles that shut down the government in 2022 but Democrats can count themselves lucky in the Republican's incompetence.</p>
@@ -2108,7 +2108,7 @@ construct = (a = 1) => {
 
     else if (winner == 153 && cand == 2) {
 
-        if (meansTesting > 5 && popu > 15) { // BRUCE BABBITT FACES PRIMARY CHALLENGE (1992)
+        if (meansTesting > 4 && popu > 9) { // BRUCE BABBITT FACES PRIMARY CHALLENGE (1992)
             e.pages.push(`<h2>President Faces Party Dissent / Liberal Democrats Support Harkin's Challenge / 1992</h2>
                 <p>Looks like the President is in  a crisis of confidence. The Democratic base deflated from his governance thus far and are building up a movement to elect a liberal Democrat. The organization that has largely contributed to this effort, Citizens Advocating for a More Liberal America (CAMLA), argues that the majority of members in the Democratic caucus are liberal and ought to govern as one. The "Dump Babbitt" movement especially became more prominent after the unpopular Governmental Efficiency, Allocation and Reform Act of 1991 passed through Congress. Something that became contentious after the President courted the votes of Republican senators to vote in favor of it.</p>
                 <p>When looking for the best candidate to support in the primary, CAMLA attempted to convince liberal heavyweights such as Mario Cuomo and Ted Kennedy and such. Though they would respectfully decline stating that "change'll come from the chambers rather than at the executive level". There was one person that would answer the call and it would be the Senator Tom Harkin from Iowa.</p>
@@ -2128,7 +2128,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image13.jpg'})])
         }
 
-        else if (meansTesting > 4 && reaganAdmin > 5) { // SOCIAL SECURITY REFORM LEADS NOWHERE (2006)
+        else if (meansTesting > 4 && trickleDown > 3) { // SOCIAL SECURITY REFORM LEADS NOWHERE (2006)
             e.pages.push(`<h2>Don't Touch Our Social Security / Republican's Attempts At Reform Crash & Burn / 2006</h2>
                 <p>In a not so shocking development out of the Senate it seems the "partial privatization" plan proposed by President George W. Bush has been tabled by the Democratic Congress. When asked for comment the President could only simply say, "there's a lot of playing off one another and not enough opposition. I'll work on it with the Congress."</p>
                 <p>Similar to the strategy of "Mediscare" the Democrats would play the President's remarks regarding the priority of his agenda with Social Security "at the very top of the list." Using this tactic for the general campaign, many Republicans would shed the national brand and potray themselves as mavericks. Though it seems that appeal to people's interest just isn't good enough to get them believing, with many incumbents in the House being beaten in the polls and Senate candidates needing to tip toe the line.</p>
@@ -2138,7 +2138,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image11.jpg'})])
         }
 
-        else if (meansTesting > 3 && trickleDown > 3) { // AMY KLOBUCHAR PROPOSES MASSIVE INVESTMENTS INTO SOCIAL SPENDING (2024)
+        else if (meansTesting > 3 && reag > 4) { // AMY KLOBUCHAR PROPOSES MASSIVE INVESTMENTS INTO SOCIAL SPENDING (2024)
             e.pages.push(`<h2>Lift The Tides Of All People / Amy Klobuchar Proposes Slew Of Investment Into America / 2024</h2>
                 <p>Amy Klobuchar's term thus far has been met with praise from a large majority of Americans, yet why is her campaign for a second term showing worrying signs for victory? That's what we'll be looking at today to see what exactly is provoking this type of response from citizens and the pathway to victory for the Klobuchar campaign. The presidential election of 2020 was seen as a denouncement of "regressive politics", in which the purpose of government was to focus on restraining the costs and entry to programs and systems administered by the federal government.</p>
                 <p>Marco Rubio's term was an attempt to "move the Republican party to a new generation" playing into his youth and relative obscurity as a politician in Washington. Pursuing a two-pronged approach of fiscal responsibility and pursuing federalism to services Rubio would enact an agenda of pure Republican policy. Through the previous gains made by the Republicans in the Congress, he had a considerable amount to work with and did so without the regard for congressional Democrats. One of the big achievements that Rubio would campaign on would be the repealment of the Affordable Care Act.</p>
@@ -2164,7 +2164,7 @@ construct = (a = 1) => {
 
     else if (winner == 152 && cand == 2) {
 
-        if (meansTesting < 4 && redDawn > 2) { // BRUCE BABBITT RETURNS FOR THIRD TERM (1990)
+        if (meansTesting > 1 && popu > 9) { // BRUCE BABBITT RETURNS FOR THIRD TERM (1990)
             e.pages.push(`<h2>Campaign '90 / Bruce Babbitt Runs For Non-Consecutive Third Term / 1990</h2>
                 <p>The Arizona gubernatorial campaign is shaping up to be quite the spectacle, with Bruce Babbitt returning for a non-consecutive term and incumbent Evan Mecham barely surviving a primary effort from detested party members. This governor's race is surprisingly receiving a majority of this election's coverage mainly from the clear lines being drawn in the sand. Whether Arizonans want a governor with practical solutions that'll uplift average citizens or a governor given a mandate to govern as a bold conservative with the mettle to push through their agenda from a rustled state government. Through this lense, it's very apparent why so many people are interested in this race. Alongside the bonus of a former candidate for the presidency returning back to the political spotlight.</p>
                 <p>Mecham is surprisingly jubilant following the Republican primary, particularly strange considering the effort other Arizona Republicans attempted to unseat the governor out of power. In fact this seems to have emboldened the governor as he has believed himself to be politically invincible after a previous recall effort by joint efforts from Democrats and Republicans ended up not getting the threshold of signatures. Though controversy has arisen from this as many officials both in the state and in the federal government have questioned the legitimacy of it. Pointing towards a suspicious moment before the deadline came up when nearly a thousand signatures came up missing.</p>
@@ -2174,7 +2174,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image19.jpg'})])
         }
 
-        else if (meansTesting > 3 && reag > 5) { // JAMES BLANCHARD APPEALS TO RECORD FOR CAMPAIGN (2006)
+        else if (meansTesting < 4 && reag > 3) { // JAMES BLANCHARD APPEALS TO RECORD FOR CAMPAIGN (2006)
             e.pages.push(`<h2>The Boring Factor / Blanchard Appeals To Common Sense Governance / 1996</h2>
                 <p>It's politics, dummy! Or at least that's what the President's main appeal seems to be, to himself and his advisors. James Blanchard's presidency can be summed up to one word, that being: silent. Yes, perhaps in a bold move that's perplexed the Washington press corps Blanchard has been using the executive office and the powers bestowed to him with frightening precision, and little fanfare.</p>
                 <p>The recent Social Security Amendments for example were able to sail on through the chambers of Congress with relative ease, allowing the president to boast an increasing surplus that has been confirmed by the Treasury. Through increasing the retirement age to 70 paired with tuning the formula to make the program solvent and projected to last until at least 2033. Though not without controversy as he faced cutting critques from his party's left flank. Stating his administration has played into a political balancing act that is not needed, especially with control of both the House and Senate as of the midterm results.</p>
@@ -2184,7 +2184,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image18.jpg'})])
         }
 
-        else if (meansTesting > 4 && newWorldOrder > 4) { // JOE LIEBERMAN RISES AS TOP CONTENDER (2004)
+        else if (meansTesting > 4 && toughOnCrime > 2) { // JOE LIEBERMAN RISES AS TOP CONTENDER (2004)
             e.pages.push(`<h2>President Ashcroft At Record Lows / Joe Lieberman Rises As Man Of The Moment / 2004</h2>
                 <p>In what can be described as only predictable, John Ashcroft is facing steep troubles for his second term. To understand how he's gotten himself into this situation we first have to understand the reason for his victory back in 2000. The incumbent Democrat, Bob Kerrey, was initially popular in his victory back in '96 but a slew of scandal and general administrative incompetence has led to his popularity going down in the gutter. Most of all, the participation in war crimes was what propelled Paul Wellstone's candidacy in 2000 deeming it necessary to counteract a president that is morally repulsive. Even worse when top Democrats were hesitant to even support him behind the scenes.</p>
                 <p>Thus leading to Ashcroft's victory. An indictment on Kerrey's conduct as well as a social conservative messaging that Ashcroft gladly pushed whenever he could. It could be argued that the median American were ambivalent or even begrudging in their support, but it got him over the line narrowly and with a Republican Congress he would try and push his picture of the United States. One in which is Christian as a whole, and making sure morality was the ethos privacy and rights be damnded.</p>
@@ -2194,7 +2194,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image17.jpg'})])
         }
 
-        else if (meansTesting > 4 && reag > 5) { // JOHN MCCAIN ALLUDES TO BRUCE BABBITT IN SOCIAL PROGRAM REFORM (2007)
+        else if (meansTesting > 4 && reaganAdmin > 5) { // JOHN MCCAIN ALLUDES TO BRUCE BABBITT IN SOCIAL PROGRAM REFORM (2007)
             e.pages.push(`<h2>President McCain Pushes Ambitious Reforms / Democrats Vow Fierce Resistance In Congress / 2007</h2>
                 <p>McCain's agenda seems to be at an impasse as of late as his proposed reforms to Social Security are meeting fierce backlash from the Democratic Congress and public at large. Its indeed been a tough time for the president and Republicans as of late, especially with a sour economy fanning the flames for a backlash that certainly won't be pretty. The administration have attempted to shore up support for the proposed bill, but events have had to be canceled due to the sheer unpopularity of the reforms.</p>
                 <p>Going back since the inception of the Social Security program, it's been the target of conservatives due to its expansive burden on the federal government to largely poor results. It being the "third rail" of American politics in which many talk of solutions, but enacting them is a different story entirely. Past presidents have attempted to push through reform to Social Security such as Ronald Reagan and Pat Robertson, yet when those words left their mouths little if any progress would be made on that front.</p>
@@ -2219,7 +2219,7 @@ construct = (a = 1) => {
 // // SPECIAL CONDITIONS
 // //
 
-    if ((cand == 1 && winner == 153) && toughOnCrime == 5 && reaganAdmin > 8) { // SUPREME COURT RULES DEATH PENALTY UNCONSTITUTIONAL (2006)
+    if ((cand == 1 && winner == 153) && consensusSolution < 4 && toughOnCrime == 5) { // SUPREME COURT RULES DEATH PENALTY UNCONSTITUTIONAL (2006)
         ctsAchievement("weekend passes");
             e.pages.push(`<h2>After Much Deliberation, History Is Made / Death Penalty Ruled Unconstitutional / 2006</h2>
                 <p>In an unexpected decision by the Supreme Court, they would rule that the death penalty is unconstitutional in part due to its unethical and cruel and unusual status as a means of deterring crime. This has led to widescale condemnation from conservatives due to its "sinister decision to throw decades of precedent to appease to radical activists."</p>
@@ -2230,7 +2230,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/weekend.jpg'})])
     }
     
-    else if ((cand == 1 && winner == 153) && trickleDown > 5 && newWorldOrder > 5) { // BILL WELD SELECTED BY GARY JOHNSON UNDER LIBERTARIANS (2016)
+    else if ((cand == 1 && winner == 153) && consensusSolution > 3 && trickleDown > 4) { // BILL WELD SELECTED BY GARY JOHNSON UNDER LIBERTARIANS (2016)
         ctsAchievement("massachusett liberal");
             e.pages.push(`<h2>Two Former Republicans, Led By New Mexico / The Libertarian Campaign That's Gaining Traction / 2016</h2>
                 <p>As the candidacies for the 2016 presidential race seems to be set in place, with Democrats Bernie Sanders and Republicans Ted Cruz, many voters have voiced a sort of distaste for both candidates. Sanders for his democratic socialism and Cruz for his social conservatism, this leaves an opening for a "moderate" to attempt to win over these disaffected voters.</p>
@@ -2241,7 +2241,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/massachusett.jpg'})])
     }
 
-    else if ((cand == 1 && winner == 153) && consensusSolution == 6 && trickleDown > 4 && quickstats[0] > 369) { // MICHAEL DUKAKIS SIGNS EXPANSIVE DISABILITY LEGISLATION (1994)
+    else if ((cand == 1 && winner == 153) && consensusSolution == 6) { // MICHAEL DUKAKIS SIGNS EXPANSIVE DISABILITY LEGISLATION (1994)
         ctsAchievement("horizons");
             e.pages.push(`<h2>Accessibility Breaks New Ground / Dukakis Signs Americans With Mental And Physical Disabilities Act / 1994</h2>
                 <p>In a big boon for Democrats ahead of the midterm elections President Dukakis has proudly signed a wide reaching piece of legislation aiming at allowing easier access to buildings and recreational places alongside further covering healthcare for those with physical and mental disabilities. This being an expansion to the previous healthcare bill, the Better Health Accessibility and Coverage Act, during Dukakis' first term.</p>
@@ -2257,7 +2257,7 @@ construct = (a = 1) => {
 
     else if (winner == 153 && cand == 1) {
 
-        if (consensusSolution > 4 && reaganAdmin > 6) { // MICHAEL DUKAKIS UNVEILS AMBITIOUS CRIME BILL (1989)
+        if (consensusSolution < 4 && reaganAdmin > 5) { // MICHAEL DUKAKIS UNVEILS AMBITIOUS CRIME BILL (1989)
             e.pages.push(`<h2>Senate Democrats Push Ambitious Criminal Reform / Less Crackdown, More Accountability / 1990</h2>
                 <p>It's been the few years of the Dukakis Administration and, while many citizens are not holding any breath for grand change, many have been happily surprised with his strategy of handling the economy. Through a measured approach of increasing taxes while cutting spending where absolutely necessary there seems to be, while decently sluggish after the dip in 1990, a noticeable uptick. Perhaps more controversially were the agenda items of what Republicans have plastered all over the screens recently as 'Furloughs, Looting, & Reincarceration' as politicos are now calling it.</p>
                 <p>This being Dukakis' premiere legislation in "rehabilitating today's criminals to tomorrow's citizens" as the slogan the administration has been running with. The Criminal Restorative and Rehabilitation Act aims to make prison time for criminals more rehabilitative while also providing a pathway for some to integrate into society more easily. This has obviously been a wedge issue and one that Republicans are playing up to a noticeable "crowd" of supporters. They claim that rehabilitative justice simply gives these "thugs" an out to commit more crimes when out of prison, the moment in which a "ticking time bomb" is waiting once their sentence is complete. This has been scrutinized by various organizations as divisive and underscoring racist undertones, which the party obviously denies.</p>
@@ -2267,7 +2267,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image15.jpg'})])
         }
 
-        else if (consensusSolution > 2 && rhet > 6) { // LLOYD BENTSEN BOWS OUT OF DEMOCRATIC PRIMARY (1996)
+        else if (consensusSolution > 2 && rhet > 5) { // LLOYD BENTSEN BOWS OUT OF DEMOCRATIC PRIMARY (1996)
             e.pages.push(`<h2>The Vice President Bows Out / The Field Is Wide Open For Democratic Hopefuls / 1996</h2>
                 <p>The twilight months of the Dukakis Administration can be summed up as modest. The economy is up, crime is decreasing, people's situations seem to be improving. While there hasn't been much shaken up, there also hasn't been much to meet fierce resistance as the Republicans have tried to make happen. Dukakis has approvals in the mid 50s. Nothing too bad to scoff at, but could've certainly been worse. With this period of relative ease for the average citizen many are looking at who will continue Dukakis' legacy for the next term, maybe two.</p>
                 <p>However with what is seen to be a particularly contentious election cycle, another shell has been shot out that'll make the political calculus much more different. Vice President Bentsen has announced earlier last year that he would not run for president in 1996. Claiming to want to retire from politics as a whole and spend time with his family. This has, however, opened up the prospects of many Democratic hopefuls now with an open field ahead of the presidential race.</p>
@@ -2277,7 +2277,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image13.jpg'})])
         }
 
-        else if (consensusSolution < 3 && popu > 14) { // DICK GEPHARDT RUNS FOR PRESIDENT (2004)
+        else if (consensusSolution < 3 && popu > 9) { // DICK GEPHARDT RUNS FOR PRESIDENT (2004)
             e.pages.push(`<h2>Gephardt Advocates For 'Responsible' Government / Return Back To 'Dukakis-Consensus' / 2004</h2>
                 <p>Gephardt is getting a lot of praise from his fellow party members in the Democratic camp, notching up a litany of endorsements from House members and even some small scale Senators. This is really making the field for 2004 clear, Gephardt is the party's consensus choice heading into the 2004 presidential election to hopefully take out incumbent Carroll Campbell. He's been seeing a tightening in the polls which can only be good news for Dick and his campaign.</p>
                 <p>President Campbell has had to contest with a divided Congress, leading to little of his agenda actually getting through. Even more so the watering down on some of his proposals such as the tax cuts introduced early into his term. Getting his first black eye from the Congress, he would need to walk back and observe the situation and plan out from there. What he's been largely using to his absolute authority is that of executive orders, utilizing the government with his say-so, and bluntly taking the approach of "the unitary executive theory" of governance.</p>
@@ -2287,7 +2287,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image11.jpg'})])
         }
 
-        else if (consensusSolution > 3 && trickleDown > 3) { // PUBLIC OPTION PASSES (2009)
+        else if (consensusSolution > 3 && reag > 4) { // PUBLIC OPTION PASSES (2009)
             e.pages.push(`<h2>Major Healthcare Reform Passes Senate / The 'Public Option' Will Soon Be Implemented / 2009</h2>
                 <p>Millions of Americans are cheering in their homes, their place of work, everywhere as an ambitious healthcare reform has passed through the Congress. On a strict party-line vote, with only one dissenter on the Democrat's side, the Affordable Care and Resources Act will soon be signed into law by the president. This has been a tired battle by Democratic politicians and activists since post-World War 2. With most of these proposals being shot down before they could've gained serious momentum.</p>
                 <p>That isn't to say that this was an easy journey for the Democrats. It was a particularly vicious media campaign they had to face from the conservative media machine alongside grumblings from the party's center flank. Many critiques of the bill were scrutinizing the idea of a nationalized healthcare system that would do away with existing healthcare that citizens already have. This was something that the Republicans were pinning on its demise, yet through continuous talks with these hold outs the bill would be adjusted. Though a lot of the contents of the bill was kept intact. The "easy part" was over, the "hard part" was getting it through the Congress.</p>
@@ -2314,7 +2314,7 @@ construct = (a = 1) => {
 
     else if (winner == 152 && cand == 1) {
 
-        if (consensusSolution > 3 && reaganAdmin > 7) { // PRIVATIZATION VIEWED UNFAVORABLY (2003)
+        if (consensusSolution > 3 && reaganAdmin > 5) { // PRIVATIZATION VIEWED UNFAVORABLY (2003)
             e.pages.push(`<h2>Public Admonishes Administrative Cuts / Backlash From Austerity Measures From Administration / 2003</h2>
                 <p>There are constant protests on Capitol Hill this past session in Congress as the President and his party are baring the backlash to spending cuts aimed at social spending. To understand how we got here we first have to understand the strategy of privatization that the government has pursued since the 80s. Going back to Jimmy Carter and Ronald Reagan's deregulation efforts, these would prove to result in an "economic boom" that many citizens remember fondly and want to continue.</p>
                 <p>This would realign the country's political standings as the liberalism of JFK and LBJ got a lot of backlash thanks to the political and social upheaval of the 60s. Instead it would introduce our "status quo" of neoliberalism, though there was a unique blip in between with the presidency of Pat Robertson. His time in office mixed social conservatism and Reaganesque conservatism with a Christian frame around it, creating a unique coalition that even today stumps most political scientists on how it got off the ground. Though his presidency proved to be lackluster in almost all regards except one easy avenue that all Republicans could agree to. That being spending cuts and abolishing swathes of the bureaucracy.</p>
@@ -2324,7 +2324,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image19.jpg'})])
         }
 
-        else if (consensusSolution > 2 && popu > 11) { // JOHN KERRY RISES IN THE POLLS (2004)
+        else if (consensusSolution > 2 && popu > 9) { // JOHN KERRY RISES IN THE POLLS (2004)
             e.pages.push(`<h2>Decorated Senator Rises In The Polls / How Kerry's Campaign Is Gaining Momentum / 2004</h2>
                 <p>President McCain's popularity has taken a massive dip after what was seen as a time for unity after 9/11, nearing the absolute edge of sub-20% approval among the public. Absolutely carried by fervent Republicans still believing in the "democratization" project in Iraq and Afghanistan. This has propelled a similar sentiment that many are drawing parallels to 1968 and indeed they wouldn't be wrong.</p>
                 <p>McCain's ascension to the Oval Office was marked by a noticeable retreading into a resolute foreign policy, one in which would "less Bushism, and more Reaganism" as others have decided to quip about his first term. "The foreign policy of defending our interests, and only our interests, will not be kept. We must be the shining beacon of democracy saving those from authoritarian rule. I will follow a policy of a global fight against terrorism and destabilizing forces around the world." This, while good in the moment after 9/11 united the nation, would just as fastly dissipate due to the conflicts that would ensnare the United States and getting increasingly unpopular among median Americans.</p>
@@ -2344,7 +2344,7 @@ construct = (a = 1) => {
             e.executable.push([2, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image17.jpg'})])
         }
 
-        else if (consensusSolution > 1 && reag > 5) { // DEAN PHILLIPS ECHOES MICHAEL DUKAKIS CAMPAIGN (2024)
+        else if (consensusSolution > 1 && redDawn > 1) { // DEAN PHILLIPS ECHOES MICHAEL DUKAKIS CAMPAIGN (2024)
             e.pages.push(`<h2>An Insider Outsider / A Look Into The Dean Phillips Campaign / 2024</h2>
                 <p>After a considerably contentious primary season for both parties they have coalesced around their candidates. That being Virginia governor Glenn Youngkin for the Republican Party and Minnesota representative Dean Phillips for the Democratic Party. Concerning Youngkin after intra-party dealings not privy to the public arch-conservative former governor of Indiana Mike Pence agreed to drop out. And with Phillips he would be able to coalesce different factions of the Democratic Party demanding a fresh face and renewal. Not that both candidates have been formalized, the race really begins.</p>
                 <p>The administration of Scott Walker has infuriated both parties and their unique coalitions with the Evangelicals furious at his signing of the budget proposed by the Democratic House that included abortion coverage in part of its funding and labor unions with his attempt to force through a right-to-work-esque requirement via executive order. This leading to anger and deadlock for the remainder of Walker's short time in office, especially brutal considering the downballot is expected to not be kind to Republicans.</p>
@@ -2380,7 +2380,7 @@ construct = (a = 1) => {
             e.executable.push([3, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/anti.jpg'})])
     }
 
-    else if ((winner == 153) && reaganAdmin < 5 && trickleDown < 4 && quickstats[0] < 120) { // GEORGE BUSH MUSES OVER ON POTENTIAL CAMPAIGN (1992)
+    else if ((winner == 153) && reaganAdmin < 5 && quickstats[0] < 121) { // GEORGE BUSH MUSES OVER ON POTENTIAL CAMPAIGN (1992)
         ctsAchievement("wimp factor");
             e.pages.push(`<h2>Failure From The Christian Right, Back To Status Quo / Former Vice President Leaves Presidential Run Up In The Air / 1992</h2>
                 <p>As the Democratic president continues on their presidency there leaves the question on who will take up the mantle after Robertson's failure. Indeed it seems there is no clear successor as Robertson's candidacy was a rebuke of the approach that Republicans attempted beforehand, which was conciliatory towards a consensus with Democrats. Robertson decried the degeneracy that the Democrats supported, the inflationary tendencies that gave way to stagflation of the 1970s, he represented as he claimed the "moral majority" of the nation.</p>
@@ -2391,7 +2391,7 @@ construct = (a = 1) => {
             e.executable.push([3, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/wimp.jpg'})])
     }
 
-    else if (religiousRhetoric == 8 && newWorldOrder > 5) { // MICHAEL HUFFINGTON RUNS FOR PRESIDENT (2004)
+    else if (religiousRhetoric == 8 && newWorldOrder > 3) { // MICHAEL HUFFINGTON RUNS FOR PRESIDENT (2004)
         ctsAchievement("log cabin");
             e.pages.push(`<h2>A New Outlook In The Republican Party? / What To Make Of Huffington's Announcement / 2004</h2>
                 <p>The crowd is unusually jubilant in Des Moines, Iowa for the surprise candidacy of a lifetime. Indeed it's shocking due to its very nature in Republican politics. The well known senator from California that has made a name for himself as an independent that is willing to work across the aisle its Michael Huffington. The cheers come from a distinctly less influential group in the Republican tent; that being the youth. While Republicans have always attempted to reach youth voters through outreach, they have always been the less favorite between the two parties. Something that Huffington hopes to at create dialogue during his campaign.</p>
@@ -2407,7 +2407,7 @@ construct = (a = 1) => {
 
     else if (winner == 152) {
 
-        if (reaganAdmin > 7 && trickleDown > 4) {  // JOE BIDEN INTRODUCES BUILD BACK BETTER AGENDA (1992)
+        if (reag > 5 && trickleDown > 3) {  // JOE BIDEN INTRODUCES BUILD BACK BETTER AGENDA (1992)
             e.pages.push(`<h2>We Need A Modern Deal, Jack! / Joe Biden's Build Back Better Agenda / 1992</h2>
                 <p>Robertson's presidency has not produced much to instill confidence within the Republican Party, with his approval solidly in the 30s and the conflicts he's engaged in with Democrats, foreign leaders, minorities, religious figures, and gay people has contrasted with the "Happy Warrior" campaign that Joe Biden has so far ran. The campaign could not be clearer with Robertson continuing to stoke the flames of tension between all kinds of groups and Joe Biden building a coalition of all sorts of supporters eager to kick Robertson and the Republicans out of office.</p>
                 <p>When Robertson initially attempted to pursue his agenda he would throw away any consideration of working with the Republican caucus, believing that they would not have his best interests in mind and attempt to water down his plans. This would spark a feud between the presidency and the Republican leadership, something that would linger the question of a potential primary against the sitting president. Something that would repeat of the 1976 primary between Gerald Ford and Ronald Reagan, but can it actually succeed this time?</p>
@@ -2417,7 +2417,7 @@ construct = (a = 1) => {
             e.executable.push([3, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image22.jpg'})])
         }
 
-        else if (religiousRhetoric > 4) { // BOB CASEY ANNOUNCES PRESIDENTIAL CAMPAIGN (1996)
+        else if (rhet > 4 && religiousRhetoric > 4) { // BOB CASEY ANNOUNCES PRESIDENTIAL CAMPAIGN (1996)
             e.pages.push(`<h2>Democrats Shaking Their Heads / Pennsylvania Governor Bob Casey Clinches Nomination / 1996</h2>
                 <p>The stage is set for a truly interesting for the Democrats. In 1988 they attempted to take a different direction from what was the norm in Democratic politics before it. That of liberalism that was entrenched into the American psyche in Roosevelt's 4 terms of office, Kennedy's limited time in office, and especially during Johnson's term to cement that of proactive government intervention for the people's needs. Of course this would have its limits, especially in the wake of the "social backlash" that Americans felt in the great lengths Washington attempted in equality. Leading to the presidencies of Nixon, Carter, and Reagan that aimed at reigning in the excesses of a bloated government.</p>
                 <p>The same goes for 1992 in that the Democrats truly tried to soul search for the right candidate this time due to Robertson's inherent weaknesses finally actually having to govern a nation of differing nationalities and religious beliefs. Some believed a liberal candidate would do just fine in the environment while more moderate members thought they should try again with a "candidate oriented to the nation rather than to ideologues." They would eventually settle for Atari Democrat Al Gore and would unfortunately run short against fresh-face governor of California Pete Wilson.</p>
@@ -2427,7 +2427,7 @@ construct = (a = 1) => {
             e.executable.push([3, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image30.jpg'})])
         }
 
-        else if (rhet > 5 && newWorldOrder > 4) { // GEORGE W BUSH FACES SCORN FROM EVANGELICALS (2004)
+        else if (popu > 9 && newWorldOrder > 3) { // GEORGE W BUSH FACES SCORN FROM EVANGELICALS (2004)
             e.pages.push(`<h2>Fish & People Can't Coexist / President Bush Apologizes For Recent Gaffe / 2007</h2>
                 <p>Scandal is hitting the Bush Adminstration once again, with a core constituency that he depends on and campaigned very closely with are heating up the intensity for the Bush campaign. Especially with the presidential race that is happening right now, and the unpopularity of Bush continuing to increase as November gets close. If this is any sign for Republicans, they will need to recalibrate who their campaign is for and do so in a timely manner as Democrats have all to gain with simple inaction.</p>
                 <p>The expansion of sanctuaries designated for wildlife and marine life that have been indicated to be endangered due to hunting, encroaching on their ecosystems, and changes to the climate that has left their homes difficult to adapt to. While Bush initially vetoed the Marine and Wildlife Preservation for the Future Act it would easily be overrided due to a surprising consensus in the Congress, dealing a blow to Bush's credibility especially with this bill passing largely as is. When asked by the Republicans that supported the veto override, they stated that it was the messages they received from their constituents that wanted the bill to pass. Ultimately it seems that environmentalists have won this battle, and has boosted their confidence on further legislation to further lessen American's carbon footprint.</p>
@@ -2437,7 +2437,7 @@ construct = (a = 1) => {
             e.executable.push([3, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image28.jpg'})])
         }
 
-        else if (popu > 9 && rhet > 7) { // JOHN KERRY APOLOGIZES FOR MILITARY CONDUCT (2006)
+        else if (popu > 4 && rhet > 7) { // JOHN KERRY APOLOGIZES FOR MILITARY CONDUCT (2006)
             e.pages.push(`<h2>Officers Discriminated By Their Orientation Given Recognition / President John Kerry Apologizes For Military's Conduct / 2006</h2>
                 <p>As we celebrate the repeal of the Don't Ask, Don't Tell policy that was initiated under President Clinton's time in office, alongside the earth-shattering vote to legalize same-sex marriage, we must look towards the future under John Kerry's presidency. Especially with two more years before it'll be time for another election this time for his vice president, John Edwards, to potentially carry the mantle for liberalism. Though that's getting too far ahead.</p>
                 <p>John Kerry's 2004 campaign against President Bush was an especially contentious race as polls showed it to be neither in the candidate's place. Meaning it would have to be about trying to juice the turnout from their supporters and hopefully clinch the race, but enough to not cause another 2000. Kerry, while being not the most enthusiastic for Democrats to rally around, was a solid liberal that many could support. Especially after he made a number of key policies the main point of his campaign such as bring back credibility around the world, a withdrawal from Iraq, repealing the Bush Tax Cuts, and, perhaps most shockingly, to codify gay rights.</p>
@@ -2463,7 +2463,7 @@ construct = (a = 1) => {
 
     else if (winner == 153) {
 
-        if (popu > 17) { // RICK SANTORUM SWEATS POLLS AGAINST LINCOLN CHAFFEE (2016)
+        if (popu > 9 && toughOnCrime > 1) { // RICK SANTORUM SWEATS POLLS AGAINST LINCOLN CHAFFEE (2016)
             e.pages.push(`<h2>The Incumbent Is In Trouble / Former Republican Beating Out Santorum In Polls / 2016</h2>
                 <p>As the polls "tighten up" as many spectators assume will be happening it sends a dire message to the president. He is in danger; and it seems increasingly unlikely a second term is in play. That is the message Rick Santorum will have to give to the despondent base he cultivated in 2012 and have stayed loyal to him. Republican turned Democrat Lincoln Chaffee couldn't be more happy about the news. Departing from the party in 2008 and declared himself independent as he went on to be elected as the governor of Rhode Island in 2010.</p>
                 <p>The message is clearly a rebuke from the orthodoxy that has seem to have taken over the Republican apparatus, some speculating that this indeed was the reason for Chaffee alongside other former Republicans to ditch the party in lieu of new prospects. So how did we get here? We first have to understand the increasingly pivotal candidacy of Pat Robertson in 1988 that set in place an ideological remaking of the party. Initially being in support of the standard issues that made Republicans so, they would start to gain influence in the party infrastructure. Becoming a necessary vessel in channeling the discontent and anger that conservative-minded people held.</p>
@@ -2473,7 +2473,7 @@ construct = (a = 1) => {
             e.executable.push([3, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image25.jpg'})])
         }
 
-        else if (reag > 5) { // PAT ROBERTSON STARTS CHRISTIAN COALITION (1991)
+        else if (rhet > 5 && religiousRhetoric > 4) { // PAT ROBERTSON STARTS CHRISTIAN COALITION (1991)
             e.pages.push(`<h2>The Start Of More Christian Republicans? / Pat Robertson Plans To Support 'Moral' Candidates / 1995</h2>
                 <p>It comes as no surprise to even the most forgetting Republican that the 1988 presidential race would not be the last appearance for Pat Robertson, but what many could not imagine so soon is an organization aimed at "supporting moral Republicans and keeping the majority of America within our judeo-Christian values." The Christian Majority as it has been established in light of fellow pastor Jerry Falwell's Moral Majority closing its doors due to lack of monetary support. It has not been confirmed if this is the successor organization to the closure, but this one is a different beast to what was previously and increasingly raises the question of Robertson's continued presence in Republican politics.</p>
                 <p>Christian Majority has already had an effect on the electorate considering the, what was once unthinkable, primaries against longstanding and respected members of the Republican Party. Robertson, as the clear founder and organizer of the organization, has claimed that these are just coincidences but it seems to line up just too much for it to just be that. The outreach effort from them is seeming to be really effective at getting their people out and being vocal, presenting an interesting conundrum for Republicans and even Democrats in the heartland and Deep South.</p>
@@ -2483,7 +2483,7 @@ construct = (a = 1) => {
             e.executable.push([3, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image24.jpg'})])
         }
 
-        else if (popu > 11 && rhet > 6) { // PAT BUCHANAN MAKES CALLBACK TO PAT ROBERTSON (1996)
+        else if (popu > 9 && rhet > 4) { // PAT BUCHANAN MAKES CALLBACK TO PAT ROBERTSON (1996)
             e.pages.push(`<h2>Two Pats In A Pod / Pat Buchanan Makes Ode To Robertson's Campaign / 1996</h2>
                 <p>Pat Buchanan is off to a fiery start as he starts his campaign for president in New Hampshire to a spectacular crowd. Holding signs that signify how consequential this campaign for Republicans will be. "GO PAT, GO!" "BUCHANAN FOR PRESIDENT" "BRING BACK VALUES!" and so on. It's completely emblematic of the type of crowd that Buchanan has fostered. A candidacy for the edges of the Republican base that have been often neglected and kept away due to their political toxicity, yet it seems like yesterday that these types were shunned.</p>
                 <p>Pat Robertson in 1988 ran and did as "best" as could be reasoned for his type of politics. One that captures a Christian morality while protecting the nation from what is seen as an "invisible force" that is changing the nation. His platitudes othering facets of America while launching deregatory remarks to those he deems to be a part of a scheme to "de-Christianize" the nation. He spoke to a particular type of American. One that feels digruntled at the progress its making, both in society and economically.</p>
@@ -2493,7 +2493,7 @@ construct = (a = 1) => {
             e.executable.push([3, (() => {e.image = e.image = 'https://file.garden/ZRcfmLUQNGkxIJds/image27.jpg'})])
         }
 
-        else if (trickleDown > 4) { // RICK PERRYS CAMPAIGN IMPLODES (2012)
+        else if (reag > 4 && trickleDown > 3) { // RICK PERRYS CAMPAIGN IMPLODES (2012)
             e.pages.push(`<h2>Oops! / A Look Into Rick Perry's Disastrous Campaign / 2012</h2>
                 <p>One word has come to define this intense political campaign for the White House. One in which has led the candidate leading in the polls for most of the early campaign season to come tumbling down. Whether it be his own hubris or a simple cascade event of numerous factors. This election cycle will be studied by political scientists to come on how to not run a presidential campaign.</p>
                 <p>President Barack Obama has had a tough time getting most of his agenda through the Republican Congress, leaving him little choice but to work in a bipartisan manner and the odd executive order here and there. This was how it was supposed to be, at least to Republican strategists that saw an opportunity to carve out Obama and the Democratic party from power for seemingly generations. While they motivated their base to raise their torches against the first black president, there was a trouble that was becoming increasingly clear as the campaign progressed.</p>
