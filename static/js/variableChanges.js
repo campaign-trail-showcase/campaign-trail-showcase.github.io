@@ -91,10 +91,21 @@ function resolveTicketChanges(changesByMod, modName) {
   const candidateChanges = changesByMod[modName]?.[campaignTrail_temp.candidate_id];
   if (!candidateChanges) return null;
 
-  const ticketsForCandidate = Object.values(candidateChanges);
+  let ticketChanges = candidateChanges[campaignTrail_temp.running_mate_id];
 
-  return candidateChanges[campaignTrail_temp.running_mate_id]
-    ?? (ticketsForCandidate.length === 1 ? ticketsForCandidate[0] : null);
+  if (!ticketChanges) {
+    const ticketsForCandidate = Object.values(candidateChanges);
+    if (ticketsForCandidate.length === 1) {
+      ticketChanges = ticketsForCandidate[0];
+    }
+  }
+
+  // Empty candidates have no variable changes {}
+  if (!ticketChanges || Object.keys(ticketChanges).length === 0) {
+    return null;
+  }
+
+  return ticketChanges;
 }
 
 function formatChange(change) {

@@ -25,16 +25,110 @@ campaignTrail_temp.global_parameter_json = [
     }
 ]
 
-campaignTrail_temp.modBoxTheme = {
-"header_color": "#0b1d47",
-"header_text_color": "#fff",
-//"header_image_url": "",
-"description_text_color": "#fff",
-"description_background_color": "#450f1d",
-"main_color": "#821d36",
-"secondary_color": "#0b1d47",
-"ui_text_color": "#fff"
+// Below code taken from Moonbeam to make inner text white.
+
+e.SelectText = "<span style='color:#ffffff;'>Please select the election you will run in:</span>"
+e.CandidText = "<span style='color:#ffffff;'>Please select your candidate:</span>"
+e.VpText = "<span style='color:#ffffff;'>Please select your running mate:</span>"
+
+//Theme Swithcer code taken from 1924: The Silent Decade
+
+const gameThemes = {
+    "Rally Around Ross" : function() {
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#0B1D47";
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#821d36";
+        document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+        $("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+        $(".container")[0].style.backgroundColor = "#0B1D47";
+        document.getElementById("header").src = "https://file.garden/ad7mzwx5M13uwHwL/RFB%201-4";
+        document.body.background = "https://file.garden/ad7mzwx5M13uwHwL/RossFB%20Background%201";
+        styling = document.createElement("style");
+        document.head.appendChild(styling);          
+        styling.innerHTML = `
+        body {
+            background-size: cover;
+        }
+        #custom_vp_switcher {
+        background: #821d36;
+    }
+        `
+    },
+        "Clean Out The Barn" : function() { 
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#0A3161";
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#b22920";
+        document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+        $("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+        $(".container")[0].style.backgroundColor = "#0A3161";
+        document.getElementById("header").src = "https://file.garden/ad7mzwx5M13uwHwL/RFB%20Banner%203";
+        document.body.background = "https://file.garden/ad7mzwx5M13uwHwL/RFB%20Banner%202-1";
+        styling = document.createElement("style");
+        document.head.appendChild(styling);          
+        styling.innerHTML = `
+        body {
+            background-size: cover;
+        }
+        #custom_vp_switcher {
+        background: #b22920;
+    }
+        `
+             },
+    "Business Time" : function() {
+        document.getElementById("header").src = "https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-07-23%20143650.png";
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#b8aa60"
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#c0c0c0"
+        document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+        $("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+        $(".container")[0].style.backgroundColor = "#b8aa60"
+        document.body.background = "https://file.garden/ad7mzwx5M13uwHwL/RossFB%20Background%202"
+        styling = document.createElement("style");
+        document.head.appendChild(styling);          
+        styling.innerHTML = `
+        body {
+            background-size: cover;
+        }
+        #custom_vp_switcher {
+        background: #c0c0c0;
+    }
+        `
+    },
+    "Sign Up Station" : function() { 
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#0B1D47";
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#821d36";
+        document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+        $("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+        $(".container")[0].style.backgroundColor = "#0B1D47";
+        document.getElementById("header").src = "https://file.garden/ad7mzwx5M13uwHwL/RFB%20Banner%204";
+        document.body.background = "https://file.garden/aaGBA-NNayasLE8D/signup.jpeg";
+        styling = document.createElement("style");
+        document.head.appendChild(styling);          
+        styling.innerHTML = `
+        body {
+            background-size: auto;
+        }
+        #custom_vp_switcher {
+        background: #821d36;
+    }
+        `
+    }
 }
+
+// Replace old theme picker
+const themePicker = document.getElementById("themePicker");
+const newThemePicker = document.createElement("select");
+newThemePicker.id = "themePicker";
+newThemePicker.addEventListener("change", gameThemePicked);
+let newInnerHTML = "";
+for(theme in gameThemes) {
+    newInnerHTML += `<option value="${theme}">${theme}</option>`;
+}
+newThemePicker.innerHTML = newInnerHTML;
+themePicker.replaceWith(newThemePicker);
+
+function gameThemePicked() {
+    gameThemes[newThemePicker.value]();
+}
+
+gameThemePicked();
 
 campaignTrail_temp.election_json = [
     {
@@ -43,11 +137,11 @@ campaignTrail_temp.election_json = [
         "fields": {
             "year": 1992,
             "display_year": "1992 - Ross For Boss",
-            "summary": "<p>PEROT: I'm really not interested in public life. I’d be a square peg in a circle hole.\n\n<p>KING: Is there any scenario in which you would run for President? Is there any scenario in which you say “okay, I’m in”? \n\n<p>PEROT: Well, number 1, I don’t want to. Number 2…I’ve got all these, everyday folks who make the world go ‘round writing me in long hand, and that touches me. I don’t want to fail them. And so, what I would say to them, and all these folks who constantly call in and write: if you’re that serious- you, the people- are that serious? You register me in 50 states.\n",
-            "image_url": "https://i.imgur.com/iB2XYF7.png",
+            "summary": "<p><strong>PEROT</strong>: I'm really not interested in public life. I’d be a square peg in a circle hole.\n\n<p><strong>KING</strong>: Is there any scenario in which you would run for President? Can you give me a scenario in which you'd say “Okay, I’m in”? \n\n<p><strong>PEROT</strong>: Well, number one, I don’t want to. Number two…I’ve got all these, everyday folks who make the world go ‘round writing me in longhand, now that touches me. But I don’t want to fail them. And so I would simply say to them, and all these folks who constantly call in and write: if you’re that serious—you, the people— are that serious? You register me in 50 states.\n",
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/RFB%20Starting%20Image",
             "winning_electoral_vote_number": 270,
-            "advisor_url": "https://i.imgur.com/sKH0s4U.jpeg",
-            "recommended_reading": "<div style='overflow-y:scroll;height:370px;'><h2 style=\"margin-top: 0.5em;\">Credits</h2><a>u/Rbminer456 (Project Lead, Designer, Lead Coder, Co-writer)<br><br>u/HelloLyndon (Lead Writer, Lead Researcher, Co-Coder)<br><br>u/Emmy-the-online-nerd (Helped out, Came up with Q16)<br><br>u/No-Creme1061 (Design/art consultant)<br><br>Achievement Code and Tool Tip Code taken from <i>Tough As Texas</i><br><br>Music Player taken from <i>No More MAGA</i><br><br>Special thanks to u/ItsAstronomics, Tom1923, u/StrawberryMaster, u/ KINGKRISH24, and u/Jack_K1444<br><br>And of course, shoutout to our playtesters: Ryan, u/Environmental_Cap104, u/No-Creme1061, u/SHIBIthelonlyboy, u/Firetrucker74, u/Joctern, u/Friendly-Ferret-2681, u/rabootgamesYT, u/ Edmund_Jackson_Davis.</a><h2>Sources</h2><strong>Books</strong><br><br>Citizen Perot: His life and times (1996) Gerald L. Posner<br>Mad As Hell: Revolt at the Ballot Box 1992 (1993) Jack Germond, Jules Witcover<br><br><strong>Documentaries</strong><br><br>“Reform!” Part 1, 2, and 3. Written and Directed by Jon Bois (@SecretBaseSBN) YouTube<br>“Flirting with Power” by Joe Streit<br><br><strong>Speeches/Infomercials</strong><br><br>Ross Perot Infomercial: Plain Talk About Jobs, Debt, and the Washington Mess. C-SPAN. October 6th, 1992<br>Ross Perot Infomercial: Balancing the Budget; Reforming Government. C-SPAN. October 16th, 1992<br>Ross Perot Campaign Rally, Pittsburgh, Pennsylvania. C-SPAN. October 25th, 1992<br>Ross Perot Infomercial: Mr. Clinton’s Arkansas; Twelve Years of Voodoo. C-SPAN. October 30th, 1992<br>1992 Ross Perot Election Night Rally and Concession Speech. C-SPAN. November 3d, 1992<br>Eulogy by Ross Perot Jr for Father. July 16th, 2019<br><br><strong>Interviews</strong><br><br>Conversation with Ross Perot. Brian Lamb, C-SPAN. May 14th, 1992<br>A National Town Meeting: Who Is Ross Perot? ABC. June 29th, 1992<br>Campaign '92: Talking with David Frost. PBS IPTV. October 30th, 1992<br>Lehrer, Jim. “James Stockdale Interview” PBS.org. September 4th, 1999<br>Interview with u/HelloLyndon’s father, who voted for Perot. September 12th, 2025<br><br>And many, many news articles from sources such as: The Los Angeles Times, The Washington Post, TIME, The New York Times, D Magazine, Newsweek, Tampa Bay Times, Deseret News, The Texas Jewish Post, and the New Yorker.</a><h2>Behind The Scenes</h2><strong>u/Rbminer456</strong><br><br>Honestly I cannot believe it got finished. Its amazing what you can accomplish in 9 months despite knowing absolutely nothing about moding. I want to give a big fat thank you to StrawberryMaster specifically this mod would NOT be possible. I feel like I didnt do much TBH…But I guess the mod exist because of me in the firstplace so I can still take credit. LOL. Anyway I also want to think HelloLyndon he carried the writing this mod this just would not have happened otherwise. Honsetly I am just happy to finally have completed a project I set out to do. For years I would get into a cycle write something for a bit and abandon it 2 chapters later. Having others working with you helps alot. Thats enough yaping from me and god bless!<br><br><strong>u/HelloLyndon</strong><br><br>I hope you liked the mod. I found Perot really fun to write. I’d like to credit 1992 Redux and 1992 (Perot) as inspiration for the questions, All The Way as inspiration for the writing style, and TTNW/Peace with Honor as inspiration for the ending's style. I’d also like to thank Rbminer for starting this project in the first place. It’s been an honor to work on this you. I also have some things I’d like to mention about the mod:<br><br>The nationwide “Perot Convention” as described in Q17 was an idea that was formed by two campaign officials: Tony Marsh and Sal Russo. The original plan was for it to be held sometime after the other conventions, but by the time Perot dropped out he still hadn’t made a decision about whether to approve the idea. Admittedly, it’s hard to say whether he still could have pulled off the convention as envisioned in only a month, but it makes for a fun plot device.<br><br>Also, if you're wondering why Donald Trump isn't a running mate, it's because out of the dozens of people Perot vetted for Vice President, he wasn't one of them. And as far as we know, he wasn't interested in being his running mate and didn't support him. It's as simple as that. <br><br></div><br><br>",
+            "advisor_url": "https://file.garden/ad7mzwx5M13uwHwL/RFBAdvisor",
+            "recommended_reading": "<div style='overflow-y:scroll;height:370px;'><h2 style=\"margin-top: 0.5em;\"</a><h2>Sources</h2><strong>Books</strong><br><br>Citizen Perot: His Life and Times (1996) Gerald L. Posner<br>Mad As Hell: Revolt at the Ballot Box 1992 (1993) Jack Germond, Jules Witcover<br>United We Stand: How We Can Take Back Our Country (1992) Ross Perot<br><br><strong>Documentaries</strong><br><br>“Flirting with Power” by Joe Streit<br>“Reform!” Part 1, 2, and 3. Written and Directed by Jon Bois (@SecretBaseSBN)<br><br><strong>Speeches/Infomercials</strong><br><br>Ross Perot Infomercial: Plain Talk About Jobs, Debt, and the Washington Mess. C-SPAN. October 6th, 1992<br>Ross Perot Infomercial: Balancing the Budget; Reforming Government. C-SPAN. October 16th, 1992<br>Ross Perot Infomercial: Mr. Clinton’s Arkansas; Twelve Years of Voodoo. C-SPAN. October 30th, 1992<br>1992 Ross Perot Election Night Rally and Concession Speech. C-SPAN. November 3d, 1992<br>Eulogy by Ross Perot Jr for Father. July 16th, 2019<br><br><strong>Interviews</strong><br><br>Conversation with Ross Perot. Brian Lamb, C-SPAN. May 14th, 1992<br>A National Town Meeting: Who Is Ross Perot? ABC. June 29th, 1992<br>Campaign '92: Talking with David Frost. PBS IPTV. October 30th, 1992<br>Lehrer, Jim. “James Stockdale Interview” PBS.org. September 4th, 1999<br>Interview with u/HelloLyndon’s father, who voted for Perot. September 12th, 2025<br><br>And many, many news articles from many, many news sources. Including (but not limited to): The Los Angeles Times, The Washington Post, TIME, The New York Times, D Magazine, Newsweek, Tampa Bay Times, Deseret News, The Texas Jewish Post, and the New Yorker.</a><h2>Behind The Scenes</h2><strong>HelloLyndon</strong><br><br>I hope you liked the mod. I found Perot really fun to write. I’d like to credit 1992 Redux and 1992 (Perot) as inspiration for the questions, All The Way as inspiration for the writing style, and TTNW/Peace with Honor as inspiration for the ending's style. I want to thank Rbminer for starting this project in the first place, and I want to thank you, the player, for playing this mod, and I hope you enjoyed it. If you’re interested, there’s also some things I’d like to say about the mod:<br><br>To start, I’d like to acknowledge two small inaccuracies in the mod: The nationwide “Perot Convention” as described in Question 17 was an idea that was formed by two campaign officials (Tony Marsh and Sal Russo), but by the time Perot dropped out, he hadn’t decided whether to approve it or not. Admittedly, it’s unlikely he still could have pulled off the convention as envisioned in only a month, but it makes for a fun plot device. It’s also unlikely he would have announced his running mate at the convention, as the first deadlines for filing an official slate for the general election began in early August.<br><br>Finally, I’d like to address a major aspect of the mod. When we first released the mod, it received some criticism for being biased towards Ross Perot in how events were portrayed. These were in good-faith, and the honest answer to them is that the mod is biased towards Perot, as it’s technically from his perspective. We tried our best to let events speak for themselves, and occasionally dropped hints that there was more that Perot wasn’t telling us, but the mod as a whole should be treated as just one of many perspectives of the 1992 election and Ross Perot’s unique role in it.<br><br><strong>Rbminer456</strong><br><br>With the Redux, I thought it was appropriate to rewrite this message, as the original did not do justice to how much I appreciated StrawberryMaster's help on this project, because honestly, this would not have been possible without them, and I am so very thankful that they entertained my constant bugging and asking for help on this project.<br><br>Despite that, I am quite happy with what we were able to accomplish. But honestly, almost all credit should go to HelloLyndon, who did 90% of the work on this project. Especially during the Redux, he did the majority of the heavy lifting. In a way, that kind of makes me like Ross Perot in a way, does it not? He said it himself: EDS was mostly the work of other people; he just got them together. Throughout the making of the original mod, I was quite involved with planning and ideas and some of the writing, but over time I kind of drifted away, and HelloLyndon took over most of the writing. He even started doing some of the coding.<br><br>Throughout the Redux, I had just started my first job. While I quite like my job, it made it significantly harder to work on this project. I am so very sorry to HelloLyndon for having to take on most of the weight of the Redux, with me really just giving creative input. I hope for future projects we work on, I can be more involved in the writing and coding. Thank you—yes, you specifically. I mean, you played through this entire mod and are now reading my ramblings. God bless you, God bless America, and remember Jesus loves you!<br><br></div><br><br>",
             "has_visits": 1,
             "no_electoral_majority_image": "../static/images/2012-no-majority.jpg"
         }
@@ -60,10 +154,79 @@ campaignTrail_temp.temp_election_list = [
         "year": 2016,
         "is_premium": 0,
         "display_year": "1992 - Ross For Boss"
+        
+//Credit format was taken from 1988: Gore
     }
 ]
+  var changeGameDisp = (hide) => {
+    disp = "";
+    if (hide) {
+      disp = "none";
+    }
+    document.getElementsByClassName("inner_window_w_desc")[0].style.display = disp
+  };
+  var changeGameDisp = (hide) => {
+      disp = "";
+      if (hide) {
+        disp = "none";
+      }
+      document.getElementsByClassName("inner_window_w_desc")[0].style.display = disp
+    };
+    e.creditsPage = () => {
+      credits_html = `
+        <h2 style='color: #000000;'>Devs:</h2>
+        <h3 style='color: #000000;'>HelloLyndon</h3>
+        <p style='color: #000000;'>Lead Writer, Project Lead, Co-Coder, Co-Graphic Designer.</p>
+        <h3 style='color: #000000;'>Rbminer456</h3>
+        <p style='color: #000000;'>Team Lead, Co-Coder, Co-Graphic Designer.</p>
+        <h3 style='color: #000000;'>Emmy</h3>
+        <p style='color: #000000;'>Helped out, Came up with Q16.</p>
+        <h3 style='color: #000000;'>StrawberryMaster</h3>
+        <p style='color: #000000;'>Lead Coder.</p>
+        <h3 style='color: #000000;'>Special Thanks To:</h3>
+        <p style='color: #000000;'>No-Creme1061, KINGKRISH24, Jack_K1444, ItsAstronomics, and Tom1923.</p>
+        <h3 style='color: #000000;'>Playtesters:</h3>
+        <p style='color: #000000;'>Ryan, Environmental_Cap104, SHIBIthelonlyboy, Firetrucker74, Joctern, Friendly-Ferret-2681, rabootgamesYT, Edmund_Jackson_Davis, playfuleffect, PayIndividual4800, and AcceptableNoise2789.</p>
+        <h3 style='color: #000000;'>Code Taken From:</h3>
+        <p style='color: #000000;'> 1988: The Al Gore Mod (Credit Box), 1924: The Silent Decade (Theme Picker), 1880 (Variable Tracker), 2016: Tough As Texas (Achievement Code), Moonbeam (Inner text color changer), Duke (Tooltip Code), The White Whale (State Return Times) and Little Big Man (VP Switcher, Data Visualizer).</p>
+      `
+      changeGameDisp(true);
+      var spacer = document.createElement("amongusspacerthisisntarealelement");
+      spacer.innerHTML = "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;";
+      document
+        .getElementsByClassName("inner_window_w_desc")[0]
+        .children[1].appendChild(spacer);
+        changeGameDisp(true);
+        var menuHeader = document.createElement("div");
+        menuHeader.classList.add("inner_window_front");
+        menuHeader.innerHTML = `<h1 style='font-family: "Cinzel";'>This Mod Was Made Possible By:</font></h1>`;
+        menuHeader.id = "SOTUheader";
+        menuHeader.style = "height: 40px;background-color:#fff";
+        var newMenu = document.createElement("div");
+        newMenu.classList.add("inner_window_front");
+        newMenu.id = "SOTUmenu";
+        newMenu.style = `height:260px;background-color:#fff;color:white;overflow-y: scroll;`;
+    
+        newMenu.innerHTML = credits_html;
+        let z = document.getElementById("game_window");
+        var backButton = document.createElement("button");
+        backButton.style =
+          "position: relative; bottom: -13px; left: -380px; width: 150px; height: 80px;font-size:40px;padding-top:5px;padding-left:8px";
+        backButton.id = "backSOTUBtn";
+        backButton.innerHTML = `<b>BACK</b>`;
+        backButton.onclick = function () {
+          document.getElementById("SOTUheader").remove();
+          document.getElementById("SOTUmenu").remove();
+          document.getElementById("backSOTUBtn").remove();
+          changeGameDisp(false);
+        };
+        z.appendChild(menuHeader);
+        z.appendChild(newMenu);
+        z.appendChild(backButton);
+    
+  }
 
-campaignTrail_temp.credits = "U/rbminer456, U/HelloLyndon, and U/Emmy-the-online-nerd"
+  e.credits = "<button onclick='e.creditsPage()'>the Reform Mod Team</button>"
 
 campaignTrail_temp.candidate_json = [
     {
@@ -76,11 +239,11 @@ campaignTrail_temp.candidate_json = [
             "party": "Independent",
             "state": "Texas",
             "priority": 1,
-            "description": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> You lived the American Dream.</strong> As a child, you were Texarkana's paper boy. Then you became a boy scout, then a Naval officer. Now you’ve become one of the richest men in the world. \n\n<p>You were never the politician type, but now the American Dream is under attack. By soaring deficits, foreign wars, and trade deals that leave everyday Americans behind. Throughout your life, you were taught to stand on principle, and it’s time someone brought it back to this country. \n\n<p>The people have spoken, and they want you to run. Let's get to work. \n\n<p>ROSS FOR BOSS.\n",
+            "description": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> You lived the American Dream.</strong> As a child, you were Texarkana's paperboy. Then you became a Boy Scout, then a naval officer. Now you’ve become one of the richest men in the world. \n\n<p>You were never the politician type, but now the American Dream is under attack. By soaring deficits, foreign wars, and trade deals that leave everyday Americans behind. Throughout your life, you were taught to stand on principle, and it’s time someone brought it back to this country. \n\n<p>The people have spoken, and they want you to run. Let's get to work.\n",
             "color_hex": "#B8AA60",
             "secondary_color_hex": "#471D3F",
             "is_active": 1,
-            "image_url": "https://file.garden/aaGBA-NNayasLE8D/T2aJiQk.jpeg",
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Perot%20Image%20Redux",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
@@ -99,11 +262,11 @@ campaignTrail_temp.candidate_json = [
             "party": "Republican",
             "state": "Texas",
             "priority": 1,
-            "description": "<p>Put description here</p>",
+            "description": "<p>Out of touch career president.</p>",
             "color_hex": "#821D36",
             "secondary_color_hex": "#4F7F7A",
             "is_active": 0,
-            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "image_url": "img src=https://file.garden/aaGBA-NNayasLE8D/Dan.png",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
@@ -122,11 +285,11 @@ campaignTrail_temp.candidate_json = [
             "party": "Democrat",
             "state": "Arkansas",
             "priority": 1,
-            "description": "<p>Put description here</p>",
+            "description": "<p>More genetics than substance.</p>",
             "color_hex": "#0B1D47",
             "secondary_color_hex": "#B5542F",
             "is_active": 0,
-            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "image_url": "img src=https://file.garden/aaGBA-NNayasLE8D/Algore.png",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
@@ -142,14 +305,14 @@ campaignTrail_temp.candidate_json = [
             "first_name": "The",
             "last_name": "Others",
             "election": 20,
-            "party": "",
+            "party": "Miscellaneous",
             "state": "",
             "priority": 1,
-            "description": "<p>Put description here</p>",
+            "description": "<p>Kooks, communists, and weirdos.</p>",
             "color_hex": "#3F5F4F",
             "secondary_color_hex": null,
             "is_active": 0,
-            "image_url": "https://www.jetsimon.com/public/candidateexample.png",
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/RFB%20Others%20Image",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
@@ -172,11 +335,11 @@ campaignTrail_temp.candidate_json = [
             "color_hex": "#0000FF",
             "secondary_color_hex": null,
             "is_active": 0,
-            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-04-14%20221042.png",
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Stockdale%20Redux",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
-            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> The man of steel.</strong> Admiral Stockdale is the very definition of patriotism. He was a Naval Officer for 33 years, spending 7 and a half of them as a POW during the Vietnam war. For his courage and leadership while in captivity, he received two Purple Hearts and the Medal of Honor. </p><p>You've known him for decades, having worked with his wife's organization representing American POW's. He’s not your first choice for a running mate, and he isn't interested in politics. But 25 states require a running mate to get ballot access, so he’s agreed to be on the ticket for the next few months until you find a replacement. </p><p>Assuming you can find one.</p>",
+            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> The man of steel.</strong> Admiral Stockdale is the very definition of patriotism. He was a naval officer for 33 years, spending seven and a half of them as a POW during the Vietnam War. For his courage and leadership while in captivity, he received two Purple Hearts and the Medal of Honor. </p><p>You've known him for decades, having worked with his wife's organization representing American POWs. He’s not your first choice for a running mate, nor is he interested in politics. But 25 states require a running mate for ballot access, so he’s agreed to be on the ticket for the next few months until you find a replacement. </p><p>Assuming you can find one.</p>",
             "candidate_score": 1,
             "running_mate": true
         }
@@ -191,15 +354,15 @@ campaignTrail_temp.candidate_json = [
             "party": "Republican",
             "state": "Maryland",
             "priority": 1,
-            "description": "<p>Once a Professor of Government at Georgetown University, she became disillusioned with the Democratic party over their dovish stance on the cold war. This would lead her to become Ronald Reagan’s foreign policy advisor during his 1980 campaign, and eventually the Ambassador to the United Nations during Reagan’s first term.\n\n<p>Like you, she has it in for Bush, though in her case it was because he wasn’t tough enough on Communism before the fall of the Soviet Union. That combined with her dissatisfaction with both political parties has made her interested in being your running mate.\n\n<p>She can offer you foreign policy experience, and can attract female voters to the campaign, things you’re in dire need of. Keep in mind, she’s much more interventionist than you are, which could turn off your isolationist base and college kids. Regardless, she’d be a good choice for a running mate.\n\n",
+            "description": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> You'd make a great team.</strong> She was once a Democrat and a Professor at Georgetown. But she grew frustrated with the left's foreign policy, leading her to become Reagan's foreign policy advisor and eventually the ambassador to the United Nations. </p><p>Though she retired from government seven years ago, she wants to help you out of frustration with President Bush, who has shut her out of Washington ever since she criticized his foreign policy as too dovish.</p><p>She brings foreign policy experience, appeal to conservatives, experience in the executive branch, and the list goes on. In a climate that sees you as a joke, her selection would make it clear that you’re not just a serious candidate, but prepared to be President.</p>.\n",
             "color_hex": "#0000FF",
             "secondary_color_hex": null,
             "is_active": 0,
-            "image_url": "https://file.garden/aaGBA-NNayasLE8D/Vqo6vsf.png",
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Kirkredx",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
-            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> You'd make a great team.</strong> She was once a Democrat and a Professor at Georgetown. But she grew frustrated with the left's foreign policy, leading her to become Reagan's foreign policy advisor, and eventually the Ambassador to the United Nations. </p><p>Though she retired from government 7 years ago, she wants to help you out of frustration with President Bush, who's shut her out of Washington ever since she criticized his foreign policy as too dovish. </p><p>She brings foreign policy experience, appeal to conservatives, experience in the executive branch, and the list goes on. In a climate that sees you as a joke, her selection would make it clear that you’re not just a serious candidate, but prepared to be President.</p>.\n",
+            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> You'd make a great team.</strong> She was once a Democrat and a Professor at Georgetown. But she grew frustrated with the left's foreign policy, leading her to become Reagan's foreign policy advisor and eventually the ambassador to the United Nations. </p><p>Though she retired from government seven years ago, she wants to help you out of frustration with President Bush, who has shut her out of Washington ever since she criticized his foreign policy as too dovish.</p><p>She brings foreign policy experience, appeal to conservatives, experience in the executive branch, and the list goes on. In a climate that sees you as a joke, her selection would make it clear that you’re not just a serious candidate, but prepared to be President.</p>.\n",
             "candidate_score": 1,
             "running_mate": true
         }
@@ -214,22 +377,91 @@ campaignTrail_temp.candidate_json = [
             "party": "A Connecticut Party",
             "state": "Connecticut",
             "priority": 1,
-            "description": "<p>Once a Liberal Republican while serving in the Senate, Weicker left in 1990 and would run for Governor under the A Connecticut Party, uniting moderates across the aisle to victory. Something you hope to replicate.\n\n<p>While he’s skeptical of your intentions, believing your campaign is just an ego play and not actually for and by the people, at the end of the day, he hates the establishment and is willing to join the team.\n\n<p>Keep in mind that last year he passed a very unpopular budget proposal that raised taxes, something that you are also proposing, and which will attract unwanted attention. On top of that, he isn’t afraid to speak his mind, so be wary of him annoying you, or worse, turning on you.\n",
+            "description": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> An actual politician.</strong> In the Senate, he was your run-of-the-mill Rockefeller Republican, serving for 18 years until he lost reelection in '88. But just two years ago, he ran for governor under a third-party banner on a centrist platform and won, shocking the establishment.</p><p>He brings decades of political experience, campaigning expertise, outsider credentials, and decent name recognition. He'd bring what you don't have to the table while doubling down on your appeal.</p><p>There are some things to worry about. He's somewhat unpopular in Connecticut because he implemented an income tax. And he has what you call “Washington Disease.” The man's used to politics as usual, he's comfortable talking with the media. And you can't help but feel he doesn't like you.</p>",
             "color_hex": "#0000FF",
             "secondary_color_hex": null,
             "is_active": 0,
-            "image_url": "https://file.garden/aaGBA-NNayasLE8D/image%20(2).jpg",
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Weicker%20Redux",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
-            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> An actual politician.</strong> In the Senate he was your run of the mill Rockefeller Republican, serving for 18 years until he lost re-election in ‘88. But just two years ago, he ran for Governor under a third-party banner on a centrist platform and won, shocking the establishment. </p><p>He brings decades of political experience, campaigning expertise, outsider credentials, and decent name recognition. And his status as a centrist wouldn’t upset the left or right wing of your movement. </p><p>There’s just two things to worry about. Number one is that he’s fairly unpopular in his home state because last year he implemented an income tax. The second is…well, let’s just say he has doubts about you.</p>",
+            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> An actual politician.</strong> In the Senate, he was your run-of-the-mill Rockefeller Republican, serving for 18 years until he lost reelection in '88. But just two years ago, he ran for governor under a third-party banner on a centrist platform and won, shocking the establishment.</p><p>He brings decades of political experience, campaigning expertise, outsider credentials, and decent name recognition. He'd bring what you don't have to the table while doubling down on your appeal.</p><p>There are some things to worry about. He's somewhat unpopular in Connecticut because he implemented an income tax. And he has what you call “Washington Disease.” The man's used to politics as usual, he's comfortable talking with the media. And you can't help but feel he doesn't like you.</p>",
+            "candidate_score": 1,
+            "running_mate": true
+            }
+    },
+    {
+            "model": "campaign_trail.candidate",
+        "pk": 159,
+        "fields": {
+            "first_name": "Peter ",
+            "last_name": "Ueberroth",
+            "election": 20,
+            "party": "Republican",
+            "state": "California",
+            "priority": 1,
+            "description": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> You like him the best.</strong> A public-minded businessman who wants to give back to America, just like you. You're certain it'd be the dream ticket. Two can-do personalities without the stain of politics, ready to tackle this country’s biggest problems.</p><p>Pete has had a lifetime of success. He founded one of the largest travel companies in the world, he saved the 1984 LA Olympics, he revitalized baseball during his stint as commissioner, and was recently an executive at Coca-Cola until he took action and led Rebuild Los Angeles. He’s also a family friend.</p><p>Your team, however, is more divided on him. Most see him as a safe choice, but others worry he's too much of an unknown and not the game-changer you need. But when have you ever listened to them?</p>",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Ueberroth%20Image%202",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> You like him the best.</strong> A public-minded businessman who wants to give back to America, just like you. You're certain it'd be the dream ticket. Two can-do personalities without the stain of politics, ready to tackle this country’s biggest problems.</p><p>Pete has had a lifetime of success. He founded one of the largest travel companies in the world, he saved the 1984 LA Olympics, he revitalized baseball during his stint as commissioner, and was recently an executive at Coca-Cola until he took action and led Rebuild Los Angeles. He’s also a family friend.</p><p>Your team, however, is more divided on him. Most see him as a safe choice, but others worry he's too much of an unknown and not the game-changer you need. But when have you ever listened to them?</p>",
             "candidate_score": 1,
             "running_mate": true
             }
     },
     {
         "model": "campaign_trail.candidate",
-        "pk": 159,
+        "pk": 160,
+        "fields": {
+            "first_name": "Douglas",
+            "last_name": "Wilder",
+            "election": 20,
+            "party": "Democratic",
+            "state": "Virginia",
+            "priority": 1,
+            "description": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> He comes cheap.</strong> Wilder craves the spotlight. In '91, when he was elected the first Black governor in the U.S., he received a great deal of attention. But since then, between his aborted presidential candidacy and infighting with Democratic leadership, his spotlight has waned. That's where you come in.</p><p>He brings 22 years of experience at all levels of Virginia politics, a bipartisan record, and solid accomplishments. He's been involved in some controversies in Virginia, but it's nothing you haven't dealt with before.</p><p>Your advisors are convinced he's just what you need: an accomplished Black politician who would give you experience and shut down rumors that you're a sheet-wearing racist. But you're unsure. You've never even met him, and you don't like the idea of having your hand forced.</p>",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Wilder%20Image%202",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong> He comes cheap.</strong> Wilder craves the spotlight. In '91, when he was elected the first Black governor in the U.S., he received a great deal of attention. But since then, between his aborted presidential candidacy and infighting with Democratic leadership, his spotlight has waned. That's where you come in.</p><p>He brings 22 years of experience at all levels of Virginia politics, a bipartisan record, and solid accomplishments. He's been involved in some controversies in Virginia, but it's nothing you haven't dealt with before.</p><p>Your advisors are convinced he's just what you need: an accomplished Black politician who would give you experience and shut down rumors that you're a sheet-wearing racist. But you're unsure. You've never even met him, and you don't like the idea of having your hand forced.</p>",
+            "candidate_score": 1,
+            "running_mate": true
+            }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 161,
+        "fields": {
+            "first_name": "Lee",
+            "last_name": "Iacocca",
+            "election": 20,
+            "party": "Independent",
+            "state": "Michigan",
+            "priority": 1,
+            "description": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong>Only you could convince him.</strong> In '88, there was an effort to draft him for the Democratic nomination. He turned them down. In '91, he was offered a Senate seat. He turned it down. In May, you asked him to be your VP. He turned you down. But this time, just for you, he'll say yes.</p><p>A Republican when things are good and a Democrat when things are bad, Iacocca isn't a politician. But he's known nationwide as a celebrity businessman and the self-made entrepreneur who saved the auto industry. And by the end of the year, he'll be retiring as CEO of Chrysler, giving him plenty of free time.</p><p>Lee does bring some baggage. It's well known that Chrysler only survived because of a government bailout. And he can only double down on your appeal. But a ticket of two charismatic CEOs is sure to make waves.</p>",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/LeeIacRedx",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\><strong>Only you could convince him.</strong> In '88, there was an effort to draft him for the Democratic nomination. He turned them down. In '91, he was offered a Senate seat. He turned it down. In May, you asked him to be your VP. He turned you down. But this time, just for you, he'll say yes.</p><p>A Republican when things are good and a Democrat when things are bad, Iacocca isn't a politician. But he's known nationwide as a celebrity businessman and the self-made entrepreneur who saved the auto industry. And by the end of the year, he'll be retiring as CEO of Chrysler, giving him plenty of free time.</p><p>Lee does bring some baggage. It's well known that Chrysler only survived because of a government bailout. And he can only double down on your appeal. But a ticket of two charismatic CEOs is sure to make waves.</p>",
+            "candidate_score": 1,
+            "running_mate": true
+            }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 162,
         "fields": {
             "first_name": "James",
             "last_name": "Stockdale",
@@ -241,11 +473,11 @@ campaignTrail_temp.candidate_json = [
             "color_hex": "#0000FF",
             "secondary_color_hex": null,
             "is_active": 0,
-            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-04-14%20221042.png",
+            "image_url": "https://file.garden/ad7mzwx5M13uwHwL/Stockdale%20Redux",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
-            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\> <strong> STOCKDALE</strong>: Mr. Perot, I don’t understand. This isn’t what we agreed to. </p><p><strong>PEROT</strong>: I know, I’m sorry. We looked, but we just couldn’t find anyone else.</p><p><strong>STOCKDALE</strong>: I’m not sure about this. I’m not a politician, I wouldn’t have-</p><p><strong>PEROT</strong>: Well shucks, I’m new to all this too! Look, just having your name on the ballot would help. Your story, your experiences, they’re worth 10 times what those other candidates have. \n\n<p><strong>STOCKDALE</strong>: Well, if it really means that much to you...sigh. Will I have to participate in the debates? \n\n<p><strong>PEROT</strong>: Tell you what, we'll cross the bridge when we come to it. ",
+            "description_as_running_mate": "<div style='overflow-y:scroll;height:200px;'><p style=\> <strong> STOCKDALE</strong>: Mr. Perot, I don’t understand. This isn’t what we agreed to. </p><p><strong>PEROT</strong>: I know, I’m sorry. We looked, but we just couldn’t find anyone else.</p><p><strong>STOCKDALE</strong>: I’m not sure about this. I’m not a politician, I wouldn’t have-</p><p><strong>PEROT</strong>: Well shucks, I’m new to all this too! Look, just having your name on the ballot would help. Your story, your experiences, they’re worth ten times what those other candidates have. \n\n<p><strong>STOCKDALE</strong>: Well, if it really means that much to you...(sigh). Will I have to participate in the debates? \n\n<p><strong>PEROT</strong>: Tell you what, we'll cross the bridge when we come to it. ",
             "candidate_score": 1,
             "running_mate": true
         }
@@ -287,116 +519,60 @@ campaignTrail_temp.opponents_weighted_json = [
     }
 ]
 
-jet_data = {
-    "headerColor": "#0b1d47",
-    "windowColor": "#821d36",
-    "containerColor": "#0b1d47",
-    "innerWindowColor": "#c0c0c0",
-    "bannerImageUrl": "https://file.garden/aaGBA-NNayasLE8D/ross.jpeg",
-    "backgroundImageUrl": "https://file.garden/aaGBA-NNayasLE8D/signup.jpeg",
-    "endingTextColor": "#000000",
-    "customQuote": "“If you see a snake, just kill it. Don’t appoint a committee on snakes.”- Ross Perot"
-}
-
 campaignTrail_temp.achievements = {
 "Lone Star": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/Lonestar%20(1).png",
-"description": "Prove to George Bush you are the real Texan.",
+"image": "https://file.garden/ad7mzwx5M13uwHwL/Lone%20Star1",
+"description": "Show George Bush who the real Texan is.",
 "cannotBeCheated": true
 },
-"King of College kids": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/makeclintioncry%20(1).png",
-"description": "Sweep New England and make Clinton cry.",
+"Tax Break": {
+"image": "https://file.garden/aaGBA-NNayasLE8D/tax%20(1).jpg",
+"description": "Get the endorsement of the U.S. Taxpayers Party.",
 "cannotBeCheated": true
 },
-"Giant Sucking Sound": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/Giant%20Sucking%20sound%20(1).jpg",
-"description": "Become saviour of the rust belt.",
-"cannotBeCheated": true
-},
-"Sunshine state": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/Florida%20(1).png",
-"description": "Win the Snowbirds.",
-"cannotBeCheated": true
-},
-"California dreaming": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/California%20(1).png",
-"description": "Win California.",
-"cannotBeCheated": true
-},
-"You’ve outdone yourself": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/outdoyourself.jpg",
-"description": "Do better than Ross Perot's Historical outcome in the popular vote.",
-"cannotBeCheated": true
-},
-"Wallace, who?": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/Wallace%20(1).png",
-"description": "Win over 46 Ev’s outdoing George Wallace.",
-"cannotBeCheated": true
-},
-"“Read my lips”": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/image_2026-05-03_184051169%20(1).png",
-"description": "Lose the U.S Taxpayer's Party Endorsement.",
-"cannotBeCheated": true
-},
-"I’m all ears": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/ears%20(1).jpg",
+"I’m All Ears": {
+"image": "https://file.garden/aaGBA-NNayasLE8D/wiz%20(1).jpg",
 "description": "Win over 35% of the popular vote.",
 "cannotBeCheated": true
 },
-"Teddy bear": {
+"Teddy Who?": {
 "image": "https://file.garden/aaGBA-NNayasLE8D/teddy%20(1).jpg",
-"description": "Win over 88 Evs, outdoing Teddy Roosevelt.",
+"description": "Become the most successful third party candidate.",
 "cannotBeCheated": true
 },
-"Wiz Kid": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/wiz%20(1).jpg",
-"description": "Win the election with 350+ EVs.",
-"cannotBeCheated": true
-},
-"Shorty": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/short%20(1).jpg",
-"description": "Win despite losing the popular vote.",
-"cannotBeCheated": true
-},
-"Comeback kid": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/comeback%20(1).jpg",
-"description": "Win the election despite dropping out in July.",
+"Comeback Kid": {
+"image": "https://file.garden/ad7mzwx5M13uwHwL/Comeback%20Kid",
+"description": "Win over 25% of the popular vote despite temporarily droping out. ",
 "cannotBeCheated": true
 },
 "Wait!": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/maybe%20(1).jpg",
+"image": "https://file.garden/ad7mzwx5M13uwHwL/Wait",
 "description": "Announce late.",
 "cannotBeCheated": true
 },
-"You can’t fire me!": {
+"You Can’t Fire Me!": {
 "image": "https://file.garden/aaGBA-NNayasLE8D/I%20QUIT%20(1).jpg",
 "description": " Drop out and stay out.",
 "cannotBeCheated": true
 },
-"Look who's back!": {
+"Task Failed Successfully": {
+"image": "https://file.garden/aaGBA-NNayasLE8D/failed.jpeg",
+"description": "Win over 5% of the vote after dropping out.",
+"cannotBeCheated": true
+},
+"Look Who's Back!": {
 "image": "https://file.garden/aaGBA-NNayasLE8D/call%20(1).jpg",
 "description": "Rejoin the race.",
 "cannotBeCheated": true
 },
-"Crash out": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/frostisabigmeanie%20(1).jpg",
-"description": "Storm out of Frost’s interview.",
-"cannotBeCheated": true
-},
 "The Admiral": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/Admiral%20(1).png",
+"image": "https://file.garden/aaGBA-NNayasLE8D/Dishonouravble%20(1).jpg",
 "description": "Win with Stockdale as your VP.",
 "cannotBeCheated": true
 },
 "Dishonourable Discharge": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/Dishonouravble%20(1).jpg",
+"image": "https://file.garden/aaGBA-NNayasLE8D/Admiral%20(1).png",
 "description": "Alienate Stockdale so much he pulls the plug.",
-"cannotBeCheated": true
-},
-"VP? Never knew her": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/Untitled%20design%20(1).png",
-"description": "Win despite Stockdale dropping out.",
 "cannotBeCheated": true
 },
 "The Ambassador": {
@@ -409,9 +585,19 @@ campaignTrail_temp.achievements = {
 "description": "Win with Lowell Weicker as your VP.",
 "cannotBeCheated": true
 },
-"Saviour of the establishment": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/establishment%20(1).jpg",
-"description": "Save George Bush.",
+"The Athlete": {
+"image": "https://file.garden/ad7mzwx5M13uwHwL/TheAthlete",
+"description": "Win with Peter Ueberroth as your VP.",
+"cannotBeCheated": true
+},
+"The Politician": {
+"image": "https://file.garden/ad7mzwx5M13uwHwL/PoliticianAchievement",
+"description": "Win with Douglas Wilder as your VP.",
+"cannotBeCheated": true
+},
+"The Showman": {
+"image": "https://file.garden/ad7mzwx5M13uwHwL/TheShowman",
+"description": "Win with Lee Iacocca as your VP.",
 "cannotBeCheated": true
 },
 "Matrix": {
@@ -419,24 +605,14 @@ campaignTrail_temp.achievements = {
 "description": "Take the Pill",
 "cannotBeCheated": true
 },
-"Harbinger of Chaos": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/Chaos%20(1).jpg",
-"description": "Make sure nobody wins.",
-"cannotBeCheated": true
-},
-"Liberal Saviour": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/liberal%20(1).jpg",
-"description": "Save Clinton.",
-"cannotBeCheated": true
-},
 "New Hickory": {
 "image": "https://file.garden/aaGBA-NNayasLE8D/640px-Tilden_or_blood_opt%20(1).jpg",
 "description": "Deadlock the electoral college.",
 "cannotBeCheated": true
 },
-"Tax Break": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/tax%20(1).jpg",
-"description": "Get the endorsement of the U.S. Taxpayers Party.",
+"“Read My Lips”": {
+"image": "https://file.garden/ad7mzwx5M13uwHwL/TaxBreak",
+"description": "Lose the U.S Taxpayer's Party Endorsement.",
 "cannotBeCheated": true
 },
 "Genesis": {
@@ -444,14 +620,9 @@ campaignTrail_temp.achievements = {
 "description": "Meet our maker.",
 "cannotBeCheated": true
 },
-"Rum and Coca-Cola": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/rum%20(1).jpg",
-"description": "Go on Vacation.",
-"cannotBeCheated": true
-},
 "Tricky": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/tricky%20(1).png",
-"description": "Get a special letter from a special someone.",
+"image": "https://file.garden/ad7mzwx5M13uwHwL/PerotXNixon",
+"description": "Get a letter from an old friend.",
 "cannotBeCheated": true
 },
 "Paranoid": {
@@ -459,73 +630,96 @@ campaignTrail_temp.achievements = {
 "description": "Win without compromising your personality.",
 "cannotBeCheated": true
 },
-"Thanks a lot": {
+"Thanks A Lot": {
 "image": "https://file.garden/aaGBA-NNayasLE8D/eua-rineyhalbylindasuescott-99_0%20(2)%20(1).png",
 "description": "Use Riney’s ads after firing him.",
 "cannotBeCheated": true
 },
-"Hey! I paid for those!": {
+"Hey! I Paid For Those!": {
 "image": "https://file.garden/aaGBA-NNayasLE8D/CBS%20(1).png",
 "description": "Get stiffed by the news networks.",
 "cannotBeCheated": true
 },
-"Homewrecker": {
-"image": "https://file.garden/aaGBA-NNayasLE8D/istockphoto-471197743-612x612%20(1).jpg",
-"description": "Ruin Mrs. O’Rourke’s marriage.",
-"cannotBeCheated": true
-},
 }
 
-// Tooltips
+// Tooltips Partially Taken from Duke and Tough as Texas
 function addDynamicCSS() {
     const css = `
-        .inner_window_question h3 .mytooltip {
-            background-color: #6A2CA0;
-            color: #fff !important;
-        }
+  .inner_window_question h3 .mytooltip{
+      background-color: #E8D66D;
+      border-bottom: 1px #2d2c3a;
+  }
 
-        .mytooltip {
-            position: relative;
-            display: inline-block;
-            cursor: pointer;
-            background-color: #6A2CA0;
-            color: #fff !important;
-        }
+  .mytooltip {
+      position: relative;
+      display: inline-block;
+      cursor: pointer;
+      line-height: 0.9em;
+      background-color: #E8D66D;
+      border-bottom: 1px #2d2c3a;
+  }
 
-        .mytooltip .mytooltiptext {
-            width: 310px;
-            background-color: #5F2D8C;
-            color: #fff;
-            text-align: center;
-            border-radius: 6px;
-            padding: 10px;
-            position: absolute;
-            z-index: 99;
-            bottom: 20%;
-            left: 20%;
-            margin-left: -90px;
-            opacity: 0;
-            transition: opacity 0.3s;
-            border-style: double;
-            border-color: #434343;
-            pointer-events: none;
-            font-size: 13px !important;
-            line-height: 1.5em !important;
-            font-weight: normal !important;
-            font-style: normal !important;
-        }
+  .mytooltip .mytooltiptext {
+      width: 240px;
+      background-color: #E8D66D;
+      text-align: center;
+      border-radius: 6px;
+      padding: 10px;
+      position: absolute;
+      z-index: 99;
+      bottom: -1000%;
+      left: 20%;
+      margin-left: 60px;
+      opacity: 0;
+      transition: opacity 0.3s;
+      border: 1px solid black;
+      pointer-events: none;
+      font-size: 13px !important;
+      line-height: 1.5em !important;
+      font-weight: normal !important;
+      font-style: normal !important;
+  }
 
-        .mytooltip .mytooltiptext img {
-            max-width: 300px;
-            height: auto;
-            border-style: double;
-            border-color: #434343;
-        }
+  .mytooltip .mytooltiptext img {
+      max-width: 240px;
+      height: auto;
+  }
 
-        .mytooltip:hover .mytooltiptext {
-            opacity: 1;
-            transition-delay: 0.5s;
-        }
+  .mytooltip:hover .mytooltiptext {
+      opacity: 1;
+      transition-delay: 1;
+  }
+
+
+.mytooltip:hover .bubble {
+opacity: 1;
+transition-delay: 0.5s;
+}
+.bubble {
+  width: 240px;
+  background-color: #E8D66D;
+  text-align: center;
+  border-radius: 6px;
+  padding: 10px;
+  position: absolute;
+  z-index: 99;
+  bottom: 20%;
+  left: 20%;
+  margin-left: -90px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  border: 1px solid black;
+  pointer-events: none;
+  font-size: 13px !important;
+  line-height: 1.5em !important;
+  font-weight: normal !important;
+  font-style: normal !important;
+}
+
+.mytooltip:hover .bubble-bottom-left:before,
+.mytooltip:hover .bubble-bottom-left:after {
+opacity: 1;
+}
     `;
 
     if (!document.getElementById('dynamic-tooltip-styles')) {
@@ -539,104 +733,107 @@ function addDynamicCSS() {
 addDynamicCSS();
 
 tooltipList = [
-    { searchString: "supporters across the US", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/z8U0IDn.png> Many people are willing to spend their weekend to get you on the ballot after a lifetime of bad leadership." },
-    { searchString: "The volunteers", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/z8U0IDn%20(1).png> Many people are willing to spend their weekend to get you on the ballot after a lifetime of bad leadership." },
-    { searchString: "Everyday Americans", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/z8U0IDn%20(1).png> Many people are willing to spend their weekend to get you on the ballot after a lifetime of bad leadership." },
-    { searchString: "Larry King Live", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/gjNomNV.png> Can't take no for an answer." },
+    { searchString: "supporters across the US", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/The%20Volunteers> Millions are willing to spend their weekend to get you on the ballot after a lifetime of bad leadership." },
+    { searchString: "Larry King Live", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/LarryKingRFB> Can't take no for an answer." },
     { searchString: "my wife", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/yQFcOhG.png> Margot. She’s shy, but she’s more important to you than anything." },
     { searchString: "Margot", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/yQFcOhG.png> Your wife. She’s shy, but she’s more important to you than anything." },
-    { searchString: "The media", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/unnamed%20(12).png> Subjects you to a hazing process of wise-guy questions and negative stories." },
-    { searchString: "the media", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/unnamed%20(12).png> Subjects you to a hazing process of wise-guy questions and negative stories." },
-    { searchString: "cops beat up a black perp", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-05-15%20202320.png> The beating of Rodney King. When the four cops were aquitted, the LA riots started." },
+    { searchString: "The media", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/The%20Media> Subjects you to a hazing process of wise-guy questions and bad press." },
+    { searchString: "the media", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/The%20Media> Subjects you to a hazing process of wise-guy questions and bad press." },
+    { searchString: "cops beat up a black perp", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Rodney%20King> The beating of Rodney King. When the four cops were acquitted, the LA riots started. 54 dead, 2,500 injured." },
     { searchString: "SNL", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/hbgVq8v.png> Dana Carvey plays you. Your advisors are mad at their sketches, but you find them hilarious." },
-    { searchString: "Peter Ueberroth", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/w9VX0YB.png> He’s kind of like you, a businessman who wants to help America." },
-    { searchString: "Tom Luce", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/mnGksIx.png> Trusted friend, personal attorney, and your campaign chairman." },
-    { searchString: "your pledge", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/BwvIuGw.png> You told ABC that to avoid controversy, you wouldn't allow gay people or adulterers in the government." },
-    { searchString: "North Vietnamese", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/unnamed.png> Plotted your assassination due to your work uncovering conditions in POW camps." },
-    { searchString: "Peter Jennings", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Peter.png> ABC Journalist. He’s praying you’ll mess up." },
-    { searchString: "Jesse Jackson", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Jackson.png> Civil Rights Leader, former presidential candidate. Controls the Black vote." },
+    { searchString: "Tom Luce", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/TomLuce> Trusted friend, personal attorney, and your campaign chairman." },
+    { searchString: "your pledge", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Gay%20Rights%20Protests> You told ABC that to avoid controversy, you wouldn't allow gay people or adulterers in government." },
+    { searchString: "North Vietnamese", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/unnamed.png> From 1969-1973, they plotted your assassination due to your work uncovering conditions in POW camps." },
+    { searchString: "Jesse Jackson", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Jesse%20Jackson> Civil Rights Leader, former presidential candidate. Controls the Black vote." },
     { searchString: "loyalty pledges", explanationText: "You asked your electors to sign contracts promising to vote for you in the electoral college, just to be safe." },
-    { searchString: "Hal Riney", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/R.png> Wrote the infamous ‘Morning in America’ ad. Wants you to spend every dime you have on television." },
-    { searchString: "Murphy Martin", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Murphy.png> A media consultant who reported on your efforts on the POW issue. You two go way back." },
-    { searchString: "NAFTA", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-05-15%20212359.png> Will cause American companies to close their factories and move to Mexico for cheaper labor." },
-     { searchString: "Gore", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Algore.png> A pro-war, pro-NAFTA, tree-hugging nepo baby." },
-     { searchString: "robot of a running mate", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Algore.png> A pro-war, pro-NAFTA, tree-hugging nepo baby." },
-     { searchString: "Senator Gore", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Algore.png> A pro-war, pro-NAFTA, tree-hugging nepo baby." },
-     { searchString: "Reagan", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-05-10%20224328.png> You thought he was a good president, until you saw him repeat a cue card twice when you met." },
-     { searchString: "Buchanan", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Buchanana.png> Tried primarying Bush, failed miserably." },
-      { searchString: "Pat Buchanan", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Buchanana.png> Tried primarying Bush, failed miserably." },
-      { searchString: "James Squires", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/James.png> Campaign press spokesman. He shares your contempt for the media." },
-      { searchString: "NAACP", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/NAACP.png> Jesse Jackson Fanclub." },
-      { searchString: "Jordan", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Jordan.png> Co-Campaign Manager. Former Chief of Staff to Jimmy Carter. Gives bad advice." },
-      { searchString: "Orson", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Orsen.png> Your close friend and new chief advisor. He's a loyal soldier." },
-      { searchString: "Orson Swindle", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Orsen.png> Your close friend and new chief advisor. He's a loyal soldier." },
-      { searchString: "Rollins", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Rollins.png> Co-Campaign Manager.  Reagan’s 1984 Campaign Director. You’re certain he’s a spy for Bush." },
-      { searchString: "Ed Rollins", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Rollins.png> Bush's spy sent to infiltrate and derail your campaign." },
-      { searchString: "Scott Barnes", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Scott.png> A Mystery Box. Claims to be an undercover CIA Agent and discovered hundreds of missing POW’s." },
-      { searchString: "Barnes", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Scott.png> A Mystery Box. Claims to be an undercover CIA Agent and discovered hundreds of missing POW’s." },
-      { searchString: "Ms. Flowers", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-04-26%20000440.png> Claims to have had a 12-year affair with Clinton, and secretly recorded conversations with him." },
+    { searchString: "Hal Riney", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Hal%20Riney> Wrote the infamous ‘Morning in America’ ad. He also once spent $100,000 putting a goat on top of a mountain." },
+    { searchString: "Murphy Martin", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Murphy%20Martin> A media consultant who reported on your efforts on the POW issue back in the day." },
+    { searchString: "NAFTA", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/NAFTA%201> Will cause American companies to close their factories and move to Mexico for cheaper labor and less regulation." },
+     { searchString: "Gore", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Gore> Pro-war, pro-NAFTA, tree-hugging nepotism baby." },
+     { searchString: "poultry industry", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Arkansas%20Poultry>After 12 years of Clinton, chickens keep clucking and people keep plucking." },
+     { searchString: "foreign lobbyists", explanationText: "The men with $1000 suits and alligator boots who lobby Congress and help elect free-trade candidates." },
+     { searchString: "Senator Gore", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Gore> Pro-war, pro-NAFTA, tree-hugging nepotism baby." },
+     { searchString: "Reagan", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-08-10%20185210.png> You thought he was a good president, until you saw him repeat a cue card twice when you met." },
+     { searchString: "Buchanan", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Buchanan> You offered him a place in the campaign. He gave that up for a prime time speech." },
+      { searchString: "Pat Buchanan", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Buchanan> You offered him a place in the campaign. He gave that up for a prime time speech." },
+      { searchString: "James Squires", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Squires> Campaign press spokesman. He shares your contempt for the media." },
+      { searchString: "NAACP", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/NAACP> Jesse Jackson Fanclub." },
+      { searchString: "Jordan", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Jordan> Co-Campaign Manager. Former Chief of Staff to Jimmy Carter. Gives bad advice." },
+      { searchString: "Orson", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Orson> Former POW, your friend, and your new chief advisor. He's a loyal soldier." },
+      { searchString: "Orson Swindle", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Orson> Former POW, your friend, and your new chief advisor. He's a loyal soldier." },
+      { searchString: "Rollins", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Ed%20Rollins> Co-Campaign Manager.  Reagan’s 1984 Campaign Director. You’re certain he’s a spy for Bush." },
+      { searchString: "Ed Rollins", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Rollins> Bush's spy sent to infiltrate and derail your campaign." },
+      { searchString: "Scott Barnes", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Scott%20Barnes> Mystery Box. Claims to be an undercover CIA Agent and discovered hundreds of missing POWs." },
+      { searchString: "Barnes", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Scott%20Barnes> Mystery Box. Claims to have been an undercover CIA Agent and discovered hundreds of missing POWs." },
+      { searchString: "Ms. Flowers", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-04-26%20000440.png> Claims to have had a 12-year affair with Clinton. Secretly recorded conversations with him." },
       { searchString: "father’s illness", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Father.png> You tried to leave the Navy early. Then Dad died, and you stayed another two years to grieve alone at sea." },
-      { searchString: "John P. White", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/John.png> An economist from the Carter Administration. You hired him to write a plan to eliminate the deficit." },
-      { searchString: "White deficit plan", explanationText: "The plan would balance the budget in 5 years by raising taxes on the rich, increasing the gas tax, and cutting federal spending across the board, especially to welfare and the military. It also admits this would slow economic growth." },
-      { searchString: "balance the budget", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-04-20%20203229.png> Your top priority" },
-       { searchString: "healthcare", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-04-20%20190332.png> Major Issue" },
-      { searchString: "national debt", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Debt.png> The crazy aunt in the basement that politicians don’t like talking about" },
-      { searchString: "United We Stand", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Book.png> 118 pages of you discussing gridlock and the deficit. It comes with a leaflet asking for donations." },
+      { searchString: "John P. White", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/White> An economist from the Carter Administration. You hired him to write your deficit plan." },
+      { searchString: "White deficit plan", explanationText: "Would balance the budget in 5 years by raising taxes on the rich, increasing the gas tax, and cutting federal spending across the board, especially to welfare and the military. It also admits this would slow economic recovery." },
+      { searchString: "national debt", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/National%20Debt%201> The crazy aunt in the basement that politicians don’t like talking about." },
+      { searchString: "balance the budget", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Balance%20the%20budget> Your top priority." },
+      { searchString: "healthcare", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Healthcare%201> We spend the most, yet we’re dead last." },
+      { searchString: "United We Stand", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Book.png> 118 pages of you discussing your plan for America. It comes with a leaflet asking for donations." },
       { searchString: "John Anderson", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Anderson.png> Independent candidate for President in 1980. Got 6.6% of the vote." },
-      { searchString: "Lenora Fulani", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Marxist.png> While she encourages minorities to vote for her, she recommends everyone else vote for you." },
-      { searchString: "Hagelin", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Haglin.png> Harvard-trained scientist with a PHD in Physics. He also thinks meditating will cause world peace." },
+      { searchString: "Hagelin", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Hagelin> Harvard-trained scientist with a PHD in Physics. He also thinks meditating will cause world peace." },
       { searchString: "U.S Taxpayer's Party",explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Tax.png> A splinter group of Republicans mad that Bush broke his promise and raised taxes." },
-      { searchString: "A Connecticut Party", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Party.png> The \"A\" making it first on the ballot." },
-       { searchString: "no expense for the convention", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Convention.png>" },
-       { searchString: "Jack Gargan", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Jack.png> Helped start the ‘THRO’ movement, which drafted you into the race. Very unhappy with Congress." },
-       { searchString: "John Jay Hooker", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Jay.png> Failed politician. He wanted you to run so badly that he convinced Larry King to ask you." },
-       { searchString: "Quayle", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Dan.png> P-O-T-A-T-O." },
-       { searchString: "Vice President Quayle", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Dan.png> P-O-T-A-T-O." },
+      { searchString: "A Connecticut Party", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/A%20Conneticut%20Party> Formed in 1990, it starts with 'A' so it's at the top of the ballot." },
+       { searchString: "no expense for the convention", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Convention.png> There’ll be five stadiums so that anybody from around the US can attend their local Perot Convention." },
+       { searchString: "Jack Gargan", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Gargan> Started the T.H.R.O. movement, which drafted you into the race. He has no influence over your decisions." },
+       { searchString: "John Jay Hooker", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Hooker> Perennial candidate. He wanted you to run so badly that he convinced Larry King to ask you." },
+       { searchString: "Quayle", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Dan%20Quayle> He can't spell, but he can attack." },
+       { searchString: "Vice President Quayle", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Dan%20Quayle> He can't spell, but he can attack." },
        { searchString: "POW/MIA", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/POW.png> After Vietnam, thousands of soldiers remained missing. You believe they’re still alive but imprisoned." },
        { searchString: "Nguyet Thi O'Rourke", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Affair.png> Vietnamese Immigrant. All you know is: if you have a photo of them together, so does the Viet Cong." },
-       { searchString: "Armitage", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Richard.png> You think he’s the center of a government cover-up involving POWs and drug-running in Laos." },
-       { searchString: "Hurricane Andrew", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Andrew.png> 65 confirmed dead. Cost estimated at $27.3 billion dollars." },
+       { searchString: "Armitage", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Armitage> You think he’s the center of a government cover-up involving POWs and drug-running in Laos." },
+       { searchString: "Hurricane Andrew", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Hurricane%20Andrew> 65 confirmed dead and a million evacuated. $27.3 billion in damages." },
        { searchString: "United We Stand America", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/United.png> Citizen Action Organization opposed to NAFTA. Basically your fan club." },
        { searchString: "Graphs and ability", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Graphs.png> Giving information to voters in plain talk with graphs you made yourself." },
        { searchString: "infomercial", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Graphs.png> Giving information to voters in plain talk with graphs you made yourself." },
        { searchString: "Desert Storm", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Desert.png> Iraq invaded Kuwait, so we kicked Iraq out in an attempt to start a new cold war." },
        { searchString: "Kissinger", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Henery.png> For some reason, whenever you briefed them on your findings they’d ask about campaign contributions." },
-       { searchString: "Iran-Contra", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Iran.png> Huge scandal where Reagan sold weapons to Iran to raise money for pro-American drug traffickers." },
+       { searchString: "intercontinental missiles", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Intercontinental%20Missile> The type that can reach the US from halfway across the world." },
+       { searchString: "Iran-Contra", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Iran.png> Reagan and Bush sold weapons to Iran in exchange for hostages being freed, and used the money raised to fund pro-American drug dealers in Nicaragua." },
        { searchString: "Talking with David Frost", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Frost.png> Everyone else was going on his show, so you figured you should too." },
-       { searchString: "George Shultz", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/George.png> Former Secretary of State under Reagan. Also apparently a world-class snitch." },
-       { searchString: "Al Sharpton", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Alsharpton.png> Wannabe Jesse Jackson." },
-       { searchString: "Bernie Sanders", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-04-20%20204635.png> The establishment's token Independent." },
-       { searchString: "Patsy Cline’s “Crazy”", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/Crazy.png> Bush and Clinton kept saying you were crazy, so you made that your campaign theme song." },
-       { searchString: "adventure in Iran", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/1_5WcQ6SlmYSPYa_RMspmzfQ.jpg> It's a long story, but you saved 2 people. They made a book and movie about it. <i>On Wings of Eagles</i>." },
-       { searchString: "Electronic Townhalls", explanationText: "An idea of yours. Whenever you wanted to discuss an issue with the people, you'd hold a nationally televised infomerical. It'd be like the State of the Union but more common." },
-       { searchString: "Caspar Weinberger", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/pres_pardon_weinberger.jpg> Under indictment and facing jailtime for lying to Congress about Iran-Contra." },
-       { searchString: "Johnny Cash", explanationText: "<https://file.garden/aaGBA-NNayasLE8D/unnamed.jpg> Man in Black" },
+       { searchString: "George Shultz", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/George%20Shultz> Former Secretary of State under Reagan. Also apparently a world-class bed-wetter." },
+       { searchString: "Al Sharpton", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Sharpton> Wannabe Jesse Jackson." },
+       { searchString: "Bernie Sanders", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Sanders> The establishment's token Independent." },
+       { searchString: "Patsy Cline’s “Crazy”", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Crazy> Bush and Clinton kept saying you were crazy, so you made that your campaign theme song." },
+       { searchString: "adventure in Iran", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Adventure%20in%20Iran> It's a long story, but you saved 2 people. They made a book and movie about it. <i>On Wings of Eagles</i>." },
+       { searchString: "Electronic Townhalls", explanationText: "An idea of yours. Whenever you wanted to discuss an issue with the people, you'd hold a nationally televised infomercial. Like the State of the Union but more often." },
+       { searchString: "Caspar Weinberger", explanationText: "<img src=https://file.garden/aaGBA-NNayasLE8D/pres_pardon_weinberger.jpg> Under indictment and facing jail time for lying to Congress about Iran-Contra." },
+       { searchString: "Disshílahche Akbilíikkilee", explanationText: "You found out later that it means 'Dancing Clown'" },
+       { searchString: "subcontractor", explanationText: "Thanks to the Medicare contract, EDS went from a  mediocore start-up to a massive company with exorbitant profit." },
+       { searchString: "Washington D.C.", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Washington%20D.C> A city of soundbites, shell games, handlers and stuntmen who talk but never accomplish anything." },
+       { searchString: "Medicare and Medicaid", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Medicare%20and%20Medicaid%20Redux> Runaway spending." },
+       { searchString: "Russ Monroe", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Russ%20Monroe> Your tax accountant and the campaign's Regional Field Coordinator." },
+       { searchString: "foreign aid", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Military%20Spending%20RFB> We drain our treasury to defend them." },
+       { searchString: "domestic spending", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Domestic%20Spending%202> We have more people and more land, yet spend less money building the future." },
+       { searchString: "S&L Crisis", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/S%26L%20Crisis> Lobbyists convinced Congress and regulators to ignore the issue for years. Then the day after the 1988 Election, they revealed the crisis cost taxpayers hundreds of billions." },
+       { searchString: "A lot of people were hurt", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/A%20lot%20of%20people%20were%20hurt> You never dreamed people would feel as angry and betrayed as they were." },
+       { searchString: "William French Smith", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/William%20French%20Smith> You saw his name on a list at one point." },
+       { searchString: "died two years ago", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/dead%20for%20two%20years.> R.I.P William French Smith.<br> Also R.I.P your campaign." },
+       { searchString: "Senator Chuck Robb", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/ChuckRobb> Accused of having an affair and attending parties where cocaine was used. Wilder's on-again, off-again rival." },
+       { searchString: "they leaked it", explanationText: "The 1988 recording showed Wilder declaring that the rumors were the end of Robb's political career and bragging about pushing reporters to cover the story. Robb's aides leaked the recording in 1991 to distract from the Senator's scandals and make it look like Wilder was out to get Robb." },
+       { searchString: "Alphonse and Gaston", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Alphonse%20and%20Gaston> Comic strip about two polite Frenchmen both insisting the other go first." },
+       { searchString: "Chrysler", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Chrysler> America's favorite car company. Much better than General Motors." },
+       { searchString: "public education", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Education> Putting more money in the same system gets the same results." },
+       { searchString: "crack babies", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/Crackbaby> Emotionally and genetically damaged due to drug use during the pregnancy." },
+       { searchString: "intra-district choice", explanationText: "Form of school choice where parents can choose which school in their district their children will attend." },
+       { searchString: "wouldn't shave his beard", explanationText: "Just because a federal judge and the EEOC said you discriminated against him doesn't mean its true." },
+       { searchString: "threw up on", explanationText: "<img src=https://file.garden/ad7mzwx5M13uwHwL/BushJapan> \"If you had to eat raw fish, and sit across from Lee Iacocca, you'd throw up too.\"<br>~ Johnny Carson" },
+       
 
 ];
 
 //#startcode
+quotes = ["“If you see a snake, just kill it. Don’t appoint a committee on snakes.” ~ Ross Perot", "“If someone as blessed as I am is not willing to clean out the barn, who will?” ~ Ross Perot", "“War has rules, mud wrestling has rules - politics has no rules.” ~ Ross Perot", "“In plain Texas talk, it's 'do the right thing.” ~ Ross Perot", "“We're the owners of this country. We don't act like the owners.” ~ Ross Perot", "“I never had a single conversation about politics with Ross Perot in my life; still haven't.” ~ James Stockdale", "“I'm not playing Lawrence Welk music tonight.” ~ Ross Perot", "“Who am I?  Why am I here?” - James Stockdale", "“The ’92 presidential race was defined by Ross Perot.” - Eileen Baumgartner", "“I hold it that a little rebellion now and then is a good thing.” - Thomas Jefferson"]
 
+customquote = quotes[Math.floor((Math.random() * quotes.length))]
 
-corrr = '\n              <h2>THE CAMPAIGN TRAIL</h2><font id="wittyquote" size="4" color="white"><em>“If you see a snake, just kill it. Don’t appoint a committee on snakes.”- Ross Perot</em></font>\n            ';
-
-
-nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#0b1d47";
-
-nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#821d36";
-
-document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
-
-$("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
-
-$(".container")[0].style.backgroundColor = "#0b1d47";
-
-document.getElementById("header").src = "https://file.garden/aaGBA-NNayasLE8D/ross.jpeg";
-
-document.body.background = "https://file.garden/aaGBA-NNayasLE8D/signup.jpeg";
+corrr=`\n<h2>THE CAMPAIGN TRAIL</h2><font id='wittyquote' size='4' color='white'><em>`+customquote+`</em></font>`
+const customStyling = document.createElement("style");
 
 HistHexcolour=["#0B1D47","#821D36","#B8AA60","#3F5F4F"]; HistName=[" Bill Clinton"," George Bush"," Ross Perot"," The Others"]; HistEV=[370,168,0,0]; HistPV=["44,909,889","39,104,545","19,742,267","669,958"]; HistPVP=["43.0%","37.5%","18.9%","0.6%"];
-
-document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:#c0c0c0!important;}</style>";
 
 //#endcode
 
@@ -702,8 +899,8 @@ let ytProgressTimer = null;
 let ytAutoAdvancing = false;
 
 // assets
-const SVG_PREV = `<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>`;
-const SVG_NEXT = `<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M16 6h2v12h-2zm-1.5 6L6 6v12z"/></svg>`;
+const SVG_PREV = `<svg viewBox="0 0 32 28" width="22" height="22" fill="currentColor" style="transform: scaleX(-1);"><path d="M18.14 20.68c.365 0 .672-.107 1.038-.323l8.508-4.997c.623-.365.938-.814.938-1.37 0-.564-.307-.988-.938-1.361l-8.508-4.997c-.366-.216-.68-.324-1.046-.324-.73 0-1.337.556-1.337 1.569v4.773c-.108-.399-.406-.73-.904-1.021L7.382 7.632c-.357-.216-.672-.324-1.037-.324-.73 0-1.345.556-1.345 1.569v10.235c0 1.013.614 1.569 1.345 1.569.365 0 .68-.108 1.037-.324l8.509-4.997c.49-.29.796-.631.904-1.038v4.79c0 1.013.615 1.569 1.345 1.569z"/></svg>`;
+const SVG_NEXT = `<svg viewBox="0 0 32 28" width="22" height="22" fill="currentColor"><path d="M18.14 20.68c.365 0 .672-.107 1.038-.323l8.508-4.997c.623-.365.938-.814.938-1.37 0-.564-.307-.988-.938-1.361l-8.508-4.997c-.366-.216-.68-.324-1.046-.324-.73 0-1.337.556-1.337 1.569v4.773c-.108-.399-.406-.73-.904-1.021L7.382 7.632c-.357-.216-.672-.324-1.037-.324-.73 0-1.345.556-1.345 1.569v10.235c0 1.013.614 1.569 1.345 1.569.365 0 .68-.108 1.037-.324l8.509-4.997c.49-.29.796-.631.904-1.038v4.79c0 1.013.615 1.569 1.345 1.569z"/></svg>`;
 const SVG_PLAY = `<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>`;
 const SVG_PAUSE = `<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>`;
 const SVG_REPEAT = `<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg>`;
@@ -727,7 +924,7 @@ const defaultSongs = [
   ["Into The Great Wide Open", "Tom Petty", "https://file.garden/aaGBA-NNayasLE8D/unnamed%20(1).png", "https://audio.jukehost.co.uk/019fbfee-189d-71fc-84d4-be8df808a021"],
   ["Walkin'", "Cleve Francis", "https://file.garden/aaGBA-NNayasLE8D/Walkin'.png", "https://audio.jukehost.co.uk/019fbfef-95cd-70c3-a9da-f5e5cba2fd5c"],
   ["Mystery of Life", "Johnny Cash", "https://file.garden/aaGBA-NNayasLE8D/unnamed%20(2).png", "https://audio.jukehost.co.uk/019fbff3-aeeb-72e3-91a0-d48e0f3b4037"],
-  ["Hope of Deliverance", "Paul McCartney", "https://file.garden/aaGBA-NNayasLE8D/hope.png", "https://audio.jukehost.co.uk/019fca02-ea3b-701c-ae67-64a4537ba5d0"]
+  ["Hope of Deliverance", "Paul McCartney", "https://file.garden/aaGBA-NNayasLE8D/hope.png", "https://audio.jukehost.co.uk/019fc110-351d-71d4-ba62-28e26092cd10"]
 ];
 
 function isYouTubeSong(song) {
@@ -968,11 +1165,27 @@ function updateUI(activePlaylist) {
 window.updateUI = updateUI;
 
 function changePlaylist(newPlaylist) {
+  const currentSong = playlist?.getCurrentSong();
+  const nextSong = newPlaylist?.getCurrentSong();
+
+  // check if the song is already loaded/playing
+  const isSameSong = currentSong && nextSong && (
+    (nextSong.audioLink && currentSong.audioLink === nextSong.audioLink) ||
+    (nextSong.youtubeId && currentSong.youtubeId === nextSong.youtubeId) ||
+    (nextSong.title === currentSong.title && nextSong.artist === currentSong.artist)
+  );
+
   playlist = newPlaylist;
+  updateUI(playlist);
+
+  // if the same track is already active, don't restart or reload it
+  if (isSameSong) {
+    return;
+  }
+
   if (playlist) {
     playlist.currentSongIndex = 0;
   }
-  updateUI(playlist);
 
   const audio = document.getElementById("audio");
   const progressBar = document.getElementById("progress-bar");
@@ -990,7 +1203,6 @@ function setupMusicPlayer() {
   if (document.getElementById("player")) return;
 
   isRepeat = localStorage.getItem("RFB_repeat_mode") === "true";
-  const savedSongIndex = parseInt(localStorage.getItem("RFB_selected_song") || "0", 10);
   const savedVolume = localStorage.getItem("RFB_musRFB_volume");
   const initialVolume = savedVolume !== null ? parseInt(savedVolume, 10) : 1;
 
@@ -998,7 +1210,7 @@ function setupMusicPlayer() {
   defaultSongs.forEach(songData => {
     playlist.addSong(new Song(songData[0], songData[1], songData[2], songData[3]));
   });
-  playlist.currentSongIndex = (savedSongIndex >= 0 && savedSongIndex < playlist.songs.length) ? savedSongIndex : 0;
+  playlist.currentSongIndex = 0;
 
   const fontImport = document.createElement("link");
   fontImport.rel = "stylesheet";
@@ -1205,7 +1417,7 @@ function setupMusicPlayer() {
     #volume-container {
       width: 75px;
       height: 191px;
-      background: #3e4044;
+      background: #1a1b1d;
       border-left: 2px solid #1c1c1c;
       display: flex;
       flex-direction: column;
@@ -1238,7 +1450,7 @@ function setupMusicPlayer() {
       transform: rotate(-90deg);
       width: 120px;
       height: 6px;
-      background: #111;
+      background: #38393c;
       border: 1px solid #555;
       border-radius: 3px;
       outline: none;
@@ -1334,7 +1546,6 @@ function setupMusicPlayer() {
       updateUI(playlist);
       backendSetSrcAndLoad(playlist.getCurrentSong(), audio, progressBar);
       backendPlay(audio);
-      localStorage.setItem("RFB_selected_song", playlist.currentSongIndex);
     }
   };
 
@@ -1387,7 +1598,6 @@ function setupMusicPlayer() {
     updateUI(playlist);
     backendSetSrcAndLoad(playlist.getCurrentSong(), audio, progressBar);
     backendPlay(audio);
-    localStorage.setItem("RFB_selected_song", playlist.currentSongIndex);
   });
 
   nextButton.addEventListener("click", () => {
@@ -1395,7 +1605,6 @@ function setupMusicPlayer() {
     updateUI(playlist);
     backendSetSrcAndLoad(playlist.getCurrentSong(), audio, progressBar);
     backendPlay(audio);
-    localStorage.setItem("RFB_selected_song", playlist.currentSongIndex);
   });
 
   repeatButton.addEventListener("click", () => {
@@ -1411,56 +1620,16 @@ function setupMusicPlayer() {
 
 setupMusicPlayer();
 
-// Theme picker
-const themes = {
-  "Default": "https://i.imgur.com/YD0QMHB.jpeg",
-  "Rally Around Ross!": "https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-05-13%20221402.png",
-  "Clean Out The Barn": "https://file.garden/ad7mzwx5M13uwHwL/Screenshot%202026-05-14%20220956.png",
-  "American Flag": "https://file.garden/aaGBA-NNayasLE8D/8142G3eThhL.jpg"
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#0B1D47",
+    "header_text_color": "#ffffff",
+    "description_background_color": "#fff",
+    "description_text_color": "#111827",
+    "main_color": "#821D36",
+    "secondary_color": "#E8D66D",
+    "ui_text_color": "#000",
+    "site_title": "",
+    "site_image_url": ""
 };
-
-const applyTheme = (themeName) => {
-  const url = themes[themeName];
-
-  if (themeName === "Default") {
-    document.body.style.backgroundImage = "";
-    document.body.style.backgroundSize = "";
-    document.body.style.backgroundPosition = "";
-    document.body.style.backgroundRepeat = "";
-    document.body.background = url;
-  }
-  else {
-    document.body.background = "";
-    Object.assign(document.body.style, {
-      backgroundImage: `url(${url})`,
-      backgroundPosition: "center",
-      backgroundSize: "cover",
-      backgroundRepeat: "no-repeat",
-      backgroundAttachment: "fixed"
-    });
-  }
-};
-
-const setupPicker = () => {
-  const oldPicker = document.getElementById("themePicker");
-  const newPicker = document.createElement("select");
-  newPicker.id = "themePicker";
-
-  newPicker.innerHTML = Object.keys(themes)
-    .map(name => `<option value="${name}">${name}</option>`)
-    .join("");
-
-  newPicker.addEventListener("change", (e) => applyTheme(e.target.value));
-
-  if (oldPicker) {
-    oldPicker.replaceWith(newPicker);
-  } else {
-    newPicker.style.margin = "10px";
-    document.body.prepend(newPicker);
-  }
-};
-
-setupPicker();
-applyTheme("Default");
 
 //#endcode
