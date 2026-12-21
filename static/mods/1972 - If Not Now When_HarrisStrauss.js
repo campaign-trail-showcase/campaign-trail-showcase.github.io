@@ -32389,7 +32389,7 @@ if (ans === 25301 || ans === 25501) {
     campaignTrail_temp.candidate_json[3]["fields"].last_name = "Spock/Hospers/Others";
     campaignTrail_temp.questions_json[
         campaignTrail_temp.question_number + 1
-    ] = tunnel(13827);
+    ] = tunnel(15027);
 
     console.log("MONDALE TRIGGER HIT:", ans);
     console.log("QUESTION:", campaignTrail_temp.question_number);
