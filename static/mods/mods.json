@@ -3830,7 +3830,18 @@
         {
             "name": "Jeb Bush",
             "filename": "2020 - Brotherly Love_Rubio.html"
+        },
+{
+    "name": "2012 - 21st Century Revolution",
+    "filename": "2012 - 21st Century Revolution_init.html",
+    "description": "Everyone loves American pop culture, from Moscow to Sydney, everyone loves American entertainment, but when Trump took the political world by storm, everyone was shocked. Now the same political revolution he ignited back at home is coming back to face him for his re-election bid.",
+    "poster": "https://imgur.com",
+    "candidates": [
+        {
+            "name": "Donald Trump",
+            "filename": "2012 - 21st Century Revolution_TrumpObama.html"
         }
     ]
 }
+
 
