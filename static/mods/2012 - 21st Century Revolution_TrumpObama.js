@@ -3,168 +3,168 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 130,
         "fields": {
-            "description": "Well President Trump, still surreal to say that, as we approach the 2010 midterms we need to take a step back, following your 2008 election victory over Romney you have been the most polarizing president since Nixon, your economic stimulus injections and repeal of NAFTA, to your healthcare plan \"TrumpCare\", the right views you nothing short then a communistic demon out to rip apart the constitution, right wing media like Fox and political figures such as Limbaugh have been raising hell and now the GOP, energized, is more then ready to try their hand at retaking congress, what will you do to defend the democratic majority's? "
+            "description": "Well, President Trump — still surreal to say that — as we approach the 2010 midterms, we need to take a step back. Following your 2008 election victory over Romney, you have been the most polarizing president since Nixon. From your economic stimulus injections and repeal of NAFTA to your healthcare plan, \"TrumpCare\", the right views you as nothing short of a communistic demon out to rip apart the Constitution. Right-wing media like Fox and political figures such as Limbaugh have been raising hell, and now the GOP, energized, is more than ready to try their hand at retaking Congress. What will you do to defend the Democratic majorities?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 93,
         "fields": {
-            "description": "Alrighty, midterm's are over now and regardless of how the house turned out, one thing that remains consistent is Democrat majority on the senate, better yet, most of the senators that you endorsed and or campaigned for got elected, meaning that you have a whole portion of congress not just under control by your party, but said party being filled with loyalists, this is a once in a life time opportunity, how we wanna handle this?"
+            "description": "Alrighty, the midterms are over now, and regardless of how the House turned out, one thing that remains consistent is a Democratic majority in the Senate. Better yet, most of the senators that you endorsed and/or campaigned for got elected, meaning that you have a whole portion of Congress not just under control by your party, but said party is filled with loyalists. This is a once-in-a-lifetime opportunity — how do we wanna handle this?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 7,
         "fields": {
-            "description": "One other thing that these Midterms have revealed has been the growing power of the Tea Party, they have been picking up momentum in recent year's and most importantly many of their house candidates have gotten in, like Rand Paul and Mike Lee, with this movement energizing the right call's of impeachment and you being a 1 term President, how do you wanna respond to all this noise?"
+            "description": "One other thing that these midterms have revealed has been the growing power of the Tea Party. They have been picking up momentum in recent years, and most importantly, many of their House candidates have gotten in, like Rand Paul and Mike Lee. With this movement energizing the right — calls of impeachment and you being a 1-term President — how do you wanna respond to all this noise?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 42,
         "fields": {
-            "description": "Okay okay, stepping back from the toxic realm of congressional politics, the news's cycle is pretty slow and Republicans, energized through their new \"Tea Party\" taking storm in the house, have been desperate to hammer you on something, recently Glenn Beck has been stirring the rage towards immigration claiming that you \"Care more about bankrupting billionaires then defending the border\", with advisors wanting you to shut this down before it becomes the next big focus of their outrage, how do you wanna handle Immigration?"
+            "description": "Okay, okay, stepping back from the toxic realm of congressional politics, the news cycle is pretty slow, and Republicans, energized through their new \"Tea Party\" taking the House by storm, have been desperate to hammer you on something. Recently, Glenn Beck has been stirring up rage toward immigration, claiming that you \"care more about bankrupting billionaires than defending the border.\" With advisors wanting you to shut this down before it becomes the next big focus of their outrage, how do you wanna handle immigration?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 114,
         "fields": {
-            "description": "They don't stop coming! after latching onto Immigration the GOP has found yet another blood filled host of a subject to feed on, Debt, from your massive trillion dollar stimulus package you approved of during the recession to your aid to the Caribbean after devastating hurricanes, many on the right want to minimize the government and stop the hundreds of dollars, in their eyes, being wasted how do you wanna handle these claims?"
+            "description": "They don't stop coming! After latching onto immigration, the GOP has found yet another blood-filled host of a subject to feed on: debt. From your massive trillion-dollar stimulus package you approved of during the recession to your aid to the Caribbean after devastating hurricanes, many on the right want to minimize the government and stop the hundreds of dollars, in their eyes, being wasted. How do you wanna handle these claims?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22,
         "fields": {
-            "description": "Back in 2008 you said \"I was the only Democrat to support gay marriage, to still support it. Only one to let these beautiful people marry.\" And with it comes speculation, how exactly do you wanna handle the topic of gay marriage and or LGBTQ right's?"
+            "description": "Back in 2008, you said, \"I was the only Democrat to support gay marriage, to still support it. Only one to let these beautiful people marry,\" and with it comes speculation. How exactly do you wanna handle the topic of gay marriage and/or LGBTQ rights?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 25,
         "fields": {
-            "description": "With the economy still slowly recovering many are hoping for swifter action on that front, some have even floated the idea of bringing back the Bush tax cut's, how do you feel about the economy so far?"
+            "description": "With the economy still slowly recovering, many are hoping for swifter action on that front. Some have even floated the idea of bringing back the Bush tax cuts. How do you feel about the economy so far?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 30,
         "fields": {
-            "description": "Alright so the slow news i mentioned is kinda obsolete, starting just shy of last year the middle east has set itself on fire with a wave of revolutions, revolts and civil wars have taken place all over the middle east and many are looking towards you for a response considering how your admin has been resoundingly more isolationist and Europhobic then expected from a Democrat"
+            "description": "Alright, so the slow news I mentioned is kinda obsolete. Starting just shy of last year, the Middle East has set itself on fire with a wave of revolutions. Revolts and civil wars have taken place all over the Middle East, and many are looking toward you for a response, considering how your admin has been resoundingly more isolationist and Europhobic than expected from a Democrat."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 24,
         "fields": {
-            "description": "You have had a pretty decently pro green administration, much to the joy of Al Gore and dismay of big money oil companies, with chaos in the middle east causing a panic with oil prices many have given this thought more of a second chance to be in the spotlight, have you at all changed your views? "
+            "description": "You have had a pretty decently pro-green administration, much to the joy of Al Gore and dismay of big-money oil companies. With chaos in the Middle East causing a panic with oil prices, many have given this thought more of a second chance to be in the spotlight. Have you at all changed your views?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 80,
         "fields": {
-            "description": "Well, it took a bit to get here but with NATO forces ready to strike Ghaddafi all they need is your consent, and considering the horrible crimes he's been up too the process of getting you to sign off has been decently hard, but despite it Barry was able to sway you, saying that just this once, regime change might be needed to stop a man who had done terroristic acts again Americans before this point, all that's left is your announcement"
+            "description": "Well, it took a bit to get here, but with NATO forces ready to strike Gaddafi, all they need is your consent. Considering the horrible crimes he's been up to, the process of getting you to sign off has been decently hard. Despite it, Barry was able to sway you, saying that just this once, regime change might be needed to stop a man who had done terroristic acts against Americans before this point. All that's left is your announcement."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1,
         "fields": {
-            "description": "As NATO forces strike Libyan forces many are puzzled by your recent Euro-loving shift, care to explain?"
+            "description": "As NATO forces strike Libyan forces, many are puzzled by your recent Euro-loving shift. Care to explain?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 46,
         "fields": {
-            "description": "Good news's don! As expected your re-election bid for 2012 has remained unchallenged and on top of that you have gotten key endorsements from people like Clinton, Sanders and Biden, a nice mix of Democrats compared to the blistering ball of GOP rage"
+            "description": "Good news, Don! As expected, your re-election bid for 2012 has remained unchallenged, and on top of that, you have gotten key endorsements from people like Clinton, Sanders, and Biden — a nice mix of Democrats compared to the blistering ball of GOP rage."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 62,
         "fields": {
-            "description": "As the Republican machine is moving into full gear after Super Tuesday, moved by a mix of anti war, immigrant, protectionist candidates who are focused on being the guy to take you down in 2012, for once in your career you are not the focus point of the news as everyone is incredibly interested on the GOP civil war, anything you wanna say as their primary draws closer?"
+            "description": "As the Republican machine is moving into full gear after Super Tuesday — moved by a mix of anti-war, anti-immigrant, and protectionist candidates who are focused on being the guy to take you down in 2012 — for once in your career, you are not the focus point of the news, as everyone is incredibly interested in the GOP civil war. Anything you wanna say as their primary draws closer?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21,
         "fields": {
-            "description": "As foreign policy discussion comes to dominate another point of contention has been Afghanistan, recently after months upon months of searching the ring leader himself, Osama Bin Laden has been found, with it you have ordered your staff to ensure they comeback with only ways to bring home the bastard in a body bag, or maybe a bucket, 3 operations are laid out in front of you, how do you wanna handle this potentially history redefining operation? "
+            "description": "As foreign policy discussion comes to dominate, another point of contention has been Afghanistan. Recently, after months upon months of searching, the ringleader himself, Osama bin Laden, has been found. With it, you have ordered your staff to ensure they come back with only ways to bring home the bastard in a body bag — or maybe a bucket. 3 operations are laid out in front of you. How do you wanna handle this potentially history-redefining operation?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 41,
         "fields": {
-            "description": "As the idea of limiting government authority is growing with many young conservatives, do you wanna respond or even maybe to attempt to win some over who feel burned by the GOP machine? "
+            "description": "As the idea of limiting government authority is growing with many young conservatives, do you wanna respond, or even maybe attempt to win some over who feel burned by the GOP machine?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 40,
         "fields": {
-            "description": "Of course, to the shock of nobody you got renominated by your party free of a primary upset by anyone, although, some progressives and or anti war voters have been notably more silent then you would have liked, regardless you stand here on the podium with your easily renominated VP, Barack Obama, anything you wanna say?"
+            "description": "Of course, to the shock of nobody, you got renominated by your party free of a primary upset by anyone — although some progressives and/or anti-war voters have been notably more silent than you would have liked. Regardless, you stand here on the podium with your easily renominated VP, Barack Obama. Anything you wanna say?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 97,
         "fields": {
-            "description": "Holy Mr. President... He actually did it, Ron Paul has won the 2012 Republican nomination, joined by Russ Feingold of all people on the RNC stage he shouts in the mic about finally pulling us out of the over sea's wars, correcting the debt, reducing the size of Government massively and fighting to get us at a sense of stability once more, how do you wanna respond to his outcry? "
+            "description": "Holy Mr. President... He actually did it. Ron Paul has won the 2012 Republican nomination. Joined by Russ Feingold of all people on the RNC stage, he shouts into the mic about finally pulling us out of the overseas wars, correcting the debt, reducing the size of government massively, and fighting to get us to a sense of stability once more. How do you wanna respond to his outcry?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 98,
         "fields": {
-            "description": "So, with the 2 nominee's selected every is watching their screens as you and Paul. some of the most unique figures in American politics duke it out for the White House, moving forward what is to be the general campaign strategy against the crazy Libertarian and the Tea Party movement, which is riding at a all time high thanks' to his nomination?"
+            "description": "So, with the 2 nominees selected, everyone is watching their screens as you and Paul, some of the most unique figures in American politics, duke it out for the White House. Moving forward, what is to be the general campaign strategy against the crazy Libertarian and the Tea Party movement, which is riding at an all-time high thanks to his nomination?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 59,
         "fields": {
-            "description": "As Paul hit's the trail he, in a firestorm, accuses you of vastly overextending the government's authority and utterly ruining the economy and or industrial sector with your buyout and or nationalization of General Motor's, what do you have to say in response? "
+            "description": "As Paul hits the trail, he, in a firestorm, accuses you of vastly overextending the government's authority and utterly ruining the economy and/or industrial sector with your buyout and/or nationalization of General Motors. What do you have to say in response?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 57,
         "fields": {
-            "description": "Your administration, while always seeming like its in the middle of a storm does have some positive's to it, much to the enjoyment of many American people and as many urge you to back up your claims of success, what do you wanna focus on? "
+            "description": "Your administration, while always seeming like it's in the middle of a storm, does have some positives to it, much to the enjoyment of many American people. As many urge you to back up your claims of success, what do you wanna focus on?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 51,
         "fields": {
-            "description": "As of course you take up the main focus of the campaign your VP, Barry, has been itching to get out there on the campaign trail and help shore up support elsewhere as you take up the main fight, while you are set to campaign at a few cities, but also having him on the campaign trail present a united front and helps you where you are unable to go, so, where should Barry go?"
+            "description": "As of course you take up the main focus of the campaign, your VP, Barry, has been itching to get out there on the campaign trail and help shore up support elsewhere as you take up the main fight. You are set to campaign in a few cities, and having him on the campaign trail presents a united front and helps you where you are unable to go. So, where should Barry go?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 44,
         "fields": {
-            "description": "You sit hunched over a table watching Paul try and talk to a crowd of a mess of ideologs residing in New England, it's clear that whatever coalition he had with the Republicans is quickly falling apart, Evangelic Southerners distrust him, business Republicans and more conservative minded voters are wincing, Neo-Conservatives straight up refuse to even look in his direction, as it's clear his audience is collapsing how do you wanna go about this? "
+            "description": "You sit hunched over a table watching Paul try to talk to a crowd of a mess of ideologues residing in New England. It's clear that whatever coalition he had with the Republicans is quickly falling apart. Evangelical Southerners distrust him, business Republicans and more conservative-minded voters are wincing, and Neo-Conservatives straight up refuse to even look in his direction. As it's clear his audience is collapsing, how do you wanna go about this?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 37,
         "fields": {
-            "description": "Well, here you are, in a match up that invokes everything wrong with America's politics in the eyes of the outside world, you have ruthlessly pushed for single debate, that's all you need, just one to nock out this guy playing second fiddle, you're gonna beat him, you are determined, as the moderator begins speaking you zone out, your mind begins turning and you know exactly what you're gonna confront him on"
+            "description": "Well, here you are, in a matchup that invokes everything wrong with America's politics in the eyes of the outside world. You have ruthlessly pushed for a single debate — that's all you need, just one to knock out this guy playing second fiddle. You're gonna beat him; you are determined. As the moderator begins speaking, you zone out, your mind begins turning, and you know exactly what you're gonna confront him on."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 85,
         "fields": {
-            "description": "With the Presidential done, in comes the first and only Vice Presidential debate this cycle, right before election day, how do you want Barry to act?"
+            "description": "With the Presidential done, in comes the first and only Vice Presidential debate this cycle, right before Election Day. How do you want Barry to act?"
         }
     },
     {
@@ -182,7 +182,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1,
         "fields": {
             "question": 1,
-            "description": "You know, the Euro's, at first, i was skeptical, now? Not so much, they are going after some evil people and you know what we do to bad people? We take em out! We are gonna say bye bye bye to Bin Laden soon and so will we to his minions elsewhere!"
+            "description": "You know, the Euros, at first, I was skeptical. Now? Not so much. They are going after some evil people, and you know what we do to bad people? We take 'em out! We are gonna say bye bye bye to bin Laden soon, and so will we to his minions elsewhere!"
         }
     },
     {
@@ -190,7 +190,7 @@ campaignTrail_temp.answers_json = [
         "pk": 2,
         "fields": {
             "question": 1,
-            "description": "I would like to respond here but we have a very delicate situation on our hands! We cant RISK messing up something as we focus on getting rid of a BAD BAD MAN! VERY BAD! SOON TO BE GONE!"
+            "description": "I would like to respond here, but we have a very delicate situation on our hands! We can't RISK messing up something as we focus on getting rid of a BAD, BAD MAN! VERY BAD! SOON TO BE GONE!"
         }
     },
     {
@@ -198,7 +198,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3,
         "fields": {
             "question": 1,
-            "description": "These amazing folks over sea's! Very smart people! I use to have some issues and we still do with some of them, but you know they have gotten smarter recently and we give a big old thank you to them for that! Thank you! Euro's!"
+            "description": "These amazing folks overseas! Very smart people! I used to have some issues—and we still do with some of them — but you know they have gotten smarter recently, and we give a big old thank you to them for that! Thank you, Euros!"
         }
     },
     {
@@ -206,7 +206,7 @@ campaignTrail_temp.answers_json = [
         "pk": 25,
         "fields": {
             "question": 7,
-            "description": "These guy's, their pathetic really, Rand? Just like his loser dad! who totally BOMBED in the 2008 primary! relying on his family name! Political dynasty! We hate those! And now what is he gonna do? Obstruct? Sorry! I still own the Senate! Your not gonna get anything done!"
+            "description": "These guys, they're pathetic, really. Rand? Just like his loser dad, who totally BOMBED in the 2008 primary! Relying on his family name! Political dynasty! We hate those! And now what is he gonna do? Obstruct? Sorry! I still own the Senate! You're not gonna get anything done!"
         }
     },
     {
@@ -214,7 +214,7 @@ campaignTrail_temp.answers_json = [
         "pk": 26,
         "fields": {
             "question": 7,
-            "description": "I mean honesty, these people, horrible horrible, you know what they say? They said - \"Barry was born in Kenya!\", That stuff, it's nasty! They spread falsehoods to make up for their total LACKING policy! That's why i was elected, in a landslide by the way! Since i have the meat and bones!"
+            "description": "I mean honestly, these people— horrible, horrible. You know what they say? They said, \"Barry was born in Kenya!\" That stuff, it's nasty! They spread falsehoods to make up for their total LACKING policy! That's why I was elected, in a landslide by the way! Since I have the meat and bones!"
         }
     },
     {
@@ -222,7 +222,7 @@ campaignTrail_temp.answers_json = [
         "pk": 27,
         "fields": {
             "question": 7,
-            "description": "Being real? We should, ignore them! They are all bark no bite and with the senate under my control we can further the efforts of our Presidency, what are they gonna do anyways? The second they try to pass something I'll tell my goon's to block it! No worries!"
+            "description": "Being real? We should ignore them! They are all bark, no bite, and with the Senate under my control, we can further the efforts of our Presidency. What are they gonna do anyway? The second they try to pass something, I'll tell my goons to block it! No worries!"
         }
     },
     {
@@ -230,7 +230,7 @@ campaignTrail_temp.answers_json = [
         "pk": 28,
         "fields": {
             "question": 7,
-            "description": "Frankly, they are, bottom line, INSANE! They wanna impeach? How well did that work for Little Marco? He's in the big bin after he totally FAILED to win his race! like always! the Loserpublicans wanna blame me and not the HORRIBLE state of the country they left us in!"
+            "description": "Frankly, they are, bottom line, INSANE! They wanna impeach? How well did that work for Little Marco? He's in the big bin after he totally FAILED to win his race! Like always, the Loserpublicans wanna blame me and not the HORRIBLE state of the country they left us in!"
         }
     },
     {
@@ -238,7 +238,7 @@ campaignTrail_temp.answers_json = [
         "pk": 37,
         "fields": {
             "question": 10,
-            "description": "Republicans are CRAZY, they think they can win the southwest! Nobody loves Hispanics more then me! Get me over there and let's show them who's boss!"
+            "description": "Republicans are CRAZY! They think they can win the Southwest! Nobody loves Hispanics more than me! Get me over there and let's show them who's boss!"
         }
     },
     {
@@ -246,7 +246,7 @@ campaignTrail_temp.answers_json = [
         "pk": 38,
         "fields": {
             "question": 10,
-            "description": "This is simple, we need - Our Amazing People! Our workers! Our awesome unions across the southwest! get him over there NOW and lets secure our favorite group of people!"
+            "description": "This is simple, we need— Our Amazing People! Our workers! Our awesome unions across the Southwest! Get him over there NOW and let's secure our favorite group of people!"
         }
     },
     {
@@ -254,7 +254,7 @@ campaignTrail_temp.answers_json = [
         "pk": 39,
         "fields": {
             "question": 10,
-            "description": "Take a page out of Barry's Book! The southeast! These guys, rural Americans, they HATE Paul! Let's go down there and secure some utterly AMAZING states that helped us BIGLY against Romney in 08!"
+            "description": "Take a page out of Barry's book! The Southeast! These guys, rural Americans, they HATE Paul! Let's go down there and secure some utterly AMAZING states that helped us BIGLY against Romney in '08!"
         }
     },
     {
@@ -262,7 +262,7 @@ campaignTrail_temp.answers_json = [
         "pk": 40,
         "fields": {
             "question": 10,
-            "description": "The media, they call me, INSANE! And we are gonna really steal the show! Get me across all the forgotten states, the Clinton blue wall for say! Bill! Amazing Bill! He passed NAFTA and that was a big problem, but besides that, he's great!"
+            "description": "The media, they call me INSANE! And we are gonna really steal the show! Get me across all the forgotten states— the Clinton blue wall, say! Bill! Amazing Bill! He passed NAFTA, and that was a big problem, but besides that, he's great!"
         }
     },
     {
@@ -270,7 +270,7 @@ campaignTrail_temp.answers_json = [
         "pk": 81,
         "fields": {
             "question": 21,
-            "description": "Holy Moly okay, i want you to block off everything so Sneaky Sama cant flee and then you squeeze in like a lemon and make him pop like juice, we are gonna nail this bastard!"
+            "description": "Holy moly, okay, I want you to block off everything so Sneaky Sama can't flee, and then you squeeze in like a lemon and make him pop like juice. We are gonna nail this bastard!"
         }
     },
     {
@@ -278,7 +278,7 @@ campaignTrail_temp.answers_json = [
         "pk": 82,
         "fields": {
             "question": 21,
-            "description": "Bomb the HELL out of that place you hear me? we are gonna flatten every single one of his goons and then ensure he looks like a bad taco bell trip, go and blow him to kingdom come!"
+            "description": "Bomb the HELL out of that place, you hear me? We are gonna flatten every single one of his goons and then ensure he looks like a bad Taco Bell trip. Go and blow him to kingdom come!"
         }
     },
     {
@@ -286,7 +286,7 @@ campaignTrail_temp.answers_json = [
         "pk": 83,
         "fields": {
             "question": 21,
-            "description": "Now now let's not go too extreme, we need to be super duper sneaky and then break in like we are looking for someone, because we are, after that we go in and capture that freak! Dead or Alive!"
+            "description": "Now, now, let's not go too extreme. We need to be super duper sneaky and then break in like we are looking for someone— because we are. After that, we go in and capture that freak! Dead or Alive!"
         }
     },
     {
@@ -294,7 +294,7 @@ campaignTrail_temp.answers_json = [
         "pk": 85,
         "fields": {
             "question": 22,
-            "description": "Gay marriage, I love it! We have equality for every American! This is exactly why i am announcing that the \"Defense of Marriage Act\" or whatever that rubbish is, it is getting repealed! Sorry ReTHUGlicans! We are letting everyone live their best lives!"
+            "description": "Gay marriage, I love it! We have equality for every American! This is exactly why I am announcing that the \"Defense of Marriage Act,\" or whatever that rubbish is, is getting repealed! Sorry, ReTHUGlicans! We are letting everyone live their best lives!"
         }
     },
     {
@@ -302,7 +302,7 @@ campaignTrail_temp.answers_json = [
         "pk": 86,
         "fields": {
             "question": 22,
-            "description": "You know, what i was saying, was true! Truly i mean it! But you know we cannot go too crazy just yet, civil unions, every love's civil unions! Even the Republicans love them! I think this is a good compromise for now until we can do it for REAL!"
+            "description": "You know, what I was saying was true! Truly, I mean it! But you know we cannot go too crazy just yet. Civil unions— everyone loves civil unions! Even the Republicans love them! I think this is a good compromise for now until we can do it for REAL!"
         }
     },
     {
@@ -310,7 +310,7 @@ campaignTrail_temp.answers_json = [
         "pk": 87,
         "fields": {
             "question": 22,
-            "description": "Dont Ask Dont Tell? Horrible piece of legislation by the way! That, it need's to be gutted! Now! We are not in the hooky pooky 90's anymore and it's time we get it repealed, if you love our nation you should be able to serve it regardless!"
+            "description": "Don't Ask, Don't Tell? Horrible piece of legislation, by the way! That— it needs to be gutted! Now! We are not in the hooky pooky '90s anymore, and it's time we get it repealed. If you love our nation, you should be able to serve it regardless!"
         }
     },
     {
@@ -318,7 +318,7 @@ campaignTrail_temp.answers_json = [
         "pk": 88,
         "fields": {
             "question": 22,
-            "description": "Dont say this out loud but so far we are not doing to great, the Republicans in the house would kill me if i came out in favour and probably stonewall any piece of legislation i have left, personally i support them but publicly we should stay more mute"
+            "description": "Don't say this out loud, but so far we are not doing too great. The Republicans in the House would kill me if I came out in favor and probably stonewall any piece of legislation I have left. Personally, I support them, but publicly we should stay more mute."
         }
     },
     {
@@ -326,7 +326,7 @@ campaignTrail_temp.answers_json = [
         "pk": 93,
         "fields": {
             "question": 24,
-            "description": "Not at all! By continuing to invest in amazing green energy plants and moving away from DIRTY COAL, we have allowed ourselves to not be do tied to this whole energy crisis and create hundred of new jobs!"
+            "description": "Not at all! By continuing to invest in amazing green energy plants and moving away from DIRTY COAL, we have allowed ourselves to not be so tied to this whole energy crisis and create hundreds of new jobs!"
         }
     },
     {
@@ -334,7 +334,7 @@ campaignTrail_temp.answers_json = [
         "pk": 94,
         "fields": {
             "question": 24,
-            "description": "Duh! But of course i have been quick not to forget about our amazing coal workers, we are in a transition phase! Nobody gets left behind!"
+            "description": "Duh! But of course I have been quick not to forget about our amazing coal workers. We are in a transition phase! Nobody gets left behind!"
         }
     },
     {
@@ -342,7 +342,7 @@ campaignTrail_temp.answers_json = [
         "pk": 95,
         "fields": {
             "question": 24,
-            "description": "Fossil fuels and coal are the backbone of our energy supply folks! Of course we dont wanna drill like crazy, but we outta take a stand and ensure our amazing workers dont lose their factory jobs!"
+            "description": "Fossil fuels and coal are the backbone of our energy supply, folks! Of course we don't wanna drill like crazy, but we oughta take a stand and ensure our amazing workers don't lose their factory jobs!"
         }
     },
     {
@@ -350,7 +350,7 @@ campaignTrail_temp.answers_json = [
         "pk": 97,
         "fields": {
             "question": 25,
-            "description": "\"It took a Billionaire to tame the Millionaire's\" Is what my base says, sorry folks! But these things are gonna expire! It's time for the rich to pay up instead of piggybacking off of you like the HOG's they are! "
+            "description": "\"It took a billionaire to tame the millionaires\" is what my base says. Sorry, folks! But these things are gonna expire! It's time for the rich to pay up instead of piggybacking off of you like the HOGs they are!"
         }
     },
     {
@@ -358,7 +358,7 @@ campaignTrail_temp.answers_json = [
         "pk": 98,
         "fields": {
             "question": 25,
-            "description": "Might sound strange coming from me but maybe, we should just let them stay for a BIT longer! You know i am a economist! I run hundreds of hundreds of businesses and you know to never do something stupid when your recovering! Well we are recovering, so let's relax for a bit! Just for a tiny bit! "
+            "description": "Might sound strange coming from me, but maybe we should just let them stay for a BIT longer! You know I am an economist! I run hundreds and hundreds of businesses, and you know to never do something stupid when you're recovering! Well, we are recovering, so let's relax for a bit! Just for a tiny bit!"
         }
     },
     {
@@ -366,7 +366,7 @@ campaignTrail_temp.answers_json = [
         "pk": 99,
         "fields": {
             "question": 25,
-            "description": "Frankly maybe it's time to let these stay for a bit longer! Raising the taxes on the rich right now is not the greatest of idea's! I know its a little crazy to hear from me but we have enough craziness going around! We need a break from it all!"
+            "description": "Frankly, maybe it's time to let these stay for a bit longer! Raising the taxes on the rich right now is not the greatest of ideas! I know it's a little crazy to hear from me, but we have enough craziness going around! We need a break from it all!"
         }
     },
     {
@@ -374,7 +374,7 @@ campaignTrail_temp.answers_json = [
         "pk": 117,
         "fields": {
             "question": 30,
-            "description": "You know we should monitor the situation in case anything super big or bad pops up, we don't want another 9/11 on our hands! But other then that we should let things be! We don't do need another Iraq so soon!"
+            "description": "You know, we should monitor the situation in case anything super big or bad pops up — we don't want another 9/11 on our hands! But other than that, we should let things be! We don't need another Iraq so soon!"
         }
     },
     {
@@ -382,7 +382,7 @@ campaignTrail_temp.answers_json = [
         "pk": 118,
         "fields": {
             "question": 30,
-            "description": "I hear some truly bad stuff coming from over there! Like Syria! Bad Bashar really need's to nock it off and allow for more Democracy! We let the people vote, they let me in, but he won't? Why? I dont know! He outta stand down or else he is gonna be in big trouble..."
+            "description": "I hear some truly bad stuff coming from over there! Like Syria! Bad Bashar really needs to knock it off and allow for more democracy! We let the people vote, they let me in, but he won't? Why? I don't know! He oughta stand down, or else he is gonna be in big trouble..."
         }
     },
     {
@@ -390,7 +390,7 @@ campaignTrail_temp.answers_json = [
         "pk": 119,
         "fields": {
             "question": 30,
-            "description": "One thing that keep's getting on my desk is Libya, Barry talks about it, Euro's talk about it, Even Canada talks about it! What's going on there? folk's we are gonna look into this super carefully and super safely! Of course! At the request of my AMAZING advisors! "
+            "description": "One thing that keeps getting on my desk is Libya. Barry talks about it, Euros talk about it, even Canada talks about it! What's going on there? Folks, we are gonna look into this super carefully and super safely! Of course, at the request of my AMAZING advisors!"
         }
     },
     {
@@ -398,7 +398,7 @@ campaignTrail_temp.answers_json = [
         "pk": 120,
         "fields": {
             "question": 30,
-            "description": "Honesty who cares? We are focusing on America First here, not Middle East First! There are some amazing nations in the middle east, but now's not the time to lose sight of things over here!"
+            "description": "Honestly, who cares? We are focusing on America First here, not Middle East First! There are some amazing nations in the Middle East, but now's not the time to lose sight of things over here!"
         }
     },
     {
@@ -406,7 +406,7 @@ campaignTrail_temp.answers_json = [
         "pk": 145,
         "fields": {
             "question": 37,
-            "description": "Crazy Paul! Frankly he HATES Old People! He want's to GUT your social security and Medicare! Not me! I understand the struggles of our amazing old people, our veterans! He hate's them! He want's to see them broke!"
+            "description": "Crazy Paul! Frankly, he HATES old people! He wants to GUT your Social Security and Medicare! Not me! I understand the struggles of our amazing old people, our veterans! He hates them! He wants to see them broke!"
         }
     },
     {
@@ -414,7 +414,7 @@ campaignTrail_temp.answers_json = [
         "pk": 146,
         "fields": {
             "question": 37,
-            "description": "You know, he hates our wonderful trade! He want's to bring back TrashAFTA and gut our labour unions! If there is anything i hate more it is leaving our workers in the dust and trashing the economy with a horrible switch up towards FREE TRAITORS!"
+            "description": "You know, he hates our wonderful trade! He wants to bring back TrashAFTA and gut our labor unions! If there is anything I hate more, it is leaving our workers in the dust and trashing the economy with a horrible switch-up toward FREE TRAITORS!"
         }
     },
     {
@@ -422,7 +422,7 @@ campaignTrail_temp.answers_json = [
         "pk": 147,
         "fields": {
             "question": 37,
-            "description": "Paul hates our allies, Okay? He want's to withdrawal from amazing NATO and despises our efforts to save the peace in Afghanistan and bring Evil Laden to justice, I'm America First, he's isolation first, peace last!"
+            "description": "Paul hates our allies, okay? He wants to withdraw from amazing NATO and despises our efforts to save the peace in Afghanistan and bring Evil Laden to justice. I'm America First; he's isolation first, peace last!"
         }
     },
     {
@@ -430,7 +430,7 @@ campaignTrail_temp.answers_json = [
         "pk": 148,
         "fields": {
             "question": 37,
-            "description": "Paul, he hate's our immigrants! Trying to compromise his stance on it so he can bend the knee to the RADICAL RIGHT! I would never! I greatly stand by our amazing immigrants and help EVERYONE come become a citizen! "
+            "description": "Paul, he hates our immigrants! Trying to compromise his stance on it so he can bend the knee to the RADICAL RIGHT! I would never! I greatly stand by our amazing immigrants and help EVERYONE come and become a citizen!"
         }
     },
     {
@@ -438,7 +438,7 @@ campaignTrail_temp.answers_json = [
         "pk": 157,
         "fields": {
             "question": 40,
-            "description": "As we move forward in our amazing countries history we have to remember those who came before us! Lyndon Johnson! Truman! Humphrey! Truly amazing past Democrats who have shaped our party to this day! Let us carry that torch forward!"
+            "description": "As we move forward in our amazing country's history, we have to remember those who came before us! Lyndon Johnson! Truman! Humphrey! Truly amazing past Democrats who have shaped our party to this day! Let us carry that torch forward!"
         }
     },
     {
@@ -446,7 +446,7 @@ campaignTrail_temp.answers_json = [
         "pk": 158,
         "fields": {
             "question": 40,
-            "description": "I wanna highlight my amazing Vice President! Barack Obama! He won big leagues in 04, put up a close fight in 08 and is now joining me for the ride once again on the big 12! The Change Maker! History Maker! I'm very proud of him!"
+            "description": "I wanna highlight my amazing Vice President! Barack Obama! He won big leagues in '04, put up a close fight in '08, and is now joining me for the ride once again on the big '12! The Change Maker! History Maker! I'm very proud of him!"
         }
     },
     {
@@ -454,7 +454,7 @@ campaignTrail_temp.answers_json = [
         "pk": 159,
         "fields": {
             "question": 40,
-            "description": "Take a look back! Just 4 years ago we were in the worst economic slump ever! Our allies hated us! We were spending trillions on overseas wars! Now here we are! My Presidency has been nothing but a MASSIVE improvement over the last few year's!"
+            "description": "Take a look back! Just 4 years ago, we were in the worst economic slump ever! Our allies hated us! We were spending trillions on overseas wars! Now here we are! My Presidency has been nothing but a MASSIVE improvement over the last few years!"
         }
     },
     {
@@ -462,7 +462,7 @@ campaignTrail_temp.answers_json = [
         "pk": 160,
         "fields": {
             "question": 40,
-            "description": "It's time to look to the future of our nation! We have a awesome 4 year's ahead of us as we continue to push for progressivism! Safety on the world stage and the advancement of workers rights regardless of background! I am very proud of my record!"
+            "description": "It's time to look to the future of our nation! We have an awesome 4 years ahead of us as we continue to push for progressivism, safety on the world stage, and the advancement of workers' rights regardless of background! I am very proud of my record!"
         }
     },
     {
@@ -470,7 +470,7 @@ campaignTrail_temp.answers_json = [
         "pk": 161,
         "fields": {
             "question": 41,
-            "description": "Frankly it would be MASSIVELY irresponsible for us to withdraw as the nation is at a stage of a tense stand off! You know we gotta keep watch over this dirty wall street sector to ensure they don't mess up like in 08! Horrible mess! Never happening again!"
+            "description": "Frankly, it would be MASSIVELY irresponsible for us to withdraw as the nation is at a stage of a tense standoff! You know we gotta keep watch over this dirty Wall Street sector to ensure they don't mess up like in '08! Horrible mess! Never happening again!"
         }
     },
     {
@@ -478,7 +478,7 @@ campaignTrail_temp.answers_json = [
         "pk": 162,
         "fields": {
             "question": 41,
-            "description": "Maybe so, you know the PATRIOT act? Big Rubbish! Which is why I am letting it expire if it has not already! No more spying! More buying with our amazing economy! See? It has a nice ring! It fits extremely well!"
+            "description": "Maybe so. You know the PATRIOT Act? Big rubbish! Which is why I am letting it expire if it has not already! No more spying! More buying with our amazing economy! See? It has a nice ring! It fits extremely well!"
         }
     },
     {
@@ -486,7 +486,7 @@ campaignTrail_temp.answers_json = [
         "pk": 163,
         "fields": {
             "question": 41,
-            "description": "Meh, just let the GOP continue the infighting! The more they sit in a pot of their own stew the better!"
+            "description": "Meh, just let the GOP continue the infighting! The more they sit in a pot of their own stew, the better!"
         }
     },
     {
@@ -494,7 +494,7 @@ campaignTrail_temp.answers_json = [
         "pk": 165,
         "fields": {
             "question": 42,
-            "description": "Hold on, how many illegals are living in this country? Sorry! But some of these folk's need to get out! now do not get me wrong we do not wanna deport anyone of the wrong color but some of these illegals, they're stealing our job's! We have to care for our workers and help enforce our border's! "
+            "description": "Hold on, how many illegals are living in this country? Sorry! But some of these folks need to get out! Now, do not get me wrong, we do not wanna deport anyone of the wrong color, but some of these illegals, they're stealing our jobs! We have to care for our workers and help enforce our borders!"
         }
     },
     {
@@ -502,7 +502,7 @@ campaignTrail_temp.answers_json = [
         "pk": 167,
         "fields": {
             "question": 42,
-            "description": "The Republicans, THEY HATE OUR PEOPLE! I mean, i have done so much to assist these people, poor, poor migrants coming for a better future, dreamer's, asylum seekers, these guy's, they hate our amazing people! Not me! I allow them to find a better path forward and a safe, secure home here!"
+            "description": "The Republicans, THEY HATE OUR PEOPLE! I mean, I have done so much to assist these people — poor, poor migrants coming for a better future, Dreamers, asylum seekers. These guys, they hate our amazing people! Not me! I allow them to find a better path forward and a safe, secure home here!"
         }
     },
     {
@@ -510,7 +510,7 @@ campaignTrail_temp.answers_json = [
         "pk": 168,
         "fields": {
             "question": 42,
-            "description": "Frankly, why do i need to speak on this stuff? We are already working on fixing the Immigration issue and we can focus on the other business going on like our resurging job market which the FAKE NEWS would rather ignore! Sad!"
+            "description": "Frankly, why do I need to speak on this stuff? We are already working on fixing the immigration issue, and we can focus on the other business going on, like our resurging job market, which the FAKE NEWS would rather ignore! Sad!"
         }
     },
     {
@@ -518,7 +518,7 @@ campaignTrail_temp.answers_json = [
         "pk": 173,
         "fields": {
             "question": 44,
-            "description": "Truly, this is just great for us, we can sit here with a utterly unified base behind us and let them infight, no need to change horses when your in the mainstream! "
+            "description": "Truly, this is just great for us. We can sit here with an utterly unified base behind us and let them infight. No need to change horses when you're in the mainstream!"
         }
     },
     {
@@ -526,7 +526,7 @@ campaignTrail_temp.answers_json = [
         "pk": 174,
         "fields": {
             "question": 44,
-            "description": "You know, maybe we can reach out to some of these more foreign policy minded voters, maybe even, perhaps, NeoCon's? We have made great strides over sea's, like taking out evil Ghaddafi! Or..  however you spell his name"
+            "description": "You know, maybe we can reach out to some of these more foreign-policy-minded voters— maybe even, perhaps, NeoCons? We have made great strides overseas, like taking out evil Gaddafi! Or... however you spell his name."
         }
     },
     {
@@ -534,7 +534,7 @@ campaignTrail_temp.answers_json = [
         "pk": 175,
         "fields": {
             "question": 44,
-            "description": "Hmm, it's funny Paul is trying so hard to win the business vote, I say, let's go, we can easily lock in the small business folks, we got their workers! Now let's get their CEO's! The economists, Business folks, they love me!"
+            "description": "Hmm, it's funny Paul is trying so hard to win the business vote. I say, let's go—we can easily lock in the small business folks. We got their workers! Now let's get their CEOs! The economists, business folks, they love me!"
         }
     },
     {
@@ -542,7 +542,7 @@ campaignTrail_temp.answers_json = [
         "pk": 176,
         "fields": {
             "question": 44,
-            "description": "So Libby Ronny think's he can win the north? Well he has a second thing coming! Let's meet with some more Liberal Republicans, Rockefeller types, their gonna love us and what we have done to advance common rights!"
+            "description": "So Libby Ronny thinks he can win the North? Well, he has another thing coming! Let's meet with some more liberal Republicans, Rockefeller types. They're gonna love us and what we have done to advance common rights!"
         }
     },
     {
@@ -550,7 +550,7 @@ campaignTrail_temp.answers_json = [
         "pk": 179,
         "fields": {
             "question": 46,
-            "description": "Oh - Well uh, Cool I guess? Let's just continue with the campaign"
+            "description": "Oh— well, uh, cool I guess? Let's just continue with the campaign."
         }
     },
     {
@@ -558,7 +558,7 @@ campaignTrail_temp.answers_json = [
         "pk": 196,
         "fields": {
             "question": 51,
-            "description": "You know, he should hit home! He is loved in Illinois and he could really extend his appeal to others in Iowa, Missouri and Indiana, these states, very close states we won in 08 - we can win again and really put Paul in his place!"
+            "description": "You know, he should hit home! He is loved in Illinois, and he could really extend his appeal to others in Iowa, Missouri, and Indiana. These states — very close states we won in '08 — we can win again and really put Paul in his place!"
         }
     },
     {
@@ -566,7 +566,7 @@ campaignTrail_temp.answers_json = [
         "pk": 197,
         "fields": {
             "question": 51,
-            "description": "Down south he has a great shot! Virginia, North Carolina, Georgia, Florida! Great states! He can easily help our support down there and turnout hundreds of people down there, without a doubt, we have a amazing opportunity on our hands! "
+            "description": "Down South, he has a great shot! Virginia, North Carolina, Georgia, Florida! Great states! He can easily help our support down there and turn out hundreds of people down there. Without a doubt, we have an amazing opportunity on our hands!"
         }
     },
     {
@@ -574,7 +574,7 @@ campaignTrail_temp.answers_json = [
         "pk": 198,
         "fields": {
             "question": 51,
-            "description": "Hit em where it hurts! The Southwest! Insane Paul thinks he can flip the region like Bush but fails to realize that my approvals with Hispanics are MASSIVE! Show em' Boss Barry will CRUSH him!"
+            "description": "Hit 'em where it hurts! The Southwest! Insane Paul thinks he can flip the region like Bush, but fails to realize that my approvals with Hispanics are MASSIVE! Show 'em Boss Barry will CRUSH him!"
         }
     },
     {
@@ -582,7 +582,7 @@ campaignTrail_temp.answers_json = [
         "pk": 213,
         "fields": {
             "question": 57,
-            "description": "Look, not everything is so bad! Ever since we got into power the economy has been slowly improving and we avoided protecting those who made bad bets, forcing them to be accountable for their own actions! People first, Not Corporations!"
+            "description": "Look, not everything is so bad! Ever since we got into power, the economy has been slowly improving, and we avoided protecting those who made bad bets, forcing them to be accountable for their own actions! People first, not corporations!"
         }
     },
     {
@@ -590,7 +590,7 @@ campaignTrail_temp.answers_json = [
         "pk": 214,
         "fields": {
             "question": 57,
-            "description": "Barry - Great man! Helped us massively with dealing with our healthcare effort! With his work throughout congress we have whipped our truly horrible healthcare killers into being forced to take care of everyone! Progress!"
+            "description": "Barry, great man! Helped us massively with dealing with our healthcare effort! With his work throughout Congress, we have whipped our truly horrible healthcare killers into being forced to take care of everyone! Progress!"
         }
     },
     {
@@ -598,7 +598,7 @@ campaignTrail_temp.answers_json = [
         "pk": 215,
         "fields": {
             "question": 57,
-            "description": "We have taken massive strides on repairing our image on the world stage, you know, Clinton did this extremely well, I feel as if, so did i! working with the UN, helping Haiti and the Caribbean, all of which, I am very proud "
+            "description": "We have taken massive strides in repairing our image on the world stage. You know, Clinton did this extremely well; I feel as if so did I! Working with the UN, helping Haiti and the Caribbean, all of which I am very proud."
         }
     },
     {
@@ -606,7 +606,7 @@ campaignTrail_temp.answers_json = [
         "pk": 216,
         "fields": {
             "question": 57,
-            "description": "Our fight for trade has been incredibly well fought, we have gotten many, wonderful exports in our trade deal's while getting rid of very bad, very not so nice one's like NAFTA, the regular worker is doing truly great!"
+            "description": "Our fight for trade has been incredibly well fought. We have gotten many wonderful exports in our trade deals while getting rid of very bad, very not-so-nice ones like NAFTA. The regular worker is doing truly great!"
         }
     },
     {
@@ -614,7 +614,7 @@ campaignTrail_temp.answers_json = [
         "pk": 221,
         "fields": {
             "question": 59,
-            "description": "Oh he want's to play that card now? This guy, not to mention his LOSER movement completely REFUSE to repeal the PATRIOT act when given the chance! I let it stay for now since i had other business but if he want's to run his mouth off about it, go ahead Paul, prove me wrong! Present a motion to repeal it now!"
+            "description": "Oh, he wants to play that card now? This guy, not to mention his LOSER movement, completely REFUSES to repeal the PATRIOT Act when given the chance! I let it stay for now since I had other business, but if he wants to run his mouth off about it, go ahead, Paul, prove me wrong! Present a motion to repeal it now!"
         }
     },
     {
@@ -622,7 +622,7 @@ campaignTrail_temp.answers_json = [
         "pk": 222,
         "fields": {
             "question": 59,
-            "description": "You know we completely, #BAILEDOUT our workers with a amazing stimulus package which regardless of what LOSER Ronny would have you believe, actually benefitted us long term wise! Go to the Rust Belt, Ron! Ask them about what they think!"
+            "description": "You know we completely #BAILEDOUT our workers with an amazing stimulus package, which, regardless of what LOSER Ronny would have you believe, actually benefited us long-term-wise! Go to the Rust Belt, Ron! Ask them about what they think!"
         }
     },
     {
@@ -630,7 +630,7 @@ campaignTrail_temp.answers_json = [
         "pk": 223,
         "fields": {
             "question": 59,
-            "description": "The THUGS that have taken over the GOP have lost their minds! THEY HATE OUR INDUSTRY! OUR JOBS! I HAVE BROUGHT BACK SO MANY JOBS THROUGH GETTING RID OF UNFAIR NAFTA AND RECENTERING OUR INDUSTRY! "
+            "description": "The THUGS that have taken over the GOP have lost their minds! THEY HATE OUR INDUSTRY! OUR JOBS! I HAVE BROUGHT BACK SO MANY JOBS THROUGH GETTING RID OF UNFAIR NAFTA AND RECENTERING OUR INDUSTRY!"
         }
     },
     {
@@ -638,7 +638,7 @@ campaignTrail_temp.answers_json = [
         "pk": 229,
         "fields": {
             "question": 62,
-            "description": "Who is this guy? Huntsman? More like BLOWSMAN! His campaign suck's so hard he's polling behind Jeb! This is the same guy who ruined amazing Florida by the way and Blowsman is somehow doing worse! Come face me in the general Blowsman and you are gonna get BLOWN AWAY!"
+            "description": "Who is this guy? Huntsman? More like BLOWSMAN! His campaign sucks so hard he's polling behind Jeb! This is the same guy who ruined amazing Florida, by the way, and Blowsman is somehow doing worse! Come face me in the general, Blowsman, and you are gonna get BLOWN AWAY!"
         }
     },
     {
@@ -646,7 +646,7 @@ campaignTrail_temp.answers_json = [
         "pk": 230,
         "fields": {
             "question": 62,
-            "description": "Not really, as much as i love to smack talk there is nothing more those LOSERS would like then me putting them all over TV!"
+            "description": "Not really. As much as I love to smack talk, there is nothing more those LOSERS would like than me putting them all over TV!"
         }
     },
     {
@@ -654,7 +654,7 @@ campaignTrail_temp.answers_json = [
         "pk": 286,
         "fields": {
             "question": 80,
-            "description": "Well folks! Goofy Gadhafi has reached the end of his time! Today we are gonna be working with our amazing allies to take him up to task once and for all and finally put to end this evil man who think's its okay to bomb our civilians! But i say! No More! It's time we end this and his chances of doing this ANYMORE! ONCE AND FOR ALL!"
+            "description": "Well, folks! Goofy Gaddafi has reached the end of his time! Today we are gonna be working with our amazing allies to take him to task once and for all and finally put an end to this evil man who thinks it's okay to bomb our civilians! But I say, No More! It's time we end this and his chances of doing this ANYMORE! ONCE AND FOR ALL!"
         }
     },
     {
@@ -662,7 +662,7 @@ campaignTrail_temp.answers_json = [
         "pk": 304,
         "fields": {
             "question": 85,
-            "description": "Frankly, he should just be himself, talk about change, play up that Obama charm and hammer home the good stuff we have done"
+            "description": "Frankly, he should just be himself — talk about change, play up that Obama charm, and hammer home the good stuff we have done."
         }
     },
     {
@@ -670,7 +670,7 @@ campaignTrail_temp.answers_json = [
         "pk": 305,
         "fields": {
             "question": 85,
-            "description": "Barry should go all in! Play up the talk about Hope! Change! Worked for Clinton! Now it should work for him as well! Hammer Feingold over his TOTAL flipflopping and backing of someone who truly betrays the \"progressive\" idea's he fights for!"
+            "description": "Barry should go all in! Play up the talk about Hope! Change! Worked for Clinton! Now it should work for him as well! Hammer Feingold over his TOTAL flip-flopping and backing of someone who truly betrays the \"progressive\" ideas he fights for!"
         }
     },
     {
@@ -678,7 +678,7 @@ campaignTrail_temp.answers_json = [
         "pk": 330,
         "fields": {
             "question": 93,
-            "description": "You know what people would love? a extension of MY healthcare plan! Barry is recommending some stuff that i like to hear! letting your kids stay on the plan, taking care of the sick, music to my ears! get him to whip up a extension to TrumpCare! we will call it \"TrumpCare+\"! "
+            "description": "You know what people would love? An extension of MY healthcare plan! Barry is recommending some stuff that I like to hear — letting your kids stay on the plan, taking care of the sick, music to my ears! Get him to whip up an extension to TrumpCare! We will call it \"TrumpCare+\"!"
         }
     },
     {
@@ -686,7 +686,7 @@ campaignTrail_temp.answers_json = [
         "pk": 331,
         "fields": {
             "question": 93,
-            "description": "You hear what some of these wild Republicans are preposing? TPP? what a utter joke! and we are gonna turn these guys into the clowns! i want my guys to slam down this thing before it can even be born! get em to tell em that they better not try this or else its gonna get nuked from high heavens!"
+            "description": "You hear what some of these wild Republicans are proposing? TPP? What an utter joke! And we are gonna turn these guys into clowns! I want my guys to slam down this thing before it can even be born! Get 'em to tell 'em that they better not try this, or else it's gonna get nuked from high heavens!"
         }
     },
     {
@@ -694,7 +694,7 @@ campaignTrail_temp.answers_json = [
         "pk": 332,
         "fields": {
             "question": 93,
-            "description": "I mean really, do i have to tell them what to do? i mean these guys get me, they are just like me! they know how to be me without... being me! they will know what to do, let them figure this stuff out on their own and if they like or dislike something, its probably since i would feel the same!"
+            "description": "I mean really, do I have to tell them what to do? I mean these guys get me, they are just like me! They know how to be me without... being me! They will know what to do. Let them figure this stuff out on their own, and if they like or dislike something, it's probably since I would feel the same!"
         }
     },
     {
@@ -702,7 +702,7 @@ campaignTrail_temp.answers_json = [
         "pk": 333,
         "fields": {
             "question": 93,
-            "description": "You know? who doesn't love unity! i love unity, they love unity, let's bring out the big B, Bipartisanship! You think i would hate the GOP, they hate me after all, they call me a \"populistic demon\"! But i am willing to extend a olive branch, let's set up a meeting, i hear Boner has some interesting idea's in regards to tax!"
+            "description": "You know, who doesn't love unity? I love unity, they love unity, let's bring out the big B, bipartisanship! You'd think I would hate the GOP; they hate me after all, they call me a \"populistic demon\"! But I am willing to extend an olive branch. Let's set up a meeting — I hear Boner has some interesting ideas in regards to tax!"
         }
     },
     {
@@ -710,7 +710,7 @@ campaignTrail_temp.answers_json = [
         "pk": 343,
         "fields": {
             "question": 97,
-            "description": "Libby Ronny! What a funny nickname for such a joke of a person! He's all \"oh we are gonna end the swamp\", when he IS the swamp! Been in government longer then i can remember and ran for President already! Which by the way! TOTALLY BOMBED! Unlike mine! And his VP? Feingold? I worked with this guy! I campaign with him! We use to be such good bud's! I was so nice and look what their doing to me! Traitors of MAGA Movement! Unlike Barry! One of our most loyal, bravest soldiers! But they hate him! They think he was born in Kenya! Sad! "
+            "description": "Libby Ronny! What a funny nickname for such a joke of a person! He's all \"oh, we are gonna end the swamp,\" when he IS the swamp! Been in government longer than I can remember and ran for President already! Which, by the way, TOTALLY BOMBED! Unlike mine! And his VP? Feingold? I worked with this guy! I campaigned with him! We used to be such good buds! I was so nice, and look what they're doing to me! Traitors of the MAGA Movement! Unlike Barry, one of our most loyal, bravest soldiers! But they hate him! They think he was born in Kenya! Sad!"
         }
     },
     {
@@ -718,7 +718,7 @@ campaignTrail_temp.answers_json = [
         "pk": 346,
         "fields": {
             "question": 98,
-            "description": "Paul, his campaign is already collapsing! So we have a great chance to go positive this cycle! We saved the economy! Our workers! Got Bin Laden! Fixed our international standing! And are on track to win a great comeback victory in 2012!"
+            "description": "Paul— his campaign is already collapsing! So we have a great chance to go positive this cycle! We saved the economy! Our workers! Got bin Laden! Fixed our international standing! And are on track to win a great comeback victory in 2012!"
         }
     },
     {
@@ -726,7 +726,7 @@ campaignTrail_temp.answers_json = [
         "pk": 347,
         "fields": {
             "question": 98,
-            "description": "Paul, I'm already beating him, look at the polls, he is getting completed murdered and he knows it! Contrast his collapsing party with me meeting with hundreds of Democratic insiders or ! We need to present a united front!"
+            "description": "Paul— I'm already beating him. Look at the polls, he is getting completely murdered and he knows it! Contrast his collapsing party with me meeting with hundreds of Democratic insiders! We need to present a united front!"
         }
     },
     {
@@ -734,7 +734,7 @@ campaignTrail_temp.answers_json = [
         "pk": 348,
         "fields": {
             "question": 98,
-            "description": "Ramp up the attack's! People, They love them! They can't get enough! So let's give them what they want! This guy! He hates our workers! Want's to expand unfair trade and totally RUIN the economy! Not Us! True Patriots are gonna SAVE this nation!"
+            "description": "Ramp up the attacks! People, they love them! They can't get enough! So let's give them what they want! This guy! He hates our workers! Wants to expand unfair trade and totally RUIN the economy! Not us! True patriots are gonna SAVE this nation!"
         }
     },
     {
@@ -742,7 +742,7 @@ campaignTrail_temp.answers_json = [
         "pk": 395,
         "fields": {
             "question": 114,
-            "description": "You really wanna talk about the debt? Who was a great debt cutter? Clinton, that guy, i liked him a lot! Not NAFTA! Bad stuff! But he almost made us debt free! But no no these guy's had to elect that GOBLIN to the senate all because, what? Clinton was doing his job? Shameful! "
+            "description": "You really wanna talk about the debt? Who was a great debt cutter? Clinton— that guy, I liked him a lot! Not NAFTA! Bad stuff! But he almost made us debt-free! But no, no, these guys had to elect that GOBLIN to the Senate all because, what? Clinton was doing his job? Shameful!"
         }
     },
     {
@@ -750,7 +750,7 @@ campaignTrail_temp.answers_json = [
         "pk": 396,
         "fields": {
             "question": 114,
-            "description": "You heard it here folks! the Republicans HATE our workers! You know my stimulus, one of the best, was directed at saving the average American from wall streets incompetence! And we built off of that by helping withdraw from the crooked NAFTA! But they love that stuff! Not me! I love our WORKERS!"
+            "description": "You heard it here, folks! The Republicans HATE our workers! You know my stimulus, one of the best, was directed at saving the average American from Wall Street's incompetence! And we built off of that by helping withdraw from the crooked NAFTA! But they love that stuff! Not me! I love our WORKERS!"
         }
     },
     {
@@ -758,7 +758,7 @@ campaignTrail_temp.answers_json = [
         "pk": 397,
         "fields": {
             "question": 114,
-            "description": "Then why did you elect Romney? Hmm? That snob was so focused on bailing out the banks that he put our people to the side! You elected this \"High and mighty\" Banker to challenge me and are getting upset since i put our people first and not selling ourselves out! "
+            "description": "Then why did you elect Romney? Hmm? That snob was so focused on bailing out the banks that he put our people to the side! You elected this \"high and mighty\" banker to challenge me, and are getting upset since I put our people first and am not selling ourselves out!"
         }
     },
     {
@@ -766,7 +766,7 @@ campaignTrail_temp.answers_json = [
         "pk": 726,
         "fields": {
             "question": 130,
-            "description": "The Republicans, okay, I'm beating them, remember back in 2006 when we took back both chambers when faced with some truly forgettable people like, DeWine? yeah, now who do we have? more of the same, does anyone know who \"Boozman\" is? exactly, lets ignore these nobodies! "
+            "description": "The Republicans— okay, I'm beating them. Remember back in 2006 when we took back both chambers when faced with some truly forgettable people like DeWine? Yeah, now who do we have? More of the same. Does anyone know who \"Boozman\" is? Exactly, let's ignore these nobodies!"
         }
     },
     {
@@ -774,7 +774,7 @@ campaignTrail_temp.answers_json = [
         "pk": 727,
         "fields": {
             "question": 130,
-            "description": "We should do some classic unity! everyone loves unity! get me in the boat with some of these Democrats, like Reid or Sestak! i like these guy's, tough as nails, get me on the campaign trail with these guys, we are gonna nock it out the park, Bigly!"
+            "description": "We should do some classic unity! Everyone loves unity! Get me in the boat with some of these Democrats, like Reid or Sestak! I like these guys, tough as nails. Get me on the campaign trail with these guys—we are gonna knock it out of the park, bigly!"
         }
     },
     {
@@ -782,7 +782,7 @@ campaignTrail_temp.answers_json = [
         "pk": 728,
         "fields": {
             "question": 130,
-            "description": "Nobody knows how to lob bombs like me! we are gonna bomb these Loserpublicans! Rubio, i mean, this guy is as bland as butter! Vitter? He look's like a uglier William Shatner! and of course McLame! This guy, FAKE WAR HERO! Is really trying to hold onto his seat? he is losing big time to true patriot Glassman!"
+            "description": "Nobody knows how to lob bombs like me! We are gonna bomb these Loserpublicans! Rubio— I mean, this guy is as bland as butter! Vitter? He looks like an uglier William Shatner! And of course McLame! This guy, FAKE WAR HERO, is really trying to hold onto his seat? He is losing big time to true patriot Glassman!"
         }
     },
     {
@@ -790,7 +790,7 @@ campaignTrail_temp.answers_json = [
         "pk": 729,
         "fields": {
             "question": 130,
-            "description": "Might be a little wild to hear from me, but what if we just dont intervene! i mean we should let these guys CAMPAIGN for their OWN races instead of making it looking like their campaigning for me! they can do this effectively! "
+            "description": "Might be a little wild to hear from me, but what if we just don't intervene? I mean, we should let these guys CAMPAIGN for their OWN races instead of making it look like they're campaigning for me! They can do this effectively!"
         }
     },
     {
@@ -798,7 +798,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1449,
         "fields": {
             "question": 62,
-            "description": "Paul, this guy, total FRAUD by the way! He want's to destroy our economy and rip off all of our neighbors with the WORST trade deals you can think of! No wait! You CANT even imagine how bad their gonna be! Truly he is one of the worst candidates to ever run! Sad!"
+            "description": "Paul, this guy— total FRAUD, by the way! He wants to destroy our economy and rip off all of our neighbors with the WORST trade deals you can think of! No, wait! You CAN'T even imagine how bad they're gonna be! Truly, he is one of the worst candidates to ever run! Sad!"
         }
     },
     {
@@ -806,7 +806,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1450,
         "fields": {
             "question": 62,
-            "description": "Who's that ugly mushroom? Oh yeah, Santorum! The border freak who hates the AMAZING progressive legislation we have passed! You hear this Newsom? He is gonna rip up your ability to allow people to marry each other! Like a loser!"
+            "description": "Who's that ugly mushroom? Oh yeah, Santorum! The border freak who hates the AMAZING progressive legislation we have passed! You hear this, Newsom? He is gonna rip up your ability to allow people to marry each other! Like a loser!"
         }
     }
 ];
@@ -10531,7 +10531,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 25,
             "candidate": 16,
-            "answer_feedback": "Directing confronting them like this is quite the ballsy move as you pretty much threaten a government shutdown, where nobody get's along and nothing get's passed, the media is shocked, but your base, seeing that your willing to go this far for what you believe takes it as a sign that you are one of them"
+            "answer_feedback": "Directly confronting them like this is quite the ballsy move, as you pretty much threaten a government shutdown, where nobody gets along and nothing gets passed. The media is shocked, but your base, seeing that you're willing to go this far for what you believe, takes it as a sign that you are one of them."
         }
     },
     {
@@ -10540,7 +10540,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 27,
             "candidate": 16,
-            "answer_feedback": "They continue to take your ignoring as a sign of you hoping that if you don't see it goes away, the drums of the GOP are getting louder and louder, even if your instincts are right "
+            "answer_feedback": "They continue to take your ignoring them as a sign of you hoping that if you don't see it, it goes away. The drums of the GOP are getting louder and louder, even if your instincts are right."
         }
     },
     {
@@ -10549,7 +10549,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 28,
             "candidate": 16,
-            "answer_feedback": "Your quip about Rubio is pretty funny i wont lie, even Karl Rove cracks a smile at it, although hitting on impeachment is a double edged sword as you energize the idea of you getting impeached, since you sound scared of getting impeached, but realistically there is not a chance in hell it actually passes"
+            "answer_feedback": "Your quip about Rubio is pretty funny, I won't lie — even Karl Rove cracks a smile at it. Although hitting on impeachment is a double-edged sword, as you energize the idea of you getting impeached since you sound scared of getting impeached, realistically there is not a chance in hell it actually passes."
         }
     },
     {
@@ -10558,7 +10558,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 85,
             "candidate": 16,
-            "answer_feedback": "Your answer has fired up the liberal's and most of the Democratic party this year as a progressive milestone is reached, You will 100% help bolster turnout in key states this fall while also rallying progressives behind you"
+            "answer_feedback": "Your answer has fired up the liberals and most of the Democratic Party this year as a progressive milestone is reached. You will 100% help bolster turnout in key states this fall while also rallying progressives behind you."
         }
     },
     {
@@ -10567,7 +10567,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 86,
             "candidate": 16,
-            "answer_feedback": "A very safe response and one that especially goes over well with conservative's, although the core base, and the now very progressive's are upset"
+            "answer_feedback": "A very safe response, and one that especially goes over well with conservatives, although the core base and the now very progressive voters are upset."
         }
     },
     {
@@ -10576,7 +10576,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 87,
             "candidate": 16,
-            "answer_feedback": "This is a incredible let down to your more progressive base who wanted you to fight harder, at least in terms of the media, nobody really care's besides Buchanan"
+            "answer_feedback": "This is an incredible letdown to your more progressive base, who wanted you to fight harder. At least in terms of the media, nobody really cares besides Buchanan."
         }
     },
     {
@@ -10585,7 +10585,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 88,
             "candidate": 16,
-            "answer_feedback": "This works fine until a audio clip of you saying this gets leaked by a staffer, democrats are pissed and Gingrich even quips on Fox saying \"Trump is the new Kerry\""
+            "answer_feedback": "This works fine until an audio clip of you saying this gets leaked by a staffer. Democrats are pissed, and Gingrich even quips on Fox, saying, \"Trump is the new Kerry.\""
         }
     },
     {
@@ -10594,7 +10594,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 95,
             "candidate": 16,
-            "answer_feedback": "This response is a little disappointing to environmentalist Democrats and especially progressive bemoan this response, but you draw the eye of people in Virginia and Kentucky "
+            "answer_feedback": "This response is a little disappointing to environmentalist Democrats, and especially progressives bemoan this response, but you draw the eye of people in Virginia and Kentucky."
         }
     },
     {
@@ -10603,7 +10603,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 97,
             "candidate": 16,
-            "answer_feedback": "Moderates are incredibly uneasy and the GOP is not a fan, but your base and most of the public gets behind it"
+            "answer_feedback": "Moderates are incredibly uneasy and the GOP is not a fan, but your base and most of the public get behind it."
         }
     },
     {
@@ -10612,7 +10612,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 98,
             "candidate": 16,
-            "answer_feedback": "Nothing wrong but nothing really ground breaking, as the saying goes no pain no gain"
+            "answer_feedback": "Nothing wrong, but nothing really groundbreaking. As the saying goes, no pain, no gain."
         }
     },
     {
@@ -10621,7 +10621,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 99,
             "candidate": 16,
-            "answer_feedback": "Sadly for you, \"giving tax breaks for the rich\" is not something that your progressive and or leftist platform enjoys all that much"
+            "answer_feedback": "Sadly for you, \"giving tax breaks for the rich\" is not something that your progressive and/or leftist platform enjoys all that much."
         }
     },
     {
@@ -10630,7 +10630,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 165,
             "candidate": 16,
-            "answer_feedback": "Trying to frame this as protection of American job's is quite the Nativist argument that gets minimal poll bumps in the rust belt, what you DO get is a poll drop with almost everyone on your leftist coalition   "
+            "answer_feedback": "Trying to frame this as protection of American jobs is quite the nativist argument that gets minimal poll bumps in the Rust Belt. What you DO get is a poll drop with almost everyone in your leftist coalition."
         }
     },
     {
@@ -10639,7 +10639,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 167,
             "candidate": 16,
-            "answer_feedback": "Way to stick up for your policies! Framing the argument as a more emotional one is a decent move especially since it helps to appeal to Hispanic majority populations in the southwest, good move"
+            "answer_feedback": "Way to stick up for your policies! Framing the argument as a more emotional one is a decent move, especially since it helps to appeal to Hispanic-majority populations in the Southwest. Good move."
         }
     },
     {
@@ -10648,7 +10648,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 168,
             "candidate": 16,
-            "answer_feedback": "Many are questioning you choice to simply ignore the GOP as the find a new issue to hammer, but many do take notes of the stabilizing rust belt "
+            "answer_feedback": "Many are questioning your choice to simply ignore the GOP as they find a new issue to hammer, but many do take note of the stabilizing Rust Belt."
         }
     },
     {
@@ -10657,7 +10657,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 330,
             "candidate": 16,
-            "answer_feedback": "Barry works his magic around congress, using most of what he was planning for his own HealthCare plan \"Obamacare\" and adding it to yours's, Democrats in the senate are giddy and the plan enjoys wide bipartisan support, it passes and you see a decently sized boost, good call"
+            "answer_feedback": "Barry works his magic around Congress, using most of what he was planning for his own healthcare plan, \"Obamacare,\" and adding it to yours. Democrats in the Senate are giddy, and the plan enjoys wide bipartisan support. It passes, and you see a decently sized boost. Good call."
         }
     },
     {
@@ -10666,7 +10666,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 331,
             "candidate": 16,
-            "answer_feedback": "Well you certainly are locking down the rust belt this season, the idea of a \"Trans Pacific Pipeline\" is passed around congress until word gets around that it would be killed in the senate, the GOP further rages at their lack to pass anything major "
+            "answer_feedback": "Well, you certainly are locking down the Rust Belt this season. The idea of a \"Trans-Pacific Pipeline\" is passed around Congress until word gets around that it would be killed in the Senate. The GOP further rages at their inability to pass anything major."
         }
     },
     {
@@ -10675,7 +10675,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 332,
             "candidate": 16,
-            "answer_feedback": "Some non-interventionism is good, but c'mon dude, this is serious missed opportunity here, you nor lose nor gain anything at a time when your base wants action, wimp"
+            "answer_feedback": "Some non-interventionism is good, but c'mon dude, this is a serious missed opportunity here. You neither lose nor gain anything at a time when your base wants action. Wimp."
         }
     },
     {
@@ -10684,7 +10684,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 333,
             "candidate": 16,
-            "answer_feedback": "Putting behind petty is an admirable character trait, but we live in a fickle age and the GOP, confident that you will lose in 2012, laugh you out the room and publish the failed attempt on Fox, you try to fight back but now moderates are pissed by the failure and your base is angry by you even thinking you could do this"
+            "answer_feedback": "Putting pettiness behind you is an admirable character trait, but we live in a fickle age, and the GOP, confident that you will lose in 2012, laughs you out of the room and publishes the failed attempt on Fox. You try to fight back, but now moderates are pissed by the failure, and your base is angry at you even thinking you could do this."
         }
     },
     {
@@ -10693,7 +10693,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 726,
             "candidate": 16,
-            "answer_feedback": "Your assumption is not unfounded, Democrat's have been pretty popular this cycle and their Republican rivals are rather.. lame, the midterms play out well for you as the DNC hold's their 2009 claims much to GOP dismay"
+            "answer_feedback": "Your assumption is not unfounded. Democrats have been pretty popular this cycle, and their Republican rivals are rather... lame. The midterms play out well for you as the DNC holds its 2009 claims, much to GOP dismay."
         }
     },
     {
@@ -10702,7 +10702,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 727,
             "candidate": 16,
-            "answer_feedback": "Good choice. Being a team player here is important as it can ever be and the results reflect that, the DNC has expanded its majority in both houses humiliating the GOP, on top of that, you have made some congressional friends ready to do as you ask"
+            "answer_feedback": "Good choice. Being a team player here is as important as it can ever be, and the results reflect that. The DNC has expanded its majority in both houses, humiliating the GOP. On top of that, you have made some congressional friends ready to do as you ask."
         }
     },
     {
@@ -10711,7 +10711,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 728,
             "candidate": 16,
-            "answer_feedback": "Throwing this race into the gutter i see, well if there is anyone who can do something like this and come out in a okay shape, it would be you, despite your bombs, some refuse to fuse and the GOP takes the house and much to your dismay McCain keeps his senate seat"
+            "answer_feedback": "Throwing this race into the gutter, I see. Well, if there is anyone who can do something like this and come out in okay shape, it would be you. Despite your bombs, some refuse to fuse, and the GOP takes the House, and much to your dismay, McCain keeps his Senate seat."
         }
     },
     {
@@ -10720,7 +10720,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 729,
             "candidate": 16,
-            "answer_feedback": "This is a great strat if your trying to be a 1 term president, the GOP takes back the house and only misses out on the senate thanks' to some last minute campaign on berry's end, good work you orange fatty"
+            "answer_feedback": "This is a great strat if you're trying to be a 1-term president. The GOP takes back the House and only misses out on the Senate thanks to some last-minute campaigning on Barry's end. Good work, you orange fatty."
         }
     },
     {
@@ -10729,7 +10729,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 81,
             "candidate": 16,
-            "answer_feedback": "As ordered the US army blocks off every street and corner before quietly moving in for the kill, it takes way longer and is way costlier, life wise, but the news comes in, not only did he not escape, you actually captured him, your followers eat this up like a pound of bacon and everyone regardless of standing applauds "
+            "answer_feedback": "As ordered, the US Army blocks off every street and corner before quietly moving in for the kill. It takes way longer and is way costlier, life-wise, but the news comes in: not only did he not escape, you actually captured him. Your followers eat this up like a pound of bacon, and everyone, regardless of standing, applauds."
         }
     },
     {
@@ -10738,7 +10738,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 93,
             "candidate": 16,
-            "answer_feedback": "This is the expected response from you"
+            "answer_feedback": "This is the expected response from you."
         }
     },
     {
@@ -10747,7 +10747,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 26,
             "candidate": 16,
-            "answer_feedback": "Attacking the Tea Party on their popularization of the Obama Kenya claim is a good move as many in the public media is also highly disgusted by this stuff, although with how much of a polarizing figure you are, some are use to this type of speaking"
+            "answer_feedback": "Attacking the Tea Party on their popularization of the Obama Kenya claim is a good move, as many in the public media are also highly disgusted by this stuff. Although with how much of a polarizing figure you are, some are used to this type of speaking."
         }
     },
     {
@@ -10756,7 +10756,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 395,
             "candidate": 16,
-            "answer_feedback": "Republicans further anger about your so called deflection, it get's to the point where the goblin himself appears on Fox the next day to rail against you and Clinton, you can tell by his face that you're getting to him"
+            "answer_feedback": "Republicans are further angered about your so-called deflection. It gets to the point where the goblin himself appears on Fox the next day to rail against you and Clinton. You can tell by his face that you're getting to him."
         }
     },
     {
@@ -10765,7 +10765,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 396,
             "candidate": 16,
-            "answer_feedback": "Moods are mixed within the Rust Belt as your clear play for them goes noticed, while many more conservative leaning voters in the region are suspicious most of your core supporters, blue collar workers, are sticking and grinning "
+            "answer_feedback": "Moods are mixed within the Rust Belt as your clear play for them goes noticed. While many more conservative-leaning voters in the region are suspicious, most of your core supporters — blue-collar workers — are sticking and grinning."
         }
     },
     {
@@ -10774,7 +10774,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 397,
             "candidate": 16,
-            "answer_feedback": "You throwing the book right at them is a good way to cause infighting as most in the Tea Party have or are denouncing Romney's victory in 08 while also turning off moderates and independents at their vile tone"
+            "answer_feedback": "You throwing the book right at them is a good way to cause infighting, as most in the Tea Party have denounced or are denouncing Romney's victory in '08, while also turning off moderates and independents with their vile tone."
         }
     },
     {
@@ -10783,7 +10783,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 346,
             "candidate": 16,
-            "answer_feedback": "By the beginning of your term this would seem like a impossibility, but we have truly scaled mountains and you are beginning to reap the rewards of it"
+            "answer_feedback": "By the beginning of your term, this would have seemed like an impossibility, but we have truly scaled mountains, and you are beginning to reap the rewards of it."
         }
     },
     {
@@ -10792,7 +10792,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 347,
             "candidate": 16,
-            "answer_feedback": "This goes okayish as you meet with old and new, Al Gore to Cory Booker, Carl Levin to Jimmy Carter, everyone, you love it no matter how much some of these guys detest you"
+            "answer_feedback": "This goes okayish as you meet with old and new — Al Gore to Cory Booker, Carl Levin to Jimmy Carter, everyone. You love it, no matter how much some of these guys detest you."
         }
     },
     {
@@ -10801,7 +10801,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 348,
             "candidate": 16,
-            "answer_feedback": "And love they do, you capture partial media attention with how these wild they are and the enjoyment of your base"
+            "answer_feedback": "And love they do. You capture partial media attention with how wild these are and the enjoyment of your base."
         }
     },
     {
@@ -10810,7 +10810,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 221,
             "candidate": 16,
-            "answer_feedback": "It work's, Paul is unable to present a counter argument as too why despite after all this time, he refuses to present motions to repeal it, well, he DOES present something, but nobody really take's it seriously"
+            "answer_feedback": "It works! Paul is unable to present a counterargument as to why, despite all this time, he refuses to present motions to repeal it. Well, he DOES present something, but nobody really takes it seriously."
         }
     },
     {
@@ -10819,7 +10819,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 223,
             "candidate": 16,
-            "answer_feedback": "Incredibly loud and annoying, maybe that's what your getting at here?"
+            "answer_feedback": "Incredibly loud and annoying — maybe that's what you're getting at here?"
         }
     },
     {
@@ -10828,7 +10828,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 213,
             "candidate": 16,
-            "answer_feedback": "Many more pro business people from across the isle are annoyed, but the average voter does give your choice to focus on protecting people and their pockets a thumbs up for the most part"
+            "answer_feedback": "Many more pro-business people from across the aisle are annoyed, but the average voter does give your choice to focus on protecting people and their pockets a thumbs-up for the most part."
         }
     },
     {
@@ -10837,7 +10837,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 214,
             "candidate": 16,
-            "answer_feedback": "Most people, especially those in the Midwest are a big fan of your healthcare plan even if rural Republicans completely despise it, over all however you got yourself a good thing here"
+            "answer_feedback": "Most people, especially those in the Midwest, are a big fan of your healthcare plan, even if rural Republicans completely despise it. Overall, however, you got yourself a good thing here."
         }
     },
     {
@@ -10846,7 +10846,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 215,
             "candidate": 16,
-            "answer_feedback": "This certainly furthers your love within NeoLiberal and more Progressive voice's who are happy to see the US rebuild after the last 8 year's, even if more leftist voice's are a bit more suspicious "
+            "answer_feedback": "This certainly furthers your love within neoliberal and more progressive voices who are happy to see the US rebuild after the last 8 years, even if more leftist voices are a bit more suspicious."
         }
     },
     {
@@ -10855,7 +10855,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 216,
             "candidate": 16,
-            "answer_feedback": "It is true many American manufactures have left, but in recent years some have come back thanks to your more protectionist presidency, even if foreign relations are a bit iffy, many cannot deny that Rust Belt workers adore you"
+            "answer_feedback": "It is true many American manufacturers have left, but in recent years some have come back thanks to your more protectionist presidency. Even if foreign relations are a bit iffy, many cannot deny that Rust Belt workers adore you."
         }
     },
     {
@@ -10864,7 +10864,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 173,
             "candidate": 16,
-            "answer_feedback": "Some say you had a missed opportunity, but overall this is a okay choice "
+            "answer_feedback": "Some say you had a missed opportunity, but overall this is an okay choice."
         }
     },
     {
@@ -10873,7 +10873,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 174,
             "candidate": 16,
-            "answer_feedback": "I respect the effort, but no way in hell are they voting for you, but the NeoCon's are at least, neutral, this cycle, which despite their quickly deteriorating popularity and or member count, at least keeps the GOP divided"
+            "answer_feedback": "I respect the effort, but no way in hell are they voting for you, but the NeoCons are at least neutral this cycle, which, despite their quickly deteriorating popularity and/or member count, at least keeps the GOP divided."
         }
     },
     {
@@ -10882,7 +10882,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 175,
             "candidate": 16,
-            "answer_feedback": "This is a incredibly odd play to make considering how you beat the hell out of Romney in 08, but appealing to the good economy and happy unions does sway a few "
+            "answer_feedback": "This is an incredibly odd play to make, considering how you beat the hell out of Romney in '08, but appealing to the good economy and happy unions does sway a few."
         }
     },
     {
@@ -10891,7 +10891,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 176,
             "candidate": 16,
-            "answer_feedback": "The small subgroup is split, many are already locked in with Paul, but you pick up a few who are willing to break rank"
+            "answer_feedback": "The small subgroup is split. Many are already locked in with Paul, but you pick up a few who are willing to break rank."
         }
     },
     {
@@ -10900,7 +10900,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 145,
             "candidate": 16,
-            "answer_feedback": "Paul was ready for this and imminently counters by explaining he would return to Bush's plan and he has no plan to end or gut either at the moment, he knows this is pissing off his base, but it makes your attack void"
+            "answer_feedback": "Paul was ready for this and immediately counters by explaining he would return to Bush's plan and has no plan to end or gut either at the moment. He knows this is pissing off his base, but it makes your attack void."
         }
     },
     {
@@ -10909,7 +10909,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 148,
             "candidate": 16,
-            "answer_feedback": "Paul quips back, claiming your more focused on what looks good on a newspaper instead of actual legislation, such a rare victory from a bleeding man"
+            "answer_feedback": "Paul quips back, claiming you're more focused on what looks good in a newspaper instead of actual legislation — such a rare victory from a bleeding man."
         }
     },
     {
@@ -10918,7 +10918,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 147,
             "candidate": 16,
-            "answer_feedback": "Paul fires back, sticking to his guns in regards to NATO but fumbles when asked about how he would bring Bin Laden to justice, you proceed to hammer him on such and he is unable to respond"
+            "answer_feedback": "Paul fires back, sticking to his guns in regards to NATO, but fumbles when asked about how he would bring bin Laden to justice. You proceed to hammer him on such, and he is unable to respond."
         }
     },
     {
@@ -10927,7 +10927,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 146,
             "candidate": 16,
-            "answer_feedback": "Paul talks a lot about the need to free market enterprise and allowing for the full might of the economy to run free despite the concerns, comparing the energies of you 2 however he seems less passionate by a mile "
+            "answer_feedback": "Paul talks a lot about the need for free-market enterprise and allowing for the full might of the economy to run free despite the concerns. Comparing the energies of you 2, however, he seems less passionate by a mile."
         }
     },
     {
@@ -10936,7 +10936,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 304,
             "candidate": 16,
-            "answer_feedback": "Of course he comes out ontop, while he never confronts or attacks Feingold he clearly steals the show and whenever a talking point comes up, he dominates the conversation "
+            "answer_feedback": "Of course he comes out on top. While he never confronts or attacks Feingold, he clearly steals the show, and whenever a talking point comes up, he dominates the conversation."
         }
     },
     {
@@ -10945,7 +10945,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 305,
             "candidate": 16,
-            "answer_feedback": "Feingold struggles with this the whole debate and looks flabbergasted the whole time, Obama easily snags victory despite coming off as unusually hostile"
+            "answer_feedback": "Feingold struggles with this the whole debate and looks flabbergasted the whole time. Obama easily snags victory despite coming off as unusually hostile."
         }
     },
     {
@@ -10954,7 +10954,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 117,
             "candidate": 16,
-            "answer_feedback": "This does thread the needle between both domestic and foreign policy focused voters, but some are less excited to see the middle east catch on fire again"
+            "answer_feedback": "This does thread the needle between both domestic- and foreign-policy-focused voters, but some are less excited to see the Middle East catch on fire again."
         }
     },
     {
@@ -10963,7 +10963,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 118,
             "candidate": 16,
-            "answer_feedback": "Bashar of course has no interest in listening to you, but this shocking statement does signify a more internationalist approach going forward, for better or for worst"
+            "answer_feedback": "Bashar, of course, has no interest in listening to you, but this shocking statement does signify a more internationalist approach going forward, for better or for worse."
         }
     },
     {
@@ -10972,7 +10972,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 119,
             "candidate": 16,
-            "answer_feedback": "You are turning a lot of heads, from NeoLiberals to Paleocons, they are just about interested as too what you might do moving forward"
+            "answer_feedback": "You are turning a lot of heads — from neoliberals to paleocons, they are just about interested as to what you might do moving forward."
         }
     },
     {
@@ -10981,7 +10981,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 286,
             "candidate": 16,
-            "answer_feedback": "Anti War doves are outraged and many isolationists and or progressives on both sides are pissed, although, you have a new audience of NeoLiberals and even the incredibly rare NeoCon who starts to like you"
+            "answer_feedback": "Anti-war doves are outraged, and many isolationists and/or progressives on both sides are pissed, although you have a new audience of NeoLiberals and even the incredibly rare NeoCon who starts to like you."
         }
     },
     {
@@ -10990,7 +10990,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1,
             "candidate": 16,
-            "answer_feedback": "This raises a few eyebrows, but is popular in European capitals and with suburban/post cold war voters"
+            "answer_feedback": "This raises a few eyebrows, but is popular in European capitals and with suburban/post-Cold War voters."
         }
     },
     {
@@ -10999,7 +10999,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 2,
             "candidate": 16,
-            "answer_feedback": "Okay okay jeez, i get it, calm down"
+            "answer_feedback": "Okay, okay, jeez, I get it, calm down."
         }
     },
     {
@@ -11008,7 +11008,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 230,
             "candidate": 16,
-            "answer_feedback": "No Harm No Foul, the primary process continues to play out however with Gingrich the supposed front runner"
+            "answer_feedback": "No harm, no foul. The primary process continues to play out, however, with Gingrich as the supposed frontrunner."
         }
     },
     {
@@ -11017,7 +11017,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 229,
             "candidate": 16,
-            "answer_feedback": "Huntsman desperately tries to turn this into a motivational factor for him, he goes on Fox and claim's that you are \"scared\" and trying to prevent a upset victory, but even he knows that's bull as he slowly gets eclipsed by Perry"
+            "answer_feedback": "Huntsman desperately tries to turn this into a motivational factor for him. He goes on Fox and claims that you are \"scared\" and trying to prevent an upset victory, but even he knows that's bull as he slowly gets eclipsed by Perry."
         }
     },
     {
@@ -11026,7 +11026,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1449,
             "candidate": 16,
-            "answer_feedback": "Paul is in love with you giving him the attention he has been begging to receive and uses it to his advantage, using the internet to further spread his message and tap into young people that seem rather upset with you and turning into the new GOP front runner"
+            "answer_feedback": "Paul is in love with you giving him the attention he has been begging to receive and uses it to his advantage, using the internet to further spread his message and tap into young people that seem rather upset with you, turning into the new GOP frontrunner."
         }
     },
     {
@@ -11035,7 +11035,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1450,
             "candidate": 16,
-            "answer_feedback": "Santorum spends the rest of the day smack talking you at his rallies to mixed results, however many fear he is making the same mistake as Romney and only becoming the candidate that's opposite of you"
+            "answer_feedback": "Santorum spends the rest of the day smack-talking you at his rallies to mixed results. However, many fear he is making the same mistake as Romney and only becoming the candidate that's the opposite of you."
         }
     },
     {
@@ -11044,7 +11044,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 82,
             "candidate": 16,
-            "answer_feedback": "The confusion over if you actually got him is instantaneous and in the ruble everyone is panicked, but sure enough the search team goes down and although it takes far longer and is way more stressful then you can imagine, you find out that you got him alright, but he's more \"limb\" then \"him\", your numbers fly upon information breaking loose"
+            "answer_feedback": "The confusion over whether you actually got him is instantaneous, and in the rubble everyone is panicked. Sure enough, the search team goes down, and although it takes far longer and is way more stressful than you can imagine, you find out that you got him alright — but he's more \"limb\" than \"him.\" Your numbers fly upon information breaking loose."
         }
     },
     {
@@ -11053,7 +11053,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 83,
             "candidate": 16,
-            "answer_feedback": "Sure enough the operation follows suit and seals break in, as they advance certain gunfights break out, many are wounded, killed before they come face to face with the man himself, you watch the grainy bodycam footage and watch as he goes out like a coward, but sure enough, you got him, and you support shoots into the sky the next day"
+            "answer_feedback": "Sure enough, the operation follows suit and SEALs break in. As they advance, certain gunfights break out, and many are wounded or killed before they come face-to-face with the man himself. You watch the grainy bodycam footage and watch as he goes out like a coward, but sure enough, you got him, and your support shoots into the sky the next day."
         }
     },
     {
@@ -11062,7 +11062,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 162,
             "candidate": 16,
-            "answer_feedback": "Plays well with many anti establishment voters and most of the Democratic base, but the gains from burned Republicans seems limited"
+            "answer_feedback": "Plays well with many anti-establishment voters and most of the Democratic base, but the gains from burned Republicans seem limited."
         }
     },
     {
@@ -11071,11 +11071,10 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 161,
             "candidate": 16,
-            "answer_feedback": "Pretty standard if not demotivating for the base despite your wall street jabs"
+            "answer_feedback": "Pretty standard, if not demotivating for the base despite your Wall Street jabs."
         }
     }
 ];
-
 campaignTrail_temp.candidate_image_url = "https://i.imgur.com/H3coaA3.png";
 campaignTrail_temp.running_mate_image_url = "https://i.imgur.com/ocFAyUJ.jpeg";
 campaignTrail_temp.candidate_last_name = "Trump";
@@ -11118,12 +11117,12 @@ const endingDefs = [
         "variable": 0,
         "operator": ">",
         "amount": 270,
-        "endingTitle": "Lighting DOES strike twice!",
+        "endingTitle": "Lightning DOES strike twice!",
         "endingSubtitle": "Donald Done Did It!",
-        "endingText": "<p>Well despite the rising tide of the Tea Party, anti establishment attitudes, and the splitting of your progressive base thanks to your work over sea's you have managed to be re-elected by a decent margin, assuming those Republican NERDS didn't take over congress you should have a smooth sailing trip for the rest of your Presidency and at worst a lame duck session as Obama will go on to take your mantel and likely the nomination in 2016, he earned it of course, the loyal man he is, helping you get to where you are now! \n\n<p>I cannot say how the rest of your Presidency will go, that's up for you to decide, not me, assuming of course you have the chance to serve it out and nothing bad happens, like you get bonked on the head by a shoe and your VP takes over controls, even then you are sure he will do well, he is YOUR handpicked successor of course, or rather, Vice President, you launched your bid in 08 not sure of how far you would get, but you sure as hell are sure of your place now, bask in the glory President Trump as the GOP once again fails to stop you in your tracks! A toast to the future! ... Which we are living in, but just enjoy the moment alright?",
+        "endingText": "<p>Well, despite the rising tide of the Tea Party, anti-establishment attitudes, and the splitting of your progressive base thanks to your work overseas, you have managed to be re-elected by a decent margin. Assuming those Republican NERDS didn't take over Congress, you should have a smooth-sailing trip for the rest of your Presidency, and at worst a lame-duck session as Obama will go on to take your mantle and likely the nomination in 2016. He earned it, of course, the loyal man he is, helping you get to where you are now!\n\n<p>I cannot say how the rest of your Presidency will go. That's up for you to decide, not me, assuming, of course, you have the chance to serve it out and nothing bad happens, like you get bonked on the head by a shoe and your VP takes over controls. Even then, you are sure he will do well. He is YOUR handpicked successor, of course, or rather, Vice President. You launched your bid in '08, not sure of how far you would get, but you sure as hell are sure of your place now. Bask in the glory, President Trump, as the GOP once again fails to stop you in your tracks! A toast to the future! ... Which we are living in, but just enjoy the moment, alright?",
         "endingImage": "",
         "endingHideImage": false,
-        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 270,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Lighting DOES strike twice!\",\n    \"subtitle\": \"Donald Done Did It!\",\n    \"content\": \"<p>Well despite the rising tide of the Tea Party, anti establishment attitudes, and the splitting of your progressive base thanks to your work over sea's you have managed to be re-elected by a decent margin, assuming those Republican NERDS didn't take over congress you should have a smooth sailing trip for the rest of your Presidency and at worst a lame duck session as Obama will go on to take your mantel and likely the nomination in 2016, he earned it of course, the loyal man he is, helping you get to where you are now! \\n\\n<p>I cannot say how the rest of your Presidency will go, that's up for you to decide, not me, assuming of course you have the chance to serve it out and nothing bad happens, like you get bonked on the head by a shoe and your VP takes over controls, even then you are sure he will do well, he is YOUR handpicked successor of course, or rather, Vice President, you launched your bid in 08 not sure of how far you would get, but you sure as hell are sure of your place now, bask in the glory President Trump as the GOP once again fails to stop you in your tracks! A toast to the future! ... Which we are living in, but just enjoy the moment alright?\",\n    \"image\": \"\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"OR\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
+        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 270,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Lightning DOES strike twice!\",\n    \"subtitle\": \"Donald Done Did It!\",\n    \"content\": \"<p>Well, despite the rising tide of the Tea Party, anti-establishment attitudes, and the splitting of your progressive base thanks to your work overseas, you have managed to be re-elected by a decent margin. Assuming those Republican NERDS didn't take over Congress, you should have a smooth-sailing trip for the rest of your Presidency, and at worst a lame-duck session as Obama will go on to take your mantle and likely the nomination in 2016. He earned it, of course, the loyal man he is, helping you get to where you are now!\\n\\n<p>I cannot say how the rest of your Presidency will go. That's up for you to decide, not me, assuming, of course, you have the chance to serve it out and nothing bad happens, like you get bonked on the head by a shoe and your VP takes over controls. Even then, you are sure he will do well. He is YOUR handpicked successor, of course, or rather, Vice President. You launched your bid in '08, not sure of how far you would get, but you sure as hell are sure of your place now. Bask in the glory, President Trump, as the GOP once again fails to stop you in your tracks! A toast to the future! ... Which we are living in, but just enjoy the moment, alright?\",\n    \"image\": \"\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"OR\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
         "audioTitle": "",
         "audioArtist": "",
         "audioCover": "",
@@ -11145,10 +11144,10 @@ const endingDefs = [
         "amount": 270,
         "endingTitle": "Well, How Did That Happen?",
         "endingSubtitle": "Guh?",
-        "endingText": "<p>Seriously, i am rather confused? Was it your presidency being a letdown? Did Feingold as VP sap away too much progressive energy? I certainly have no damn clue, but maybe you do? All i know is that for now at least your political career is done with, at least assuming Paul's presidency is not a nightmare, which it 100% will be, maybe in 2016 you can run again or get someone like your now former VP to do so, but regardless its over\n\n<p>What we can expect is now Paul will have a try and likely repeal most of what you did, or attempted to do, shrink the government, pull out of Libya and get into a massive beef with the economists, Republicans are of course over joyed that your gone, even if one of their more stranger candidates now gets to lead the charge of their party for the time being and cement the control of the Libertarians as the dominate force, Tea Partiers are also incredibly excited and cant wait to work on dismantling your work in the congress, assuming the senate hasn't remained blue, which if it has then congrats, you might have just doomed him to same toxic and gridlocked congress you had for 2 years, funny how that works? \n\n<p>Either way, enjoy the business life, business man, you earned it",
+        "endingText": "<p>Seriously, I am rather confused? Was it your presidency being a letdown? Did Feingold as VP sap away too much progressive energy? I certainly have no damn clue, but maybe you do? All I know is that for now, at least, your political career is done with, at least assuming Paul's presidency is not a nightmare, which it 100% will be. Maybe in 2016 you can run again or get someone like your now-former VP to do so, but regardless, it's over.\n\n<p>What we can expect is now Paul will try and likely repeal most of what you did, or attempted to do, shrink the government, pull out of Libya, and get into a massive beef with the economists. Republicans are, of course, overjoyed that you're gone, even if one of their stranger candidates now gets to lead the charge of their party for the time being and cement the control of the Libertarians as the dominant force. Tea Partiers are also incredibly excited and can't wait to work on dismantling your work in Congress, assuming the Senate hasn't remained blue, which if it has, then congrats, you might have just doomed him to the same toxic and gridlocked Congress you had for 2 years. Funny how that works?\n\n<p>Either way, enjoy the business life, businessman. You earned it.",
         "endingImage": "https://i.imgur.com/hqXOzsc.png",
         "endingHideImage": false,
-        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 270,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Well, How Did That Happen?\",\n    \"subtitle\": \"Guh?\",\n    \"content\": \"<p>Seriously, i am rather confused? Was it your presidency being a letdown? Did Feingold as VP sap away too much progressive energy? I certainly have no damn clue, but maybe you do? All i know is that for now at least your political career is done with, at least assuming Paul's presidency is not a nightmare, which it 100% will be, maybe in 2016 you can run again or get someone like your now former VP to do so, but regardless its over\\n\\n<p>What we can expect is now Paul will have a try and likely repeal most of what you did, or attempted to do, shrink the government, pull out of Libya and get into a massive beef with the economists, Republicans are of course over joyed that your gone, even if one of their more stranger candidates now gets to lead the charge of their party for the time being and cement the control of the Libertarians as the dominate force, Tea Partiers are also incredibly excited and cant wait to work on dismantling your work in the congress, assuming the senate hasn't remained blue, which if it has then congrats, you might have just doomed him to same toxic and gridlocked congress you had for 2 years, funny how that works? \\n\\n<p>Either way, enjoy the business life, business man, you earned it\",\n    \"image\": \"https://i.imgur.com/hqXOzsc.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"OR\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
+        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \"<\",\n    \"amount\": 270,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"Well, How Did That Happen?\",\n    \"subtitle\": \"Guh?\",\n    \"content\": \"<p>Seriously, I am rather confused? Was it your presidency being a letdown? Did Feingold as VP sap away too much progressive energy? I certainly have no damn clue, but maybe you do? All I know is that for now, at least, your political career is done with, at least assuming Paul's presidency is not a nightmare, which it 100% will be. Maybe in 2016 you can run again or get someone like your now-former VP to do so, but regardless, it's over.\\n\\n<p>What we can expect is now Paul will try and likely repeal most of what you did, or attempted to do, shrink the government, pull out of Libya, and get into a massive beef with the economists. Republicans are, of course, overjoyed that you're gone, even if one of their stranger candidates now gets to lead the charge of their party for the time being and cement the control of the Libertarians as the dominant force. Tea Partiers are also incredibly excited and can't wait to work on dismantling your work in Congress, assuming the Senate hasn't remained blue, which if it has, then congrats, you might have just doomed him to the same toxic and gridlocked Congress you had for 2 years. Funny how that works?\\n\\n<p>Either way, enjoy the business life, businessman. You earned it.\",\n    \"image\": \"https://i.imgur.com/hqXOzsc.png\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"OR\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
         "audioTitle": "",
         "audioArtist": "",
         "audioCover": "",
@@ -11870,4 +11869,3 @@ campaignTrail_temp.jet_data = [{
     }
 }
 ]
-
