@@ -49,7 +49,7 @@ campaignTrail_temp.questions_json = [
         "pk": 8980,
         "fields": {
             "priority": 0,
-            "description": "In an effort to break through the Mason-Dixon with more than just rhetoric, the GOP has launched a full-force fundraising blitz. The business class is courted in Houston boardrooms and Atlanta country clubs, assured of stability, low taxes, and a party that won’t rock the boat. Meanwhile, anxious white voters are met with a harder sell, ads hammering home resentment, speeches stoking fears of Democratic betrayal, promises that the party sees them. The South has been ignored, written off, taken for granted. Not anymore. The Republicans are here, and they intend to stay.",
+            "description": "The Solid South is not so solid anymore. As Robert Kennedy and his lavender effetes have taken over the organs of the Democratic National Committee, ever-greater legions of good ol' boys have been searching for ways to sever themselves from the institution. Better in bed with the likes of Ronald Reagan than Roy Wilkins, they say in a tone that makes you squirm. All you need to do is help mix them a political cocktail that will strip them of any remaining inhibitions. Give the Houston oil men, the Atlanta country clubbers, the Appalachian hicks a reason to follow you up the stairs to the master bedroom. It shouldn't be too hard. They just need a nudge.",
             "likelihood": 1
         }
     },
@@ -112,7 +112,7 @@ campaignTrail_temp.questions_json = [
         "pk": 9016,
         "fields": {
             "priority": 0,
-            "description": "Now that the midterms are over, the fractures in the Democratic Party are coming into sharper focus. Vice President Russell Long has become an anchor Kennedy can’t seem to lift—or cut loose. Then there’s Robert Byrd, the Senate Majority Whip. A man who commands respect, or perhaps fear, with his encyclopedic knowledge of Senate rules and his ability to bend them to his will. He’s a man of the institution, always looking to the long term, his eyes constantly on the map that leads to the next election. For Republicans, the long road to the DNC is a gift waiting to be unwrapped.",
+            "description": "The problem is not just Kennedy, but the entire system embodied in the two Democrats competing for influence in the Senate. The first is Robert Byrd, Senate Whip, whose talons penetrate nearly every committee. The second is Russell Long, the hapless vice president, who controls the Senate dias and little else. Long seeks continuity with the past while gently and ineptly trying to get his colleagues onboard with Kennedy's program of national progress. The former Klansman is unreconstructed in every way that counts, resolutely devoted to maintaining the calcified systems that sustain his beloved West Virginia. Your party could attack either man and come out a winner. The only question is which.",
             "likelihood": 1
         }
     },
@@ -139,7 +139,7 @@ campaignTrail_temp.questions_json = [
         "pk": 9010,
         "fields": {
             "priority": 0,
-            "description": "Kennedy's Africa policy is the latest flashpoint in an administration increasingly defined by its global ambitions. Designed to bring stability to one of the most volatile regions of the world, the policy outlines billions of dollars in infrastructure aid, military support, and diplomatic initiatives. But for many Americans, it raises a pressing question: at what cost? What is there to be had from pouring into Africa while American cities crumble in on themselves? The policy is beginning to outline a symbolic overreach to many. You just have to decide how to respond.",
+            "description": "Kennedy's \"Ripples of Hope\" in Africa have remained just that: ripples. A road here, a bridge there. It is well-meaning and unambitious, yet costly. At a time of rising prices and growing consumer discontent, the white hot backlash dogs Bobby the moment he returns from his latest trip to the ignored continent. Protesters mob him on the tarmac, a couple even wriggling through the gates before being tackled by the Secret Service. White House allies claim the stunt was organized by BOSS. Perhaps. It also happens to be marvelously effective at illustrating the broader point. Now, ah, what is that point exactly?",
             "likelihood": 1
         }
     },
@@ -427,7 +427,7 @@ campaignTrail_temp.questions_json = [
         "pk": 9750,
         "fields": {
             "priority": 0,
-            "description": "The President says he wants to build a more “peaceful world,” but to many, his foreign policy is starting to look more like a retreat. The Soviets are arming faster than ever, Beijing’s influence is spreading across Asia, and American allies are quietly wondering if we’re still the strong partner they’ve always counted on. Can you blame them? If Kennedy keeps pulling back like this, it’s only a matter of time before the cracks start to show, and the whole world notices. ",
+            "description": "There is a new group barging its way into the Washington social scene. Coalition for a Democratic Majority boasts an increasingly vocal number of intellectuals, Jewish liberals, and hawkish Congressmen on its roster. Most prominent among them is Senator Henry Jackson, a Trumanite at heart, known for his speeches railing against Bobby Kennedy's withdrawal from America's commitments in Latin America and Asia. He has recently proposed a meeting with you. Do you accept?",
             "likelihood": 1
         }
     },
@@ -436,7 +436,7 @@ campaignTrail_temp.questions_json = [
         "pk": 9757,
         "fields": {
             "priority": 0,
-            "description": "The squat tyrant of Alabama was never going to be content ruling his little fiefdom of hate and asphalt. George Wallace has once again slithered out of his swamp, dragging with him a mangy menagerie of resentment, self-pity, and the finest vintage of stale segregationist rhetoric. It’s absurd, really, that a man with this much bile and this little vision can still draw a crowd. But he does. And for poor Robert, it's a living hell. Wallace might be an embarrassment to the nation, but for Republicans? He’s a ticket to victory.",
+            "description": "The squant tyrant of Alabama was never going to be content ruling his little fiefdom of hate and despair. No, George Wallace can hardly contain himself long enough to govern the state he's been elected to lead, with his sights set on something far greater since Kennedy took office. He hopes to channel the resentment, self-pity, and deep loathing from his segregationist campaign of four years ago into something close to a national coalition, if for no other reason than to torment his arch-rival in the White House. He's detestable, but perhaps there's a way this could work in your favor?  ",
             "likelihood": 1
         }
     },
@@ -445,7 +445,7 @@ campaignTrail_temp.questions_json = [
         "pk": 9764,
         "fields": {
             "priority": 0,
-            "description": "Without their prophet, the southern fringe can’t part the Red Sea. Kennedy might breathe a little easier without Wallace snarling at his heels, but the absence is deceptive. Instead, it scatters and seeps into every crevice of the southern way of life. Maybe it'll fester, maybe it'll quiet, or maybe—God help you—it'll come knocking on the GOP’s door, demanding to be let in. They are hungry for someone to validate their grievances, to speak to their fear of a world changing too fast for comfort. And if Wallace isn’t there to give them a voice, they’ll find one somewhere else.",
+            "description": "With George Wallace out of the picture for the first time since he stood in front of the schoolhouse door, Southern politics has never seemed more volatile. Strom Thurmond is a Republican, and men like John Rarick and Maddox don't stand quite as tall as the Fighting Judge who expanded his base beyond the borders of Dixie. Now his his potential voters are scattered to the wind. Maybe some will follow Congressman Rarick, but many more are beginning to give the GOP a second look. Senator Tower tells you that whoever wins the South will win the White House, and these folks need a voice. Will you speak for them?",
             "likelihood": 1
         }
     },
@@ -454,7 +454,7 @@ campaignTrail_temp.questions_json = [
         "pk": 9771,
         "fields": {
             "priority": 0,
-            "description": "You return from a quiet weekend on the Chesapeake to a complete and utter disaster. The moment you step in the door, the phone starts ringing, a frantic barrage of voices, all shouting the same thing: crisis. The French are demanding their gold, the dollar is cratering, and whispers of devaluation are spreading like wildfire. The world is losing confidence in the dollar, and we’re about to watch everything implode.",
+            "description": "It feels good to be back on your estate in Presqu'isle, but before you can sail your yacht across the Wye River, you are called away by a new crisis: the collapse of the global Bretton Woods monetary system. The speed and enormity of the thing gags you as does the steadfast refusal of anyone to cooperate. The French, the Japanese, even the British bicker and squabble over their gold assets. And you are left to howl in the wind after an inept president and an even more inept Treasury Secretary, Sargent Shriver, who commands no respect and has no ability. This most nepotistic Administration now threatens to drag the world into economic oblivion. Your aides urge you to vocalize your rage so that they can extract a pretty soundbite for their forthcoming campaign ads.",
             "likelihood": 1
         }
     },
@@ -463,7 +463,7 @@ campaignTrail_temp.questions_json = [
         "pk": 9806,
         "fields": {
             "priority": 0,
-            "description": "You return from a quiet weekend on the Chesapeake to a complete and utter disaster. The moment you step in the door, the phone starts ringing, a frantic barrage of voices, all shouting the same thing: crisis. The French are demanding their gold, the dollar is cratering, and whispers of devaluation are spreading like wildfire. The world is losing confidence in the dollar, and we’re about to watch everything implode.",
+            "description": "It feels good to be back on your estate in Presqu'isle, but before you can sail your yacht across the Wye River, you are called away by a new crisis: the collapse of the global Bretton Woods monetary system. The speed and enormity of the thing gags you as does the steadfast refusal of anyone to cooperate. The French, the Japanese, even the British bicker and squabble over their gold assets. And you are left to howl in the wind after an inept president and an even more inept Treasury Secretary, Sargent Shriver, who commands no respect and has no ability. This most nepotistic Administration now threatens to drag the world into economic oblivion. Your aides urge you to vocalize your rage so that they can extract a pretty soundbite for their forthcoming campaign ads.",
             "likelihood": 1
         }
     },
@@ -904,7 +904,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10831,
         "fields": {
             "priority": 0,
-            "description": "In an effort to break through the Mason-Dixon with more than just rhetoric, the GOP has launched a full-force fundraising blitz. The business class is courted in Houston boardrooms and Atlanta country clubs, assured of stability, low taxes, and a party that won’t rock the boat. Meanwhile, anxious white voters are met with a harder sell, ads hammering home resentment, speeches stoking fears of Democratic betrayal, promises that the party sees them. The South has been ignored, written off, taken for granted. Not anymore. The Republicans are here, and they intend to stay.",
+            "description": "The Solid South is not so solid anymore. As Robert Kennedy and his lavender effetes have taken over the organs of the Democratic National Committee, ever-greater legions of good ol' boys have been searching for ways to sever themselves from the institution. Better in bed with the likes of Ronald Reagan than Roy Wilkins, they say in a tone that makes you squirm. All you need to do is help mix them a political cocktail that will strip them of any remaining inhibitions. Give the Houston oil men, the Atlanta country clubbers, the Appalachian hicks a reason to follow you up the stairs to the master bedroom. It shouldn't be too hard. They just need a nudge.",
             "likelihood": 1
         }
     },
@@ -922,7 +922,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10871,
         "fields": {
             "priority": 0,
-            "description": "Lexington shines. The lights, the cameras, the carefully curated spectacle, it is everything a modern convention ought to be. The television spots are brilliant, the speeches tailored to the millions watching, believing, buying in. The country sees the Republican Party as it should be. Strong, poised, ready to govern. They see you. But down on the floor there is unease. The conservatives grumble about principle. The southern delegates are here, but you were never their man. This is the reality of leadership. You do not expect, nor particularly need, every Republican to be enthralled. But you do need them united, if only for these next critical months. How do you reassure the party, steady the ship, and ensure they stay with you until November?",
+            "description": "The curtains open in your penthouse suite, revealing a watercolor sky over a miniature Lexington. Sleep has failed you yet again, but you, ever-consumate professional, arise to greet the scene that will provide the backdrop for today's Republican National Convention. It is an event has been practiced and rehearsed to death. Every possible kink—the possibility of protestors, the threat of motions from the floor—have been eradicated. All there is to do is to read your lines and finally accept the nomination that you have sought for decades. But there is an itch that lingers as aides help you into costume: Is this not all a little too staid?  When all is said and done, will anyone be excited to see you perform or will they be merely resigned to it? ",
             "likelihood": 1
         }
     },
@@ -931,7 +931,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10874,
         "fields": {
             "priority": 0,
-            "description": "They’re here. The Reagan men. Beaming, backslapping, acting like they belong in this campaign, like they didn’t just spend months trying to knife you in the primaries. <i>Real conservatism</i>, they say, should grant them entry. And fine. You’ll take their votes, you’ll take their energy, you’ll even take a few of them on staff if it keeps the peace. But these people, these relentless, self-righteous, true believers, are already trying to wedge their way into the operation, angling for control, inserting themselves into messaging, thinking they can make this campaign theirs. How do you rein them in before they run amok?",
+            "description": "In walks the minor players. The raving loons who compose the thin veneer of \"respectability\" on good ol' fashioned racism and warmongering. But they are all mere fleas on the man whose name is second billing. Ronald Reagan looms over the campaign, an ultra-conservative sword of Damocles ready to lop off your head the moment you step out of line. Yet he is eerily silent. He too has fallen prey to this strange mechanical pace of the campaign. Will you wake him?",
             "likelihood": 1
         }
     },
@@ -940,7 +940,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10877,
         "fields": {
             "priority": 0,
-            "description": "Kennedy has continued to try to ruin you by tying your campaign to Vietnam, to the old ways, to the ghosts of failures that aren’t even yours. He has spent years cloaking himself in grief, in burden, in solemn reflection, as if that absolves him of his own incompetence. The troops are coming home. The country is tired. And your campaign is sinking with it. The old establishment, the best minds, the sharpest strategists, the men who built American supremacy, have been cast aside like relics of a world Kennedy has declared obsolete. America needs leadership, but you need a new language to sell it before this campaign goes under for good. How do you reroute?",
+            "description": "You had won the nomination pledging order and progress at home and peace and understanding abroad. The second half of that equation is already underway. Kennedy is making entreaties to Mao and Brezhnev, troops are rapidly leaving Vietnam, the United States' global standing is rising. Your best and brightest on the foreign policy team had won the establishment's hearts and minds, but all their theories and ravings against Kennedy's incompetence now ring hollow. How will you change course?",
             "likelihood": 1
         }
     },
@@ -949,7 +949,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10880,
         "fields": {
             "priority": 0,
-            "description": "The feeling is inescapable that the rich and powerful run this country, and they always will. And what do the voters see when they look at this election? Two men who prove it. You, a Rockefeller, the name alone enough to send certain people into conniptions. Him, a Kennedy, the Kennedy, draped in grief and righteousness, selling himself as some tragic servant of the people while moving through the world like he was born to own it. You need to remind this country that leadership is not a birthright. It is an obligation. This campaign needs life. It needs energy. It needs to connect. How do you do it?",
+            "description": "Politics is a rich man's world. Kennedy's wealth and yours has erected a barrier between the caterwauls of the middle class and the power elite. You do not hear the howls of protest over spending or prices or wages. That is beneath you. After all, you are not here for a <i>listening session</i>, as Bobby so often conducts. You are a man of <i>action</i>. You are here to <i>build</i>.",
             "likelihood": 1
         }
     },
@@ -958,7 +958,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10883,
         "fields": {
             "priority": 0,
-            "description": "You pivoted. You had to. The war is ending, the world is changing, and foreign policy has become a political liability. And you will not be caught dead talking about the past when the future is what matters. But the transition has been ugly. The institutions are nervous and the base is unconvinced. Your advantage, your network, your infrastructure, your money, means nothing if you can’t turn it into control. This campaign needs footing. It needs a foundation. You need to cement the pivot and move forward, fast. How do you do it?",
+            "description": "Kennedy's departure from Vietnam has changed the scenery but the cast of characters remains the same. Radicals from Attica, from SUNY and Columbia, from the reading groups of Betty Friedan follow you along the campaign trail. Dressed in absurd costumes from the last decade and jeering their inane slogans, they seek any opportunity to grab the spotlight. They don't realize their time on stage has come to an end and that the country has no more energy to waste on so-called drives for social progress. The moment calls for calm and stability, so follow the script given to you by the party, Rocky. Deliver a message that sends these vagabonds packing.",
             "likelihood": 1
         }
     },
@@ -967,7 +967,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10886,
         "fields": {
             "priority": 0,
-            "description": "These little Kennedy jackals, these press lackeys, these spineless bureaucratic pissants, they are everywhere. Sniffing around your campaign, digging into your finances, dragging out old, tired scandals like they mean a goddamn thing. They think they’re playing smart. They think they’re slowing you down. And it’s all coming from the top. Do not kid yourself. You have had enough. You are not going to let that self-serious, sanctimonious little bastard bog you down in lies and manufactured scandals while he hides behind the press corps like they’re his personal goddamn Praetorian Guard. You’re done playing defense. How do you make them stop?",
+            "description": "Politics is a rich man's world. Kennedy's wealth and yours has erected a barrier between—. Hang on. Your gaze falls upon a wire that extends across the wooden floor of your office. You pull it taut, the force of your motion peeling off line of tape after hidden line of tape. The chord terminates at a banker's small lamp, a forgettable prop in your cluttered office. Nestled deep inside the green chrysalis of its shade is a small device. A mic... a bug. You rotate it in your hand. You poke it, causing an unexpected bit of feedback that results in a strange crackle that reverberates around the room. It's clear that Kennedy is trying to surveill you. He sees you as a threat because your victory is the only outcome that's narratively sound. Your institutionalist problem solving is what the country needs. What he doesn't realize is how deep your ties go and how many people you know involved in the production of American government. Now it's time to respond.",
             "likelihood": 1
         }
     },
@@ -976,7 +976,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10889,
         "fields": {
             "priority": 0,
-            "description": "This again. Forget the economy. Forget governance. Forget actual, material competence. We’re back here. The press has decided that the most pressing issue in America today is you. Your divorce. Your marriage. Your personal life. Like it’s news. Like it’s a revelation. Like it isn’t the same goddamn nonsense they’ve been trying to pin you with for years. Apparently, that’s what decides presidencies. Never mind that you are the only capable man in this entire election. No, let’s all gather around and gawk at Nelson Rockefeller’s marital indiscretions. You have had it. How do you shut this down?",
+            "description": "You survey the wreckage below from aboard your Grumman Gulfstream II. The much ballyhooed \"New Morality\" has dug through every line of your divorce agreement with Tod and found it wanting. It is a full-court press against not just you but the family, and from all directions. Kennedy men and Goldwater acolytes alike delight in tearing your picture perfect life to pieces. Show them how wrong they all are.",
             "likelihood": 1
         }
     },
@@ -985,7 +985,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10892,
         "fields": {
             "priority": 0,
-            "description": "The highways blur past. The cities rise in steel and glass. The land stretches out, endless and waiting. The campaign is a machine, all strategy and timing and calculated optics and careful movements. But this is yours. The chance to stand at the feet of skyscrapers, to run your hands along the stonework of cathedrals, to see the blueprints of the greatest country on Earth. This is not a stunt. This is not some campaign-trail novelty. This is what you love. To be where the great builders were before you and see the lines of the future stretching out before your eyes. Where first?",
+            "description": "The curtains open in your airplane cabin suite, revealing a watercolor sky and miniatures of many American cities. Washington. Detroit. Los Angeles. Carried by your family's private fleet, you are able to visit any number of places and look out upon these models of American progress. Men like Kennedy take this craftsmanship for granted, but you are not like them. You are a man of the new age. You are a man of steel and latticework. You a creature of urban opoleunce. So now set the stage and find a place to close out the show of this campaign. ",
             "likelihood": 1
         }
     },
@@ -994,7 +994,7 @@ campaignTrail_temp.questions_json = [
         "pk": 10895,
         "fields": {
             "priority": 0,
-            "description": "You're torn from the warm glow of your Nakashima-inspired refuge in Pocantico into this filth. Reagan's people, those two-faced sons of bitches, think they can play this game with you. They think they can take you out at the knees, leak their little whispers about your marriage, give the press something new to chew on while you’re running full speed toward the presidency. You should have seen this coming. You should have expected it. The whole goddamn party is a den of vipers. They want you out. Fine. But if they think you’re going to sit there and take it, if they think you’re going to roll over, apologize, grovel for mercy like some weak little fool, then they don't know a thing about you. ",
+            "description": "The curtains open, revealing your bedroom at Kykuit. You lay on the mattress while Happy sits at your foot, watching the television. You cannot see her face or the screen. You can only see how her blonde hair spools out of the back of her head, like some Hitchcock character, and the noise of the broadcast. \"...the five foot eight blonde at the center of the scandal, was hired by the presidential contender earlier this year. Described by friends as rugged. with a greater interest in army boots than upper class refinery, her alleged affair with Rockefeller has thrown the party in disarray. Governor Reagan has already called the allegations 'disqualifying' and highlighted the breakdown of Rockefeller's previous marriage. He emphasized the importance of 'sexual morality' for—.\" The television clicks off. Silence remains. Happy does not turn to look at you, but you still feel watched by thousands of eyes.",
             "likelihood": 1
         }
     },
@@ -1003,7 +1003,7 @@ campaignTrail_temp.questions_json = [
         "pk": 11136,
         "fields": {
             "priority": 0,
-            "description": "Saigon falls in a single, shattering night. The embassy roof becomes the edge of the world, helicopters thrumming overhead, their rotors churning the humid air. People surge toward the ladders, a human tide, arms outstretched, faces contorted. Pleading, desperate, forgotten. The streets below are a blur of panic. City blocks destroyed, papers burning, the flag of the South ripped down and replaced with the red and gold of the North. Kennedy’s failure is total, undeniable, etched into the photographs splashed across every front page. An endless line of refugees, a city lost, a war that ends not with honor, but with haste.",
+            "description": "Intermingled with rifle cracks and the whir of tank treads, every radio in Saigon is interrupted by a weather report. \"<i>The temperature in Saigon is one hundred and five and rising.</i>\" Crying refugees cling to their infants in a last desperate push for survival. <i>I'm dreaming of a white Christmas.</i> Shredded documents fall from the embassy windows like ticker tape. <i>Just like the ones I used to know.</i> Marine guards holler orders in their foreign tongue over the roar of helicopter blades. <i>Where those treetops glisten.</i> A teargas cannister blows into a chopper and blinds its pilots in a haze of smoke. <i>And children listen.</i> A 19 year old from Iowa throws off his helmet to save weight before leaping into the unknown. <i>To hear sleigh bells in the snow.</i> A whole paralyzed world watches a nation end on television in-between The Brady Bunch and ads for Wheaties.",
             "likelihood": 1
         }
     },
@@ -1012,7 +1012,7 @@ campaignTrail_temp.questions_json = [
         "pk": 11139,
         "fields": {
             "priority": 0,
-            "description": "A crowd, restless and wild, presses against the barricades. Signs wave in the air, slogans lost in the noise. Wallace stands on a street in Detroit, a smirk on his face, arms wide, the crowd roaring in his palm. Then, a crack. Another. The cheers falter. Faces turn. Someone screams. Wallace staggers, eyes wide, gripping the crowd as if it might save him. His grin is gone, replaced by something raw, something uncomprehending. Blood blooms across his shirt. The camera footage is shaky, unfocused. A blur of faces, a flash of the weapon, Wallace collapsing into a heap. It’s playing on every channel within minutes. The headlines write themselves, and the phone lines light up.",
+            "description": "Arthur Bremer. Two names, not three. Dysfunctional family. Dropout. Obsessed with cheap television and fast food. That annual ritual happens again, with the nation gathering around to pore through the diaries of another broken man with a gun. Only this time the usual outpouring of mourning and hagiographic tributes are absent. Polite society struggles to find their own way to commemorate the putrid and pointless life of George Wallace. But outside of that bubble there is something else shifting beneath the surface. Nothing less than pure white hot rage.",
             "likelihood": 1
         }
     },
@@ -1606,7 +1606,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13015,
         "fields": {
             "priority": 0,
-            "description": "Baltimore is a mess. You were talked out of letting Strom do the keynote, pried off of it like a dog yanked from a fresh kill, and what do you have instead? Bush. Stammering. You step out there in a minute because you’re not some mealy-mouthed compromiser, some polite bureaucrat afraid of ruffling feathers. No. You are Spiro Theodore Agnew. Executor. Disciplinarian. American steel, forged in fire and sent here to clean house, standing against the tide of effete pseudo-intellectual dribble that the Kennedy administration spews like a broken sewer line. You will not let these sycophants poison the well for another four years. Rip their rotting legacy out by the roots, burn the soil, and salt the earth. Show them your colors.",
+            "description": "It's strange, isn't it? Six years ago you were a Baltimore County Executive, consigned to governing a small ring around the city, seething from afar while thugs and vagrants dragged the core into anarchy and disorder. Now you glide through urban streets aboard a chartered campaign bus filled to the brim with the whining press corps. At one stop north of Baltimore, you find yourself on stage looking at a teeming mass of supporters as they chant your name. At the same time, you can't help but notice the sophisticates in the back of the room squirming. Now give 'em a show.",
             "likelihood": 1
         }
     },
@@ -1615,7 +1615,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13018,
         "fields": {
             "priority": 0,
-            "description": "A sickness, tolerated, encouraged. This is their America. The America of the spineless sophists, the tax-sucking tacticians, the frauds who peddle pity as policy. The America of the long-haired leeches, the radicals who traded discipline for dissolution, industry for indulgence, dignity for degradation. Criminals are coddled, the law-abiding are left in fear, and welfare cheats grow fat off the toil of the working man. Media praise the monsters. Universities applaud anarchy. Hollywood sells the sickness and call it sophistication. They think they own this country. You will remind them otherwise. Where first?",
+            "description": "The RNC suits aboard your campaign plane are adamant that this will not be like '68. No more ethnic slurs or McCarthyite smears. This time, it'll be buttoned-up and by the book. But this country isn't scripted. Whenever you appear on the stump, you meet hardhats and union men who have voted for the Democrats since the days of Roosevelt mingling with white Southerners who pulled the lever for Wallace four years ago. Is this really Bobby Kennedy's America? Or is it Ted Agnew's?",
             "likelihood": 1
         }
     },
@@ -1624,7 +1624,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13021,
         "fields": {
             "priority": 0,
-            "description": "They say you complain too much. They say you whine, you wheeze, you wail like some wounded child. That’s what the eggheads say. That’s what the press prints. And what a damnable lie that is. Because while they sneer, while they snicker in their editorials and cocktail lounges, the world is moving. And not in our favor. This is not some high-minded game of diplomacy, not some Kumbaya circle of world peace and understanding. This is about the shifting tides. Show them how smart you are. Show them you know the world, not just the sins of the street but the sickness abroad, the great gaping wounds in the flesh of the free world.",
+            "description": "Bobby keeps needling you on the stump. He claims you are nothing but an old bag of tricks, tired and out of ideas. But no matter. The brilliant minds brimming about Baltimore—your base, bastion, and bunker—have better, more conservative ideas. They describe how the upper class rage you and Nixon tapped into in '68 has blossomed into something resembling a full-blown intellectual revolution. Think tanks and publishing houses pump out new screeds day by day on Kennedy's failures abroad, from Peking to Timbuktu. Which of these best and brightest will you use?",
             "likelihood": 1
         }
     },
@@ -1633,7 +1633,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13024,
         "fields": {
             "priority": 0,
-            "description": "The papers hit the desk like a judge’s gavel, like the last shovel of dirt on a grave, like the hammer of God Himself coming down with all the fury of a world that has finally caught up to you. They’ve got it all. Every envelope passed, every promise made, every favor cashed in. The TV’s on, you shouldn’t look, but you do. There it is, your name, crawling across the screen, and the anchor, some smirking prick, is talking about \"corruption at the highest levels,\" throwing words like <i>bribery, disgrace, federal charges</i> around like confetti. You want to smash the screen in, grab that son of a bitch through the glass and make him understand what real corruption looks like, what real consequences feel like. Do you fight the charges, or hide?",
+            "description": "It doesn't make any damned sense! George Beall, that overzealous son of a bitch, is determined to dig up every last scrap of evidence of corruption in Baltimore. Now he's aiming his sights on you. A flurry of subpoenas bury your political confidantes, some of whom date back to your days in Baltimore County. Worse, some of them are flipping. Lester Matz, your flamboyant partner-in-crime, is spilling his guts to the District Attorney and whistling like a bird. The kickbacks, the envelopes of cash, all of it. There are no charges yet, nothing official. Just a flood of leaks in the press, but it's enough to have you hanged.",
             "likelihood": 1
         }
     },
@@ -1642,7 +1642,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13027,
         "fields": {
             "priority": 0,
-            "description": "The Kennedys have spent decades crafting their mythology. The golden family. The American royals. But you’ve seen the rot beneath, the filth scrubbed clean by their press lackeys, the skeletons stacked high behind the compound gates. But the old king, the Wall Street swindler, the man who bought elections with dirty money and buried his family’s worst sins, is dead. Jack is a martyr, but Bobby is the last son standing, the great moral leader, the conscience of the nation. You have one shot to place Bobby Kennedy among the worst of the worst America has ever produced. Where do you strike?",
+            "description": "Everywhere you turn there is rage at Bobby Kennedy's America. Whether it's soaring prices at the pump or its cities in decay, it appears that America is in decline. But appearances can be deceiving. The public is a cynical one, weary of empty moral platitudes. RFK's last best hope, that the Kennedy myth of Hickory Hill and Hyannisport and Camelot would carry him over the line appears all but dead. Will you shake this pessimistic electorate from its stupor? Or let it simmer in rage?",
             "likelihood": 1
         }
     },
@@ -1651,7 +1651,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13030,
         "fields": {
             "priority": 0,
-            "description": "Wallace is extending a hand. Not out of kindness, not out of friendship, but out of opportunity. He leads that cohort of the furious, the bitter, the bulldozed and betrayed, the ones who spit when they say Washington, who see a country that’s slipping through their fingers and are ready to dig in their heels and fight. And now, he’s offering them to you. Not in his states, his fiefdom stays his, but everywhere else, the doors are open. What’s it going to be, Spiro?",
+            "description": "Phone rings. Door chimes. In comes George Wallace, telling you what you want to hear. He growls about the \"animals\" in the political press, vows to \"drive a stake through the heart\" of the bipartisan establishment \"hanging you out to dry.\" Every molecule in your body is screaming at you to spit on this man and show him the door. The uncouth swine. It's not his...racial views that are the problem. It's the way he expresses them. So gauche, so very filthy and populist, that dirty word. Your associates who have not already been pulled into Beall's probe urge you not to make any alliances with the villains of the South, but you cannot hide your interest either. Does the path to the White Hosue run through Dixie?",
             "likelihood": 1
         }
     },
@@ -1660,7 +1660,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13033,
         "fields": {
             "priority": 0,
-            "description": "You crawled out of the wreckage of 1968 alone. When the dust settled, when the ballots were counted and the champagne bottles were smashed against Kennedy’s victory yacht, you were the one they blamed. You were the footnote. The sidekick. The name people spat out in cocktail party jokes, the dead weight dragging Nixon down to defeat. And where was he? Writing letters. Playing statesman while you were left to rot in the ashes. While you spent four years rebuilding yourself, clawing and spitting and scratching your way back into power, back into history. Now, when you’ve done what he couldn’t, when you’ve taken the fight to Kennedy, when you’ve got the whole damn country on your side to break the dynasty, now he shows up, hat in hand, ready to \"help\" in the last days. Do you bury him? Or do you use him?",
+            "description": " There was only one endorsement you truly craved. One who you resented and cursed, but longed for all the same. It won't come. Instead, you get a different call, not from Albany, but from Key Biscayne. \"Christ, Govermor, heh, you're really...really socking it to those sons-of-bitches,\" Nixon breathes into the receiver. You can practically hear him sweating. \"Good God, the way the bastards in the press are going after you...you think they'd want me out there for the campaign? And then maybe the White House...\" You are having trouble unclenching your teeth to get any words out. This can't be how this ends.",
             "likelihood": 1
         }
     },
@@ -1669,7 +1669,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13036,
         "fields": {
             "priority": 0,
-            "description": "The party men are running. The thin-blooded inheritors of power who never fought for a damn thing. They flee like rats on a sinking ship, trying to wash their hands before the blood is even dry. <b>TIME</b> has chosen a side. They kneel before Kennedy like courtiers, print their endorsements like royal decrees, tell America who is permitted to lead. Prosecutors dig into your finances, your past, the deals they ignored when Kennedy did it, when Johnson did it, when every man in Washington lined his pockets with impunity. Now it’s a crime. Now it’s a scandal. Now it’s treason. They think you’ll break. They think this is the moment where you sink into the mud, where you stammer and sweat and beg for mercy. This is the final battle.",
+            "description": "The scandal swallows you whole. Beall's probe rakes in sordid tales of kickbacks and bribery. There are rumors an indictment from a grand jury is imminent. The Eastern Establishment has left you hanging out to dry. A crooked business deal here or there, well, that's just the price of the job. But outright graft? Envelopes bulging with cash? That is something far worse than illegal. It is gauche. You are not Ted Agnew, you are Spiro, a pathetic shell of a man who will never be fit to play in the big leagues. That is what you tell yourself, until the phone rings. \"Well, this all sounds like a whole lot of phooey to me, Governor,\" Reagan laughs. You feel yourself bathed in sunlight. End this with grace.",
             "likelihood": 1
         }
     },
@@ -1678,7 +1678,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13272,
         "fields": {
             "priority": 0,
-            "description": "The NYC convention was to be your moment. A party, battered, yes, bruised, divided, but still coming together, still ready to move forward, still capable of something bigger than itself. Instead, they are fighting you every step of the way. The conservatives won’t concede, won’t swallow their loss, won’t accept that the country has changed, that the party has changed. They are tearing at the platform, ripping at the foundations, not to build but to take, to claim what they can. You are tired. Exhausted. But you are not giving up. So how do you rally the people, John? How do you pull them back from the brink?",
+            "description": "The pundits believed that after your great triumph in the primary, in which you subverted every expectation of what it means to be a Republican presidential candidate, that the GOP would be more than subserviant to you and your so-called 'New Politics'. They thought this especially given the party's decision to crown you in New York City as heir to Eisenhower and conservatives long past. Instead, the party has turned against itself. With Reagan and Agnew managing a right wing rush in the platform votes and Barry Goldwater publicly refusing to concede the nomination, it's all gone to hell out here, mayor. The convention is in chaos. This isn't how it was supposed to go! You've got to do something, John!",
             "likelihood": 1
         }
     },
@@ -1687,7 +1687,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13275,
         "fields": {
             "priority": 0,
-            "description": "You knew this was going to be an uphill battle. That’s what made it fun. They said it was impossible, said you the party wasn’t ready for you, said you that even if you got this far, you wouldn’t last. And yet, you won. You smiled through the debates, charmed your way past the knives, floated over all that craziness. But now, you need to run a campaign that wasn’t designed to exist beyond New Hampshire. Now, the party coffers aren’t opening for you. Now, the donors are staring at the polling and holding their wallets like hostages. And now, you are dialing their numbers. You, John Lindsay, are about to beg.",
+            "description": "Wow, the general! They never thought you'd make it here, but look how you proved them wrong! Now you're off to the races with Bobby Kennedy, and he's stampeding ahead, stumping in Detroit, Pretoria, New Orleans, San Francisco. You'd like to do those things, but you have a liquidity problem. The GOP's traditional major donor base is reluctant to open their pocketbooks to someone who just proved them wrong about their campaign's viability, and you need to do something to change their minds and actually pay for a TV spot. Who will you go to?",
             "likelihood": 1
         }
     },
@@ -1696,7 +1696,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13278,
         "fields": {
             "priority": 0,
-            "description": "Your aides are leaving. Not all at once, not dramatically, no grand exits with tearful resignations or desk-flipping theatrics... just an eerie, polite, dignified exodus. A press secretary here, a strategist there. One by one, like well-dressed canaries fleeing. They think you don’t understand. You understand that they are small-picture thinkers. That they believe in talking points and polling memos and message discipline, all the dull, mechanical, soulless things that strip a campaign of the very thing that makes it worth fighting for. You know best. You know that the American people don’t want a machine-made politician, pre-programmed and soundbite-ready. They want a leader. A human being. Someone they can trust. How do you keep the faith?",
+            "description": "You knew that the wingnuts and cooks and Birchers didn't believe in you, and you didn't care. You didn't believe in them either. The staff at home though? Well, they're paid to believe in you, so why can't they pull that off? Field men and ad buyers and media consultants all find you disorganized, difficult to work with. They're taking one look at your managerial style and going right back to their cushy lives in the private sector. Try as you might, you cannot do this alone. How can you put together a team that can take down a president?",
             "likelihood": 1
         }
     },
@@ -1705,7 +1705,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13281,
         "fields": {
             "priority": 0,
-            "description": "They say politics is a science. A game of districts drawn and votes counted, of history repeating itself in predictable patterns. They say this map is set. That the battle lines have already been drawn, that the South belongs to the past, that the cities belong to the Democrats, that labor will never leave home, that the West is safe until the moment it isn’t. But you do not believe in static things. Not in politics, not in people, not in America. You see the map differently. Not as an obstacle, but as a puzzle. As a field to be played upon. The lines are there, but they are not permanent. They can be redrawn. They can be broken. And if you are, as they say, a new kind of candidate, let’s prove it. Where do you plant your flag?",
+            "description": "Ever since Theodore White published '<i>The Making of the President</i>' and Cronkite began covering election night, the consensus by pundits and journalists alike is that politics has been solved. Even after the massive shifts in the South by Goldwater in 1964, or Kennedy's coalition of poor whites and minorities, the facts are simple: Cities are becoming more Democrat, the suburbs more Republican, with the only wildcard being what a few million people inbetween do, but McCarthy confounded experts when he won New Hampshire in 68, so who's to say you can't do something similar on a national level?",
             "likelihood": 1
         }
     },
@@ -1714,7 +1714,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13284,
         "fields": {
             "priority": 0,
-            "description": "New York swallows sound like no other city. The wail of sirens bounces between the towers, splitting, doubling back on itself, a dozen emergencies overlapping into a single, endless scream. You hear the radio calls, fires on Lenox, storefronts gutted on Canal, cops being pelted with bricks near the Bronx courthouse. The motorcade blows past red lights, past overturned dumpsters, past shattered glass glittering in the floodlights of a city that does not sleep, does not blink, does not wait for a mayor-turned-candidate to try and put it back together with his bare hands. The tires shriek against the pavement. The door flies open. The crowd moves like an ocean with no shoreline, faces half-lit by fire and neon. A bottle soars past you, shatters against a parking meter. Another. A brick this time. You have no microphone. No podium. No walls between you and them.",
+            "description": "Long ago, some had wondered if it would really be fine for the Mayor of New York City to take such a long leave of absence. After all, while there are more than enough checks to ensure affairs remain orderly in the city while its mayor is gone, New York is also known above all else to be extremely volatile. Some had wondered if you'd get home-sick so far away, but as you swing from Philly to Cleveland, Cleveland to Chicago - it's nothing short of a breath of fresh air. Then you wake up to reality. Images flashing on the television of cop cars rushing down the street, sirens blaring, bricks hitting the store-front as looters pour in through the broken glass. It was some routine police stop gone horribly wrong. Oh, it's a mess! This isn't your New York. It can't be. You must take back control, Mr. Mayor!",
             "likelihood": 1
         }
     },
@@ -1723,7 +1723,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13287,
         "fields": {
             "priority": 0,
-            "description": "It is an unsettling thing, watching your own campaign run without you. Like seeing a suit walk into a room with no one inside it. But Dole has it in hand. The speeches are delivered. The rallies are packed. Things feel smoother without you there to wander off-script, to wax poetic about things that are, politically speaking, deeply irrelevant. But you are elsewhere. Because while the campaign hums along, New York is sinking. The budget is a carcass picked clean. The bond markets are circling, vulture-eyed. And Governor Rockefeller, your longtime ally, the man with the checkbook, is silent. You are the nominee. That means something. That must mean something. If you cannot use that to keep your city afloat, then what the hell is it worth?",
+            "description": "As it turns out, there's far more to a presidential campaign than the personality at the top. Even when you take a step back to govern the city that elected you twice, the machinations continue. Dole and Rumsfeld at the RNC are making sure of that much, at least, keeping state parties in the closest states well funded, and that the campaign gospel keeps getting out. Yes, you have to grimace at the facts in New York City, a town sinking under the weight of its poor economy and a budget picked clean. Worse, Rockefeller refuses to help, even though you're the nominee. You must keep the city afloat, or it'll all be useless..",
             "likelihood": 1
         }
     },
@@ -1732,7 +1732,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13290,
         "fields": {
             "priority": 0,
-            "description": "There is something deeply funny about all of this. You have spent the last year convincing the Republican Party that you are a national candidate. That you are not just a mayor, that you could take this party, march it like a well-tailored Moses, into the promised land. Yet now, at the last possible moment, you have decided to remind them exactly who you are. You could be in Ohio. You could be in California. Instead, you are in New York. But this city made you. This city is the reason you are here at all. So let them come. Let the cameras follow you down the avenues, the reporters scribble down every word, the voters see, at the very last second, not a Republican, not a nominee, but a man standing in the city he built. Where do you bring them?",
+            "description": "You're sick of trying to be a national candidate. Everyone wants you to be something you're not. More conservative, more liberal, sensitive to the plight of the ghetto, sensitive to the needs of Atlanta, a better mayor, less of a partier, anything other than what you are. You are John Lindsay, the Mayor of New York, Fun City, and you're going to show the world just how great your city is with a big final TV spot. What spot will you pick to film it in?",
             "likelihood": 1
         }
     },
@@ -2020,7 +2020,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13885,
         "fields": {
             "priority": 0,
-            "description": "You return from a quiet weekend on the Chesapeake to find several frantic phone calls waiting for you. The French are hoarding gold, the dollar is teetering, and whispers of devaluation are swirling across the Atlantic. Everything is unraveling. The headlines howl disaster, dragging every fear you’ve had into the light. The markets are panicking, on the edge of plunging into the abyss. This is what we’ve been warning about, and it’s here.",
+            "description": "It feels good to be back on your estate in Presqu'isle, but before you can sail your yacht across the Wye River, you are called away by a new crisis: the collapse of the global Bretton Woods monetary system. The speed and enormity of the thing gags you as does the steadfast refusal of anyone to cooperate. The French, the Japanese, even the British bicker and squabble over their gold assets. And you are left to howl in the wind after a president and a Treasury Secretary who see to be more at one another's throats than the foreigners who now threaten to drag the world into economic oblivion. And yet your aides don't want you to address the substance. They want a sound bite from their party head that candidates can use for campaign ads.",
             "likelihood": 1
         }
     },
@@ -2029,11 +2029,60 @@ campaignTrail_temp.questions_json = [
         "pk": 13914,
         "fields": {
             "priority": 0,
-            "description": "The planes land, the troops disembark, and America watches with bated breath. The cameras capture everything: fathers holding their children for the first time, mothers collapsing with relief, young men stepping onto home soil looking far older than when they left. It should be a moment of triumph, the end of a long, bitter war. And yet, it isn’t. Not entirely. Because there are still empty chairs at dinner tables. Still faces missing from the crowds at the airport. Still families standing in the rain, clutching signs and photos of husbands, sons, and brothers who never came back. A wound that refuses to close. ",
+            "description": "Vietnam is over as pointlessly as it began. Robert F. Kennedy sits in his office, mourner-in-chief, weeping over dead boys and lost toys and the end of the longest war in American history. His visage is followed by other images: American soldiers leaving POW camps, families reunited on the runways of American airports, children waving tiny flags. You cannot look away from the tawdry spectacle. What has all this suffering been for if America is just going to walk away? What story does this tell?",
             "likelihood": 1
         }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 13997,
+        "fields": {
+            "description": "Intermingled with rifle cracks and the whir of tank treads, every radio in Saigon is interrupted by a weather report. \"<i>The temperature in Saigon is one hundred and five and rising.</i>\" Crying refugees cling to their infants in a last desperate push for survival. <i>I'm dreaming of a white Christmas.</i> Shredded documents fall from the embassy windows like ticker tape. <i>Just like the ones I used to know.</i> Marine guards holler orders in their foreign tongue over the roar of helicopter blades. <i>Where those treetops glisten.</i> A teargas cannister blows into a chopper and blinds its pilots in a haze of smoke. <i>And children listen.</i> A 19 year old from Iowa throws off his helmet to save weight before leaping into the unknown. <i>To hear sleigh bells in the snow.</i> A whole paralyzed world watches a nation end on television in-between The Brady Bunch and ads for Wheaties."
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14010,
+        "fields": {
+            "description": "Intermingled with rifle cracks and the whir of tank treads, every radio in Saigon is interrupted by a weather report. \"<i>The temperature in Saigon is one hundred and five and rising.</i>\" Crying refugees cling to their infants in a last desperate push for survival. <i>I'm dreaming of a white Christmas.</i> Shredded documents fall from the embassy windows like ticker tape. <i>Just like the ones I used to know.</i> Marine guards holler orders in their foreign tongue over the roar of helicopter blades. <i>Where those treetops glisten.</i> A teargas cannister blows into a chopper and blinds its pilots in a haze of smoke. <i>And children listen.</i> A 19 year old from Iowa throws off his helmet to save weight before leaping into the unknown. <i>To hear sleigh bells in the snow.</i> A whole paralyzed world watches a nation end on television in-between The Brady Bunch and ads for Wheaties."
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14023,
+        "fields": {
+            "description": "Intermingled with rifle cracks and the whir of tank treads, every radio in Saigon is interrupted by a weather report. \"<i>The temperature in Saigon is one hundred and five and rising.</i>\" Crying refugees cling to their infants in a last desperate push for survival. <i>I'm dreaming of a white Christmas.</i> Shredded documents fall from the embassy windows like ticker tape. <i>Just like the ones I used to know.</i> Marine guards holler orders in their foreign tongue over the roar of helicopter blades. <i>Where those treetops glisten.</i> A teargas cannister blows into a chopper and blinds its pilots in a haze of smoke. <i>And children listen.</i> A 19 year old from Iowa throws off his helmet to save weight before leaping into the unknown. <i>To hear sleigh bells in the snow.</i> A whole paralyzed world watches a nation end on television in-between The Brady Bunch and ads for Wheaties."
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14036,
+        "fields": {
+            "description": "Intermingled with rifle cracks and the whir of tank treads, every radio in Saigon is interrupted by a weather report. \"<i>The temperature in Saigon is one hundred and five and rising.</i>\" Crying refugees cling to their infants in a last desperate push for survival. <i>I'm dreaming of a white Christmas.</i> Shredded documents fall from the embassy windows like ticker tape. <i>Just like the ones I used to know.</i> Marine guards holler orders in their foreign tongue over the roar of helicopter blades. <i>Where those treetops glisten.</i> A teargas cannister blows into a chopper and blinds its pilots in a haze of smoke. <i>And children listen.</i> A 19 year old from Iowa throws off his helmet to save weight before leaping into the unknown. <i>To hear sleigh bells in the snow.</i> A whole paralyzed world watches a nation end on television in-between The Brady Bunch and ads for Wheaties."
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14074,
+        "fields": {
+            "description": "Intermingled with rifle cracks and the whir of tank treads, every radio in Saigon is interrupted by a weather report. \"<i>The temperature in Saigon is one hundred and five and rising.</i>\" Crying refugees cling to their infants in a last desperate push for survival. <i>I'm dreaming of a white Christmas.</i> Shredded documents fall from the embassy windows like ticker tape. <i>Just like the ones I used to know.</i> Marine guards holler orders in their foreign tongue over the roar of helicopter blades. <i>Where those treetops glisten.</i> A teargas cannister blows into a chopper and blinds its pilots in a haze of smoke. <i>And children listen.</i> A 19 year old from Iowa throws off his helmet to save weight before leaping into the unknown. <i>To hear sleigh bells in the snow.</i> A whole paralyzed world watches a nation end on television in-between The Brady Bunch and ads for Wheaties."
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14112,
+        "fields": {
+            "description": "Intermingled with rifle cracks and the whir of tank treads, every radio in Saigon is interrupted by a weather report. \"<i>The temperature in Saigon is one hundred and five and rising.</i>\" Crying refugees cling to their infants in a last desperate push for survival. <i>I'm dreaming of a white Christmas.</i> Shredded documents fall from the embassy windows like ticker tape. <i>Just like the ones I used to know.</i> Marine guards holler orders in their foreign tongue over the roar of helicopter blades. <i>Where those treetops glisten.</i> A teargas cannister blows into a chopper and blinds its pilots in a haze of smoke. <i>And children listen.</i> A 19 year old from Iowa throws off his helmet to save weight before leaping into the unknown. <i>To hear sleigh bells in the snow.</i> A whole paralyzed world watches a nation end on television in-between The Brady Bunch and ads for Wheaties."
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 14150,
+        "fields": {
+            "description": "Intermingled with rifle cracks and the whir of tank treads, every radio in Saigon is interrupted by a weather report. \"<i>The temperature in Saigon is one hundred and five and rising.</i>\" Crying refugees cling to their infants in a last desperate push for survival. <i>I'm dreaming of a white Christmas.</i> Shredded documents fall from the embassy windows like ticker tape. <i>Just like the ones I used to know.</i> Marine guards holler orders in their foreign tongue over the roar of helicopter blades. <i>Where those treetops glisten.</i> A teargas cannister blows into a chopper and blinds its pilots in a haze of smoke. <i>And children listen.</i> A 19 year old from Iowa throws off his helmet to save weight before leaping into the unknown. <i>To hear sleigh bells in the snow.</i> A whole paralyzed world watches a nation end on television in-between The Brady Bunch and ads for Wheaties."
+        }
     }
-]
+];
 
 campaignTrail_temp.answers_json = [
     {
@@ -2121,7 +2170,7 @@ campaignTrail_temp.answers_json = [
         "pk": 8981,
         "fields": {
             "question": 8980,
-            "description": "Ah, well, now look, first thing we need to do is make sure our friends in the business community know we’re here for them. Goodness knows they just want some stability, low taxes, less red tape, a party that actually knows how to govern instead of making a mess of things. If we can reassure them that the GOP is the safe pair of hands, well, I think they’ll come around just fine. And once they do, the fundraising takes care of itself. "
+            "description": "Well, heck, I think we have much to say to the titans of industry down south. We want the same things: low taxes, low regulations, and some stability on the international front. It's a match made in heaven... and once they're on our side, the fundraising will take care of itself."
         }
     },
     {
@@ -2201,7 +2250,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9011,
         "fields": {
             "question": 9010,
-            "description": "The situation is a powder keg in a lot of these places. Do I think we should write blank checks? Absolutely not. But ignoring Africa entirely isn't an option. Moscow has been more than happy to funnel arms into the hands of insurgents, so if we don't show up, they will."
+            "description": "Oh dear. Oh dear me. This time of anger is most unbecoming. We are a party of sound minds and bright men, not foreign radicals. Surely we can do better than that. We must! Are we not to have a place in the world? Do you want to hand over an entire continent to the Soviets?"
         }
     },
     {
@@ -2217,7 +2266,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9017,
         "fields": {
             "question": 9016,
-            "description": "Well, Byrd’s the problem here, plain and simple. He’s playing his little procedural games in the Senate, quietly burying Kennedy’s agenda while pretending to stay loyal. The Democrats think they have a Majority Whip, but what they really have is a <i>roadblock</i>. Every delay, every watered-down bill, every compromise is another nail in Kennedy’s legislative coffin."
+            "description": "Kennedy picked Long in '68 to campaign, not to govern. Now we reap the consequences. How can a president govern when it's clear he doesn't even communicate with his vice president? How can he shephard legislation if his number-one advocate there is walking blind?"
         }
     },
     {
@@ -2337,7 +2386,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9053,
         "fields": {
             "question": 9010,
-            "description": "Kennedy might have a global vision, but the problems at home are very local. How do you explain to an Ohio steelworker that his tax dollars are going to build roads in Zambia while his own steel factory is laying off workers? Billions for nations that could collapse tomorrow."
+            "description": "I know many in our Senate caucus are rather concerned about the costs of these measures. Are we really prepared to squander billions on these foolhardy futurist projects while our own citizens struggle to find work in Ohio and Illinois?"
         }
     },
     {
@@ -2345,7 +2394,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9055,
         "fields": {
             "question": 9010,
-            "description": "This is nothing short of reckless. The President has decided to sideline states like Rhodesia, which are on the front-lines against Communism, and instead support so-called 'revolutionary leaders'. Kennedy is handing the region to the Politburo on a silver platter."
+            "description": "I am not blind to these projects' true intent. Let us call it like it is: Robert Kennedy is a...oh dear, shall we say it? Oh to hell with it! He is a coward. A coward ready to abandon our allies in Rhodesia and South Africa because of their impurity. I, for one, am not willing to turn the other cheek and let Soviet-backed terorrists take charge of every inch south of the Sahara! I'm sorry, I must control myself. Goodness gracious me."
         }
     },
     {
@@ -2377,7 +2426,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9063,
         "fields": {
             "question": 9016,
-            "description": "Russell Long is the ball and chain on Kennedy’s ankle, and everyone knows it. What does he actually even do? Stall. Whine. Kennedy can’t lead because his own team doesn’t respect him. Long’s the Achilles heel dragging the Democrats under. C'est là tout."
+            "description": "It's Byrd, you know. I mean, my goodness, the way he wields that gavel... The way Democrats wield that gavel... Kennedy and his ilk talk a big game about change but does anyone think that will happen so long as they enable this man? It's absurd."
         }
     },
     {
@@ -2385,7 +2434,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9065,
         "fields": {
             "question": 9016,
-            "description": "Kennedy’s party supposed to be steering the ship, but look around, his so-called movement is stuck spinning its wheels. Civil rights? Stalled. Economic reform? A joke. Inflation? Worse than ever. All we have to do is point to the scoreboard. Kennedy’s playing to lose. "
+            "description": "This is all too... muddled. The fight is not with the Senate, but with the President and his dreadful mismanagement. From civil rights to inflation to our international standings, it's quite clear that Kennedy is, I'm sorry to say, a pretty face and little else."
         }
     },
     {
@@ -2393,7 +2442,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9067,
         "fields": {
             "question": 9016,
-            "description": "Why stir the pot? The Democrats are doing our job for us. They’ll tear themselves apart before the DNC, no doubt about it. We sit back, let them bicker and bleed, and then step in and look like the adults in the room. Sometimes the smartest play is no play at all. "
+            "description": "Oh, heavens, Republicans should make a case for themselves and not insert themselves into these squabbles. It'd only give Democrats a common enemy. Let's focus on making the case for ourselves. Please?"
         }
     },
     {
@@ -3049,7 +3098,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9751,
         "fields": {
             "question": 9750,
-            "description": "We need facts, and we need them fast. I’ll be bringing in some good people. Not think-tank theorists, not some Ivy League policy wonks. The American people need answers, and frankly, so do we. "
+            "description": "Now hold on just a minute there, mister. Some of our well-moneyed friends in the Southwest have concerns about the press releases this outfit has been releasing, with regard to the Middle East and, well, frankly oil. I would rather listen to them."
         }
     },
     {
@@ -3057,7 +3106,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9753,
         "fields": {
             "question": 9750,
-            "description": "Here’s what I’m thinking. We’ve got to rally the GOP leadership and get them meeting with our allies. The Senate Committees, the candidates, all of them."
+            "description": "Now now, we may not agree with the good Senator on every matter, certainly not with regard to labor, but he is a bright and reasonable voice in his party. I would be happy to extend a hand."
         }
     },
     {
@@ -3065,7 +3114,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9755,
         "fields": {
             "question": 9750,
-            "description": "This is exactly what we said would happen when Kennedy started this diplomacy nonsense. The Soviets are laughing. Diplomacy’s fine, sure, but Kennedy’s turned it into a substitute for real leadership."
+            "description": "Bah! I've seen the names on that roster. Irving Kristol! Max Shachtman! The New York intellectuals! You know what they all are? Trotskyists! Disciples of Lenin. I would rather saw off my own hand than meet with these scoundrels. Don't let the door hit them on the way out."
         }
     },
     {
@@ -3073,7 +3122,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9758,
         "fields": {
             "question": 9757,
-            "description": "I can’t say I have much use for Wallace. He’s a loud man with not much to say beyond what’s already been said louder and meaner before. We just sit back, ride the current, and wait for the whole thing to capsize. Easy as that. "
+            "description": "Gosh, it would be morally wrong to allign ourself with George Wallace in any respect, he's not a very intelligent or useful man. But he's also not our problem, exactly. If he and Kennedy wish to tear each other apart, by all means, go ahead. I'll be out on my boat! "
         }
     },
     {
@@ -3081,7 +3130,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9760,
         "fields": {
             "question": 9757,
-            "description": "We’re the anchor in this storm, the steady hand on the tiller. We need to step up now and show people that we’re the party that isn’t divided. No racial bias, no backroom deals, no one man vaudeville act-type disasters tearing us in two. That's the angle."
+            "description": "Oh, what a loathsome fellow! He's an embarrassment to any man who is proud to be called a politician, and we must use this opportunity to show that the Republican Party is not divided among racial lines, or infested with the corruption of men like Governor Wallace."
         }
     },
     {
@@ -3089,7 +3138,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9762,
         "fields": {
             "question": 9757,
-            "description": "He's drowning. We don’t even need to mention Wallace. We just point to Kennedy and say, ‘<i>Is this the leader you want?</i>' The flood’s coming. We just need to make sure we’re the ones holding the high ground when it does.\n"
+            "description": "Wallace is bringing up plenty of interesting points, and no matter what <i>I</i> say he'll surely keep going after Kennedy in the papers, or on television. We have our own criticisms of the president, so I suppose the question is if he can handle being surrounded on both sides?"
         }
     },
     {
@@ -3097,7 +3146,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9765,
         "fields": {
             "question": 9764,
-            "description": "I am of the opinion that the GOP doesn’t need to be a dumping ground for Wallace’s leftovers. Let them howl, let them scatter. If we try to court that kind of rhetoric, we risk becoming the thing we’ve worked so hard to avoid. Divided, messy, and regressive. Stay the course: focus on unity, national progress, and economic stability."
+            "description": "Oh, me? Gosh, I'm flattered... really... but I am not sure I'm the best fit to speak for these fellows. The GOP must not—yet again—become a dumping ground for Mr. Wallace's leftovers, lest we once again become a party reflecting his ideals. We all remember how that worked out eight years ago."
         }
     },
     {
@@ -3105,7 +3154,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9767,
         "fields": {
             "question": 9764,
-            "description": "That anger is still there, and if we don’t give it somewhere to go, it’s going to spill over, maybe into something worse. We need to be smart about this. Acknowledge their frustrations, give them just enough of a voice to feel heard, but keep it controlled. Channel it into economic issues, local grievances, whatever keeps them from going full tilt."
+            "description": "Now, I'm not entirely comfortable leaning into that racial aspect of the whole thing, but their anger must go somewhere. And if it's going to help anyone, it should be the Republican Party. You people have quite a few legitimate frustrations on economic issues, the size of government, foreign policy... We hear you."
         }
     },
     {
@@ -3113,7 +3162,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9769,
         "fields": {
             "question": 9764,
-            "description": "Oh, just put the Southern anger back on the Democrats. We hammer home the idea that they have abandoned the South, left them voiceless, forgotten. We don’t need to stoop to Wallace’s level; we just point out that the Democrats don’t care about these voters anymore.\n"
+            "description": "I was just speaking to Barry about this, and it's always quite marvelous to think about how far our Southern Republicans have come over the last ten years! Of course, I don't totally agree with how these men talk about every issue, but they win us elections. If they need to go a bit farther to win more votes this year, I'll look away."
         }
     },
     {
@@ -3121,7 +3170,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9772,
         "fields": {
             "question": 9771,
-            "description": "This is the moment to act. The welfare state is a parasite feeding off the American economy, and it’s time to starve it. Slash the budget, gut the programs, cut spending to the bone. The unions will scream, the Democrats will cry foul, but we don’t have a choice. The markets need to see action, real action. Start with welfare, foreign aid, and anything else we can rip out of the budget."
+            "description": "God! God! Oh God! The whole system is coming apart and it's not just Bretton Woods but the entire welfare state built up around it. Cut the detritus. Jettison the debris. We have to chop this thing to pieces or the storm created by these market forces will swallow us all. Get a bill on the president's desk mandating cuts now!"
         }
     },
     {
@@ -3129,7 +3178,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9774,
         "fields": {
             "question": 9771,
-            "description": "Look, this is Kennedy and the Democrats’ mess, and everyone knows it. Let them keep fumbling until the public turns on them completely. Sure, the markets are in freefall, but there’s nothing we can do to stop that right this second. Hold the line, keep hammering the Democrats for their reckless spending, and let the voters demand change. Once they do, we step in with the real solutions."
+            "description": "Goodness! Goodness golly gosh! This is a catastrophe! It's awful! We're sailing through a minefield and Kennedy's put an infant behind the wheel. All we can do is hold on for dear life and try to seize the controls once the cataclysm has passed."
         }
     },
     {
@@ -3137,7 +3186,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9776,
         "fields": {
             "question": 9771,
-            "description": "This isn’t just Kennedy’s disaster. It started with Johnson and his reckless spending spree. He blew up the budget, inflated welfare programs beyond recognition, and threw the economy to the wolves while lighting cigars with our reserves. And now? Now the French are hoarding all their gold. Well, let them choke on it. Let them drown in their own greed."
+            "description": "Kennedy is the worst and most recent example of Democratic economic mismanagement but these started long before him. I mean, some of us remember how Johnson caused a recession in '65 with his fights with the Fed. And his predecessor, John—. I mean... Let's just focus it on Johnson. "
         }
     },
     {
@@ -3145,7 +3194,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9807,
         "fields": {
             "question": 9806,
-            "description": "The welfare state is still draining the economy dry, but slashing it outright? That’s a fight we can’t win. Not with the Democrats emboldened and the unions ready to riot. We’ll have to go in quieter, leaner—target smaller cuts, chip away where we can without lighting a fire under the opposition. Foreign aid is an easy start—nobody’s going to rally in the streets to save it."
+            "description": "It's their greed. The Democrats' greed. They've loaded up our precious country with all kinds of baggage and they won't let any of it go lest their special interests lose out. It's—. It's—. Good heavens. Kennedy will never accept big cuts but, by golly, we can still put together a bill slicing off some of the weight before the cataclysm strikes."
         }
     },
     {
@@ -3153,7 +3202,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9814,
         "fields": {
             "question": 9806,
-            "description": "Look, this is Kennedy and the Democrats’ mess, and everyone knows it. Let them keep fumbling until the public turns on them completely. Sure, the markets are in freefall, but there’s nothing we can do to stop that right this second. Hold the line, keep hammering the Democrats for their reckless spending, and let the voters demand change. Once they do, we step in with the real solutions."
+            "description": "Goodness! Goodness golly gosh! This is a catastrophe! It's awful! We're sailing through a minefield and Kennedy's put an infant behind the wheel. All we can do is hold on for dear life and try to seize the controls once the cataclysm has passed."
         }
     },
     {
@@ -3161,7 +3210,7 @@ campaignTrail_temp.answers_json = [
         "pk": 9819,
         "fields": {
             "question": 9806,
-            "description": "This isn’t just Kennedy’s disaster. It started with Johnson and his reckless spending spree. He blew up the budget, inflated welfare programs beyond recognition, and threw the economy to the wolves while lighting cigars with our reserves. And now? Now the French are hoarding all their gold. Well, let them choke on it. Let them drown in their own greed."
+            "description": "Kennedy is the worst and most recent example of Democratic economic mismanagement but these started long before him. I mean, some of us remember how Johnson caused a recession in '65 with his fights with the Fed. And his predecessor, John—. I mean... Let's just focus it on Johnson. "
         }
     },
     {
@@ -3961,7 +4010,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10800,
         "fields": {
             "question": 8980,
-            "description": "See, this is one of those things where a little patience and a little strategy go a long way. if we just... step aside in a few races, well, that keeps them busy, doesn’t it? And if they go and lose to some fellow too liberal for the district.. that's just politics."
+            "description": "Now, now, let's hold on a minute. We have to build up good will and let them come to us, not try to force them into our—. Goodness. Let's just step aside in a few races where there are sympathetic conservative Democrats. When the time is right, those men will defect. And we'll regain control of Congress without having to change the name plates."
         }
     },
     {
@@ -3969,7 +4018,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10802,
         "fields": {
             "question": 8980,
-            "description": "This is something the party ought to be looking at, no question about it. We can’t pretend like we’re about to make sweeping inroads, not with Bobby there as the guy for a lot of black voters. But if the GOP is serious about being a national party, we’ve got to start somewhere."
+            "description": "Now, now... I hear what is being said about these \"traditional governing constituencies\", as the Democrats call them. But what about Black voters? I mean, heavens, they weren't always Democrats! They once fell in with the Party of Lincoln! We can get that back. We just have to make an effort and speak their language, for goodness sake!"
         }
     },
     {
@@ -3977,7 +4026,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10832,
         "fields": {
             "question": 10831,
-            "description": "Ah, well, now look, first thing we need to do is make sure our friends in the business community know we’re here for them. Goodness knows they just want some stability, low taxes, less red tape, a party that actually knows how to govern instead of making a mess of things. If we can reassure them that the GOP is the safe pair of hands, well, I think they’ll come around just fine. And once they do, the fundraising takes care of itself. "
+            "description": "Well, heck, I think we have much to say to the titans of industry down south. We want the same things: low taxes, low regulations, and some stability on the international front. It's a match made in heaven... and once they're on our side, the fundraising will take care of itself."
         }
     },
     {
@@ -3985,7 +4034,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10840,
         "fields": {
             "question": 10831,
-            "description": "See, this is one of those things where a little patience and a little strategy go a long way. if we just... step aside in a few races, well, that keeps them busy, doesn’t it? And if they go and lose to some fellow too liberal for the district.. that's just politics."
+            "description": "Now, now, let's hold on a minute. We have to build up good will and let them come to us, not try to force them into our—. Goodness. Let's just step aside in a few races where there are sympathetic conservative Democrats. When the time is right, those men will defect. And we'll regain control of Congress without having to change the name plates."
         }
     },
     {
@@ -3993,7 +4042,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10851,
         "fields": {
             "question": 10831,
-            "description": "This is something the party ought to be looking at, no question about it. We can’t pretend like we’re about to make sweeping inroads, not with Bobby there as the guy for a lot of black voters. But if the GOP is serious about being a national party, we’ve got to start somewhere."
+            "description": "Now, now... I hear what is being said about these \"traditional governing constituencies\", as the Democrats call them. But what about Black voters? I mean, heavens, they weren't always Democrats! They once fell in with the Party of Lincoln! We can get that back. We just have to make an effort and speak their language, for goodness sake!"
         }
     },
     {
@@ -4009,7 +4058,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10872,
         "fields": {
             "question": 10871,
-            "description": "This is my convention, my campaign, and come November, my victory. They now have to decide if they want to win. If the answer is yes, they will put their gripes in their pockets, because I will not be sandbagged by the weakness of indecision. And if they want influence in my administration, they’ll show me they know how to fight like hell. If not, well, there’s always 1976."
+            "description": "What matters is not the enthusiasm of their applause but that they showed up and paid for their ticket. We go through the motions we rehearsed and leave nothing to chance. Pragmatic politics until the end."
         }
     },
     {
@@ -4017,7 +4066,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10875,
         "fields": {
             "question": 10874,
-            "description": "This is not some ideological experiment they can tinker with. They do as they’re told, they stay in their lane, and if they start making trouble, we make it clear they can take their marching orders elsewhere. I don’t have time for babysitting."
+            "description": "Oh, we'll wake him alright. Tell him he is to have no part in our campaign. We have tried his way and it has led us to extinction. I am the only reason we have clawed back from the abyss. His kind has been relegated to the nosebleeds. I intend to keep it that way."
         }
     },
     {
@@ -4025,7 +4074,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10878,
         "fields": {
             "question": 10877,
-            "description": "This campaign is not going to be a mausoleum for the Cold War brain trust. We cut loose every think tank general, every strategist who still thinks we can map power with bayonet points and white papers. New voices, new talent, new doctrine: economic primacy, technological dominance, the assertion of American might through means Kennedy is too weak to employ."
+            "description": "Now wait just a minute there. Dr. Kissinger is the most brilliant man I know. I'm certain he has prepared for this contingency. Stay the course, keep him aboard. It is Kennedy's <i>handling</i> of the issue that is the root of the problem, not the outcome."
         }
     },
     {
@@ -4033,7 +4082,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10881,
         "fields": {
             "question": 10880,
-            "description": "They can call me an elitist all they want, but I’ll tell you what I am. I am competent. And in a country this chaotic, competence is the only thing that matters. If the choice is between an experienced hand and another decade of the fucking amateur hour, then let’s make that choice crystal clear."
+            "description": "I do not deny my wealth. I know what I am. But I do believe there is something to be said for the issue of competence. Who do you trust to steward our nation's economy into the 21st century? I am a man of privilege, yes, but with that privilege comes wisdom. It is a terrible shame Bobby has none of it."
         }
     },
     {
@@ -4041,7 +4090,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10884,
         "fields": {
             "question": 10883,
-            "description": "Don’t half-ass this. If I am pivoting, I am pivoting. Economics. Markets. Stability. Kennedy won’t tell help. He’s too busy \"grappling with history.\" I don’t grapple. I grab with both hands. I fix. I will not litigate Vietnam when I could be tearing him apart for his catastrophic mismanagement of the economy."
+            "description": "When I was a lad, my pastor told me that we must embrace social planning or cede power to radical elements. I believe that. Capitalism must make itself more ethical and more willing to listen to the dispossessed. Given the last decade's failures, that's what I need to do now."
         }
     },
     {
@@ -4049,7 +4098,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10887,
         "fields": {
             "question": 10886,
-            "description": "They need to stop. Now. Because I know everything. I know what deals were made, who shook hands with who, what arrangements were set in place long before Bobby ever set foot in the Oval Office. And I have held my tongue. I have played nice. But if they don’t back off, if they don’t walk this back immediately, then I am done keeping secrets."
+            "description": "Send him a message, \"STOP\". He cannot have this. Not one ounce of it. There's no dirty trick he can pull to change the fundamental outcome of this contest. "
         }
     },
     {
@@ -4057,7 +4106,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10890,
         "fields": {
             "question": 10889,
-            "description": "Oh, I’m sorry, I didn’t realize we were electing a husband and not a president. Are we running a marriage retreat here? Are we choosing the next great pastor of America? No? Then get the hell out of my personal life. No one is going to give a damn who I took to dinner in 1964."
+            "description": "Why, Happy is a modern woman. She is sophisticated and urbane, and is perfectly capable of answering these libelous charges herself."
         }
     },
     {
@@ -4065,7 +4114,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10893,
         "fields": {
             "question": 10892,
-            "description": "New York. My city. The city that never sleeps, that never surrenders, that stacks itself higher and higher. The press can talk about decline all they want, but I will stand at the center of the most powerful city in the world and tell them to their faces to look around. The future is already here."
+            "description": "Oh, would it be too cute to close at the Rockefeller Center in New York? I hope not. I hope not. It could be a sign that we'll build great things like it again one day."
         }
     },
     {
@@ -4073,7 +4122,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10896,
         "fields": {
             "question": 10895,
-            "description": "I want every skeleton in the closet. Every tax return. Every shady donor. Every fuck he's ever had, every under-the-table deal. I want the press dragging Reagan’s name through the mud so hard his grandkids taste it. He thinks he’s the heir to the party? Not anymore. When I’m done, he won’t be able to run for dogcatcher."
+            "description": "Happy, she doesn't mean anything. I'm not... I'm sorry."
         }
     },
     {
@@ -4081,7 +4130,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10915,
         "fields": {
             "question": 10871,
-            "description": "Oh, I hear them down there, muttering, grumbling. They’re upset. Fine. I’d be worried if they weren’t complaining. Get Reagan up there, get Goldwater, get every last one of them on that stage. We give the press their unity photo, we give the party their moment, and then we get back to work. "
+            "description": "What about bringing on Reagan to fire up the crowds and insert some energy here? You know, it wouldn't be too terrible to ingratiate myself to his types and sharing the stage would bring in some, uh, new audiences."
         }
     },
     {
@@ -4089,7 +4138,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10933,
         "fields": {
             "question": 10871,
-            "description": "Do they want a principled loss? Nonsense. They want a victory. They want the White House. And I am the only candidate who can get them there. The public sees me as competent, modern, and prepared. We are running against a weak administration, a party tangled in its own failures. This is ours for the taking."
+            "description": "We have the money and the power and the delegates all locked up, so why not get a little improvisational. Break up the proceedings by showing the world a little more of the real Rocky instead of this plastic thing we came up with for the primary. Hell, I could even get off script and talk up civil rights and housing."
         }
     },
     {
@@ -4097,7 +4146,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10954,
         "fields": {
             "question": 10874,
-            "description": "Let Reagan go out there and give his big unity speech, let him get his little moment in the sun, let them all feel like they’ve been brought in. That’s it. They’ve had their say, they’ve had their applause, and we move on. No more power plays, no more maneuvering, no more ‘well actually, Governor, we think—’ I don’t give a damn what they think."
+            "description": "I imagine he wants a role in the campaign. That can be arranged. Send him out West. Those are his people, after all."
         }
     },
     {
@@ -4105,7 +4154,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10956,
         "fields": {
             "question": 10874,
-            "description": "They’re ideologues, and ideologues always have one fatal flaw, they think they’re smarter than everyone else. Give them a policy group, let them draft memos, let them make all the suggestions they want. Hell, put ‘em in a room with the finance guys and let them talk tax brackets until their eyes glaze over. "
+            "description": "The Governor, well, that is another matter. But surely we can incorporate some of his brain trust's ideas into our campaign. I am a candidate representing an entire party, not any narrow interest group. If his men want to play nicely, I see no problem with that."
         }
     },
     {
@@ -4113,7 +4162,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10958,
         "fields": {
             "question": 10874,
-            "description": "I have tolerated enough out of these people. If they want to run their own little parallel campaign, they can go ahead and lose in peace. If they want a say, they should’ve won. They didn’t. And I have zero patience for men who can’t take a loss."
+            "description": "What does he want, a position in government? In the White House? Is California not enough? It confounds me. But I suppose we could carve out a place for him at the Transportation Department...if the Governor so chooses..."
         }
     },
     {
@@ -4121,7 +4170,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10978,
         "fields": {
             "question": 10877,
-            "description": "This is a referendum on the world that comes after the war. We are not litigating every decision, every mistake, every counterfactual. The Soviets are watching, the Chinese are watching, and right now they see a country that is leaderless, directionless, waiting for the next crisis to knock it further into the mud. We end that. "
+            "description": "Hogwash! Bobby still hasn't made progress on ending nuclear proliferation. He still stands by as white majority rule in Africa rears its ugly head. If this is his vision for a modern foreign policy, good heavens, I'd hate to see his idea of a retrograde one."
         }
     },
     {
@@ -4129,7 +4178,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10980,
         "fields": {
             "question": 10877,
-            "description": "Vietnam is not a Rockefeller war, it is a Kennedy failure. That is the line. The withdrawal, the disorder, he owns it. People want a president who can run the world without running it into the ground. That’s me. That is this campaign. "
+            "description": "I hadn't wanted to do this. Happy is rather ill at ease with Reagan's ilk. But oh, I suppose he had a point, didn't he? Start using some of his old talking points. Bobby still isn't stopping the communist advance in Laos or Cambodia now, is he?"
         }
     },
     {
@@ -4137,7 +4186,7 @@ campaignTrail_temp.answers_json = [
         "pk": 10999,
         "fields": {
             "question": 10880,
-            "description": "Let’s talk about the Kennedy Machine. Let’s talk the family empire, the dynastic rule that he parades around. Who do they think has been in control for the last twelve years? A man whose last name has been synonymous with power since the day he was born."
+            "description": "I reject your hypothesis. I believe in democracy, I believe in the American people. But more than that, I believe in their judgment. They know who has worked his entire life for this country and who has worked his entire life for his family. Has <i>Bobby</i>, that incestuous weasel, done anything that has not furthered the interests of his own cousins and in-laws?"
         }
     },
     {
@@ -4145,7 +4194,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11001,
         "fields": {
             "question": 10880,
-            "description": "This is just plain nonsense. I have spent my life building things. Institutions. Industries. I’ve worked. And that is what this campaign is about. Work! There is a difference between a rich man who builds and a rich man who coasts. I build! I make! I govern!"
+            "description": "I have spent my entire life helping Americans work their way up. Where do you think the oil that fuels your cars and warms your homes comes from? I mined it. I raised it from the Earth down in Venezuela with my own two hands. That is what I will do in the White House."
         }
     },
     {
@@ -4153,7 +4202,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11003,
         "fields": {
             "question": 10880,
-            "description": "If I have to go out there and prove that I understand the working man, then fine. Fine. If that’s the price of winning, I will do it. I will endure the grip-and-grins. I already know what their problems are. I know how to fix them. I don’t need a sob story from a dockworker to understand inflation."
+            "description": "Fine. I'll accept their wasteful rewrites. Our original script was fine, but so be it. I'll make the rubber chicken circuit. I'll press the flesh. I'll go to every county fair and barbecue this side of the Mississippi. This is but a trial before the final prize."
         }
     },
     {
@@ -4161,7 +4210,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11022,
         "fields": {
             "question": 10883,
-            "description": "I do not believe in panic. I do not believe in weakness. I believe in control. We do both. The institutions, Wall Street, defense, the establishment operators, they need to know that I am still their man. That I understand power. But I do not lead with that. We go to the voters, to the base, and we talk about what they care about too."
+            "description": "These Johnny Boys are not serious. When I was sleeping on a couch to resolve garbage strikes, they were smoking reefers and listening to rock 'n roll. I challenge them to show they've done anything but compose schoolyard taunts. When they fail, I'll humiliate them."
         }
     },
     {
@@ -4169,7 +4218,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11024,
         "fields": {
             "question": 10883,
-            "description": "Why are we talking about my pivot when we should be talking about his failure? Kennedy is governing like some moody poet, waxing on about America’s place in history while inflation guts the middle class. Look around. The country is weak. The presidency has been reduced to a think tank seminar."
+            "description": "We can't let these dope heads run around, so the next time they cause a fuss, let's see if we can round 'em up. No need for excessive violence, but a few hoodlums in cuffs would do us good."
         }
     },
     {
@@ -4177,7 +4226,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11026,
         "fields": {
             "question": 10883,
-            "description": "What pivot? There is no pivot. This campaign has always been about strength, about leadership, about competence. Foreign policy, domestic policy... it’s all the same equation. Strong economies, strong industries, strong governance. The problem is not my shift, the problem is that people have stopped seeing the big picture."
+            "description": "I disagree with these fellows who are demonstrating, but I think they have got a right to express themselves. America must make a living reality our belief in the supreme worth of each individual."
         }
     },
     {
@@ -4185,7 +4234,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11047,
         "fields": {
             "question": 10886,
-            "description": "I want names. I want one of these leeches, one eager worm who thinks they’re making their career off of this. And I want them ruined. I want them discredited, humiliated, dragged through the dirt so thoroughly that no one else ever wants to follow their lead. Make an example. Make it hurt."
+            "description": "If he wants a silly little show, I'll give him one. Leak to our pals at the <i>Times</i> this latest indiscretion. Nothing too specific or salacious, but enough to warn the child that he's gotten too close to the stove."
         }
     },
     {
@@ -4193,7 +4242,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11049,
         "fields": {
             "question": 10886,
-            "description": "Let him. Let him dig. Let him claw through every file, every record, every rumor. He won’t find a thing. "
+            "description": "Just... just get someone to clean this up. It's not a threat. It's not something we need to address. It's just... disruptive and I don't want to deal with it."
         }
     },
     {
@@ -4201,7 +4250,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11059,
         "fields": {
             "question": 10889,
-            "description": "Do they want me to apologize? Should I bow my head, clasp my hands, offer a tearful confession? Should I make some grand statement while I watch half of Capitol Hill sneak out of hotel suites at two in the morning? Whatever. If that's what it takes to shut down this cocktail party drivel..."
+            "description": "I expected a salvo from the White House and their cronies, but it is the men in our own party who concern me most. Let us arrange a meeting between ourselves and some of the conservative Evangelical types. If they want a confession, they can pry one out."
         }
     },
     {
@@ -4209,7 +4258,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11061,
         "fields": {
             "question": 10889,
-            "description": "You want to sit there, all scandalized, while <i>that</i> man is in the White House? Sleeping his way through the guest list at Romanoff’s, chasing blondes like it was his birthright. How many phone calls were made to keep his little flings quiet?\n"
+            "description": "Oh, please. Don't tell me the <i>Kennedys</i> are scandalized to hear what happens what a man loves a woman. Good heavens, the stories I could tell about that family..."
         }
     },
     {
@@ -4217,7 +4266,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11063,
         "fields": {
             "question": 10889,
-            "description": "The country is circling the drain and the press is pretending it’s the 1950s and we’re all supposed to be shocked that a man with money and power likes women. Grow up. Find a real issue."
+            "description": "Have I missed something? This was settled a decade ago! Crime rates are soaring and wages are falling and <i>this</i> is what Bobby Kennedy wants to focus on? I refuse to indulge in his pathetic games. Quit behaving like a child and try working for once."
         }
     },
     {
@@ -4225,7 +4274,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11087,
         "fields": {
             "question": 10892,
-            "description": "Chicago. The American city. The one that burned and rose again, stronger, bolder. The buildings themselves are monuments to industry, to ambition, to forward motion. Burnham’s master plan, the glass towers... Chicago is the blueprint for America, and I want to show the country exactly what that means."
+            "description": "The Biltmore Estate in North Carolina has its excesses but, you know, that is simply the style of Vanderbilt and his ilk. "
         }
     },
     {
@@ -4233,7 +4282,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11090,
         "fields": {
             "question": 10892,
-            "description": "The West. Expanse. Scale. The promise of a world still unfinished. Take me to the Hoover Dam. Take me to the most staggering feat of engineering America has ever produced. A wall of concrete, a mirage rising from the desert itself, a thing built to last because men knew they could make it last."
+            "description": "The Golden Gate Bridge in San Francisco is a marvellous litttle thing. Just look at its underbelly, those girdings. Fabulous. Fabulous. Fabulous."
         }
     },
     {
@@ -4241,7 +4290,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11093,
         "fields": {
             "question": 10892,
-            "description": "St. Louis. The Gateway. That Arch. That impossible, sweeping vision of steel and space. We build. We defy gravity. We take steel and fire and sweat and turn it into something that lasts."
+            "description": "Fallingwater... hm. It's certainly a lovely building. You know, Frank Lloyd Wright and I are 12th cousins? Maybe 11th. We both have a love of simple, elegant design regardless."
         }
     },
     {
@@ -4249,7 +4298,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11115,
         "fields": {
             "question": 10895,
-            "description": "We go public. A press conference, a full-throated condemnation of the gutter politics. I look straight down the barrel of the cameras and say, ‘This is why people lose faith in leadership. Because some men would rather destroy their own than fight for the country'."
+            "description": "This is Reagan, my dear. We can't let him get between us. The silly bastard is down in the gutter trying to exploit whatever he can so he can run in four years. We'll bash the bastard's head open to get ahead of this. We'll make him pay."
         }
     },
     {
@@ -4257,7 +4306,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11118,
         "fields": {
             "question": 10895,
-            "description": "No more indecision. If the RNC wants to stand around and twiddle their thumbs, then I’ll force their hand. I want the party elders in a room. I want them sweating, I want them knowing exactly what’s at stake. They back me, publicly, loudly, fully, or they watch the whole goddamn campaign disintegrate in real time."
+            "description": "It's a lie, Happy. We have to get the party behind us. We have to put out a damn firm statement to, to... Oh, they're trying to exploit my image, don't you see? They see me as a flat character but I'm not. I love you."
         }
     },
     {
@@ -4265,7 +4314,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11121,
         "fields": {
             "question": 10895,
-            "description": "I don’t have time for this. Reagan’s people can run their mouths, leak their nonsense, scuttle around like rats all they want. When I win, they’ll know just how badly they miscalculated."
+            "description": "What do you want this time? A Picasso, a Miró...?"
         }
     },
     {
@@ -4273,7 +4322,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11137,
         "fields": {
             "question": 11136,
-            "description": "Oh my. Oh my. This is awful. I don’t even know what to say. This is history breaking in real-time, and not in the way anyone wanted. Saigon is gone. The South’s gone. It’s all just... gone. God, this is a wound that’s going to bleed for years, for generations. Awful. Just awful."
+            "description": "We...we must put out a...a statement, yes. A statement...I-I need a phone."
         }
     },
     {
@@ -4281,7 +4330,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11140,
         "fields": {
             "question": 11139,
-            "description": "Jesus Christ, George Wallace is dead. I mean, what do we even do here? This isn’t just some political stunt gone bad. This is a man, dead, on live TV. We can’t act like this doesn’t matter, but we can’t wade into it swinging, either. We need to say something, something steady, but I don’t know what the hell that looks like yet. God, what a mess. "
+            "description": "Oh dear, this was...well, yes it was a tragedy, I mean, the man had a wife and children for goodness' sake! We don't need to...oh, I must put this rather delicately...we musn't lionize him, heaven forbid, but...just release the usual statement, I've had enough of this."
         }
     },
     {
@@ -4289,7 +4338,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11154,
         "fields": {
             "question": 11139,
-            "description": "Goodness. This changes everything. The South’s going to lose its darn mind, and we’re going to have to figure out how to talk to them. Fast. We can’t just sit back and wait for this to cool off. People are scared, they’re angry, and if we don’t get ahead of this, it’s going to spiral."
+            "description": "If someone doesn't answer the cries of the unheard...I can't imagine what would happen! The South is in revolt, surely a man of reasonable disposition must answer them. Or are we to let a third of the country devolve to anarchistic mob rule?! Get me on a plane at once. Have our candidates appeal to those good ole boys."
         }
     },
     {
@@ -4297,7 +4346,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11168,
         "fields": {
             "question": 11139,
-            "description": "This is terrible, absolutely terrible. This isn’t how democracy’s supposed to work. We’ve got to be the adults here, show the country that we’re better than all the anger and violence flying around. I’m not saying we need to lionize the man, but we do need to show respect. People need to see that there’s still a shred of decency left in politics."
+            "description": "Wallace was a brilliant man, surely. A man of...rough character, but don't we need more of those these days? He brought a certain masculine virility to the national scene, yes, an eloquent spokesman for his causes. I would be honored to attend the service."
         }
     },
     {
@@ -4313,7 +4362,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11192,
         "fields": {
             "question": 11136,
-            "description": "Good grief, this was always how it was going to end, wasn’t it? We knew it the moment Kennedy started pulling out without a real plan. All those promises, all those sacrifices, and for what? A city destroyed, refugees scrambling for helicopters, and the rest of the world watching America tuck its tail and run. Kennedy owns this, every last piece of it, and the country needs to remember that."
+            "description": "Well this is...this is Kennedy...yes? This...this just he his...his doing..."
         }
     },
     {
@@ -4321,7 +4370,7 @@ campaignTrail_temp.answers_json = [
         "pk": 11195,
         "fields": {
             "question": 11136,
-            "description": "This is bad, worse than bad. But we’ve got to keep our heads here. The images coming out of Saigon are going to stick with people, and they’re not going to forget how this happened. We can’t fix what’s done, but we can step in and show the country that someone’s still thinking ahead. "
+            "description": "This just...this shows who, er, who the...well, who the responsible fellows are..."
         }
     },
     {
@@ -5881,7 +5930,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13016,
         "fields": {
             "question": 13015,
-            "description": "I say we've had enough! The Kennedy Democrats have turned this country into a den of thieves and charlatans. I am going to look every last one of these over-educated dilettantes straight in the eye, and flay their record open like a fish on a dock. No more of their phony moralizing, no more of their preening, no more of their silk-gloved socialism masquerading as progress. The American people are tired, and by God, I am here to speak for them."
+            "description": "This fragile thing we call civilization is being destroyed. <i>Robert Kennedy</i> and <i>Hubert Humphrey</i> claim they would be revolutionary radicals if they were born with dark skin. Well I say we are already revolutionaries, and it's time to throw out that miscreant King on Pennsylvania Avenue as our forefathers did!"
         }
     },
     {
@@ -5889,7 +5938,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13019,
         "fields": {
             "question": 13018,
-            "description": "San Francisco is where listless layabouts are being celebrated by professors who’ve never worked a day in their lives. Where dress-wearing bums declare themselves the new philosophers. We must stop them!"
+            "description": "This country owes Bobby Kennedy nothing. That includes the Chicanos and Hispanics of the Southwest. These are proud family men, not all communist-sympathizing subversives striking for grapes. They can see clearly."
         }
     },
     {
@@ -5897,7 +5946,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13022,
         "fields": {
             "question": 13021,
-            "description": "Africa is not the ‘new frontier’ that the foreign policy wizards in Washington like to call it. It’s the new playground of the Soviet Union. While we send Peace Corps volunteers with dictionaries and Bibles, the Communists send AK-47s. To win, we must step up our game."
+            "description": "Boy, have you met the Bozell family before? Real firecrackers on <i>Firing Line</i>. The way they sock it to those sanctimonious socialist solipsists wringing their hands over white rule in Southern Africa...I'd love to meet 'em on the show. You think we can arrange an event of sorts?"
         }
     },
     {
@@ -5905,7 +5954,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13025,
         "fields": {
             "question": 13024,
-            "description": "America loves a fighter. You hear me? They love a fighter! And what do the Ivy-leaguers do to fighters in this country? They try and tear them to shreds! I know what this is! They've had it out for me since day one."
+            "description": "We all know who's behind this filth. Bobby Kennedy would do anything to tear our movement down. That's what this is about! He resents us, the <b>Silent Majority</b>. He and his secret police want us to go quietly and usher in an age of social decay. Well I say <b><i>NO!</b></i>"
         }
     },
     {
@@ -5913,7 +5962,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13028,
         "fields": {
             "question": 13027,
-            "description": "He became Attorney General to settle scores. He went after Jimmy Hoffa because he insulted him. Now he wants everything. He wants to be America’s king. And if you think he’ll stop at this election, you don’t know the first thing about Bobby Kennedy."
+            "description": "The sickening stupidity of this White House's shameless sympathy for the undeserving will be its undoing. I am tired of being told my tax dollars must go to welfare cheats driving Cadillacs while my DOJ weighs amnesty for cowards who refused to serve! The entitlement must end! "
         }
     },
     {
@@ -5921,7 +5970,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13031,
         "fields": {
             "question": 13030,
-            "description": "The press will cry, the pinstripe puritans will prattle, the self-appointed sentinels of civility will shriek, sob, and scribe their sanctimonious sermons. Wallace’s army is angry. Good. So am I. Get him across the South."
+            "description": "Alright, well, you do have a point there, Governor, about the networks, at least. I think we can...come to an understanding. If you stay in the South, and out of the North, well...I'll return the favor. And come January, if no man is declared the winner...you have my number."
         }
     },
     {
@@ -5929,7 +5978,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13034,
         "fields": {
             "question": 13033,
-            "description": "He makes me sick. His voice makes me sick. That whining, weaseling, wet funeral of a voice. But there’s no point being sentimental about it. The fact is, the old guard still listens to him. Let him shake the hands. Let him tell his cronies that I’m safe. Let him sell the lie."
+            "description": "I don't think that's very wise, Dick. You...you hated me. You resented me in '68 for stealing the spotlight from you. Now you want to do it again? In this final hour? To steal the White House from under my nose? Well...well I say enough! Good day. Don't call again."
         }
     },
     {
@@ -5937,7 +5986,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13051,
         "fields": {
             "question": 13015,
-            "description": "Our country is rotting. Rotting from the inside out. You can see it in the crime-infested streets and in the shrieking protest mobs. And who do we have to thank? The Harvard elitists in the White House! I will make it very clear to the nattering nabobs of negativism sitting at home in their tweed-lined Manhattan offices that their days of gutting this country are over."
+            "description": "I stand today in a great American city. Baltimore has served as the beating heart of this great country for hundreds of years! And this city is being murdered! Murdered like all the others. It is being neglected to nonsensical nonexistence, numb to narcotics. I say that ends today!"
         }
     },
     {
@@ -5945,7 +5994,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13065,
         "fields": {
             "question": 13015,
-            "description": "Alright. I can’t govern alone. Some of these moderates, they aren’t as bad as the rest. I backed Rockefeller in ‘68. He must still remember that. They have to see that I am the only thing standing between them and a total collapse of order."
+            "description": "Our Grand Old Party is dying! We are being suffocated by a sycophantic selection of scurrilous subversives. Their mindless purity tests have led us down the path to dismay and defeat. Well I say enough! It is time to lead a march of common-sense Republicanism, as Dwight Eisenhower and Wendell Willkie once did!"
         }
     },
     {
@@ -5953,7 +6002,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13090,
         "fields": {
             "question": 13018,
-            "description": "New York City. The pornographic propagandists, the perverse playwrights who call debauchery democracy. The criminals stroll the streets like lords while the police are pilloried, powerless against the ever-expanding empire of the underworld. It's hell-on-earth."
+            "description": "I know <i>he</i> hasn't forgiven me for what we pulled back in Miami. The whole favorite son business. It killed his campaign before it got off the ground. Good. Nelson deserved worse. Why don't we take his friends in the Northeast? Show them the real face of the Republican Party"
         }
     },
     {
@@ -5961,7 +6010,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13092,
         "fields": {
             "question": 13018,
-            "description": "Los Angeles. The whorehouse of the West. The debauched directors, the sycophantic scribblers, the limousine liberals who sip foreign wine and sneer at the men who built this nation. The city of shameless smut-peddlers and silver-screen seditionists. This country is not theirs to defile!"
+            "description": "The peddlers of filth claim the West Coast is all theirs. That it is made up of nothing but the Jet Set and surf parties riding a wave right into the polling booths to vote for Kennedy. They're wrong! By God, it is a region of hardworking Americans left behind to rot!"
         }
     },
     {
@@ -5969,7 +6018,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13094,
         "fields": {
             "question": 13018,
-            "description": "How about those universities? The diploma mills of derangement, where the flag-torching coddled cubs of capitalism play-act at proletarian struggle between semesters abroad. America will not kneel to their tantrums."
+            "description": "I will not let our campuses descend into disorder and decay. The fault for the riots there lays not with the students, but with their leadership. It is their lecherous professors, their rabble-rousing radicals, it is <i>they </i> who deserve our scorn."
         }
     },
     {
@@ -5977,7 +6026,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13118,
         "fields": {
             "question": 13021,
-            "description": "Kissinger thinks we can bring Red China into the fold, but Mao has turned his country into a factory of fanatics, a red assembly line of ideological lunacy. If we let Peking have its way, they won’t stop at just Taiwan. Next it’ll be the Pacific. A whole domino, crashing down."
+            "description": "The Chennaults have always been good to us, but I'm afraid the China Lobby is becoming a thing of the past. I've been told that some of this kid Richard Allen's policy papers on Japan and the Philippines are useful. You think we could give him a ring?"
         }
     },
     {
@@ -5985,7 +6034,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13120,
         "fields": {
             "question": 13021,
-            "description": "I am bone-tired of hearing Kennedy talk up ending the war. When every man, woman and child who put their faith in us is executed, who will answer for them? Walter Cronkite? Jane Fonda? These people wouldn’t last in the jungle they want to hand over to the Communists."
+            "description": "To hell with the intellectual class. You know what I see out there every time I speak? I see righteous rage. Who in God's names cares a rat's ass what a bunch of Frenchies think about our boys in Vietnam?"
         }
     },
     {
@@ -5993,7 +6042,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13122,
         "fields": {
             "question": 13021,
-            "description": "France's Pompidou, he wants to have it both ways. He wants to strut around like a statesman, play NATO’s old pal, but the minute he smells a chance to undermine the United States, he jumps at it like a starving dog on a butcher’s floor."
+            "description": "I'm not above groveling. If it'll take wining and dining with a bunch of Krauts and Brits to get something done, I'll do it. What Europe needs is some real hard-headed confident men in charge, not these cowardly curs caving to Soviet commissars and other communistic cronies."
         }
     },
     {
@@ -6001,7 +6050,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13151,
         "fields": {
             "question": 13024,
-            "description": "Shut it down. Shut it all down. Lock the doors, kill the phones. This blows over. It has to blow over. You keep your mouth shut long enough, the press finds another carcass to pick at."
+            "description": "Call the press. I want to give them something to write about, goddammit. Those maggots will see, they'll all see!"
         }
     },
     {
@@ -6009,7 +6058,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13155,
         "fields": {
             "question": 13024,
-            "description": "Hey, let's not be so hasty! This is all a misinterpretation. A smear built on circumstantial nonsense and deliberate distortions. You see, politics runs on relationships, and I will not be destroyed by a headline. This is America, and I am entitled to my defense."
+            "description": "It doesn't matter what Matz or any of the other wannabe Judases say. They can find corruption back to Antiquity and it won't mean a thing. You know why? We've got the party on our side! Call every Senator, every Governor, every congressmen, get their hides on the line and make them stand behind our campaign or else."
         }
     },
     {
@@ -6017,7 +6066,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13159,
         "fields": {
             "question": 13024,
-            "description": "Lester. It’s Lester. It was always Lester. Take him. Not me. Him. The man’s been dirty since before I even knew his name, he was the one running around in Baltimore handing out cash like a goddamn trick-or-treater."
+            "description": "They smell blood, well fine. We can toss them an arm. This is how it worked with the Chesapeake Bay Bridge bullshit back in '66. Throw J. Walter Jones overboard. He's a Democrat after all, make <i>him</i> walk the plank."
         }
     },
     {
@@ -6025,7 +6074,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13169,
         "fields": {
             "question": 13027,
-            "description": "Bobby stole the '68 election. From Nixon, from me, from the American people. Not just that, he knifed McCarthy and Humphrey in the back. Used Chicago like his own personal casino, rigged every deck, flipped every table, turned the entire Democratic convention into a one-man coronation."
+            "description": "Kennedy likes to treat me as a joke. Fine! Let him. Get ourselves on TV, call Milton Berle, hell, call Norman Lear. Book me on some variety programs. See if I care! If they laugh when they think of 'President Agnew,' shit, that's better than crying."
         }
     },
     {
@@ -6033,7 +6082,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13171,
         "fields": {
             "question": 13027,
-            "description": "Joe Kennedy was a Nazi. That’s not an insult, that’s a fact. He called fascism ‘the future' and drank Schnapps with Goering. You think Jack and Bobby didn’t inherit that same sickness, that same belief that they, and they alone, should rule America? "
+            "description": "Well, I for one am shocked, shocked that Kennedy would sink to such lows. Negative campaigning is a societal ill. Could you imagine Lincoln and Douglas or Jefferson and Adams stooping to this?! All I want is for our country to succeed...it's a shame some have a problem with that."
         }
     },
     {
@@ -6041,7 +6090,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13173,
         "fields": {
             "question": 13027,
-            "description": "President Kennedy is a drug addict and a sex fiend. The interns, the staffers, the socialites, the wives of his own friends, every two-bit Hollywood flunky desperate enough to let the President cop a feel. But he's sloppy. He leaves lipstick on his collar, hell, even the waiters at the Carlyle know his proclivities."
+            "description": "It's no secret that there's a part of this country which Bobby has been at war with for four long years. How can we let our children's schools be determined by a bunch of pin-headed intellectuals?! Enough!"
         }
     },
     {
@@ -6049,7 +6098,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13205,
         "fields": {
             "question": 13030,
-            "description": "Oh, they’ll hate this. They’ll froth, flounder, fume, the anchors on CBS will clutch their pearls, the Times will write their wailing obituaries for ‘decency’— decency’s been dead a long time. It died when they sold us out. I'll ask him to endorse me."
+            "description": "Well, George, I have to say...I think the present arrangement works best. It's no secret that some of your voters are....let's put it this way, they are <i>interested</i> in what our campaign has to offer. I say, let it stay that way."
         }
     },
     {
@@ -6057,7 +6106,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13207,
         "fields": {
             "question": 13030,
-            "description": "You don’t share a foxhole with a man like Wallace. But you don’t shoot him in the back, either. Let him hold whatever. Let him rule his corner of the world. I don’t need it."
+            "description": "No...no, out, out I say! I won't have this! Not in my campaign, not in anyone's! OUT! This is still <i>mine</i> goddammit, you can't take this from me!"
         }
     },
     {
@@ -6065,7 +6114,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13228,
         "fields": {
             "question": 13033,
-            "description": "I know what he wanted. Another campaign. Another Nixonian resurrection. We’ll put his foreign policy musings to work. Nixon spent the last four years trying to make himself the ghost of diplomacy, whispering in ears from Peking to Paris. That will be me now. "
+            "description": "The campaign is a whole different beast than it was back in '68 or '60, Dick. You know that. But the White House, well, I imagine something could be arranged. A spot for you at Foggy Bottom perhaps...maybe one to flex your expertise in global affairs, hm?"
         }
     },
     {
@@ -6073,7 +6122,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13230,
         "fields": {
             "question": 13033,
-            "description": "No. No second acts for Richard Nixon. I don’t need his counsel, I don’t need his favors, I don’t need to hitch my name to a man the American people already rejected. Twice. Tell him to fuck right off."
+            "description": "Heh, there's never been a political animal like you sir. Uh, complimentary of course. We...we would be honored if you could join us in the campaign. Boy, what a treat, huh? Dick and Spiro back again...it's like...it's like nothing even happened these last four years. Like we're all right back where we started..."
         }
     },
     {
@@ -6081,7 +6130,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13248,
         "fields": {
             "question": 13036,
-            "description": "I AM NOT GOING. I will not kneel, I will not beg. They want me in cuffs, they want me in chains, they want me to go away, to die in disgrace, to be erased. I will not. I will not. I WILL NOT. They think this is over. But I am still standing. "
+            "description": "Governor...Governor please, I-I am a simple man. All I ask of you is that you clear my name. Lord knows I am many things. I have committed my sins, but please...please don't let it end like this. The country must know who I truly am."
         }
     },
     {
@@ -6089,7 +6138,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13250,
         "fields": {
             "question": 13036,
-            "description": "<i>TIME</i> has spoken! Well, I have a message for <i>TIME</i>. For <i>CBS</i>, for the <i>New York Times</i>, for the <i>Washington Post</i>, for every slimy little bureaucrat. The American people DO NOT TAKE ORDERS FROM YOU. We choose our leaders, because this is America!"
+            "description": "Reagan, I-I mean Ronnie...you and I are much the same. Both of us believe in low taxes and a tough hand abroad. That has to be our message in these final days. Not the stench of scandal...please."
         }
     },
     {
@@ -6097,7 +6146,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13252,
         "fields": {
             "question": 13036,
-            "description": "They were never strong enough for this fight. They were never strong enough for me. I do not need their endorsements. I do not need the cowards and the careerists who flinch at the first sign of a fight. I need the people. "
+            "description": "Please...I have only one request. Our campaign's coffers...they're in ruins, w-we relied so heavily on the generosity of our friends out East but they've all run away...please, Governor, please..."
         }
     },
     {
@@ -6105,7 +6154,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13254,
         "fields": {
             "question": 13036,
-            "description": "They want Kennedy in office because he is supposed to be there. Because the press has ordained it. Because the party has accepted it. Because Washington has arranged it. Because that is how they believe the world should work. I wasn't supposed to make it this far."
+            "description": "No...I-I'm sorry Governor, I respect your work for this party, b-but I...I believe in common sense Republicanism and I...I will not be held hostage by any...any cowboys! Good day."
         }
     },
     {
@@ -6113,7 +6162,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13273,
         "fields": {
             "question": 13272,
-            "description": "Alright, alright, they’re mad. That much is obvious. They’re mad at me, mad at the world, mad at the idea that they don’t own the future outright. But we are bigger than this fight. We are bigger than one convention, bigger than one candidate, bigger than one paragraph in the party platform."
+            "description": "Lord, they aren't mad at me. Not personally, anyway. They're mad at the world, mad that they don't completely own the future, and - just like you and I - mad at the state of our country. You can't particularly blame them for that, so I don't intend on holding any grudges during our wonderful New York convention. The show <i>must</i> go on."
         }
     },
     {
@@ -6121,7 +6170,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13276,
         "fields": {
             "question": 13275,
-            "description": "Ohio, Ohio, my kingdom for Ohio. We are running a small-time operation in an big-time race, and it is killing us. So Nelson. Dearest Nelson Hunt, you have more money than God. You and I have had our differences. But if I don't get any help, we'll have Bobby for four years more."
+            "description": "Desperate times call for desperate measures don't they? I'll admit I never thought I'd be so desperate as to call on the Hunts for help. The idea of debasing myself for those hatemongers to take their money... it's unthinkable. But we need it so, oh well."
         }
     },
     {
@@ -6129,7 +6178,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13279,
         "fields": {
             "question": 13278,
-            "description": "What we are facing here, dear friends, is a crisis of confidence. Not from the voters, no, they’re perfectly happy to hear from me. What this campaign needs, what this moment calls for, is more. More words, more speeches, more of what makes me who I am."
+            "description": "Well hmm. I don't know what it is necessarily, but it's nothing that can't be fixed by a charm offensive, right? I'll sit everyone down and handle this Ben Hur style. One big speech about the stakes should get everyone on the same page."
         }
     },
     {
@@ -6137,7 +6186,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13282,
         "fields": {
             "question": 13281,
-            "description": "There is a myth that labor is a permanent feature of the Roosevelt coalition. Yet, the factories are shutting down, and all Kennedy gives is endless declarations of solidarity. Now, I’m not here to put on a hard hat, unless asked, and wave around a lunch pail. But I will show up."
+            "description": "In the TV age they should know better than that outdated idea that people are squared into these tiny boxes that'll vote for anyone with a D or R next to their name. I've found that all it takes is a warm smile, and a nice handshake. How are your kids? How do you feel about this, or that?"
         }
     },
     {
@@ -6145,7 +6194,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13285,
         "fields": {
             "question": 13284,
-            "description": "I am telling you all, if you don’t stop this, they will. Not me. Not the city. Albany. And they won’t bring words. They won’t bring a mayor. They’ll bring the Guard. They’ll bring the tear gas, the curfews, the locked doors and the snapped batons. This city will not be given the grace of patience."
+            "description": "No! You must stop at once! Don't you understand what it'll mean if you continue? It will serve as proof, evidence to hateful men like Wallace that urban America is little more than a collection of criminals waiting for a chance to commit acts of violence. They'll demand the Guard march into the Bronx and put a show of force, and when it's done we'll all be worse people."
         }
     },
     {
@@ -6153,7 +6202,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13288,
         "fields": {
             "question": 13287,
-            "description": "I am not asking for a favor. I am telling him to do his job. He has the funds, he has the means, and if he needs an incentive, I will drag this campaign into open war with its own governor if I have to. I will make this a referendum on his leadership."
+            "description": "Governor Rockefeller must view this issue from a different angle. This is not a political plea, or a personal request, but about the city we all hold dear to our hearts. No man personifies New York like Rockefeller, so can he honestly tell me wishes to watch it sink?"
         }
     },
     {
@@ -6161,7 +6210,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13291,
         "fields": {
             "question": 13290,
-            "description": "On the Brooklyn Bridge at sunrise. Let America see what it looks like when a city connects itself, when it decides that what lies ahead is worth reaching. Leadership is no different. You build a way forward. You trust that people will take it. And if you are very lucky, they do."
+            "description": "Well gee, this country used to build things, didn't it? When the hell was the last time anybody ever pulled off a real miracle in this country? I mean, excluding the Moon Landing, really it's none other than our Brooklyn Bridge! When I'm President, that's exactly the kind of marvel this country will get back to building. That's what we oughta tell the press."
         }
     },
     {
@@ -6169,7 +6218,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13314,
         "fields": {
             "question": 13272,
-            "description": "Bob, I know you’re watching this disaster unfold just like I am, and I know you see what’s coming. If we let this spin out of control, we’ll be walking into the general with a party in open rebellion. need you on the floor. I need you talking, dealing, moving, working. Doing what you do best. "
+            "description": "Now, I know thing or two about chaos having seen this city at its worst. The best way to bring someone to your side, or calm them down when angry, is to speak very candidly about the situation. If this convention goes badly, well, we might lose the election! I think they'll understand the stakes. "
         }
     },
     {
@@ -6177,7 +6226,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13336,
         "fields": {
             "question": 13272,
-            "description": "We have shouted at each other, we have fought, we have traded barbs that I hope, truly, sincerely, will not make it into the history books. We are going to stand for something greater than our own narrow victories. So let’s do it. Right now. On this stage. Come on, get Reagan, Buckley, Goldwater—yes, him too."
+            "description": "No, no, no! It cannot be like this, it would be such a tragedy! And I know - if nothing else - that this will not end like Othello, at the hands of a traitor and his lackeys. I refuse! When this convention is talked about in the history books, the story will be of triumph. Oh, it will be about how I brought Reagan, Buckley, and Goldwater onto the stage, and we united the party as one against Bobby!"
         }
     },
     {
@@ -6185,7 +6234,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13365,
         "fields": {
             "question": 13275,
-            "description": "Yes, Mr. Ford, yes — I know. I am an ungovernable, idealistic, bleeding-heart disaster. And yet, miraculously, I am also the Republican nominee. So, Henry, be a dear. Send a check. A big one. And if it helps, just tell yourself you’re keeping me on a leash. Lord knows I could use one."
+            "description": "At the end of the day, Congress is just a retirement home for the ornery and affluent right? They've oughta be sick of dealing with the Dark Prince. A friend like Gerald Ford should get them to open their checkbooks."
         }
     },
     {
@@ -6193,7 +6242,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13367,
         "fields": {
             "question": 13275,
-            "description": "I imagine you have been waiting for this moment for some time, Mr. Goldwater. The chance to hear John Vliet Lindsay calling you, asking, no, begging, for your help. Well, Junior, enjoy it. Soak it in. I will even pause for dramatic effect if it helps."
+            "description": "Mr. Goldwater, really, I don't think is such an unpleasant person. I mean he's kind. You can have a drink with him. He taught me all about using peanut butter as shaving cream, and I'm not sure where he even came up with that. So I'll give him a call, tell him to ask his supporters to help us beat Bobby. It should go well right?"
         }
     },
     {
@@ -6201,7 +6250,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13369,
         "fields": {
             "question": 13275,
-            "description": "Ross, let’s be honest with each other... you do not like me. You think I am a walking trust fund in a good suit. That’s all fine! I accept all of it. Do it for the challenge. Do it because you, above all, love proving people wrong."
+            "description": "I don't even get why this is an issue. A nice gentleman from Texas keeps calling us offering us enormous sums to bankroll our anti-Kennedy efforts. Can we really not fit 24 hours into our schedule to go to Dallas?"
         }
     },
     {
@@ -6209,7 +6258,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13392,
         "fields": {
             "question": 13278,
-            "description": "It’s not that I don’t appreciate them. I do. They work hard, they are dedicated, they are, without question, some of the most deeply anxious people I have ever met. Why don't we compromise? Robert can focus on the talking points, I will focus on the feelings."
+            "description": "We're supposed to focus on the speeches and the razzle dazzle right? All that stuff about getting organizized, that's not any of our business. That's Bob's problem. Why isn't he doing his job?"
         }
     },
     {
@@ -6217,7 +6266,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13394,
         "fields": {
             "question": 13278,
-            "description": "I am deeply moved by the profound suffering my extemporaneous remarks have inflicted upon the souls of my dear, long-suffering campaign staff. I will look at the script. I will read it. I will consider it deeply."
+            "description": "Ok I get it. I gotta play along a little more. I'll sit everyone down in the bullpen and say the single most important word in the English language. <q>I'm sorry.</q> Then they can do whatever they will."
         }
     },
     {
@@ -6225,7 +6274,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13405,
         "fields": {
             "question": 13281,
-            "description": "Urban America is not some lost cause, some stronghold that we cede without a second thought. I have built my career in cities. I know them. I know their people. I know what they need, and more importantly, what they have been promised and never given. We can win them."
+            "description": "Urban America isn't a lost cause, that's some sort of silly fiction in my eyes. I can tell you that with great certainty because I've won. During times of great tragedy like with Dr. King, we managed to keep New York calm all because I went to Harlem and had a very frank talk with our African American communities."
         }
     },
     {
@@ -6233,7 +6282,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13407,
         "fields": {
             "question": 13281,
-            "description": "The Republican Party still speaks of the West as if it were frozen in time. Ranchers, gold rush towns, open land stretching forever. But it is diverse, it is dynamic, it is unpredictable. And if we don’t wake up to that fact, we are going to lose it."
+            "description": "There are certain outdated notions that some from my side of the party have about the West. While I may disagree with Goldwater, he does not deserve to be demeaned, nor his voters needlessly pandered towards. I want to go out there and extend an honest olive branch."
         }
     },
     {
@@ -6241,7 +6290,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13409,
         "fields": {
             "question": 13281,
-            "description": "They say the South is unwinnable for a candidate like me. But I do not believe in ‘unwinnable' or that that an entire region is beyond new ideas. Look at Atlanta. Look at Dallas. Look at Charlotte. If the South is changing, then we ought to be there to meet it."
+            "description": "They said I'd come fifth in Florida, and yet we arrived at first, and it gave us the push we needed for New York City. I don't buy into this notion that the Republican boom in the South is a race issue, because many of them are fine businessmen and their families, and they like me."
         }
     },
     {
@@ -6249,7 +6298,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13438,
         "fields": {
             "question": 13284,
-            "description": "Tell me. Tell me what this is. Tell me what line was crossed, what promise was broken, what final straw fell that made tonight inevitable. Tell me, because I need to hear it from you, not from the papers in the morning."
+            "description": "I can't believe it... my city... how could they do this to me? What did I do wrong, who did I cross? Why did this happen tonight of all nights, this week, as I'm preparing to complete my destiny! My journey to the top! I hardly understand what is happening, let alone how to make it right."
         }
     },
     {
@@ -6257,7 +6306,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13440,
         "fields": {
             "question": 13284,
-            "description": "I won’t tell you to calm down. That’s not what leaders do. That’s not what I believe in. I know what this is. I know the years that led to this night, the bones of injustice built into the foundation of this city. You are not wrong to be furious."
+            "description": "This isn't the New York I know at all. Where is the city that came out when Dr. King was shot, and on that first day of grief —that some turned to acts of rage and violence—when I walked into Harlem and listened, and we came to understand one another. They are looking for a city of thugs and violent radicals, but that is not our New York, and it's not the city they'll see after tonight. Our strongest weapon is to shine!"
         }
     },
     {
@@ -6265,7 +6314,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13454,
         "fields": {
             "question": 13287,
-            "description": "Apparently, one cannot simply call the governor and tell him to open the state’s wallet like a particularly lucrative Christmas present. It's ‘a brazen abuse of political leverage’... though frankly, I find that rather flattering. I will be statesmanlike, he will have no choice but to step in as the great savior of New York."
+            "description": "Be reasonable, governor! There's no hiding we haven't particularly gotten along in the past, but this is about the future of our nation. As a Republican, I am sure you can find it in your heart to be my savior today. I'll owe you one in January!"
         }
     },
     {
@@ -6273,7 +6322,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13456,
         "fields": {
             "question": 13287,
-            "description": "There is a certain philosophy that governs New York. A kind of fatalism, not the despairing kind, no, no, the confident kind. The kind that assumes no matter how bad things get, the city will endure. It always does. So I will let it. I can fix it later."
+            "description": "Now, I honestly disagree with this form of pessimism that everyone has when talking about our city. Oh, it's doomed! It's going to completely collapse by the end of this week! They've been saying that for years. Are there problems? Sure. But they'll still be there after November."
         }
     },
     {
@@ -6281,7 +6330,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13458,
         "fields": {
             "question": 13287,
-            "description": "Alright. If no one else will do it, then I will. I will make it the story, I will tell America exactly what is happening in my city. I do not care if the party wails that I am ‘off message.’ I am not some interchangeable Republican suit. "
+            "description": "I thought we were better than this as a society, but alas. From Kennedy and his friends in the media pushing this issue, to Governor Rockefeller refusing to deal. But I am the candidate of New Politics, so I refuse to sit idly by. I'll go out there and, frankly, say what is happening."
         }
     },
     {
@@ -6289,7 +6338,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13476,
         "fields": {
             "question": 13290,
-            "description": "A city is its people. It is the places they go when they are tired, when they need a break with a plate they did not have to cook themselves. Take me to a diner. I will not actually eat their eggs. I have never trusted them. But I will certainly engage in the spirit of the thing."
+            "description": "I made a rule a long time ago—never eat an egg from a diner. I ate one once and it made me sick. But lately I've been thinking. The people who live, breathe, and work in my city eat diner eggs everyday. I'll at least stop by and say hi. It might be good to see what the fuss is about."
         }
     },
     {
@@ -6297,7 +6346,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13478,
         "fields": {
             "question": 13290,
-            "description": "I will go to Times Square, the center of it all. Let the sheer majesty of the greatest city on this grand earth swallow me whole. If you can govern here, you can govern anywhere."
+            "description": "I'll be real with you. When people think of New York, they think of Times Square. All that energy, the noise, the lights, the cameras, the action, that's what America should look like! So let's give a big speech there, televised, and let all the hicks feel it. Just for a minute, they can feel Times Square too. Then they'll know who should be President."
         }
     },
     {
@@ -6305,7 +6354,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13480,
         "fields": {
             "question": 13290,
-            "description": "Take me through Central Park, through Prospect Park. Let me breathe. Let me show America that a place as vast and impossible as New York can be made livable. "
+            "description": "Central Park is the 8th Wonder of the World. A verdant stretch of green in the middle of Earth's greatest metropolis. It's a veritable Garden of Eden! America can be one too."
         }
     },
     {
@@ -6561,7 +6610,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13886,
         "fields": {
             "question": 13885,
-            "description": "This is what happens when you put someone like Connally in charge. Too close to labor, too cozy with the unions, and now talking about price controls like we’re some two-bit banana republic. His obsession with ‘economic nationalism’—what did he call it? ‘Wielding the power of the state’—is going to drag us straight into a ditch."
+            "description": "Oh, oh... I suppose the thing with Connally is he's a product of smoky backrooms. Johnson's hatchetman, the business he pulled at the '68 convention to get Kennedy over the top. It's all... terribly authoritarian at a time when we urgently need compromise and diplomacy."
         }
     },
     {
@@ -6569,7 +6618,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13893,
         "fields": {
             "question": 13885,
-            "description": "This is exactly what happens when you let a Democratic administration run wild with spending. Welfare programs, budget deficits, no sense of discipline. That’s what happens when the world loses faith in American leadership. The voters need to know who got us into this mess."
+            "description": "It's all very terrible, but is anyone surprised? This is what happens when you have successive generations of Democrats allowed to run amok in Washington. What with the Bretton-Woods fiasco... it's just more of the same. It's poor leadership and worse discipline."
         }
     },
     {
@@ -6577,7 +6626,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13899,
         "fields": {
             "question": 13885,
-            "description": "What can I even say at this point? The French are hoarding gold, the markets are a mess, and the White House is just... asleep at the wheel. This administration is busy playing games with spending, welfare, and policies that make no sense. "
+            "description": "Well, it's... uhh... complicated. The French are, you know, hoarding gold and, um, you know what—we have experts like Henry Kissinger who, I think, would be really helpful for these conversations. Why don't we ask Henry to explain how the White House has fallen so short."
         }
     },
     {
@@ -6585,7 +6634,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13907,
         "fields": {
             "question": 13885,
-            "description": "Well, we did warn them. This kind of economic mismanagement would catch up eventually. Now it’s here, and the American people are paying the price. It's not fair."
+            "description": "The Kennedy Administration should be forced to come out and, in a televised press conference, explain what they're doing to protect each and every American's pocketbook. This ambiguity on our bargaining position and what we're hoping to get is simply not acceptable."
         }
     },
     {
@@ -6593,7 +6642,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13915,
         "fields": {
             "question": 13914,
-            "description": "I think we go... dignified here. No mudslinging. No theatrics. We honor the troops, honor the families, and let Kennedy twist in the wind. "
+            "description": "Now, now, let's not... debase ourselves. The story we can tell is of a nation coming together to celebrate the sacrifices of our soldiers. Now, Kennedy will be on the hook for whatever follows this departure, but we should put petty squabbling behind us to salute the flag and honor our boys in uniform."
         }
     },
     {
@@ -6601,7 +6650,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13919,
         "fields": {
             "question": 13914,
-            "description": "Well, you know, this isn't about the war, not really. Folks aren't sitting around their kitchen tables worrying over policy papers or who signed what treaty. They’re thinking about their sons, the ones who didn’t come home, the ones who might still be out there somewhere. That’s what keeps ’em up at night. That’s what we talk about."
+            "description": "I think if Kennedy and Johnson had let the generals take charge, we'd have ended the war a long time ago and with far fewer casualties. I mean, heavens, I wouldn't say that out loud, but I think the story here is that of political interference. Audiences back home will get the subtext if we remind them of it."
         }
     },
     {
@@ -6609,7 +6658,7 @@ campaignTrail_temp.answers_json = [
         "pk": 13924,
         "fields": {
             "question": 13914,
-            "description": "It’s the Democrats’ war. From Johnson to now, it’s their policies, their decisions, their leadership that’s left families holding photos instead of soldiers. They made this mess, and they’re too weak to clean it up. We make it clear: the GOP wouldn’t have left those men behind. And we sure as hell wouldn’t leave these families in the dark."
+            "description": "The story here isn't over, or at least that's what Ross Perot of Texas says. I... well... I am not sure about the veracity of some of his claims, but he has alleged that there may still be some fellows over in Vietnam. We should take every effort to bring them back."
         }
     },
     {
@@ -6617,10 +6666,210 @@ campaignTrail_temp.answers_json = [
         "pk": 13930,
         "fields": {
             "question": 13914,
-            "description": "Don’t turn this into a circus. These families are going to get angrier by the day. And the press are already on him. We just let this boil over, and when it’s big enough, we step in, calm, collected, and say, ‘Here’s what we’d do differently.’"
+            "description": "Golly, I don't think it'd be useful for us to bring fire and brimstone. We are a party of responsible government. Once the dust has settled, let's bring out the experts and explain calmly to the American people, \"Here's what Republicans would do differently. Here's how we would have ended this story.\""
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 13998,
+        "fields": {
+            "question": 13997,
+            "description": "Jesus, we've lost the entire damn thing, eh? It's history in the making, no doubt. No doubt. Years of work down the drain, all the damn money in the world, what was it all for?"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14003,
+        "fields": {
+            "question": 13997,
+            "description": "He never had a plan. We offered him help, you know, I sure as hell didn't want the war to end like this. We had Dr. Kissinger offer his hand, I was waving a blank check, and he slammed the goddamn door on us. There's no telling how many good men we're leaving there."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14007,
+        "fields": {
+            "question": 13997,
+            "description": "There's nothing you can really say about it. It's a sad, sad, pathetic blight on our record, and one that people aren't likely to forget come November. I can't feel too much sympathy for Bobby on this one."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14011,
+        "fields": {
+            "question": 14010,
+            "description": "God. This is something out of a nightmare. I don't see how we can recover from this, at least in morale. Sent all of our finest young men to die in some jungle, and we didn't even have the decency see peace through."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14016,
+        "fields": {
+            "question": 14010,
+            "description": "Uh... as I said... I oppose the status quo in Vietnam, as I have for years, and we had plans that would've ended the war for good, that allowed for our men to come home with honor, not in caskets, or fleeing in helicopters. "
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14020,
+        "fields": {
+            "question": 14010,
+            "description": "No use sticking my finger into this mess. It'll kill Kennedy, of course, I'm just worried for the rest of us. This is a scary day for our country."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14024,
+        "fields": {
+            "question": 14023,
+            "description": "Oh, oh my... how sad. I weep for our brave soldiers, those, who I've heard, have been left behind, those who died, and the ones scarred by this war. It's just sad, isn't it? Alas, we must turn the page, and we must keep our heads up."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14029,
+        "fields": {
+            "question": 14023,
+            "description": "It's chilling. I can only imagine the kind of stress and fear coursing through Bobby's veins right now, it can't be much worse than the great strain I feel as Mayor. Perhaps I should send him a message, maybe a call?\n"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14033,
+        "fields": {
+            "question": 14023,
+            "description": "Oh, I, uhh... I'm not entirely sure about this entire Vietnam thing. Saigon is—was—our city, so it falling is a bad thing. You know, perhaps it would be better for an ally better equipped for the nuances of this conflict to make a statement. We don't want to get anything wrong, after all."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14037,
+        "fields": {
+            "question": 14036,
+            "description": "These godless dolts, they plan on nothing less than tyrannical rule against those conquered. Tonight, I'm not just thinking of those we lost, but those who will suffer in the future."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14042,
+        "fields": {
+            "question": 14036,
+            "description": "I hope that all of those at home who spit on our soldiers, visited North Vietnam, supported these anti-American agitators... Kennedy's own base... I hope that they're all happy as they should be. They won. \n"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14046,
+        "fields": {
+            "question": 14036,
+            "description": "It's useless. Kennedy's dead in the mud. There's no saving this sniveling coward and his ideological idiots. Let him drown, and enjoy the show."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14049,
+        "fields": {
+            "question": 14036,
+            "description": "Why doesn't he just send more troops in? Get the bombers up and running? How in the hell are you just giving up? Go back in for fucks sake! Go back in!"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14075,
+        "fields": {
+            "question": 14074,
+            "description": "Woah, geez, that's just awful, isn't it? It just makes me so mad, I want to go out there... I've got to calm myself, mommy, let's go watch a movie while Bobby tries to do damage control. "
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14080,
+        "fields": {
+            "question": 14074,
+            "description": "Well, you can't say I didn't warn you!\n"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14084,
+        "fields": {
+            "question": 14074,
+            "description": "Oh... If I go out there all gung ho then people will start saying I'm a warmonger again. Keep a cool head, get some of our brightest minds in Congress to explain just how bad the situation is, you know, the hard truth of the thing..."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14087,
+        "fields": {
+            "question": 14074,
+            "description": "Kennedy can't decide if he wants to fight for victory, or invite Brezhnev over, and it's sending conflicting messages... A Reagan administration will be clear by swooping in and saving our soldiers still held hostage by the Viet Cong."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14113,
+        "fields": {
+            "question": 14112,
+            "description": "Disgraceful. A blunder for the ages, only made worse by the fact everyone knows we could've had an extremely different outcome. I don't know what else to say other than the fact the entire situation is just damn disheartening."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14118,
+        "fields": {
+            "question": 14112,
+            "description": "Roosevelt ceded Europe to Stalin, Truman gave Mao the keys to China, and now Kennedy has thrown Saigon to the wolves. We cannot kid ourselves, this is his legacy now, no matter what he does going forward. "
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14122,
+        "fields": {
+            "question": 14112,
+            "description": "Hit him on the facts. Kennedy's Vietnam policy led to just about the only situation where our boys are fleeing from Saigon in helicopters, the only doctrine so weak we'd lose this war. This is all on him."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14125,
+        "fields": {
+            "question": 14112,
+            "description": "We cannot leave a single good soldier behind. I am demanding that the Kennedy administration do something, anything to save the men left behind. They need military action."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14151,
+        "fields": {
+            "question": 14150,
+            "description": "Fuck. How many of ours died? If this evacuation was a flop it's good for me, at any rate. Okay, okay, quiet down... he should be speaking soon. I want to see the look on that smug prick's face."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14156,
+        "fields": {
+            "question": 14150,
+            "description": "Incompetent ass dealt with the war for me, so I can't be too mad. This race is over, and unlike Johnson and Bobby, Vietnam won't be the end of my career. Fucking deserved."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14160,
+        "fields": {
+            "question": 14150,
+            "description": "Well, at least that's over with. Democrats lost Vietnam and China, and if you give 'em another four years who knows what'll be next. You can't trust these surrender addicts with anything."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 14163,
+        "fields": {
+            "question": 14150,
+            "description": "We're only giving up because little Bobby wants to give up. If I was in office, right now, then I'd have ordered a big troops surge to keep up the fight. It's a matter of having the will to win."
         }
     }
-]
+];
 
 campaignTrail_temp.states_json = [
     {
@@ -10359,7 +10608,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 82,
             "state": 129,
-            "state_multiplier": 0.8
+            "state_multiplier": 0.84
         }
     },
     {
@@ -11547,7 +11796,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 81,
             "state": 99,
-            "state_multiplier": 0.85
+            "state_multiplier": 0.91
         }
     },
     {
@@ -12028,6 +12277,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         }
     }
 ]
+
 
 campaignTrail_temp.answer_score_global_json = [
     {
@@ -13492,22 +13742,12 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 9988,
-        "fields": {
-            "answer": 9769,
-            "candidate": 81,
-            "affected_candidate": 81,
-            "global_multiplier": 0.004
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_global",
         "pk": 9989,
         "fields": {
             "answer": 9769,
             "candidate": 81,
-            "affected_candidate": 80,
-            "global_multiplier": -0.002
+            "affected_candidate": 81,
+            "global_multiplier": -0.012
         }
     },
     {
@@ -17557,7 +17797,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 13065,
             "candidate": 81,
             "affected_candidate": 81,
-            "global_multiplier": 0.13
+            "global_multiplier": 0.013
         }
     },
     {
@@ -18739,8 +18979,258 @@ campaignTrail_temp.answer_score_global_json = [
             "affected_candidate": 83,
             "global_multiplier": 0.2
         }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14000,
+        "fields": {
+            "answer": 13998,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14005,
+        "fields": {
+            "answer": 14003,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14009,
+        "fields": {
+            "answer": 14007,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.112
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14013,
+        "fields": {
+            "answer": 14011,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14018,
+        "fields": {
+            "answer": 14016,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14022,
+        "fields": {
+            "answer": 14020,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.112
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14026,
+        "fields": {
+            "answer": 14024,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14031,
+        "fields": {
+            "answer": 14029,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14035,
+        "fields": {
+            "answer": 14033,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.112
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14039,
+        "fields": {
+            "answer": 14037,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14044,
+        "fields": {
+            "answer": 14042,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14048,
+        "fields": {
+            "answer": 14046,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.112
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14051,
+        "fields": {
+            "answer": 14049,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14077,
+        "fields": {
+            "answer": 14075,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14082,
+        "fields": {
+            "answer": 14080,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14086,
+        "fields": {
+            "answer": 14084,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.112
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14089,
+        "fields": {
+            "answer": 14087,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14115,
+        "fields": {
+            "answer": 14113,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14120,
+        "fields": {
+            "answer": 14118,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14124,
+        "fields": {
+            "answer": 14122,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.112
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14127,
+        "fields": {
+            "answer": 14125,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14153,
+        "fields": {
+            "answer": 14151,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14158,
+        "fields": {
+            "answer": 14156,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.102
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14162,
+        "fields": {
+            "answer": 14160,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.112
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 14165,
+        "fields": {
+            "answer": 14163,
+            "candidate": 81,
+            "affected_candidate": 80,
+            "global_multiplier": -0.02
+        }
     }
-]
+];
 
 campaignTrail_temp.answer_score_issue_json = [
     {
@@ -26222,8 +26712,262 @@ campaignTrail_temp.answer_score_issue_json = [
             "issue_score": 2,
             "issue_importance": 2
         }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14001,
+        "fields": {
+            "answer": 13998,
+            "issue": 11,
+            "issue_score": 0,
+            "issue_importance": 3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14002,
+        "fields": {
+            "answer": 13998,
+            "issue": 12,
+            "issue_score": 0,
+            "issue_importance": 4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14006,
+        "fields": {
+            "answer": 14003,
+            "issue": 15,
+            "issue_score": 1,
+            "issue_importance": 5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14014,
+        "fields": {
+            "answer": 14011,
+            "issue": 11,
+            "issue_score": 0,
+            "issue_importance": 3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14015,
+        "fields": {
+            "answer": 14011,
+            "issue": 12,
+            "issue_score": 0,
+            "issue_importance": 4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14019,
+        "fields": {
+            "answer": 14016,
+            "issue": 15,
+            "issue_score": 1,
+            "issue_importance": 5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14027,
+        "fields": {
+            "answer": 14024,
+            "issue": 11,
+            "issue_score": 0,
+            "issue_importance": 3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14028,
+        "fields": {
+            "answer": 14024,
+            "issue": 12,
+            "issue_score": 0,
+            "issue_importance": 4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14032,
+        "fields": {
+            "answer": 14029,
+            "issue": 15,
+            "issue_score": 1,
+            "issue_importance": 5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14040,
+        "fields": {
+            "answer": 14037,
+            "issue": 11,
+            "issue_score": 0,
+            "issue_importance": 3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14041,
+        "fields": {
+            "answer": 14037,
+            "issue": 12,
+            "issue_score": 0,
+            "issue_importance": 4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14045,
+        "fields": {
+            "answer": 14042,
+            "issue": 15,
+            "issue_score": 1,
+            "issue_importance": 5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14052,
+        "fields": {
+            "answer": 14049,
+            "issue": 15,
+            "issue_score": 0,
+            "issue_importance": 2,
+            "affected_candidate": null,
+            "affected_candidate_shift": 0,
+            "affected_state": null,
+            "affected_state_shift": 0
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14078,
+        "fields": {
+            "answer": 14075,
+            "issue": 11,
+            "issue_score": 0,
+            "issue_importance": 3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14079,
+        "fields": {
+            "answer": 14075,
+            "issue": 12,
+            "issue_score": 0,
+            "issue_importance": 4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14083,
+        "fields": {
+            "answer": 14080,
+            "issue": 15,
+            "issue_score": 1,
+            "issue_importance": 5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14090,
+        "fields": {
+            "answer": 14087,
+            "issue": 15,
+            "issue_score": 0,
+            "issue_importance": 2
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14116,
+        "fields": {
+            "answer": 14113,
+            "issue": 11,
+            "issue_score": 0,
+            "issue_importance": 3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14117,
+        "fields": {
+            "answer": 14113,
+            "issue": 12,
+            "issue_score": 0,
+            "issue_importance": 4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14121,
+        "fields": {
+            "answer": 14118,
+            "issue": 15,
+            "issue_score": 1,
+            "issue_importance": 5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14128,
+        "fields": {
+            "answer": 14125,
+            "issue": 15,
+            "issue_score": 0,
+            "issue_importance": 2
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14154,
+        "fields": {
+            "answer": 14151,
+            "issue": 11,
+            "issue_score": 0,
+            "issue_importance": 3
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14155,
+        "fields": {
+            "answer": 14151,
+            "issue": 12,
+            "issue_score": 0,
+            "issue_importance": 4
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14159,
+        "fields": {
+            "answer": 14156,
+            "issue": 15,
+            "issue_score": 1,
+            "issue_importance": 5
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 14166,
+        "fields": {
+            "answer": 14163,
+            "issue": 15,
+            "issue_score": 0,
+            "issue_importance": 2
+        }
     }
-]
+];
 
 campaignTrail_temp.answer_score_state_json = [
     {
@@ -33356,28 +34100,6 @@ campaignTrail_temp.answer_score_state_json = [
     },
     {
         "model": "campaign_trail.answer_score_state",
-        "pk": 11102,
-        "fields": {
-            "answer": 11087,
-            "state": 109,
-            "candidate": 81,
-            "affected_candidate": 81,
-            "state_multiplier": 0.05
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 11103,
-        "fields": {
-            "answer": 11087,
-            "state": 110,
-            "candidate": 81,
-            "affected_candidate": 81,
-            "state_multiplier": 0.05
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
         "pk": 11104,
         "fields": {
             "answer": 11090,
@@ -33429,50 +34151,6 @@ campaignTrail_temp.answer_score_state_json = [
             "candidate": 81,
             "affected_candidate": 81,
             "state_multiplier": 0.02
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 11109,
-        "fields": {
-            "answer": 11093,
-            "state": 121,
-            "candidate": 81,
-            "affected_candidate": 81,
-            "state_multiplier": 0.045
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 11110,
-        "fields": {
-            "answer": 11093,
-            "state": 100,
-            "candidate": 81,
-            "affected_candidate": 81,
-            "state_multiplier": 0.045
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 11111,
-        "fields": {
-            "answer": 11093,
-            "state": 114,
-            "candidate": 81,
-            "affected_candidate": 81,
-            "state_multiplier": 0.045
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 11112,
-        "fields": {
-            "answer": 11093,
-            "state": 111,
-            "candidate": 81,
-            "affected_candidate": 81,
-            "state_multiplier": 0.025
         }
     },
     {
@@ -41821,7 +42499,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": -0.05
+            "state_multiplier": -0.025
         }
     },
     {
@@ -44318,7 +44996,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": -0.08
+            "state_multiplier": -0.04
         }
     },
     {
@@ -44483,7 +45161,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": -0.08
+            "state_multiplier": -0.04
         }
     },
     {
@@ -44648,7 +45326,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": -0.08
+            "state_multiplier": -0.04
         }
     },
     {
@@ -45077,7 +45755,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": 0.04
+            "state_multiplier": 0.02
         }
     },
     {
@@ -46155,7 +46833,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 80,
-            "state_multiplier": 0.05
+            "state_multiplier": 0.025
         }
     },
     {
@@ -46804,7 +47482,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": -0.03
+            "state_multiplier": -0.015
         }
     },
     {
@@ -46859,7 +47537,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": -0.03
+            "state_multiplier": -0.015
         }
     },
     {
@@ -47189,7 +47867,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": -0.05
+            "state_multiplier": -0.025
         }
     },
     {
@@ -47332,7 +48010,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 99,
             "candidate": 81,
             "affected_candidate": 81,
-            "state_multiplier": -0.05
+            "state_multiplier": -0.025
         }
     },
     {
@@ -48049,8 +48727,1163 @@ campaignTrail_temp.answer_score_state_json = [
             "affected_candidate": 81,
             "state_multiplier": 0.1
         }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13975,
+        "fields": {
+            "answer": 13019,
+            "state": 99,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13976,
+        "fields": {
+            "answer": 11087,
+            "state": 106,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13977,
+        "fields": {
+            "answer": 11087,
+            "state": 120,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13978,
+        "fields": {
+            "answer": 11087,
+            "state": 129,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13979,
+        "fields": {
+            "answer": 11087,
+            "state": 136,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13980,
+        "fields": {
+            "answer": 11087,
+            "state": 138,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13981,
+        "fields": {
+            "answer": 11093,
+            "state": 145,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13982,
+        "fields": {
+            "answer": 11093,
+            "state": 116,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13984,
+        "fields": {
+            "answer": 11093,
+            "state": 126,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13985,
+        "fields": {
+            "answer": 11093,
+            "state": 134,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13986,
+        "fields": {
+            "answer": 9753,
+            "state": 105,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.015
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13987,
+        "fields": {
+            "answer": 9769,
+            "state": 97,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.12
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13988,
+        "fields": {
+            "answer": 9769,
+            "state": 120,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.12
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13989,
+        "fields": {
+            "answer": 9769,
+            "state": 100,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.055
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13990,
+        "fields": {
+            "answer": 9769,
+            "state": 106,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.055
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13991,
+        "fields": {
+            "answer": 9769,
+            "state": 114,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.055
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13992,
+        "fields": {
+            "answer": 9769,
+            "state": 105,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13993,
+        "fields": {
+            "answer": 9769,
+            "state": 129,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13994,
+        "fields": {
+            "answer": 9769,
+            "state": 136,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13995,
+        "fields": {
+            "answer": 9769,
+            "state": 138,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 13996,
+        "fields": {
+            "answer": 9769,
+            "state": 139,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.02
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14053,
+        "fields": {
+            "answer": 14049,
+            "state": 99,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14054,
+        "fields": {
+            "answer": 14049,
+            "state": 108,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14055,
+        "fields": {
+            "answer": 14049,
+            "state": 112,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14056,
+        "fields": {
+            "answer": 14049,
+            "state": 122,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14057,
+        "fields": {
+            "answer": 14049,
+            "state": 123,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14058,
+        "fields": {
+            "answer": 14049,
+            "state": 124,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14059,
+        "fields": {
+            "answer": 14049,
+            "state": 130,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14060,
+        "fields": {
+            "answer": 14049,
+            "state": 132,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14061,
+        "fields": {
+            "answer": 14049,
+            "state": 137,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14062,
+        "fields": {
+            "answer": 14049,
+            "state": 140,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14063,
+        "fields": {
+            "answer": 14049,
+            "state": 147,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14064,
+        "fields": {
+            "answer": 14049,
+            "state": 97,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14065,
+        "fields": {
+            "answer": 14049,
+            "state": 100,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14066,
+        "fields": {
+            "answer": 14049,
+            "state": 105,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14067,
+        "fields": {
+            "answer": 14049,
+            "state": 106,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14068,
+        "fields": {
+            "answer": 14049,
+            "state": 114,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14069,
+        "fields": {
+            "answer": 14049,
+            "state": 120,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14070,
+        "fields": {
+            "answer": 14049,
+            "state": 129,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14071,
+        "fields": {
+            "answer": 14049,
+            "state": 136,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14072,
+        "fields": {
+            "answer": 14049,
+            "state": 138,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14073,
+        "fields": {
+            "answer": 14049,
+            "state": 142,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14091,
+        "fields": {
+            "answer": 14087,
+            "state": 99,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14092,
+        "fields": {
+            "answer": 14087,
+            "state": 108,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14093,
+        "fields": {
+            "answer": 14087,
+            "state": 112,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14094,
+        "fields": {
+            "answer": 14087,
+            "state": 122,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14095,
+        "fields": {
+            "answer": 14087,
+            "state": 123,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14096,
+        "fields": {
+            "answer": 14087,
+            "state": 124,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14097,
+        "fields": {
+            "answer": 14087,
+            "state": 130,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14098,
+        "fields": {
+            "answer": 14087,
+            "state": 132,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14099,
+        "fields": {
+            "answer": 14087,
+            "state": 137,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14100,
+        "fields": {
+            "answer": 14087,
+            "state": 140,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14101,
+        "fields": {
+            "answer": 14087,
+            "state": 147,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14102,
+        "fields": {
+            "answer": 14087,
+            "state": 97,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14103,
+        "fields": {
+            "answer": 14087,
+            "state": 100,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14104,
+        "fields": {
+            "answer": 14087,
+            "state": 105,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14105,
+        "fields": {
+            "answer": 14087,
+            "state": 106,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14106,
+        "fields": {
+            "answer": 14087,
+            "state": 114,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14107,
+        "fields": {
+            "answer": 14087,
+            "state": 120,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14108,
+        "fields": {
+            "answer": 14087,
+            "state": 129,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14109,
+        "fields": {
+            "answer": 14087,
+            "state": 136,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14110,
+        "fields": {
+            "answer": 14087,
+            "state": 138,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14111,
+        "fields": {
+            "answer": 14087,
+            "state": 142,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14129,
+        "fields": {
+            "answer": 14125,
+            "state": 99,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14130,
+        "fields": {
+            "answer": 14125,
+            "state": 108,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14131,
+        "fields": {
+            "answer": 14125,
+            "state": 112,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14132,
+        "fields": {
+            "answer": 14125,
+            "state": 122,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14133,
+        "fields": {
+            "answer": 14125,
+            "state": 123,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14134,
+        "fields": {
+            "answer": 14125,
+            "state": 124,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14135,
+        "fields": {
+            "answer": 14125,
+            "state": 130,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14136,
+        "fields": {
+            "answer": 14125,
+            "state": 132,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14137,
+        "fields": {
+            "answer": 14125,
+            "state": 137,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14138,
+        "fields": {
+            "answer": 14125,
+            "state": 140,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14139,
+        "fields": {
+            "answer": 14125,
+            "state": 147,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14140,
+        "fields": {
+            "answer": 14125,
+            "state": 97,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14141,
+        "fields": {
+            "answer": 14125,
+            "state": 100,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14142,
+        "fields": {
+            "answer": 14125,
+            "state": 105,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14143,
+        "fields": {
+            "answer": 14125,
+            "state": 106,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14144,
+        "fields": {
+            "answer": 14125,
+            "state": 114,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14145,
+        "fields": {
+            "answer": 14125,
+            "state": 120,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14146,
+        "fields": {
+            "answer": 14125,
+            "state": 129,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14147,
+        "fields": {
+            "answer": 14125,
+            "state": 136,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14148,
+        "fields": {
+            "answer": 14125,
+            "state": 138,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14149,
+        "fields": {
+            "answer": 14125,
+            "state": 142,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14167,
+        "fields": {
+            "answer": 14163,
+            "state": 99,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14168,
+        "fields": {
+            "answer": 14163,
+            "state": 108,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14169,
+        "fields": {
+            "answer": 14163,
+            "state": 112,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14170,
+        "fields": {
+            "answer": 14163,
+            "state": 122,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14171,
+        "fields": {
+            "answer": 14163,
+            "state": 123,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14172,
+        "fields": {
+            "answer": 14163,
+            "state": 124,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14173,
+        "fields": {
+            "answer": 14163,
+            "state": 130,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14174,
+        "fields": {
+            "answer": 14163,
+            "state": 132,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14175,
+        "fields": {
+            "answer": 14163,
+            "state": 137,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14176,
+        "fields": {
+            "answer": 14163,
+            "state": 140,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14177,
+        "fields": {
+            "answer": 14163,
+            "state": 147,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.05
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14178,
+        "fields": {
+            "answer": 14163,
+            "state": 97,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14179,
+        "fields": {
+            "answer": 14163,
+            "state": 100,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14180,
+        "fields": {
+            "answer": 14163,
+            "state": 105,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14181,
+        "fields": {
+            "answer": 14163,
+            "state": 106,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14182,
+        "fields": {
+            "answer": 14163,
+            "state": 114,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14183,
+        "fields": {
+            "answer": 14163,
+            "state": 120,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14184,
+        "fields": {
+            "answer": 14163,
+            "state": 129,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14185,
+        "fields": {
+            "answer": 14163,
+            "state": 136,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14186,
+        "fields": {
+            "answer": 14163,
+            "state": 138,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 14187,
+        "fields": {
+            "answer": 14163,
+            "state": 142,
+            "candidate": 81,
+            "affected_candidate": 81,
+            "state_multiplier": 0.03
+        }
     }
-]
+];
 
 campaignTrail_temp.answer_feedback_json = [
     {
@@ -48149,7 +49982,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 8981,
             "candidate": 81,
-            "answer_feedback": "You meet with Senate candidate Bush and the good ol’ boys down in Houston. They don’t see you as one of them, not exactly. You’re an outsider here, a functionary, a man who moves pieces around but doesn’t sit at the table when the real deals are made. But that’s fine. They don’t need to like you, they just need to believe in what you’re selling. And right now, they do. They’re happy. And happy men write big checks. "
+            "answer_feedback": "George Bush is effusive. The New Englander turned Texan walks you into wood-paneled rooms decorated in oil paintings and dead cow skulls, parading you about like a blushing bride. This is Mr. Something-or-Other, he whispers in your ear. This is Mr. So-and-So. He's the CEO of Texas Oil. He's a major figure at the Trade Mart. You nod and smile, mere functionary that you are, as Bush makes the real deals and secures the dowry. You're happy when you no longer have to endure the silk and rhinestones."
         }
     },
     {
@@ -48239,7 +50072,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9011,
             "candidate": 81,
-            "answer_feedback": "Every report of despots and jungle coups feel like a California Collar around your neck. Conservative Republicans are furious, their outrage spilling into endless phone calls, angry voices demanding to know why the GOP is bankrolling foreign regimes. You sit in silence after the last call, staring at the wall, wondering what it's all worth. "
+            "answer_feedback": "The oilmen of the Southwest cannot believe their ears. The causes they have been bankrolling for years all feed them an echo of propaganda claiming there is nothing to see on the continent. That any claims of suffering are nothing but Soviet attempts to sway the West. Consider yourself swayed."
         }
     },
     {
@@ -48257,7 +50090,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9017,
             "candidate": 81,
-            "answer_feedback": "The hick caws about the beauty of the institution as he buries another bill in arcane Senate procedure. It’s almost admirable, the precision of his sabotage. Almost. Rome didn’t fall in a day, and neither will Kennedy’s presidency, but Byrd is building the ruins one delay at a time. "
+            "answer_feedback": "The vulture sits proud atop his perch. He seems pleased to be recognized for his hunting prowess, for his ability to swoop down and devour Administration priorities whole. Even as he feigns disinterest in the latest political gossip, the Senate Majority Leader seems to spend ever-greater time entertaining reporters and his friends across the aisle. They, at least, are willing to see him as the apex predator he is. "
         }
     },
     {
@@ -48392,7 +50225,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9053,
             "candidate": 81,
-            "answer_feedback": "Town halls fill with frustrated voters asking why their hard-earned dollars are going to Timbuktu instead of fixing the darn roads. The glossy speeches about global responsibility don’t mean a thing to the families wondering how they’ll put food on the table. "
+            "answer_feedback": "Bobby tugs at the nation's heartstrings. \"I see great potential in this faraway land. But I also see human beings treated in a way one wouldn't want oneself to be treated. This must end.\" It does. The aid package dies in committee, thanks to your leadership. You want to puke."
         }
     },
     {
@@ -48401,7 +50234,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9055,
             "candidate": 81,
-            "answer_feedback": "Southern leaders are thrilled, but backing Rhodesia leaves a metallic taste in your mouth. The British are stunned. Americans, supporting the white minority government? Turning off the radio, you retreat to the boating shed, where the sound of the waves provide a fleeting sense of peace."
+            "answer_feedback": "The hard-right grabs your baton and runs with it, marshalling their forces to create a plethora of shell organizations and cutouts for the white regimes. The Committee To Save South Africa. Conservatives For A Sane Africa Policy. Americans For Rhodesia. Keep Africa White. The thought of it being all your doing...it is too much to bear."
         }
     },
     {
@@ -48437,7 +50270,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9063,
             "candidate": 81,
-            "answer_feedback": "What’s he done? Nothing. He doesn’t move the needle, doesn’t bring anyone to the table, doesn’t offer a single original thought. He stays in his DC apartment, clinging to the old Dixie playbook like it still means something, pretending that his folksy drawl and charm can substitute for actual leadership. What would old Huey have thought of his impotent son?"
+            "answer_feedback": "Long feels cellophane—invisible and overlooked. Even you command more presence. In the Rotunda, you often see him staking it out alone. With neither reporters nor aides by his side, you sometimes wonder if you are seeing a real man or a ghost. Perhaps this ignoble solitude is Huey Long's version of hell."
         }
     },
     {
@@ -48446,7 +50279,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9065,
             "candidate": 81,
-            "answer_feedback": "The attack falls flat. No one cares. Kennedy, the golden boy, shines too bright for anything to stick. You stew, hating how untouchable he seems, but clinging to the one thing that keeps you sane: time. Time will wear him down, expose the flaws, and remind the public that even golden boys rust."
+            "answer_feedback": "No matter how unpopular he becomes, Kennedy cannot help but ignite the imagination of a nation more concerned with pretty speeches than political substance. He is a symbol, an icon. You have to attack the manifestations of his influence without reminding the country of the tragic, young prince that is the source of all this woe."
         }
     },
     {
@@ -48455,7 +50288,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9067,
             "candidate": 81,
-            "answer_feedback": "You are watching the unraveling of the Democratic Party right in front of your eyes. McCarthy rails against the administration with all the self-righteous fury of a man who knows he’ll never have to govern. Meanwhile, Senator McKeithen drags the Southern bloc further from the President’s grasp with every groan about \"where the party’s going.\""
+            "answer_feedback": "Your positivity does not break through in the press, but it doesn't need to. The contradictions within Kennedy's Democratic Party are made more visible with each passing day. Tales of fights between Long and Byrd fill the headlines, all while Southern congressman express consternation about \"where the party's going\"."
         }
     },
     {
@@ -49193,7 +51026,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9751,
             "candidate": 81,
-            "answer_feedback": "Ross Perot walks into the press room like he isn’t under six foot, and by the time he’s done, he might as well be ten feet tall. He’s got his own set of slides, a pointer in hand, and a stack of charts that look like they were torn straight from a Pentagon meeting. It all moves too quick."
+            "answer_feedback": "Your open defiance delights the Texas oilmen bankrolling the conservative movement. In a smoke-filled lounge just outside Houston, one leans in and thanks you for \"standing up to those grubby New York fellas getting in the way of us and those Arab sheikhs.\" Oh dear."
         }
     },
     {
@@ -49202,7 +51035,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9753,
             "candidate": 81,
-            "answer_feedback": "You sit through a meeting with Chiang Kai-shek and Sato of Japan. It’s all handshakes and polite small talk, with Chiang remarking on your height twice before lunch is even served. The boys get their photos, their soundbites, the usual pomp. But as the room clears, Chiang tells you that “the world remembers strength, it forgets everything else.\" You have no idea what it means."
+            "answer_feedback": "The meeting is full of pleasantries and short of substance. Jackson discusses rallying your caucus to support a pending sale of Phantom jets to Israel. You murmur something about \"complications\" and he shoots you a quizzical look. \"I'm afraid we've been through this before, Mr. Chairman,\" Jackson declares, clearing his throat. \"It led to precisely nothing in terms of retaliation. Why not do it again?\" Oh...oh if he must insist..."
         }
     },
     {
@@ -49211,7 +51044,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9755,
             "candidate": 81,
-            "answer_feedback": "Goldwater leads the senators on a crusade. The room brims with talk of Red Russia, Red China, and Kennedy’s so-called “softness.” Words like “deterrence” and “rearmament” are thrown around like they can rewrite the administration’s playbook. When the session ends, Goldwater claps you on the back, grinning like he’s just won the war. All you can think about is how little any of this changes."
+            "answer_feedback": "Word spreads like wildfire through the ranks of Republicans of your actions. Barry Goldwater corners you in a Senate cloakroom and greets you with fervor. \"You treat the Kennedys like you did those reds, and we'll have a real conservative in the White House.\" Now who said anything about that?"
         }
     },
     {
@@ -49220,7 +51053,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9758,
             "candidate": 81,
-            "answer_feedback": "The George Wallaces of the world don’t sink ships gracefully. They claw and scream and rip holes in the hull until everything is dragged down with them. It seeps into everything, poisoning the air, turning every conversation into a cultural war. He’s loud enough, hateful enough, that the poison spreads, soaking into every corner of the political landscape. "
+            "answer_feedback": "There's no use getting between two boys who have hated eachother for over a decade now. Wallace represents the very worst of America, a part of it that you can't even really comprehend—filled to the brim with bigotry—hollow in ideology and dark in the soul. His supporters will never forgive Kennedy for going after \"their man\" and that's just the way you want it."
         }
     },
     {
@@ -49229,7 +51062,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9760,
             "candidate": 81,
-            "answer_feedback": "Edward Brooke is a good man. More than that, he’s the kind of man the party needs right now. It’s good. Too good, maybe. The leadership eats it up, roaring with approval, and the black community leaders flank Brooke. Some of them clap a little too hard, nod a little too fast. Despite that, it’s a win, no doubt about it."
+            "answer_feedback": "You gleefully clap at a fundraising event headed by Senator Ed Brooke as he talks about the need for a party that has their sights set on the future. He calls on all Americans to cast aside the extremes—from Wallace and the arch-segregationists, to Kennedy and his \"narrow-minded focus\" on certain issues—It's a pleasant event, but it's not as if the GOP doesn't have it's own radical issue."
         }
     },
     {
@@ -49238,7 +51071,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9762,
             "candidate": 81,
-            "answer_feedback": "The result is slow, insidious, a rot spreading beneath the surface of the Democratic Party. Wallace doesn’t need to win. He never does. This is his third run at the presidency, and by now, his act feels grimly routine. His presence isn’t shocking anymore, it’s expected. And when it's all done, he'll return to his kingdom of garbage."
+            "answer_feedback": "America's prince has never looked so angry, but there's little he can do as Wallace and the Republicans attack him day after day in the papers. You have to wonder what the Governor of Alabama hopes to achieve. Does he really wish to be President? It's his third attempt, after all. Is he content going back to his dictatorship of trash when all is said and done?"
         }
     },
     {
@@ -49247,7 +51080,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9765,
             "candidate": 81,
-            "answer_feedback": "The numbers from John Rarick trickle in, and while they’re not nothing, they’re hardly a threat. Rarick tries to position himself as the new voice for the disaffected South, but he comes off as little more than a placeholder. Sure, he makes a dent, a county here, a pocket there, but it’s scattershot, insignificant. You almost feel sorry for him."
+            "answer_feedback": "Congressman Rarick is glad to hear the news, and while he's a relative unknown on the national stage—especially compared to Wallace—his numbers in the South are far from nothing. Yet everyone knows he's little more than a placeholder for whoever will come next. A temp for whoever will come next in the long line of Southern hell-raisers. At least they won't bother your GOP."
         }
     },
     {
@@ -49256,7 +51089,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9767,
             "candidate": 81,
-            "answer_feedback": "They will always run against you, always. The anger, the resentment, the clinging to a world that no longer exists. It's part of the South’s marrow. But this isn’t about this election or even the next. This is a foundation, a blueprint for a new Republican Movement, one that spans the South and the suburbs, the cities and the countryside. You can feel it taking shape, even if you know you won’t be around to see it fully realized."
+            "answer_feedback": "They'll never hold much love for the Republican Party. Even if this works, maybe not this year, but a few decades from now when you're long gone, they'll never be lifelong Republicans. It's deep in their bones, that self-pity, forcing them to talk about how the Democratic Party left them, not that they joined the GOP. Yet, as long as they vote for your party, that is a fine deal."
         }
     },
     {
@@ -49265,7 +51098,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9769,
             "candidate": 81,
-            "answer_feedback": "The attack doesn’t really land. The South is angry, sure, but it’s an old anger, one that doesn’t need much prodding to flare up. Pointing out that Kennedy has abandoned them feels redundant. It’s something they already believe, something they’ve been muttering about long before you said it out loud. "
+            "answer_feedback": "Your good old boys hear the siren, and they are more than glad to do whatever it takes to expand the GOP's influence in Old Dixie. Thurmond and Tower swamp the South on behalf of Republican candidates for House and Senate, joining them to scorn Bobby Kennedy's Democrats for appealing to nothing more than \"fringe, radical\" factions of the electorate. Oh, you just wish they'd be a bit nicer sometimes."
         }
     },
     {
@@ -49274,7 +51107,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9772,
             "candidate": 81,
-            "answer_feedback": "Kennedy signs the bill with all the enthusiasm of a man forced to eat stale bread. The press paints him as a reluctant hero, \"working across the aisle\" to save the economy, but you know better. He doesn’t care. To him, this is just another box to check before the next crisis hits. The unions erupt in fury, but the markets settle, their panic temporarily soothed by the blood sacrifice."
+            "answer_feedback": "There's so much panic that no one bothers to listen to the protests of economists or Kennedy's own inadequate Treasury Secretary. Instead an austerity bill flies through both chambers of Congress and slams into the president's desk. He signs with gusto, claiming he's working across the aisle to resolve a crisis. It's Republicans who get most of the credit from the markets and Democrats who get much of the blame from the unions. "
         }
     },
     {
@@ -49283,7 +51116,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9774,
             "candidate": 81,
-            "answer_feedback": "The markets shatter, the dollar collapses, and the world holds its breath. You watch it all unfold, the chaos a perfect storm of Democratic failure. Inflation soars, prices spike, and families scramble to make ends meet. And every headline points to Kennedy. It’s everything you planned for, everything you needed. And yet."
+            "answer_feedback": "There are little fires everywhere. At the stock market. At the Federal Reserve. In the pocketbooks in each and every American. The engine of the post-War economic system has fallen out the chassis and yet the machine keeps rolling down the hill. You are not sure what will greet you at the end of this terrible journey, but you are sure it is not something you will like. You're sure voters will like it even less."
         }
     },
     {
@@ -49292,7 +51125,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9776,
             "candidate": 81,
-            "answer_feedback": "The economy crumbles, a slow-motion avalanche, unstoppable and deafening. Markets collapse, headlines screech, and the French leer over their gold like vultures over a corpse. You can’t breathe. You rip the phone cable from the wall, the silence almost suffocating, but it’s better than the noise. You pour a drink and stare into the dark for a while."
+            "answer_feedback": "It's a kick at a man while he's down, but it isn't like anyone feels sorry about it. They're too distracted by the continued slow motion collapse of the Bretton Woods system along with the markets that depended upon it. Unemployment spikes and inflation roars. You sit terrified in your office as the French hoard their gold and refuse to cooperate. You know that the cataclysm will help you win the election, but you fear that Republicans will inherit is a kingdom of ash."
         }
     },
     {
@@ -49301,7 +51134,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9807,
             "candidate": 81,
-            "answer_feedback": "You scramble for a way forward, knowing the GOP needs a win, any win, to avoid sliding into irrelevance. That’s when the old FAP plan resurfaces, a tired compromise dressed up as pragmatism. It’s not flashy, and it’s certainly not revolutionary. But it’s quiet, it’s calculated, and most importantly, it doesn’t wake the unions or rile the press. The Base grumbles. They wanted boldness, not quiet trimming, and the dissatisfaction grows louder."
+            "answer_feedback": "From the minority, you and your colleagues lift up an austerity bill which is cut to shreds by Democratic appropriators. They will not touch the glittering array of welfare programs that have been built up over decades. They'll only scale back those innovations put in place by Kennedy, a band-aid to what you see as the problem instead of a cure. Kennedy signs the thing without much complaint and while you are able to extract some expressions of approval from the press, the base grumbles in irritation."
         }
     },
     {
@@ -49310,7 +51143,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9814,
             "candidate": 81,
-            "answer_feedback": "The markets shatter, the dollar collapses, and the world holds its breath. You watch it all unfold, the chaos a perfect storm of Democratic failure. Inflation soars, prices spike, and families scramble to make ends meet. And every headline points to Kennedy. It’s everything you planned for, everything you needed. And yet."
+            "answer_feedback": "There are little fires everywhere. At the stock market. At the Federal Reserve. In the pocketbooks in each and every American. The engine of the post-War economic system has fallen out the chassis and yet the machine keeps rolling down the hill. You are not sure what will greet you at the end of this terrible journey, but you are sure it is not something you will like. You're sure voters will like it even less."
         }
     },
     {
@@ -49319,7 +51152,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 9819,
             "candidate": 81,
-            "answer_feedback": "The economy crumbles, a slow-motion avalanche, unstoppable and deafening. Markets collapse, headlines screech, and the French leer over their gold like vultures over a corpse. You can’t breathe. You rip the phone cable from the wall, the silence almost suffocating, but it’s better than the noise. You pour a drink and stare into the dark for a while."
+            "answer_feedback": "It's a kick at a man while he's down, but it isn't like anyone feels sorry about it. They're too distracted by the continued slow motion collapse of the Bretton Woods system along with the markets that depended upon it. Unemployment spikes and inflation roars. You sit terrified in your office as the French hoard their gold and refuse to cooperate. You know that the cataclysm will help you win the election, but you fear that Republicans will inherit is a kingdom of ash."
         }
     },
     {
@@ -50219,7 +52052,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10800,
             "candidate": 81,
-            "answer_feedback": "James Martin grimaces slightly before smoothing his expression back into something more neutral. A yes-man by instinct, but with just enough self-imposed principle to get squeamish about certain political dynamics. This, apparently, is one of them. \"Ah,\" he starts politely, \"so we just... let them have it?\" You explain to him that this isn’t about letting anyone have anything, rather, they're suddenly fending off liberals instead of building strength for November. That’s just math. \"Right,\" he says, swallowing whatever misgivings are lingering behind an agreeable expression. \"That’s just math.\""
+            "answer_feedback": "Your tell your aides that they do things differently down South. They're a clannish people. They don't deal well with interlopers meddling in their affairs, trying to force things before they're ready. Your team at the RNC, yes men by instinct, purse their lips but do not disagree, do not note that you seem to already be conceding the midterms. You had best hope that RFK alienates the right wing of his party otherwise the seeds you are planting in the South's rich soil may not bear fruit within your lifetime. "
         }
     },
     {
@@ -50228,7 +52061,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10802,
             "candidate": 81,
-            "answer_feedback": "This party has not won the black vote since 1932. And tonight, you’re reminded why. Calls to Mayor Charles Evers go unanswered, and when you sit down with James Meredith, he doesn’t ask what the GOP can offer or what the party’s strategy is. He doesn't even look up from his drink. All he says is, \"I wish you had the guts to support my Senate campaign.\" You wonder if you ever had a chance at all"
+            "answer_feedback": "Roosevelt lost the Black vote in 1932 because he ran as a defender of the racial status quo, a man who opposed anti-lynch and anti-Klan planks and laws. Getting Black voters to turn against Kennedy, given his work at the Department of Justice and his brother's work on civil rights, is a harder proposition. Still, it's not hopeless. \"We know which way the wind's blowing and we're willing to hear you out,\" says James Meredith as you meet with him over dinner. And listen he does. You only hope others in your party is willing to do the same, that they do not nominate a lunatic who undoes your careful outreach."
         }
     },
     {
@@ -50237,7 +52070,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10832,
             "candidate": 81,
-            "answer_feedback": "You meet with Senate candidate Bush and the good ol’ boys down in Houston. They don’t see you as one of them, not exactly. You’re an outsider here, a functionary, a man who moves pieces around but doesn’t sit at the table when the real deals are made. But that’s fine. They don’t need to like you, they just need to believe in what you’re selling. And right now, they do. They’re happy. And happy men write big checks. "
+            "answer_feedback": "George Bush is effusive. The New Englander turned Texan walks you into wood-paneled rooms decorated in oil paintings and dead cow skulls, parading you about like a blushing bride. This is Mr. Something-or-Other, he whispers in your ear. This is Mr. So-and-So. He's the CEO of Texas Oil. He's a major figure at the Trade Mart. You nod and smile, mere functionary that you are, as Bush makes the real deals and secures the dowry. You're happy when you no longer have to endure the silk and rhinestones."
         }
     },
     {
@@ -50246,7 +52079,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10840,
             "candidate": 81,
-            "answer_feedback": "James Martin grimaces slightly before smoothing his expression back into something more neutral. A yes-man by instinct, but with just enough self-imposed principle to get squeamish about certain political dynamics. This, apparently, is one of them. \"Ah,\" he starts politely, \"so we just... let them have it?\" You explain to him that this isn’t about letting anyone have anything, rather, they're suddenly fending off liberals instead of building strength for November. That’s just math. \"Right,\" he says, swallowing whatever misgivings are lingering behind an agreeable expression. \"That’s just math.\""
+            "answer_feedback": "Your tell your aides that they do things differently down South. They're a clannish people. They don't deal well with interlopers meddling in their affairs, trying to force things before they're ready. Your team at the RNC, yes men by instinct, purse their lips but do not disagree, do not note that you seem to already be conceding the midterms. You had best hope that RFK alienates the right wing of his party otherwise the seeds you are planting in the South's rich soil may not bear fruit within your lifetime. "
         }
     },
     {
@@ -50255,7 +52088,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10851,
             "candidate": 81,
-            "answer_feedback": "This party has not won the black vote since 1932. But tonight, in Fayette, Mississippi, you sit across from James Meredith and Mayor Charles Evers, and for once, the conversation isn’t just polite formalities. \"I’ve heard Republicans talk about 'opportunity' before,\" Evers says. \"What I haven’t seen is them doing a damn thing about it.\" Meredith turns to you, \"The party of Lincoln needs to act like it.\" You tell them about how the South is changing and the GOP needs to change with it. By the end of the night, Evers shakes your hand, and in the coming months, numbers move, just slightly."
+            "answer_feedback": "The Roosevelt coalition has been wobbly for decades, accomodating Southern whites and blacks solely on favors and political largess. With Kennedy's authority unquestioned in Washington, few are willing to make a first move. \"I just don't see what you can do for us. What do you bring to the table? Like, what are you gonna do that Kennedy can't?\" says Mayor Charles Evers. Sitting across from him, you are unable to offer any meaningful response."
         }
     },
     {
@@ -50273,7 +52106,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10872,
             "candidate": 81,
-            "answer_feedback": "The cameras love you, the networks eat it up, the moderates in the crowd are on their feet before you even hit the closing lines. You talk about a Republican Party that wins. But the moment you step off that stage, the muttering starts again. <i>Liberal. Establishment.</i> You have the platform, you have the voters, you have the only real path to victory in November. And yet they grumble, they second-guess, they whine. When will they cease their endless bitching?"
+            "answer_feedback": "Each scene opens and closes without incident. The crowds politely clap. The speakers read their lines. You deliver your monologue and return backstage more discontented than when you started. Was that it? Was that the best you could do? News reports tell you that your odds of winning the presidency have risen considerably, but your speech was so rote and unremarkable that even you struggle to recall what was said."
         }
     },
     {
@@ -50282,7 +52115,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10875,
             "candidate": 81,
-            "answer_feedback": "They sulk. They whine. They act like they’re being exiled, like you’ve committed some grand betrayal by refusing to let a pack of amateurs steer the ship. You didn’t claw your way to the nomination just to spend your days soothing hurt feelings and indulging fragile egos, and yet here they are, pouting like children, stomping their feet when they don’t get what they want. They’ll find out just how quickly they can be replaced."
+            "answer_feedback": "The call you receive is not from Dutch himself, but from Nancy. You can hear the acid in her voice. \"I believe you're making a <i>terrible</i> mistake, Governor,\" she sings. \"And Ronnie and I would never want that.\" You hear the barely veiled threat like a jet engine. \"No, Nancy, I-I'm sorry,\" you sputter. \"But...look, I really ought to be going, i-it's getting awful late.\" You could have sworn you heard a growl when you rushed to hang up."
         }
     },
     {
@@ -50291,7 +52124,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10878,
             "candidate": 81,
-            "answer_feedback": "The Cold War dinosaurs are gone, thrown out without so much as a farewell cocktail. In their place men who understand power as it exists today. <i>The Rockefeller Doctrine</i> you call it. Pragmatic. Modern. The first foreign policy pivot that doesn’t feel like it was written in 1947. You're comfortable restructuring the world. The world has always been structured in your favor.\n"
+            "answer_feedback": "Kissinger sticks to the cue cards. He fans out across the airwaves, groaning in his accented English about Kennedy's \"lack of strategy\" in global affairs, from Latin America to Oceania. The hosts press him. \"Yes, but what exactly does that mean?\" He waffles. This wasn't a question your Strangelove had prepared for. "
         }
     },
     {
@@ -50300,7 +52133,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10881,
             "candidate": 81,
-            "answer_feedback": "If the voters need a strongman, you will be that. It doesn’t matter that it’s an illusion. It doesn’t matter that the people chanting your name will never set foot in the same halls of power you have lived in since birth. It doesn’t matter. Because winning matters."
+            "answer_feedback": "You observe the crowds at your rallies growing solemn. They listen intently, they nod, a few even pray. But you hear one line over and over, from Dixie to the Rockies. \"Isn't it time for the country to be run like a business?\" Jackpot."
         }
     },
     {
@@ -50309,7 +52142,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10884,
             "candidate": 81,
-            "answer_feedback": "The press calls it cold, technocratic, <i>CEO-politics</i>. Good. Let them. The institutions get comfortable again. The donors are happy. The voters see something in <i>Rocky the Fixer</i>, a man who gets things done. You don’t need them to love you. You need them to believe, deep down, that you are the only man who knows how to pull the levers of power."
+            "answer_feedback": "You've gone off script and your campaign tries desperately to call you back to your place. You aren't supposed to be doing outreach, Nelson! You aren't supposed to acknowledge these types with anything but disdain! That's not the man people remember from Attica. It's an acknowledgement of real humanity, as you did during the campus occupation in Buffalo in 1969. And that's a losing message for conservatives. All around you, lights seem to dim. Men disassemble parts of your campaign stop and hope you stick to your lines in the next scene."
         }
     },
     {
@@ -50318,7 +52151,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10887,
             "candidate": 81,
-            "answer_feedback": "You get a Bureau boy to inform the President himself. <b>Stop.</b> Not a request. Not a warning. A command. You wait. You let him stew in it. Because once a man starts to fear what might be true, you don’t even have to say a word. "
+            "answer_feedback": "You crush the recording device in your hand and the world goes silent, the sounds of your voice replaced by low static and the thumping of your feet. You hear of no further attempts to infiltrate your domain, at least none that your contacts in the CIA can inform you of. But your mind turns again and again to the recording device. It looks like no surveillance equipment you've seen in your life. It troubles you immensely."
         }
     },
     {
@@ -50327,7 +52160,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10890,
             "candidate": 81,
-            "answer_feedback": "Margaretta stands beside you, smiling good enough, delivering precisely the kind of soft, palatable reassurance the press eats up. <i>Of course he’s a good husband. Of course he’s devoted. Of course this is a non-story.</i> The press takes their pictures. They get the image they wanted, the respectable, reconciled Rockefeller family. A performance. That’s all it ever was.\n"
+            "answer_feedback": "Her interviews through gritted teeth are not enough for the press hounds. They want blood. They camp outside the homes of Happy's four children she had with Robin Murphy. They thrust microphones in the face of every last fifth-cousin and roommate's in-law she's ever met. Even her art collection comes under scrutiny. They aim to destroy, and by God, they are doing it."
         }
     },
     {
@@ -50336,7 +52169,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10893,
             "candidate": 81,
-            "answer_feedback": "You hold the press conference from the top of the Chrysler Building, the skyline stretching around you in every direction, the great glass towers of Manhattan reflecting the sun like polished steel. The reporters ask their questions, but your mind is elsewhere. The view is hypnotic. You gesture to the skyline behind you and say, \"Look at it. Just look.\" And for a moment, even the press is silent."
+            "answer_feedback": "Atlas carries the world behind you as you deliver a final speech promising better days ahead and condemn Robert Kennedy's \"world of half measures\". You are about to conclude when there is a loud crack. You watch, in horror, as the globe topples off the enormous statue and cracks, revealing plywood beneath. \"STOP!\" Men rush past you and the crowd. They scratch their heads. \"Damn prop's been giving us trouble all day. Alright, let's clear this out and try it again from the top. Rocky, whenever you're ready...\""
         }
     },
     {
@@ -50345,7 +52178,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10896,
             "candidate": 81,
-            "answer_feedback": "You take every piece of leverage and you shatter him. Reagan's name is stripped of its shine, and whatever future he had in the party? You salt the earth. It doesn't save you. The campaign is wounded, bleeding out in real time. "
+            "answer_feedback": "The woman rises from her place and strides off. You hear the click of her heels against hard wood as she vanishes off stage. You have one last moment in your bed. You let out a guttural cry and then the curtain closes on the show, this campaign, and your marriage. When it opens again, you hear the sounds of thunderous applause."
         }
     },
     {
@@ -50354,7 +52187,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10915,
             "candidate": 81,
-            "answer_feedback": "You take the damn photo. Reagan beams, says something folksy about party unity, about fighting for a common cause. Goldwater stands there, stiff, looking like he’d rather be anywhere else. Whatever. That bastard sank your bid in ‘64. If he’s uncomfortable now, well, you’ve had worse. The cameras flash, the delegates get their moment, the press gets its headline. <i>Republicans United for November</i>. It’s a farce, but it’s a useful one."
+            "answer_feedback": "Reagan's up there smiling and laughing, turning what should be Shakespeare into Laugh-In. \"You know, heh, from one governor to another, Nelson's the real deal. He's not your typical politician, but a, uh, fighter.\" You force yourself to smile. It all feels so damn fake, a farse, and badly performed at that. When you get your hands on a newspaper the next day and see the headline, \"REPUBLICANS UNITED FOR NOVEMBER\", you feel like you're holding a prop instead of a real object."
         }
     },
     {
@@ -50363,7 +52196,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10933,
             "candidate": 81,
-            "answer_feedback": "Goldwater shakes your hand and mutters, \"There was a reason you were never given the nomination before.\" Then he smiles, pats you on the arm like an old friend, and walks off. What a joke. Morton, the leering freak, blathers on about how you were always the best man for this, how the party finally came to its senses. It’s unbearable. You’ve done what was needed. You’ve secured the nomination. You want to be left alone."
+            "answer_feedback": "You begin to talk up your work on education and a single boo rises from the crowd. It's electrifying. You press further, celebrating your conservationism. The boos grow. They're not much, but they're real. Real substance. You don't give a damn the next day when Goldwater gives the press \"no comment\" on your convention. It's only fair. After the bullshit of '64 in the Cow Palace, you are entitled to extract a little pain and suffering from the son of a bitch."
         }
     },
     {
@@ -50372,7 +52205,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10954,
             "candidate": 81,
-            "answer_feedback": "You let Reagan take the stage. He gives them exactly what they want, a full-throated conservative call to arms, red meat for the base, a rejection of liberalism so absolute you half expect him to rip up your platform on live television. He just reminded half the party who they really wanted in the first place. Now they’re waiting for you to match him, to be him. Good God, you’ve created a monster."
+            "answer_feedback": "He is a rather charming fellow, once you get past the fact he wants to have his finger on the button. But what does he really bring to the campaign? It's not as if you are short on cash from Texas oilmen. Nor is your wattage of starpower ever dimming. So what does the B-list movie star have left? A bunch of off-color statements pledging to invade Chile you have to clean up?"
         }
     },
     {
@@ -50381,7 +52214,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10956,
             "candidate": 81,
-            "answer_feedback": "They present manifestos, and they are received very seriously. So seriously, in fact, that everything is handed off to a task force. By the time they get feedback, the election will be over. By the time they'll realize they’ve been boxed out, the administration’s already begun. By the time they realize they never had power, you'll be halfway through your first term."
+            "answer_feedback": "Robert Bork and Pat Buchanan take a chainsaw to your party's platform, hacking to pieces the civil rights plank and a pledge to withold aid to Rhodesia. Reagan pronounces himself pleased on a taping of <i>Firing Line</i>. \"I perceive there is a great confusion, Governor,\" William F. Buckley purs. \"Because just two weeks ago you were pronouncing yourself most dissatisfied with the party platform.\" Reagan puts on his best aw shucks grin. \"Well, you don't throw out the whole team when you need a new fella on third base, do you?\""
         }
     },
     {
@@ -50390,7 +52223,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10958,
             "candidate": 81,
-            "answer_feedback": "They don’t even wait a full day before running to the press, wailing and screeching about the soul of the party, puffing themselves up like they’re some band of noble dissidents instead of a bunch of dumbasses who lost. These Reagan idiots aren’t revolutionaries. They’re not kingmakers. They’re not even a threat. You have the money. You have the machine. You have actual power."
+            "answer_feedback": "Reagan cannot believe what you are telling him. He could have been the party's nominee, could have been an inch away from the White House, and your concession is to make him the country's bus driver? It defies belief. \"I just have one thing to say, Nelson...\" Reagan stirs. A bright grin spreads across his face. \"When can I sign up?\""
         }
     },
     {
@@ -50399,7 +52232,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10978,
             "candidate": 81,
-            "answer_feedback": "You don’t get dragged into the Vietnam autopsy. You refuse. The world is bigger than a jungle war. Brezhnev and Mao are at the table, carving up the future while America sits paralyzed, while Kennedy wallows in his speeches and domestic soul-searching. You can't let it continue."
+            "answer_feedback": "You elicit gasps from the crowd. This wasn't in the script. Your improvisitions on the stump excoriating Bobby for not abandoning Saigon quick enough are written off as strange jokes. Surely he must have just missed his marks. This can't really be his idea of a president-in-waiting, can it?"
         }
     },
     {
@@ -50408,7 +52241,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10980,
             "candidate": 81,
-            "answer_feedback": "The war is winding down. The flags are waving, the troops are coming home, and the country is ready to forget. The people who were furious five years ago are exhausted. The rest are just happy it’s over. You can point at the supposed chaos of withdrawal all you want, but for most Americans, it's better than another decade of war."
+            "answer_feedback": "\"I say we nuke the bastards,\" a cigar-chomping General Singlaub tells an heiress from the Upper West Side clutching her pearls. Over chardonary and caviar, you warmly discuss which countries to bomb first with every jingoistic quack this side of Hemisphere. It's enough to make you wonder whether you were better off not running at all."
         }
     },
     {
@@ -50417,7 +52250,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10999,
             "candidate": 81,
-            "answer_feedback": "The country watches, dispirited, as two rich men tear each other apart over whose privilege is more earned. The last great project of the 20th century is reduced to an exchange of inheritance. No passion, just two men arguing over who deserves to hold the scepter of a decaying empire."
+            "answer_feedback": "It is a dispiriting spectacle, the political campaign. Gone are the lofty debates of Lincoln and Douglas. This is all that is left. The lace curtain Irish and the old money WASPs slinging arrows at each other over who gets to claim Daddy Washington's inheritance. What a pity."
         }
     },
     {
@@ -50426,7 +52259,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11001,
             "candidate": 81,
-            "answer_feedback": "It works, briefly, until they start reminding America that you are Nelson Aldrich Rockefeller, that your name has been carved into the foundations of power since before some of these voters were even alive. Let them drown in their own ignorance. You will never reach them, because they don’t want to be reached."
+            "answer_feedback": "The implication that you are a man of the people would be a laughing matter were the crises at hand not so grim. Perhaps you have Pompidou on a rolodex and perhaps you have mountains of reports from think tanks on how to handle the gold runs, but when have you last pumped gas for your car? Have you ever?"
         }
     },
     {
@@ -50435,7 +52268,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11003,
             "candidate": 81,
-            "answer_feedback": "It is a waste. The photographers capture every strained smile, every half-second hesitation before shaking a calloused hand. You have none of Bobby's endless, patronizing saintly glow. Smile for the camera. Nod politely. Then get the hell out of here."
+            "answer_feedback": "You endure their barbs and ridicule. So what if some court jester on <i>television</i> points out your barely concealed contempt for the fairgoers in Iowa. Do they honestly expect you to enjoy it?"
         }
     },
     {
@@ -50444,7 +52277,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11022,
             "candidate": 81,
-            "answer_feedback": "You can be the architect of stability, or you can be the insurgent who rides the tide of resentment. You cannot be both. The people who matter most see it now, you’re hedging. You’re stalling. You’re playing it safe. And nothing, nothing, nothing makes a man look weaker than that. Campaign aides encourages a second pivot to POWs."
+            "answer_feedback": "These ten-cent slogans about female empowerment, about Black liberation, about a youthquake are rendered small and absurd beneath your impressive resume. None of these overgrown children can challenge you because, of course, none of them have occupied a position of power. You at first relish making these radicals stumble as you mock their impotence at rallies, but then their helplessness almost seems too absurd and pathetic. As a bra burner retreats stage left, you hear sickening, cacophonous laughter."
         }
     },
     {
@@ -50453,7 +52286,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11024,
             "candidate": 81,
-            "answer_feedback": "You tear him apart. Over and over again. He’s weak. He’s unfocused. He governs like a man waiting for history to give him a purpose. He turns it on you. The press seizes it. The divorce. The affairs. The money. The endless, tangled network of real estate, banks, trusts, things so deep, so opaque, the public can’t even tell what’s legal and what isn’t. It infuriates you. Now they care?"
+            "answer_feedback": "The 70s will be a new conservative decade. Exhaustion has eradicated any of this nation's interests in anything but their own comfort and irritation has removed their concern for the rights of the criminal defendant. You are the only one shocked when the police baton cracks down on some poor longhair. The blood that blossoms from his head looks too vibrant to be real, but before you can say anything an enormous cheer goes up from somewhere beyond your gaze. You feel nauseous."
         }
     },
     {
@@ -50462,7 +52295,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11026,
             "candidate": 81,
-            "answer_feedback": "The entire campaign calls bullshit. Your own surrogates start hedging their language, unsure whether they’re supposed to defend your shift or pretend it never happened. The donors hate it, not because they care about integrity, but because it’s a bad lie. Kennedy laughs about it on the trail."
+            "answer_feedback": "The smiles of your supporters falter on stage. You furrow your brow. Did you deliver the line wrong? You try again. They look at one another. There's some kind of terrible, oppressive buzzing sound, like a radio broadcasting dead air. Before you can locate the source, your running mate pushes his forward and says something about putting a lid on the well-financed, radical lunatic fringe. You leave to the sounds of polite applause and ask Happy to help you nurse an awful headache."
         }
     },
     {
@@ -50471,7 +52304,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11047,
             "candidate": 81,
-            "answer_feedback": "The reporter, the one who won’t stop bringing up Michael, is thrown out of a press conference, publicly and without ceremony. Everything shrinks to a single point, sharp as glass. Then, just as quickly, you push it away. His name vanishes from guest lists. He’ll never get a credential again, never land another serious byline, never set foot in another press room where decisions are made. You straighten your tie. Exhale. Move on."
+            "answer_feedback": "\"MYSTERY AT KYKUIT\" reads the headline of the small story in next morning's <i>New York Times</i>. It includes a small report on a strange object found on your estate and a curt denial from the FBI of any involvement. It gets minor play in the press and helps you a smidge with the voters and that should be the end of it. Except for an unremarkable press conference where Kennedy, seemingly baffled by the episode, asks rhetorically, \"Now why would we bug his lamp if we could bug his phone?\" You get the creeping, unpleasant impression that maybe the man has bugged your phone and is as disconcerted by the second device as you are."
         }
     },
     {
@@ -50480,7 +52313,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11049,
             "candidate": 81,
-            "answer_feedback": "You’ve spent your life in rooms he’ll never step foot in, shaking hands with men whose power he couldn’t begin to understand. He sulks back to his press conferences. He looks tired. Hollow-eyed as he drags himself through another round of half-hearted answers. And whose fault is that? He shouldn’t have shouldered the presidency if he couldn’t handle the burden."
+            "answer_feedback": "You exit through one door and when you re-enter through another, you find the lamp and the device gone. The only signs of anything amiss are a few errant strips of tape left on the floor. You feel watched as you stare at it, but no one says a word. It does not stop you from delivering your next lines and proceeding to the next scene. "
         }
     },
     {
@@ -50489,7 +52322,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11059,
             "candidate": 81,
-            "answer_feedback": "You fold. You give a statement, a half-hearted plea for understanding, a pathetic nod toward \"accountability.\" The questions don’t stop. The story doesn’t end. Now it’s about character. About trust. About \"what else Rockefeller is hiding.\" You threw them a scrap, and now they want the whole carcass."
+            "answer_feedback": "Billy Graham holds your hands in prayer. It is an absurd spectacle, these men preaching to you about <i>God</i>. You did far more for the almighty in Venezuela than these TV personalities could ever dream of. They preach about His might and power, but you have seen His face up close. It is green and made of paper."
         }
     },
     {
@@ -50498,7 +52331,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11061,
             "candidate": 81,
-            "answer_feedback": "You put it in a few places, not tied to you of course. The affairs, the familial rot hidden behind a thousand soft-focus magazine spreads. He doesn't flinch. Not in public. Not where anyone can see. But inside, his team starts locking doors, plugging holes, shutting down conversations. Old allies get nervous. Staffers watch what they say."
+            "answer_feedback": "Bobby gets the memo. He knows the sins of the father run deep. And by God, the bodies that pile up. It's enough to make a grown man squirm. Soon enough the Kennedy campaign is only concerned in debating interest rates and what to do about budget deficits. That'll do."
         }
     },
     {
@@ -50507,7 +52340,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11063,
             "candidate": 81,
-            "answer_feedback": "You ignore it. Utterly. Completely. You do not acknowledge it, do not engage, do not waste time on something so stupid, so beneath you. But it stays there, bubbling beneath the surface as an easy attack line for anyone looking to weaken you."
+            "answer_feedback": "The clowns even appear at your campaign events. They disrupt fundraisers and speeches, hollering about your sins. It is beneath contempt. Of course, you all know where this is coming from. The man on high. The one determined to tear you down, and the party along with it. The man with nothing between the ears but a pinch of stardust. Ronald Reagan, the actor."
         }
     },
     {
@@ -50516,7 +52349,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11087,
             "candidate": 81,
-            "answer_feedback": "You stand at the edge of the Chicago River. A speech was planned. You barely follow it. Your eyes are fixed on the skyline... the titanic mass of the Sears Tower, the glass-and-steel precision of Mies van der Rohe’s projects. You finally say, \"This is America. This is what we were always meant to be.\" No one argues. How could they? The proof is standing all around you."
+            "answer_feedback": "You walk the green with the press. Every American deserves a little luxury in their lives. Every American deserves a chance to see the wonders of the world. Every American—. You trip over a patch and it rolls back to reveal beams of wood. As you stare at the intrusion, one of the press men try to subtly roll the grass back into place with their foot. \"What was it you were saying about luxury, governor?\" They ad lib."
         }
     },
     {
@@ -50525,7 +52358,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11090,
             "candidate": 81,
-            "answer_feedback": "You are looking down into the abyss, the water pressing against the concrete wall like a beast held back by sheer force of will. This is power. Not just in the raw energy harnessed, but in the act of building something that lasts. A structure that could have failed, should have failed, but instead it conquered the desert, it bent nature to human hands."
+            "answer_feedback": "The bridge glows amid the setting sun. You promise a world of similar strength, one that will carry Americans to a new era of propserity. It is at that exact moment that the light suddenly goes out overhead. You stand for a second in the terrible darkness before someone finds a replacement bulb. Then you take the scene again from the top. "
         }
     },
     {
@@ -50534,7 +52367,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11093,
             "candidate": 81,
-            "answer_feedback": "You take the elevator to the top of the Gateway Arch, the world tilting slightly as the capsule ascends, the steel curving around you. The city stretches in one direction, the great river in another. The sky is wide, endless, reaching toward something unknown."
+            "answer_feedback": "The beautiful house glows behind you. You use it as a metaphor for the American family and the strength of this country's values. Partway through your remarks, the projection abruptly fades. The house vanishes behind you. You try to finish your lines without it, speaking into void. "
         }
     },
     {
@@ -50543,7 +52376,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11115,
             "candidate": 81,
-            "answer_feedback": "You step before the cameras, and for the first time in this campaign, you pretend to care. It’s well-crafted. Controlled. Perfect. You have framed Reagan as the villain, the backstabber, the desperate man playing in the filth. It rings hollow. They know you. They know exactly what you are."
+            "answer_feedback": "\"Reagan.\" The word feels hard in her mouth. She lets out a cool, uncharacteristic chuckle. Then she turns and her face looks nothing like the woman you married a decade ago. \"Well, you made your bed, Nelson. Let's see you get out of it.\" She rises from her place and struts dramatically past you, exiting stage right. You are so focused on her that you barely react when the curtain closes with a heavy thud. A roar of applause follows."
         }
     },
     {
@@ -50552,7 +52385,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11118,
             "candidate": 81,
-            "answer_feedback": "They send Morton, looking like he’s aged ten years overnight. The moment you step in, he’s already talking. Fast, scared, useless. The party is falling apart, the campaign is coming undone, this is a disaster. You make it clear. They choose. Right here. Right now. They stand with you, or they let it all burn. And they choose you. Because they have no other choice."
+            "answer_feedback": "She half-turns towards you and you catch part of her profile, draped in dramatic shadow, face drained of anything intimate and familiar. \"Whatever you say, Nelson,\" she says in a voice that sounds nothing like her voice. \"It'll all be like before, all just like before.\" You rise from your bed. \"All the same patterns. All the same loops.\" You lay a tender hand on her face. \"Forever and ever. You and I. You and the girls. This is all that will ever be.\" You kiss her. The curtains slide closed. Applause rings out."
         }
     },
     {
@@ -50561,7 +52394,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11121,
             "candidate": 81,
-            "answer_feedback": "You do not stop. You push forward. The campaign surges, the momentum carries you through. You are larger than the scandal, larger than the headlines, larger than the pathetic, desperate men trying to weigh you down. You are still standing. But something rotted along the way. Maybe it was always there."
+            "answer_feedback": "The woman at the foot of your bed looks cold and remote. She barely looks like your wife at all as she nods, her blonde bob bouncing like some actor's cheap wig. She is not allowing you to see her cry. You don't deserve that. All that she leaves you with is something muttered under her breath in a sing-song voice. \"Who's afraid of Virginia Woolf? Virginia Woolf? Virginia Woolf...?\" Then the curtain closes."
         }
     },
     {
@@ -50570,7 +52403,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11137,
             "candidate": 81,
-            "answer_feedback": "Kennedy's speech is a dirge, lifeless and irrelevant, drowning beneath the roar of helicopters and the crackle of burning flags. By the time he finishes, no one remembers what he said. They remember the silence that followed. They remember the absence. They remember the fall."
+            "answer_feedback": "Never has the circus of American political theater looked so small. Like performers in a Vaudeville production watched from the nosebleeds. The audience doesn't know whether to laugh or cry."
         }
     },
     {
@@ -50579,7 +52412,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11140,
             "candidate": 81,
-            "answer_feedback": "You release the statement. The usual—horrible, tragic, a wound to the nation. Words that sound steady enough on paper but feel hollow even as you approve them. The White House’s statement is clipped, clinical. No grand gesture, no sweeping language, just a brief acknowledgment, as if Wallace’s death were just another item on the day’s agenda. It unsettles you, leaves a bitter taste in your mouth."
+            "answer_feedback": "These things write themselves. Shock, sorrow, a hope that elections will be decided by ballots, not bullets. Only this time, the White House releases one absent of all emotion. No speech, no grand pronouncements of rejecting the mindless cycle of violence. Not this time. Just a cold ticker across every newswire which reads: \"President Kennedy has been briefed on the assassination of George Wallace and is monitoring ongoing events.\" That's it."
         }
     },
     {
@@ -50588,7 +52421,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11154,
             "candidate": 81,
-            "answer_feedback": "You charter a plane south before the ink is dry on the headlines. The American Independent Party dissolves overnight, its leaders scrambling like rats on a sinking ship. There’s talk of new tickets. Perot, Rarick, Hershey, names tossed into the air like confetti, but you can’t bring yourself to care. None of it matters. You stare out the window of the plane at the sprawling nothingness below, wondering if the South has anything left to believe in. If it ever did."
+            "answer_feedback": "Your entire congressional slate south of the Mason-Dixon line pays tribute to Wallace, some more fervently than others. Senator Howard Baker meets with his widow, Cornelia, to pay his respects. It is a staid affair, one in which the petite woman with the bouffant hair dabs at her cheeks and listens to a mumbling Senator wish his condolences. It is nothing compared to the spectacle of House candidate Trent Lott's barnburning screed, railing against an unseen enemy, and vowing that if Wallace had been in the White House, the present crises would have never happened. His fundraising soars."
         }
     },
     {
@@ -50597,7 +52430,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11168,
             "candidate": 81,
-            "answer_feedback": "You attend the funeral, and it’s an unholy collision of garish theatrics and backwoods pageantry. The air reeks of sweat, perfume too sweet, and something acrid you can’t quite place, maybe rot. Cornelia, his trophy wife, crumples near the casket, mascara streaking down her face as she clutches a handkerchief too clean for the occasion. You can’t help but wonder... would he have traded places with her?"
+            "answer_feedback": "The pews reek of stale cologne. You fan yourself to stave off the Alabama heat. It is what you expected. An endless series of tributes to a man whose greatest contribution to society was getting himself out of a schoolhouse door. You try to meet Cornelia after the service to tell her how sorry you are, but she flees before you can even lay eyes on her. "
         }
     },
     {
@@ -50615,7 +52448,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11192,
             "candidate": 81,
-            "answer_feedback": "The public turns fast, too fast for his team to spin it. The helicopters, the fires, the faces pressed against steel gates are seared into the national psyche, and no speech, no spin, no apology can scrape them away. He’s the President who lost Saigon, and that’s all anyone needs to know."
+            "answer_feedback": "Bobby's blotchy swollen face illuminates millions of American living rooms. He looks like he may burst into tears. His lips quiver. He clears his throat. The president takes a rattly breath. \"<i>Our Father, who art in Heaven...</i>\""
         }
     },
     {
@@ -50624,7 +52457,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 11195,
             "candidate": 81,
-            "answer_feedback": "People don’t want nuance. They don’t want carefully crafted speeches or measured responses. They want blood. They want someone to blame. They want to nail Kennedy to the cross. "
+            "answer_feedback": "The curtain falls. There will be no last act. No sorrowful statements from the leads. No chorus of hate and rage. There will be nothing. You are left in the silence."
         }
     },
     {
@@ -52379,7 +54212,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13016,
             "candidate": 81,
-            "answer_feedback": "Your speech is fire and brimstone, and its everything your supporters have ever wanted. The hunger for blood, the desire for someone to finally stand up and tear the whole rotten establishment to shreds. Backstage, Chuck Percy pulls you aside, his face pale under the harsh convention lights. He clears his throat, ever the polite Midwesterner, and says, “Well, you know, Spiro, that was... quite a speech. But, ah... perhaps we ought to focus on something... constructive.” You tell him it was. "
+            "answer_feedback": "It is just as you told those flag-burning radicals four years ago. You said it to their face. If Rap Brown enters your city and encourages his people to burn it down, by God, you will do everything you can to ensure his body is cold by the time it hits the ground. You have no remorse about telling this crowd of true-believers the same. Perhaps one of them will even do the same to Bobby Kennedy. One can dream."
         }
     },
     {
@@ -52388,7 +54221,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13019,
             "candidate": 81,
-            "answer_feedback": "Here the flower children have withered into welfare cases, the free-love fanatics now middle-aged mendicants peddling pamphlets nobody reads. You plant yourself in front of a vagrant camp that reeks of pot for the cameras. The headlines will cry hate-monger. America will see a man who does not kneel."
+            "answer_feedback": "You campaign in supermarket parking lots and the sprawling fields of Southern California. Men and women of the Earth squint when they see you. The farmworkers, their brows heavy and shoulders slumping in the heat, can only think one thing. Who is this odd pale man approaching them? You jut out an arm. \"Ted Agnew, nice to meet you. Who'ya voting for this November?\" ¿Quién eres y cuándo te puedes ir?"
         }
     },
     {
@@ -52397,7 +54230,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13022,
             "candidate": 81,
-            "answer_feedback": "Mobutu’s palace is a monolith, marble halls paid for by American aid, flanked by soldiers who eye you closely. Angola, Guinea-Bissau, dominoes are falling, red as blood. Mobutu wants guns. Wants guarantees. Wants America to act like it still has a spine. You ask to see the water buffalos."
+            "answer_feedback": "Your appearance on <i>Firing Line</i> leaves the taste of acid in the back of your throat. Buckley and the Bozells are breathless telling you their ideas for arms exports to Rhodesia, but the moment you try to tell them about your own life, they go silent and start fidgeting with their pens. Are any of these clowns listening to a word you're saying?"
         }
     },
     {
@@ -52406,7 +54239,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13025,
             "candidate": 81,
-            "answer_feedback": "You are with the true believers, the ones who would follow you into hell if it meant spiting the liberals on the way down. You tell them this was always the plan, that this was their game from the start. Somewhere in the sea of faces, a man clutches a homemade sign with your name on it. <b><i>SPIRO STANDS WITH US</b></i>. You want to believe it too."
+            "answer_feedback": "The crowds roar. Each time they grow larger. More fervent, more red in the face. Up there, you are not an unindicted co-conspirator, you are a king. Even Bobby doesn't know what he's gotten himself into. Late at night you field a call from Morton. He sounds like he's got a frog in his throat. \"Well, Governor, quite the, er, quite the comeback,\" he sputters. You stew silently as he babbles on. \"But, well er, let me put it this way...we've got, got quite a few friends of ours, reasonable fellows, you know, friends in the Bureau, and they...they are growing quite concerned about some of your, ah, rhetoric against...well, you know, against law and-\" <i>click</i>"
         }
     },
     {
@@ -52415,7 +54248,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13028,
             "candidate": 81,
-            "answer_feedback": "The Teamsters smell blood. Hoffa, grinning like a butcher, goes on TV and says you’re right. Bobby’s got no loyalty, no honor, just a knife for anyone who crosses him. And the union boys listen. They remember the grandstanding, the purges, the way Bobby tried to break them."
+            "answer_feedback": "Kennedy, flustered, all but caves to every last word you uttered. \"There will be, uh, no...no amnesty for privileged kids who, er, dodge the draft,\" he stammers to a dumbfounded Elizabeth Drew. The president rambles on for another five minutes in an incoherent stream-of-consciousness about the \"moral failure\" of welfare programs. It's like you're already president!"
         }
     },
     {
@@ -52424,7 +54257,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13031,
             "candidate": 81,
-            "answer_feedback": "Wallace rides through the South like a storm, and Bobby Kennedy feels every gust. It’s a gentlemen’s affair — on paper. Wallace isn’t on your payroll, isn’t in your war room, but everyone knows what this is."
+            "answer_feedback": "Wallace is a buzzard, an insect. A disgusting, foul, stench-ridden pest in need of a good swatting. And yet. You find yourself actually admiring the man. Not even for his politics, per se. That's neither here nor there. But the devil you have heard so much fearmongering about, well, he nurses a good brandy, gets you to laugh at some of his idiotic stories. He's good company."
         }
     },
     {
@@ -52433,7 +54266,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13034,
             "candidate": 81,
-            "answer_feedback": "He makes the rounds. He shakes hands, makes the calls. And then, he asks. \"I think it makes sense, Spiro. A strong, stable foreign policy team. A steady hand. Someone the world recognizes. I know these men, I’ve worked with them for years. Secretary of State would be the right fit.\" You pat him on the shoulder, smile just enough to make it sting, and tell him you'll think about it."
+            "answer_feedback": "You have to grip your right hand to stop it from shaking. Once the word gets out what Ted Agnew just did, you brace for impact. Phone calls from Nixon's old friends, the moneyed folks out East. They all start cornering you at every campaign stop you make. You had been expecting the worst, and yet. \"Atta boy,\" Rockefeller crows with a slap on the back. \"What a swell fellow you've been for the party! Really come into a man of your own!\" At last, salvation. You think you're going to be sick."
         }
     },
     {
@@ -52442,7 +54275,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13051,
             "candidate": 81,
-            "answer_feedback": "If there’s anything that has defined your campaign, it’s moral decay, or rather, your unrelenting crusade against it. You have made it clear, again and again, that you are not here to merely govern. You are here to restore order. To crack down. To purge the weakness and rot. But outside of the arena, the op-eds are turning apocalyptic. <i>Authoritarian</i>, they call you. <i>Dangerous</i>. A <i>man consumed by grievance</i>. The American people are not looking for a manager, they are looking for a warrior. When you win, their days will be numbered.\n"
+            "answer_feedback": "Rogers Morton finds you backstage. He appears ill, a sickly shade of green that makes your skin crawl. \"Well, Governor, quite the uh, the...quite the marvelous little show you performed there!\" You watch him hopping from foot to foot, desperate to get anything out before he pukes up this evening's salmon. \"You're practically a...why, why you're a regular Bob Hope up there the way you...you...you had the crowd...\" You allow yourself a smirk before he excuses himself and makes a break for the exit."
         }
     },
     {
@@ -52451,7 +54284,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13065,
             "candidate": 81,
-            "answer_feedback": "Rockefeller shuts the door on you. Fine. Let him sulk at the country club. Reagan, ever the golden boy, tells the press, “Well, I think it’s good that someone is standing up for America.\" Yorty, however, is grinning like a jackal, giddy at every word you say. “Spiro, you’re a patriot.” The way he says it makes your skin crawl. You hate him. But he’s useful. Maybe unity is overrated. Maybe all you really need is a war."
+            "answer_feedback": "The reception is grand. At last you're welcomed into the arms of the Madison Avenue men, the Bonesman and Harvard boys, the ones who always thought that Bobby Kennedy fellow was a little rough around the edges, the ones who never backed Goldwater, but the ones who swelled the ranks of the party under Eisenhower and Coolidge. What's the word for that class of humanity again? Ah, yes: millionaires. What a beautiful thing."
         }
     },
     {
@@ -52460,7 +54293,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13090,
             "candidate": 81,
-            "answer_feedback": "You walk past the theaters, not showing John Wayne or Rock Hudson but grotesqueries of flesh and filth, celebrated by the so-called artists of the avant-garde. Gore Vidal calls you a tyrant, a philistine, a petty little man. It makes you angry."
+            "answer_feedback": "You dine with Milton Eisenhower in the basement of the Sherry‐Netherland, serenaded by the sound of a tinny piano behind your table's private curtains. He goes on and on about the history of the place. How the Vanderbilt and Fairbanks families run it, how they are so selective even royalty such as the Maharajah and Elizabeth Taylor were refused. \"I had to pull some serious strings you get you in, Ted,\" he muses in-between thoughts on your Philadelphia ground game. You gag on a bit of fish bone."
         }
     },
     {
@@ -52469,7 +54302,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13092,
             "candidate": 81,
-            "answer_feedback": "Yorty, that pandering political parasite, lumbers after you, his tie loose, his grin cheap. \"You know, Spiro,\" he says, \"you and I... we’re not so different.\" You stop. Turn. Fix him with the kind of look that makes lesser men remember their place. And with that, you leave him standing there, the stink of Los Angeles still clinging to your suit."
+            "answer_feedback": "The culture of the place surprises even you. Oregon, the state of Mark Hatfield and Wayne Morse, greets you like a conquering hero. Your advance men scour the shopping malls and football stadiums to find a venue big enough for your growing crowd. Bobby Kennedy grumbled that this place was like one big suburb in his race against McCarthy in '68. That'll do."
         }
     },
     {
@@ -52478,7 +54311,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13094,
             "candidate": 81,
-            "answer_feedback": "The campus in Chicago is a carnival. Posters call for the destruction of America, the overthrow of the government, the celebration of the indolent and the criminal. Your speech is drowned out by a drum circle. You end up shouting."
+            "answer_feedback": "The students are what you expect. Pot-smoking promiscious perverts pelting piss at your head during your speech. It's the faculty that surprises you. A luncheon with the economists in Chicago turns into a marathon session of lectures over privatization of pensions and powering productivity. They eagerly pass around their business cards by sunset and tell you to keep in touch. This could be useful."
         }
     },
     {
@@ -52487,7 +54320,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13118,
             "candidate": 81,
-            "answer_feedback": "Kissinger thinks we can \"open\" China, as if Mao is just waiting for an invitation to be civilized. You fly to Taipei instead. On the way out, you visit a military base. You can only think about how many of these men will still be alive if Washington loses its nerve."
+            "answer_feedback": "Allen is eager. A little too eager. His head bursting with ideas about trade policy with Japanese automakers, it all strikes you as a little off-key. Is this the message to send to hardhats in Detroit? That they better learn to work a rolodex? But boy, the money he brings in. Maybe he's worth keeping around."
         }
     },
     {
@@ -52496,7 +54329,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13120,
             "candidate": 81,
-            "answer_feedback": "There are no drug-addled daydreamers weaving between cars here. Norfolk is order, discipline, a sea of red, white, and blue. Steel-eyed factory workers and fathers gripping their sons’ shoulders. You tell them there is no retreat, no compromise, no middle ground between victory and oblivion."
+            "answer_feedback": "The crowds you draw grow larger by the day. There's something animalistic in them any time you spit Bobby Kennedy's name. It's like uttering the name of Jesus Christ to demons in Hell. But that's a given. What sticks in your craw more are the reactions you get in the hotel lounges and mountain retreats with your brain trust. You're yesterday's man to them. They've long grown weary of your slurs against the antiwar movement. What they want are ideas, and you have none of those."
         }
     },
     {
@@ -52505,7 +54338,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13122,
             "candidate": 81,
-            "answer_feedback": "Pompidou is an aristocrat without an estate, and dinner reflects that, seven courses of arrogance. You leave the Élysée starving, not just for a decent meal, but for an America that stops pretending France is an ally worth saving."
+            "answer_feedback": "You had expected resistance. A raised hand and a plea for reason. You were wrong. It shocks even you how quickly the Europeans you meet with are to roll over for you. Is this all it took? Some name-calling and teasing and the whole postwar order can come undone like <i>that</i>? That's a relief."
         }
     },
     {
@@ -52514,7 +54347,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13151,
             "candidate": 81,
-            "answer_feedback": "You tell yourself you’ve been here before. Under attack. Under siege. But the stories don't end. They keep coming, keep crashing down. The walls feel smaller than they did yesterday."
+            "answer_feedback": "The world is your oyster...for 60 minutes of airtime, plus four commercial breaks. All three networks broadcast your tour de force press conference live from Baltimore. The commentators are abuzz with the prospect of a resignation speech, but no. You will not give them that. Never. For a full hour you torch the entire crowd, railing against each and every one of the disgusting limp-wristed reporters who dare to dig into you. A quivering Dan Rather stands up, his moment at the gallows, tentatively broaching the prospect of payoffs in the Governor's mansion. You bulldoze right through him. \"They're damned lies!\""
         }
     },
     {
@@ -52523,7 +54356,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13155,
             "candidate": 81,
-            "answer_feedback": "You talk and you talk and you talk, and the cameras click and the reporters nod and the anchors smirk like they already know the ending. A reporter lifts his mic. A new name. A new deal. A detail you don’t remember. The hole in the dam, the crack in the foundation. They have more. They always have more."
+            "answer_feedback": "Even the scandal and rumor-mongers in the press cannot hide their awe. Four years ago you were but a flea on the elephant's ass. Now, the entire party is at your beck and call. Reagan, Percy, Hatfield, Rhodes, Dole, they all race to the networks to profess their devotion to you, to protest your mistreatment in the media. All but one. You snarl even thinking of his name. A carefully crafted statement is released from Albany in the middle of the night. \"Governor Rockefeller is staying abreast of ongoing media reports concerning the Republican nominee's alleged malfesance and will comment on the matter when he is ready.\""
         }
     },
     {
@@ -52532,7 +54365,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13159,
             "candidate": 81,
-            "answer_feedback": "You say his name like it’s an offering. You give them the details, the deals, the money, the dirt, all of it, all of him. They run with it. They take Lester apart in public, rip into him like vultures. He is finished. Your own people look at you like you’ve done something vile."
+            "answer_feedback": "You are a vain and little man, not one to admit wrongdoing under any circumstance unless and until you are held at gunpoint. This is worse. This is your entire political career at stake. Everything you built, hanging on a knife's edge. And Beall doesn't give a rat's ass. He wants your hide nailed to the goddamned wall. He wants your head on a platter. He wants you hanging under a bridge by the balls, and by God, he'll get it."
         }
     },
     {
@@ -52541,7 +54374,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13169,
             "candidate": 81,
-            "answer_feedback": "Humphrey hits the airwaves, red-faced, wheezing, sputtering like he’s still gasping for air from ‘68. He calls you a liar, a disgrace, says Bobby won fair and square. A statesman’s last pathetic favor to the king who left him in the dirt. McCarthy, meanwhile, says he can't deny he feels betrayed. There it is. A fissure in the Kennedy armor. A shadow over the throne."
+            "answer_feedback": "You're their court jester, eliciting an explosion of laughter before you ever utter a word. All Don Rickles has to do in your celebrity roast is to tell the audience, \"Just look at him for crying out loud!\" The crowd's in stitches at the thought of you in the Oval Office. But at least you find one likeminded fellow. \"Agnew knows how to keep his wife at home,\" Archie Bunker roars. \"Bobby could never do that with Ethel!\" A scandalized Bea Arthur threatens to wring him by the neck. \"What, is Kennedy gonna say that this crime was because of poverty too?\""
         }
     },
     {
@@ -52550,7 +54383,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13171,
             "candidate": 81,
-            "answer_feedback": "Kennedy is in front of the press, and he is seething. The grief is fresh. Joe is dead, buried with all the sins he took to the grave, and now you drag his name through the mud? This was supposed to be the clean transition, the next chapter in the Camelot myth. So why is he so afraid?"
+            "answer_feedback": "Kennedy's re-election headquarters are deluged by letters pleading with them to stop the attacks. Bobby can't even believe it himself. \"Well, I-I never meant to, er, impugn the...the character of the Governor,\" he squirms next to Ethel in an interview with Barbara Walters. \"He's a...an upstanding man, and...and I just, ah, happen t-to disagree.\""
         }
     },
     {
@@ -52559,7 +54392,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13173,
             "candidate": 81,
-            "answer_feedback": "Bobby Kennedy, the adulterer-in-chief, the degenerate-in-residence, the man who can’t keep his hands out from under anything in a skirt. God-fearing Americans who went through Jack’s antics don’t know if they can stomach four more years of it."
+            "answer_feedback": "The \"Southern Strategy\" you and Nixon so strenuously denied ever existed in '68 becomes an open secret in the campaign. Something to be joked about. Remember when it was considered taboo to angle for the racist vote? As a gag line at the Al Smith dinner, your running mate asks you, \"Governor, are you practicing a Southern Strategy?\" You stand up and shout, \"No, suh!\" before launching into a piano duet."
         }
     },
     {
@@ -52568,7 +54401,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13205,
             "candidate": 81,
-            "answer_feedback": "Dole nearly has a coronary. Wallace is poison, a man who stains everyone in his orbit. You don’t care. But Wallace does. In fact, he explodes. He calls you a coward, a fraud, a gutless Washington phony, says you must’ve hit your head on the marble floors in Annapolis. "
+            "answer_feedback": "Wallace shakes his head. \"You're makin' an awful mistake there, Governor,\" he mutters before slamming the door shut. All you are left with are your own thoughts. You sit alone in the hotel suite, staring at the carpet. Maybe he's right. Why bother pretending that you're something you're not?"
         }
     },
     {
@@ -52577,7 +54410,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13207,
             "candidate": 81,
-            "answer_feedback": "He keeps his little kingdom, his steel mills and shotgun rallies, his backwoods boys who look at him like he’s the last honest man in America. Doesn’t bark or blow up. He won’t be so generous next time."
+            "answer_feedback": "The Eastern Establishment roars back to life. You find yourself in a velvet room, some swanky lounge on the Upper East Side, surrounded by the Carnegies and Mellons and everyone in-between. They pat you on the pack, they tell you job well done. \"Thank heavens you rejected that scoundrel,\" Randolph Scott purs, a handsome young thing on his arm. \"If only the rest of the party had the sense you did.\" Is this what it's like? To be accepted? To be approved of? And why does it feel so...empty?"
         }
     },
     {
@@ -52586,7 +54419,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13228,
             "candidate": 81,
-            "answer_feedback": "Nixon becomes your mouthpiece abroad. He talks Moscow, talks Peking, talks trade and arms control and realpolitik. He does what he always wanted to do, play diplomat, play puppet master. Then, he asks. \"Spiro, I think it’d be good for the transition. A solid footing. National Security Advisor... something advisory, something stable.\" The bastard still thinks he can slide in. You tell him you'll think about it."
+            "answer_feedback": "\"Marvelous, Christ, that's real good, Spiro, real good, I'll get you in touch with Henry,\" the old man huffs before hanging up. You had hoped this would bring with it relief, perhaps something approaching salvation. No. The establishment curses Dick Nixon's name, and yours along with it. \"I just wish the Governor had more of a voice of his own,\" Rockefeller huffs to a reporter late one night. You wish you could scream."
         }
     },
     {
@@ -52595,7 +54428,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13230,
             "candidate": 81,
-            "answer_feedback": "No rebuttal, no righteous indignation, no phone calls, no party backchanneling, not even a whisper from San Clemente. He isn’t angry. He isn’t groveling. He just vanishes, and for the first time in this whole campaign, you feel something close to fear."
+            "answer_feedback": "Nixon hits the stump with a zeal not seen since the contest against Gahagan Douglas. He snarls about Bobby's misdeeds and mishandling of the economy, even pounds the pavement with a law and order message. How did this happen? How are you back here? Why are you even running?"
         }
     },
     {
@@ -52604,7 +54437,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13248,
             "candidate": 81,
-            "answer_feedback": "You pack the Baltimore courthouse with loyalists. The party men come out of fear, but the true believers come because they know you. Because they are you. You are still the man on trial. But when its over, you stride through the front. Hands raised. Grinning. They roar your name like a war cry."
+            "answer_feedback": "\"All I know is, Governor Agnew hasn't committed a crime worse than double parking,\" Reagan laughs. The crowd responds in kind. You feel the tension of this balloon deflating. Maybe...maybe there will be a second act for Spiro Agnew, right? Maybe the curtain won't fall just yet..."
         }
     },
     {
@@ -52613,7 +54446,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13250,
             "candidate": 81,
-            "answer_feedback": "CBS anchors, Washington Post columnists start openly admitting it. \"We have a duty to protect the Republic from this man.\" Not report on you. Stop you. The mask has slipped. But many watch the news and they believe it. The letters pour in. Some of them pledging their lives to you. Some of them begging you to stop. "
+            "answer_feedback": "\"Boy, our friend Spiro is a real fighter, isn't he?\" The crowd screams in approval. \"Makes you wonder why there's been so many negative stories about him, heh, it's almost like those fellows can't stand seeing a Republican succeed!\" One man turns to the other backstage. \"Why isn't he our candidate?\" You wish you could disappear."
         }
     },
     {
@@ -52622,7 +54455,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13252,
             "candidate": 81,
-            "answer_feedback": "Senators hold emergency press conferences. Donors pull out. The RNC scrambles. But by morning, Republican county chairmen declare their independence, organizers refuse to campaign for the defectors, an entire infrastructure splits for you. You haven’t lost the party. You’ve burned it down and rebuilt it in your own image."
+            "answer_feedback": "\"Oh, heh, this reminds me of the story about the young fellow who stood outside a Democrat rally selling, ah, puppies and kittens, and well, heh, the next week, he stood outside a Republican rally selling puppies, and...and someone called him on it, and he said...oh, how does this one go...\" You melt into a puddle of acidic goo as the old man babbles on. There must be nothing left. No trace."
         }
     },
     {
@@ -52631,7 +54464,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13254,
             "candidate": 81,
-            "answer_feedback": "The networks run hour-long specials on your “inevitable collapse.” Editorial boards sneer at your stubbornness, call you a joke, a man too dumb to know when he’s already lost. Pollsters start preemptively announcing a Kennedy landslide. They don't know what you're capable of."
+            "answer_feedback": "You had expected approval. You waited for a call. The phone sits still, your hotel suite in deafening silence. There will be no second acts. The Rockefellers will not give you a ring. You will have nothing. Nothing but the presidency."
         }
     },
     {
@@ -52640,7 +54473,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13273,
             "candidate": 81,
-            "answer_feedback": "You are soaring, hitting every note perfectly. The party isn’t a trench to be fought over. It is an idea, a belief, a force larger than any faction. The press beams, oh, how they love it when you sound like this, the eloquence, the hope, the sheer unshakable belief that the party will come together simply because it ought to. The conservatives, however, are stone. It doesn't occur to you."
+            "answer_feedback": "This is John Lindsay at his best. Even as the party tears itself to bits, as brother and brother across America squabble over Vietnam, or busing, as the cities go up in flames, New York's finest is ready to rise above it all. Your handsome smile gleams towards the cameras, delivering a hopeful and uplifting speech to viewers at home even with the boos from right below."
         }
     },
     {
@@ -52649,7 +54482,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13276,
             "candidate": 81,
-            "answer_feedback": "\"You’re a mistake that I won’t be spending a dime correcting. I’ll be focusing my efforts on '76.\" He breathes down the receiver, \"You won't have to worry about my money then, either.\" The line goes dead. You get nothing."
+            "answer_feedback": "\"Mr. Hunt can't take your call right now,\" says the presumably foxy secretary who picked up the phone when you rang. \"He said to call him back in 1976.\" At least he saved you the indignity."
         }
     },
     {
@@ -52658,7 +54491,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13279,
             "candidate": 81,
-            "answer_feedback": "The speeches are beautiful. Of course they are. The words rise, carry, move. You see it in the crowd, feel it in the air. This is what politics is supposed to be. But nothing happens. The people are listening. You can see it in their eyes. But the machine does not turn. It does not make sense. It should be working."
+            "answer_feedback": "You tell them that the future is in their hands. That if they don't step up nobody will. That this is the time of trial that makes men's lives. They nod and say what a good speech and why don't you save that for the television, but without substantive changes to their day to day lives the staff churn continues, and executive dysfunction plagues Manhattan."
         }
     },
     {
@@ -52667,7 +54500,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13282,
             "candidate": 81,
-            "answer_feedback": "You speak to them as an equal, a man who understands their struggle, who knows the price of work. All they ask is about the strikes. The transit strike. The sanitation strike. The teachers. The firefighters. The men and women who walked off the job, not against some distant corporation, not against some faceless entity, against you."
+            "answer_feedback": "Jack Kennedy was the first president made for television, and Bobby has always had his boyish whims, but you're nothing short of a movie star in terms of both looks and bravado. It's often said that you win the reasons will be obvious, because who could resist voting for someone with the politics of Gene McCarthy and the looks and charms of Robert Redford?"
         }
     },
     {
@@ -52676,7 +54509,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13285,
             "candidate": 81,
-            "answer_feedback": "The first ripple is confusion. Then resentment. Then outright fury. By the time you are back in the car, someone is already on the line with Albany. By morning, the streets are lined with men in uniform. Helmets. Rifles. Tear gas. Trucks rumble through intersections, blocking off the roads. The panic has drained from the anchors, from the reports, from the statements rolling out of Rockefeller’s office. The crisis is over. Order has been restored."
+            "answer_feedback": "The plea from 700 miles away falls on deaf ears. Every time an aide, or someone from the NYC, or even Governor Rockefeller beg you to return to the city as soon as possible, you hesitate. It's inevitable that the moment you land at home, you won't be able to leave for weeks. Valuable time that Kennedy will spent campaigning, attacking you for being an irresponsible mayor. By the next day at noon, when you make the choice to go home and take charge, the National Guard has already made their move."
         }
     },
     {
@@ -52685,7 +54518,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13288,
             "candidate": 81,
-            "answer_feedback": "Rockefeller is not a man who likes being pushed. He is a titan, a kingmaker, a dynasty unto himself. Yet, you make him blink. The funds come through. Quietly. Begrudgingly. Just enough. He does not admit defeat, does not let you savor it, but you know what this is. The city will not fall. Not yet."
+            "answer_feedback": "Nelson Rockefeller is not a man who lets himself be pushed around. There's no greater political titan in the modern day than this man, and it's evident he could care very little if the Lindsay campaign win or lose in a few weeks, but the man does love New York City. He loves NYC just enough to keep it afloat for another year, kicking the can down to your successor - assuming you win the election, anyway."
         }
     },
     {
@@ -52694,7 +54527,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13291,
             "candidate": 81,
-            "answer_feedback": "It is cold at sunrise. The Brooklyn Bridge does not care about politics. It has carried better men and worse men across its spine longer than you've been alive. The cameras frame it well. Of course they do. You, standing between boroughs, between past and future, between what you have built and what you are asking for next. And if you don't get it? Well, the bridge will still be here."
+            "answer_feedback": "The wind cuts through the press corps, who has grown to loathe you over the course of the campaign. You walk and talk with them across this gorgeous bridge, telling them all about Williamsburg, waving to the cars on the street. They're seeing Fun City! This is what your administration has been, and will be, all about! You look at the glittering towers of Southern Manhattan and then back at the tenements of Brooklyn, and ask yourself why you'd ever want to leave this place."
         }
     },
     {
@@ -52703,7 +54536,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13314,
             "candidate": 81,
-            "answer_feedback": "Dole goes in like a firefighter sent to put out a blaze that’s already consumed the building, but he works. And what work it is. Delegates are pulled aside. Arms are twisted, backs are patted. By the end of the night, the worst of it has been defused. Some walk away satisfied. Some walk away fuming. But they walk away. You don’t know exactly what Dole did. You don’t ask. You just know that, for now, the bleeding has stopped."
+            "answer_feedback": "As your managers rush through the crowded halls, you make an impromptu visit to the gallery, attempting to reason with the Utah and Airzona delegations about their opposition to his nomination. \"I think you'll find we're more alike than we are different.\" You smile. They jeer, boo, and spit at you. It's humiliating, but it buys time for your aides to get the actual job done."
         }
     },
     {
@@ -52712,7 +54545,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13336,
             "candidate": 81,
-            "answer_feedback": "It is, objectively, a disaster. No one knows where Buckley is. Reagan hesitates before walking up, Goldwater mutters under his breath the entire way to the stage. But the networks run it on repeat. The image of you, beaming, arm-in-arm with men who would rather be anywhere else, becomes the moment of the convention. Does it fix anything? No. But you think it was absolutely brilliant."
+            "answer_feedback": "Well, there's little doubt it'll be going into the history books now... Reagan purses his lips, but agrees to take the stage alongside yourself, while Buckley and Goldwater are missing. While you attempt to stall as Bob Dole scurries off to look for them, Reagan takes the microphone and begins doing his own routine - no - a speech! This is not a good start."
         }
     },
     {
@@ -52721,7 +54554,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13365,
             "candidate": 81,
-            "answer_feedback": "\"Alright, fine. If this is what it takes to keep Bobby from turning Detroit into a federally managed daycare center, then fine. But don’t expect a second round.\" You thank him, tell him he won’t regret it, make your usual charm play. He exhales like he’s regretting this in real time."
+            "answer_feedback": "Ever the party man, Ford takes you on a tour of all of DC's most sordid haunts. During dinner at the Monocle, a congressman from Ohio asks you whether you'd ask him to vote for a federal bailout for New York City. Ford cuts that conversation off right quick and you spend the rest of the night robbing the nuts blind."
         }
     },
     {
@@ -52730,7 +54563,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13367,
             "candidate": 81,
-            "answer_feedback": "\"John, I’m glad you made this call. Really, I am.\" You can hear it in his voice. The victory. The knowledge that, in this moment, you need him more than he needs you. He lays it out, he will fire up the donor machine... for a favor. A future endorsement. A role in the campaign. A little boost for a future gubernatorial run. You get the money. But now, you owe."
+            "answer_feedback": "\"Oh really John, now you need my help?\" he asks with a little less Howdy Doody and a little more John Wayne. \"Well I suppose I could, but jeez, I'd really need to see a change in tone, you know?\" You promise him that you'll give welfare a good hard look, and when he doesn't take that for an answer, you promise to cut it drastically. At least you're keeping the lights on now."
         }
     },
     {
@@ -52739,7 +54572,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13369,
             "candidate": 81,
-            "answer_feedback": "\"John, John, listen, listen, you are in the weeds, that's bad for America.\" The money comes in. But so does Perot. He insists you talk about waste, that you talk about the Pentagon bleeding this country dry, that you talk about every hyperfixiation of his. You fold, he pounces like a panther."
+            "answer_feedback": "Ross Perot wants a lot more than 24 hours. He's obsessed with the POWs Kennedy is abandoning. He's horrified by the scale of the deficit. He's got charts and charts and charts that prove that your policies will drive the nation into bankruptcy, and he'll only help you if you change course. After several days at his estate, you nod and say sure."
         }
     },
     {
@@ -52748,7 +54581,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13392,
             "candidate": 81,
-            "answer_feedback": "Dole takes over more of the logistics. Meetings are called. Field offices open. The party men start to return. The aides ponder about how much control you’re ceding, how little you seem to mind. You wave them off. Bob is simply very good at these things. You would hate to deprive him of the joy of doing them."
+            "answer_feedback": "Dole sighs a sigh of relief as you tell him he's in charge. These sorts of labyrinths of delegated tasks and indirect reports are his specialty. You smile at all this top level stuff being taken off your plate, and return to the details of a speech on Robert's godawful cabinet picks."
         }
     },
     {
@@ -52757,7 +54590,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13394,
             "candidate": 81,
-            "answer_feedback": "The staff calls it a breakthrough. They pat each other on the back. They say it feels like a real race now. The numbers tick up. The endorsements start to arrive. The campaign calls it discipline. You call it a compromise. You do not understand what all the fuss was about."
+            "answer_feedback": "They clap, cheer, stomp the floor. It's almost a little offensive how excited they are to make you stop being you. You pay no heed to it. The office in Manhattan thrums with a new energy, turning into a factory of opposition research and ad placements and speeches. When the hell did a Democrat ever innovate like that?"
         }
     },
     {
@@ -52766,7 +54599,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13405,
             "candidate": 81,
-            "answer_feedback": "The thrum of the crowd rolls through you like a second heartbeat. The cameras catch your best angles. This is your world. Boston, Chicago, Detroit, the avenues, the corners where good intentions go to die. You ask what cities could be if the men who built them were not just cogs. Here, you do not have to prove yourself. Here, you are already home."
+            "answer_feedback": "It's somewhat incredible watching you back in Harlem, or Chicago, Detroit, Los Angeles, visiting all sorts of ethnic communities and talking to them heart-to-heart. Campaign photographers snap photos of crowds clasping onto your suit, reaching out to your arms, just as they did when Bobby ran four years ago. Still, no Republican has won the black vote since Eisenhower, but isn't he who your campaign is in the mold of?"
         }
     },
     {
@@ -52775,7 +54608,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13407,
             "candidate": 81,
-            "answer_feedback": "It was supposed to be a quick photo-op. You were supposed to talk about water rights, say something about industry. And yet, you are on a horse. You did not expect to be good at this. But here you are, reins in hand, sun on your back. They see a man who looks at home in places they did not expect him to be. You do too."
+            "answer_feedback": "Young staffers clap and cheer as you ride a horse, your shirt buttoned-down, a traditional cowboy hat on your head. When you get back, you talk to a New York Times journalist about needing to support the \"fine ranchers, farmers, and gold miners\" of the West. Senator Goldwater declines to join you for a rally, seeming on edge as you ring his line."
         }
     },
     {
@@ -52784,7 +54617,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13409,
             "candidate": 81,
-            "answer_feedback": "You are talking when you feel a wet slap, a glob of egg sliding down your suit. You stand there, blinking, as if the moment itself is an optical illusion. Then a hand is on your back. Your team. Moving you. Urging you off the stage, through the side exit, away, away, away. You sink into the seat, sigh, and look down at your tie. A shame. You liked this one."
+            "answer_feedback": "You stand in the blinding Texas heat, meandering on when when something slams into your cheek, cracking on impact. Oh, what is that? Your eyes flinch on instinct, but it sure feels wet and drippy, sliding onto your shirt. Before you can even register it's an egg, the Secret Service pulls you down from the stage. You can only blink in wonder as they pull you towards the exit. "
         }
     },
     {
@@ -52793,7 +54626,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13438,
             "candidate": 81,
-            "answer_feedback": "This is not righteous fury. This is not a movement. It is not screaming for justice or begging to be seen. And that unsettles you. Deeply. You have built your life on reason, on belief that men can be moved, that there is always a way forward if you just understand what you are fighting. But how do you fight something that does not ask to be understood? You step back into the car. It feels colder than when you left it."
+            "answer_feedback": "You wallow in despair through the entire night, hands clasping together while watching a policeman on the screen fall to the ground, seemingly hit with a brick. You arrive back home the next day, and while surveying the damage you quote the same words from Dr. King that you spoke of when he was killed: \"I can only close the gap in broken community by meeting hate with love\".\n"
         }
     },
     {
@@ -52802,7 +54635,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13440,
             "candidate": 81,
-            "answer_feedback": "After King was shot, when New York was on the cliff, when the streets begged for the same fire that took Detroit and DC and Chicago. You walked then. You spoke then. And somehow, the city held. You have done this before. And you can do it again. The anger does not disappear, it does not dissolve into peace because of one speech, one man. But the momentum slows, the wave does not crest."
+            "answer_feedback": "The response at home is less than friendly compared to back then, with rocks and empty, well, sometimes full bottles being thrown at you. It is not just rage at the violence and hate, but a mayor who they believe has put his career ahead of them. It just doesn't make sense. Don't they understand what it'd mean for everyone if John Lindsay were president?"
         }
     },
     {
@@ -52811,7 +54644,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13454,
             "candidate": 81,
-            "answer_feedback": "You lay it out, as elegantly as you can. Just write the check, and history will handle the rest. He shrugs. You can see it in his eyes, he doesn’t care. New York will suffer? It has suffered before. It will again. Your campaign will take a hit? That is your problem. Not his."
+            "answer_feedback": "Rockefeller couldn't care less about who wins the election now that he's out of the process, but his ears perk up upon hearing your final words. With that utterance, you've entered into a covenant with the devil himself. Yes, he says, I'll be glad to help. \"But I have a few ideas for who could join your campaign team, and some men who'd serve you well in the White House.\" "
         }
     },
     {
@@ -52820,7 +54653,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13456,
             "candidate": 81,
-            "answer_feedback": "For once, you do what the campaign asks of you. You are a national candidate now, not a city mayor. And the campaign runs better than it ever has. Smoother, cleaner, without distraction. The banks will not extend the loans. The bond markets recoil. The city will begin default procedures."
+            "answer_feedback": "Casting aside the city for one last rush at the White House, it's sure to keep your poll numbers steady against the president over the next week, but at the cost of New York's financial leaders rabidly attacking you in the New York Times, claiming that \"Mayor Lindsay is leaving his city to die for his ambition.\""
         }
     },
     {
@@ -52829,7 +54662,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13458,
             "candidate": 81,
-            "answer_feedback": "Rockefeller panics. Because now, this is a story of a powerbroker letting one of his own cities collapse while the nominee of his own party screams for help, and he does not like being the villain. The check clears. The city does not collapse. You have made an enemy, and you doubt he'll take you fishing anymore."
+            "answer_feedback": "Kennedy publicly jokes about your whining, comparing it to one of his youngest kids complaining after they were caught with one hand in the candy jar. Rockefeller is far less amused by the situation, gently reminding you who has power over who in this situation. He doesn't understand that you're going to be President soon."
         }
     },
     {
@@ -52838,7 +54671,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13476,
             "candidate": 81,
-            "answer_feedback": "A diner is a democracy in miniature. The cops and the cab drivers and the nurses coming off night shifts, the old men who have ordered the same breakfast every day for forty years, grumbling about the Knicks. They do not care that you are the nominee, but they do care about whether they can afford gas, whether their kids can find work, whether their country is still something worth fighting for."
+            "answer_feedback": "You lay siege to a local deli in the Bronx at 3 am, shaking hands with all the denizens, asking what they have to eat, or what they'll be doing with their days. Most people just aren't that interested. You're met with blank stares, or slackjawed reactions. One man who's about to go on his janitorial shift asks why he's never seen you around before. That ruins the whole day."
         }
     },
     {
@@ -52847,7 +54680,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13478,
             "candidate": 81,
-            "answer_feedback": "The great neon cathedral stretching skyward, screens flashing advertisements for things you will never buy, and, regrettably, titles that should not be on the same ballot as you. Quick left. Sharp right. Dodge. Weave. A blur of neon and vice. You are an urbanist, yes, but even you have limits. A group of women strolls by, tall, stylish, legs that go on forever, stepping out of a dream and onto 42nd Street. Tasty."
+            "answer_feedback": "Porn stores. Strip clubs. Tourist traps.  Angry vagrants dressed as Superman or Elmo. Looking around, you realize it's time to pivot. This is what Bobby Kennedy has turned Times Square into! A place forever stuck in the past, rotting away. We can rejuvenate this country, together! You don't own this tragedy at all! "
         }
     },
     {
@@ -52856,7 +54689,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13480,
             "candidate": 81,
-            "answer_feedback": "You start slow. A light jog, nothing too ambitious. The first few minutes are blissfully silent. Then you hear them. The hurried footsteps of men and women in loafers, very much not built for running. So, naturally, you speed up. And the chase begins."
+            "answer_feedback": "Pounding the podium in Central Park, you use an array of newly designed Biblical references to assail the President. He is Judas, Herod, Pontius Pilate, all the things you could think of. The towers loom over you. They make your rhetoric feel small. You stutter for a moment, and just stop and stare."
         }
     },
     {
@@ -53144,7 +54977,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13886,
             "candidate": 81,
-            "answer_feedback": "Going after Connally is a losing battle. The man’s everywhere, smiling with European leaders, shaking hands in front of flags, looking every bit the statesman. They just see a guy who looks important. And maybe he is. And maybe life would be simpler if you could just disappear into the waves for a while."
+            "answer_feedback": "Connally is just too big. He looks like a Roman emperor and talks like a cowboy. In Paris, he reads off imperious dictats from Washington and then shoots from the hip with the international press. All of this thrills a nation addicted to John Wayne and sword-and-sandal epics. For the masses, it doesn't matter how convoluted his arrangements are so long as he and he alone remains at the helm. Both you and Kennedy stew."
         }
     },
     {
@@ -53153,7 +54986,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13893,
             "candidate": 81,
-            "answer_feedback": "Sure, it does well. The voters nod along because they know it’s true. This mess is exactly what happens when Democrats lose control of the purse strings. But then there’s Connally. The man talks big, throws around words like ‘discipline’ and ‘leadership,’ and suddenly people start thinking, maybe he’s the one fixing it."
+            "answer_feedback": "The deficit, welfare, and Bretton-Woods are all very different things, but for the Average Joe, it doesn't really matter. What matters is this larger sense of destabilization and uncertainty. It's only the tough words of John Connally that offer any solace. When Washington fails, Texas picks up the slack. Even you find yourself nodding along as the Treasury Secretary claims he's making hard choices to \"fix the damn thing\"."
         }
     },
     {
@@ -53162,7 +54995,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13899,
             "candidate": 81,
-            "answer_feedback": "The White House releases statement after statement trying to stymie the rumblings on Wall Street, but it’s all just noise. The markets don’t trust them, and frankly, neither do you. Meanwhile, Connally is out there playing surgeon, talking about cutting, stitching, but the patient is bleeding out, and he’s too busy smiling for the cameras to notice."
+            "answer_feedback": "Henry Kissinger is not an economist, but he doesn't need to be one. He publishes excorciating opinion pieces and the arguments are less important than the fact that he's the one making them. News reporters follow along with his confident assessments and demand answers. The public follows along with the newsmen and demands hearings. Soon enough, the Administration is on trial and its entire bargaining strategy is laid out naked before the world."
         }
     },
     {
@@ -53171,7 +55004,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13907,
             "candidate": 81,
-            "answer_feedback": "Families gather around their televisions as newscasters speak in grim tones about the markets, the dollar, the gold reserves slipping away, the coming collapse. You run a hand through your hair, staring at the papers spread out before you before they blur together into meaningless lines and figures."
+            "answer_feedback": "Kennedy cedes the floor to his pet Texan who, from Paris, assures the country that they are secure without ever saying anything at all. He merely offers tough platitudes and careful non-answers. This works to preserve his bargaining position and his reputation, but it does little to ease the fears of domestic investors who now see gold slipping away into meaningless abstract numbers."
         }
     },
     {
@@ -53180,7 +55013,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13915,
             "candidate": 81,
-            "answer_feedback": "You stand among the rows of grieving families, listening to the speeches, the folded flags handed over with trembling hands. There are no outbursts, no anger. Just grief. Thick, unrelenting, inescapable grief. You shake hands, murmur condolences, try to find something meaningful to say, but every word feels trite, like it disintegrates the moment it leaves your mouth. What can you say? Nothing. There’s nothing to say. And then, the rifles crack. One, two, three."
+            "answer_feedback": "You stand with your fellow Republicans to honor the troops, but the national mood seems more mournful than celebratory. No one is throwing candy. No one is passing out laurels. Instead of parades, what you see are expressions of resignation and relief. No one has anything left to say about this entire miserable exercise in Asia. The overall feeling is that all of this suffering has been for nothing. That narrative dysfunction eats away at you. This isn't how this is supposed to go."
         }
     },
     {
@@ -53189,7 +55022,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13919,
             "candidate": 81,
-            "answer_feedback": "The result is a whirlwind, faster and messier than you ever expected. Perot sees the opening and takes it. He talks about the government’s incompetence, about how they’ve abandoned the families, about how he, Ross Perot, would have brought every single one of them home. Every time Kennedy issues a statement, he turns it into another opportunity to hammer the administration. The personal connection you tried to foster—it’s his now.\n"
+            "answer_feedback": "Yellow ribbons appear on trees as soldiers come home and a nation commemorates its losses. Amid these spectacles of grief, Republicans beat the drum on long-dead issues: the failure to mine Haiphong Harbor, the refusal to strategically bomb, the cowardice that prevented the army from deploying nuclear weapons. \"It's incompetence,\" mutters Phyllis Schlafly in a a private interview, \"maybe even worse than incompetence. Wasting all our resources... it feels like sabotage from within.\" You urge your aides to cut out the second part before it's publicly reported."
         }
     },
     {
@@ -53198,7 +55031,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13924,
             "candidate": 81,
-            "answer_feedback": "Johnson appears for the first time in what feels like forever, sporting a mullet and a beer gut that make him look more like a caricature than a former president. He rails against the GOP in a rambling, disjointed speech that tries to paint the Republicans as opportunists exploiting grief. But nobody cares. Not the press, not the families, not even the Democrats who should be rallying around him."
+            "answer_feedback": "You give Perot an inch and he takes a mile. It isn't just some minor misreporting of casualties or a bureaucratic mislabeling, he alleges. Hundreds, thousands, perhaps even tens of thousands of soldiers remain stranded in Vietnam. They've been abandoned by an Administration eager for a quick win. They're being kept in bamboo cages and mutilated. They make them start every morning by stepping on Old Glory and forcing them to spit on Uncle Sam. It doesn't matter that half of these accusations don't make sense because Perot is willing to sink millions into the spectacle for his adoring, far-right fan base. Appearance trumps material reality."
         }
     },
     {
@@ -53207,10 +55040,235 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 13930,
             "candidate": 81,
-            "answer_feedback": "You gather Kissinger and a cadre of experts—military men, diplomats, analysts—every boy in the playbook. Together, you lay out a plan so detailed, so surgical, it leaves no room for doubt. But you know this couldn't have happened, not in the jungle fog where so many vanished, not with the tangled bureaucracy and fragile egos that defined the entire Vietnam campaign. You’ll present it anyway, of course. That’s the game. "
+            "answer_feedback": "It's not something that will ever break through to the average American but the educated tune in as Kissinger dryly critiques the terms of the peace settlement with North Vietnam and Congressman Donald Rumsfeld interrogates Kennedy's concessions. Why is America providing its enemies with money? Why is offering them legitimacy? The men find much to dislike but, noticeably, never articulate a clear alternative that would be acceptable to the South."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 13999,
+        "fields": {
+            "answer": 13998,
+            "candidate": 81,
+            "answer_feedback": "Never has the circus of American political theater looked so small. Like performers in a Vaudeville production watched from the nosebleeds. The audience doesn't know whether to laugh or cry."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14004,
+        "fields": {
+            "answer": 14003,
+            "candidate": 81,
+            "answer_feedback": "Bobby's blotchy swollen face illuminates millions of American living rooms. He looks like he may burst into tears. His lips quiver. He clears his throat. The president takes a rattly breath. \"<i>Our Father, who art in Heaven...</i>\""
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14008,
+        "fields": {
+            "answer": 14007,
+            "candidate": 81,
+            "answer_feedback": "The curtain falls. There will be no last act. No sorrowful statements from the leads. No chorus of hate and rage. There will be nothing. You are left in the silence."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14012,
+        "fields": {
+            "answer": 14011,
+            "candidate": 81,
+            "answer_feedback": "Never has the circus of American political theater looked so small. Like performers in a Vaudeville production watched from the nosebleeds. The audience doesn't know whether to laugh or cry."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14017,
+        "fields": {
+            "answer": 14016,
+            "candidate": 81,
+            "answer_feedback": "Bobby's blotchy swollen face illuminates millions of American living rooms. He looks like he may burst into tears. His lips quiver. He clears his throat. The president takes a rattly breath. \"<i>Our Father, who art in Heaven...</i>\""
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14021,
+        "fields": {
+            "answer": 14020,
+            "candidate": 81,
+            "answer_feedback": "The curtain falls. There will be no last act. No sorrowful statements from the leads. No chorus of hate and rage. There will be nothing. You are left in the silence."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14025,
+        "fields": {
+            "answer": 14024,
+            "candidate": 81,
+            "answer_feedback": "Never has the circus of American political theater looked so small. Like performers in a Vaudeville production watched from the nosebleeds. The audience doesn't know whether to laugh or cry."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14030,
+        "fields": {
+            "answer": 14029,
+            "candidate": 81,
+            "answer_feedback": "Bobby's blotchy swollen face illuminates millions of American living rooms. He looks like he may burst into tears. His lips quiver. He clears his throat. The president takes a rattly breath. \"<i>Our Father, who art in Heaven...</i>\""
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14034,
+        "fields": {
+            "answer": 14033,
+            "candidate": 81,
+            "answer_feedback": "The curtain falls. There will be no last act. No sorrowful statements from the leads. No chorus of hate and rage. There will be nothing. You are left in the silence."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14038,
+        "fields": {
+            "answer": 14037,
+            "candidate": 81,
+            "answer_feedback": "Never has the circus of American political theater looked so small. Like performers in a Vaudeville production watched from the nosebleeds. The audience doesn't know whether to laugh or cry."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14043,
+        "fields": {
+            "answer": 14042,
+            "candidate": 81,
+            "answer_feedback": "Bobby's blotchy swollen face illuminates millions of American living rooms. He looks like he may burst into tears. His lips quiver. He clears his throat. The president takes a rattly breath. \"<i>Our Father, who art in Heaven...</i>\""
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14047,
+        "fields": {
+            "answer": 14046,
+            "candidate": 81,
+            "answer_feedback": "The curtain falls. There will be no last act. No sorrowful statements from the leads. No chorus of hate and rage. There will be nothing. You are left in the silence."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14050,
+        "fields": {
+            "answer": 14049,
+            "candidate": 81,
+            "answer_feedback": "Even the wars strongest advocates are licking their wounds, with public support for a re-invasion of Vietnam incredibly unpopular. It feels to many as if the choice is death with the Republicans, or surrender with the Democrats."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14076,
+        "fields": {
+            "answer": 14075,
+            "candidate": 81,
+            "answer_feedback": "Never has the circus of American political theater looked so small. Like performers in a Vaudeville production watched from the nosebleeds. The audience doesn't know whether to laugh or cry."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14081,
+        "fields": {
+            "answer": 14080,
+            "candidate": 81,
+            "answer_feedback": "Bobby's blotchy swollen face illuminates millions of American living rooms. He looks like he may burst into tears. His lips quiver. He clears his throat. The president takes a rattly breath. \"<i>Our Father, who art in Heaven...</i>\""
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14085,
+        "fields": {
+            "answer": 14084,
+            "candidate": 81,
+            "answer_feedback": "The curtain falls. There will be no last act. No sorrowful statements from the leads. No chorus of hate and rage. There will be nothing. You are left in the silence."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14088,
+        "fields": {
+            "answer": 14087,
+            "candidate": 81,
+            "answer_feedback": "Even the wars strongest advocates are licking their wounds, with public support for a re-invasion of Vietnam incredibly unpopular. It feels to many as if the choice is death with the Republicans, or surrender with the Democrats."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14114,
+        "fields": {
+            "answer": 14113,
+            "candidate": 81,
+            "answer_feedback": "Never has the circus of American political theater looked so small. Like performers in a Vaudeville production watched from the nosebleeds. The audience doesn't know whether to laugh or cry."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14119,
+        "fields": {
+            "answer": 14118,
+            "candidate": 81,
+            "answer_feedback": "Bobby's blotchy swollen face illuminates millions of American living rooms. He looks like he may burst into tears. His lips quiver. He clears his throat. The president takes a rattly breath. \"<i>Our Father, who art in Heaven...</i>\""
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14123,
+        "fields": {
+            "answer": 14122,
+            "candidate": 81,
+            "answer_feedback": "The curtain falls. There will be no last act. No sorrowful statements from the leads. No chorus of hate and rage. There will be nothing. You are left in the silence."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14126,
+        "fields": {
+            "answer": 14125,
+            "candidate": 81,
+            "answer_feedback": "Even the wars strongest advocates are licking their wounds, with public support for a re-invasion of Vietnam incredibly unpopular. It feels to many as if the choice is death with the Republicans, or surrender with the Democrats."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14152,
+        "fields": {
+            "answer": 14151,
+            "candidate": 81,
+            "answer_feedback": "Never has the circus of American political theater looked so small. Like performers in a Vaudeville production watched from the nosebleeds. The audience doesn't know whether to laugh or cry."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14157,
+        "fields": {
+            "answer": 14156,
+            "candidate": 81,
+            "answer_feedback": "Bobby's blotchy swollen face illuminates millions of American living rooms. He looks like he may burst into tears. His lips quiver. He clears his throat. The president takes a rattly breath. \"<i>Our Father, who art in Heaven...</i>\""
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14161,
+        "fields": {
+            "answer": 14160,
+            "candidate": 81,
+            "answer_feedback": "The curtain falls. There will be no last act. No sorrowful statements from the leads. No chorus of hate and rage. There will be nothing. You are left in the silence."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 14164,
+        "fields": {
+            "answer": 14163,
+            "candidate": 81,
+            "answer_feedback": "Even the wars strongest advocates are licking their wounds, with public support for a re-invasion of Vietnam incredibly unpopular. It feels to many as if the choice is death with the Republicans, or surrender with the Democrats."
         }
     }
-]
+];
 
 
 campaignTrail_temp.jet_data = [{
@@ -53554,7 +55612,280 @@ function initializeTooltips() {
     });
 }
 
-window.setInterval(changechart, 200);
+var ECONOMY_REMOVE;
+var ECONOMY_ADD;
+var BACKLASH_REMOVE;
+var BACKLASH_ADD;
+var OPPOSITION_REMOVE;
+var OPPOSITION_ADD;
+var VIETNAM_REMOVE;
+var VIETNAM_ADD;
+var RFKSOU_REMOVE;
+var RFKSOU_ADD;
+
+var ECONOMY_ADD_1 = new Set([9772, 9807, 13886, 9408, 8975, 9438, 9445, 9415, 9029, 9755, 9737]);
+var ECONOMY_ADD_2 = new Set([]);
+var ECONOMY_REMOVE_1 = new Set([9774, 9814, 13899, 8978, 9035, 9488, 9031, 9423, 9453, 9739]);
+var ECONOMY_REMOVE_2 = new Set([]);
+
+var BACKLASH_ADD_1 = new Set([8960, 8993, 9686, 9506, 9538, 9748, 9755, 9053, 9758, 9059, 9067, 10346, 9996, 10018, 10357, 9029, 9445, 9415, 10840, 10800, 10777, 9209, 9289, 9369]);
+var BACKLASH_ADD_2 = new Set([8962, 8969, 9739, 9073, 8996, 10357]);
+var BACKLASH_REMOVE_1 = new Set([8954, 8967, 9684, 9014, 10338, 9994, 10010, 9408, 8975, 9438, 9043, 10775, 10353]);
+var BACKLASH_REMOVE_2 = new Set([]);
+
+var OPPOSITION_ADD_1 = new Set([8964, 8960, 10851, 9005, 8971, 9688, 9035, 9488, 9737, 9751, 9055, 9767, 9760, 9061, 9017, 10355, 9508, 9545, 9039, 9723]);
+var OPPOSITION_ADD_2 = new Set([8996]);
+var OPPOSITION_REMOVE_1 = new Set([9033, 9429, 8978, 10773, 9721, 10355]);
+var OPPOSITION_REMOVE_2 = new Set([]);
+
+var VIETNAM_ADD_1 = new Set([9408, 8975, 9438, 9445, 9415, 9029, 9755, 9737]);
+var VIETNAM_ADD_2 = new Set([]);
+var VIETNAM_REMOVE_1 = new Set([9031, 9423, 9453, 9739]);
+var VIETNAM_REMOVE_2 = new Set([]);
+
+var RFKSOU_ADD_1 = new Set([9033, 9037, 9504, 8978, 9657, 9676, 10802]);
+var RFKSOU_ADD_2 = new Set([10851]);
+var RFKSOU_REMOVE_1 = new Set([8960, 9159, 9029, 9415, 9459, 9445, 9508, 9545, 9039, 9429, 9047, 9686, 9688, 10355]);
+var RFKSOU_REMOVE_2 = new Set([]);
+
+(() => {
+  const OBSERVE_SELECTOR = '#question_form';
+  const START_DELAY_MS   = 150;
+  const CONTAINER_W      = 27;
+  const CONTAINER_H      = 13;
+  const IMG_W            = 14;
+  const IMG_H            = 13;
+  const MAX_IMAGES       = 3;
+  const OFFSET_Y         = 1;
+  const OFFSET_X         = -2;
+
+  const ICONS = {
+    ECONOMY_REMOVE:     'https://i.imgur.com/SWoxVNf.png',
+    ECONOMY_ADD:        'https://i.imgur.com/EZvtZGj.png',
+    BACKLASH_REMOVE:    'https://i.imgur.com/37kJEtl.png',
+    BACKLASH_ADD:       'https://i.imgur.com/lyN9YMK.png',
+    OPPOSITION_REMOVE:  'https://i.imgur.com/LdJqfIK.png',
+    OPPOSITION_ADD:     'https://i.imgur.com/qR9KTcF.png',
+    VIETNAM_REMOVE:     'https://i.imgur.com/zJUVfyP.png',
+    VIETNAM_ADD:        'https://i.imgur.com/Lt2FVDH.png',
+    RFKSOU_REMOVE:      'https://i.imgur.com/TnU4O7y.png',
+    RFKSOU_ADD:         'https://i.imgur.com/ICb8SSn.png',
+  };
+
+  ECONOMY_REMOVE      = new Set([...ECONOMY_REMOVE_2, ...ECONOMY_REMOVE_1]);
+  ECONOMY_ADD         = new Set([...ECONOMY_ADD_2, ...ECONOMY_ADD_1]);
+  BACKLASH_REMOVE     = new Set([...BACKLASH_REMOVE_2, ...BACKLASH_REMOVE_1]);
+  BACKLASH_ADD        = new Set([...BACKLASH_ADD_2, ...BACKLASH_ADD_1]);
+  OPPOSITION_REMOVE   = new Set([...OPPOSITION_REMOVE_2, ...OPPOSITION_REMOVE_1]);
+  OPPOSITION_ADD      = new Set([...OPPOSITION_ADD_2, ...OPPOSITION_ADD_1]);
+  VIETNAM_REMOVE      = new Set([...VIETNAM_REMOVE_2, ...VIETNAM_REMOVE_1]);
+  VIETNAM_ADD         = new Set([...VIETNAM_ADD_2, ...VIETNAM_ADD_1]);
+  RFKSOU_REMOVE       = new Set([...RFKSOU_REMOVE_2, ...RFKSOU_REMOVE_1]);
+  RFKSOU_ADD          = new Set([...RFKSOU_ADD_2, ...RFKSOU_ADD_1]);
+
+  const GROUPS = (() => {
+    const map = new Map();
+    const push = (id, icon) => {
+      const k = String(id);
+      const arr = map.get(k) || [];
+      if (!arr.includes(icon)) arr.push(icon);
+      map.set(k, arr);
+    };
+    for (const id of ECONOMY_REMOVE)  push(id, ICONS.ECONOMY_REMOVE);
+    for (const id of ECONOMY_ADD)     push(id, ICONS.ECONOMY_ADD);
+    for (const id of BACKLASH_REMOVE) push(id, ICONS.BACKLASH_REMOVE);
+    for (const id of BACKLASH_ADD)  push(id, ICONS.BACKLASH_ADD);
+    for (const id of OPPOSITION_REMOVE) push(id, ICONS.OPPOSITION_REMOVE);
+    for (const id of OPPOSITION_ADD)   push(id, ICONS.OPPOSITION_ADD);    
+    for (const id of VIETNAM_REMOVE)  push(id, ICONS.VIETNAM_REMOVE);
+    for (const id of VIETNAM_ADD)     push(id, ICONS.VIETNAM_ADD);
+    for (const id of RFKSOU_REMOVE) push(id, ICONS.RFKSOU_REMOVE);
+    for (const id of RFKSOU_ADD)  push(id, ICONS.RFKSOU_ADD);
+    return Object.fromEntries(map.entries());
+  })();
+
+  function ensurePosContext(el){
+    if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+  }
+
+  function ensureOverlay(containerEl, input){
+    if (!input.id) input.id = 'ga_' + Math.random().toString(36).slice(2);
+    let ov = containerEl.querySelector(`.answer-badges-float[data-for="${CSS.escape(input.id)}"]`);
+    if (!ov){
+      ov = document.createElement('div');
+      ov.className = 'answer-badges-float';
+      ov.dataset.for = input.id;
+      containerEl.appendChild(ov);
+    }
+    ov.style.width  = CONTAINER_W + 'px';
+    ov.style.height = CONTAINER_H + 'px';
+    ov.style.position = 'absolute';
+    ov.style.lineHeight = '0';
+    ov.style.pointerEvents = 'none';
+    ov.style.zIndex = '0';
+    return ov;
+  }
+
+  function positionOverlay(containerEl, input, overlay){
+    const c = containerEl.getBoundingClientRect();
+    const r = input.getBoundingClientRect();
+    const left = r.left - c.left + r.width / 2;
+    const top  = r.top  - c.top  + r.height + OFFSET_Y;
+    overlay.style.left = (left + OFFSET_X) + 'px';
+    overlay.style.top  = top + 'px';
+    overlay.style.transform = 'translateX(-50%)';
+  }
+
+  function renderImagesInto(overlay, urls){
+    overlay.innerHTML = '';
+    const list = urls.slice(0, MAX_IMAGES);
+
+    if (list.length === 1){
+      const x = Math.round((CONTAINER_W - IMG_W)/2);
+      const img = document.createElement('img');
+      img.className = 'answer-badge-img';
+      img.src = list[0];
+      img.alt = '';
+      img.draggable = false;
+      img.style.position = 'absolute';
+      img.style.width  = IMG_W + 'px';
+      img.style.height = IMG_H + 'px';
+      img.style.left = x + 'px';
+      img.style.top  = '0px';
+      overlay.appendChild(img);
+    } else {
+      const span = CONTAINER_W - IMG_W;
+      const step = span / (list.length - 1);
+      list.forEach((url, i) => {
+        const img = document.createElement('img');
+        img.className = 'answer-badge-img';
+        img.src = url;
+        img.alt = '';
+        img.draggable = false;
+        img.style.position = 'absolute';
+        img.style.width  = IMG_W + 'px';
+        img.style.height = IMG_H + 'px';
+        img.style.left = Math.round(i * step) + 'px';
+        img.style.top  = '0px';
+        overlay.appendChild(img);
+      });
+    }
+  }
+
+  function renderForInput(containerEl, input){
+    if (!(input && input.tagName === 'INPUT' && input.type === 'radio' && input.name === 'game_answers')) return;
+    const imgs = GROUPS[String(input.value)] || GROUPS[input.value] || [];
+    const ov = ensureOverlay(containerEl, input);
+    if (!imgs.length){
+      ov.style.display = 'none';
+      ov.innerHTML = '';
+      return;
+    }
+    renderImagesInto(ov, imgs);
+    ov.style.display = 'block';
+    positionOverlay(containerEl, input, ov);
+  }
+
+  function scan(containerEl){
+    containerEl.querySelectorAll('input[type="radio"][name="game_answers"]').forEach(inp => renderForInput(containerEl, inp));
+  }
+
+  const managed = new WeakMap();
+
+  function mountForm(formEl){
+    if (!formEl || managed.has(formEl)) return;
+    ensurePosContext(formEl);
+
+    const ro = new ResizeObserver(() => scan(formEl));
+    ro.observe(formEl);
+
+    const mo = new MutationObserver(muts => {
+      let needs = false;
+      for (const m of muts){
+        if (m.type === 'childList'){
+          for (const n of m.addedNodes){
+            if (n.nodeType !== 1) continue;
+            if (
+              (n.tagName === 'INPUT' && n.type === 'radio' && n.name === 'game_answers') ||
+              n.querySelector?.('input[type="radio"][name="game_answers"]')
+            ) { needs = true; break; }
+          }
+        } else if (m.type === 'attributes'){
+          const t = m.target;
+          if (t.tagName === 'INPUT' && t.type === 'radio' && t.name === 'game_answers'){
+            renderForInput(formEl, t);
+          }
+          if (t === formEl && (m.attributeName === 'style' || m.attributeName === 'class')) needs = true;
+        }
+        if (needs) break;
+      }
+      if (needs){
+        if (window.requestIdleCallback) requestIdleCallback(() => scan(formEl), { timeout: 200 });
+        else requestAnimationFrame(() => scan(formEl));
+      }
+    });
+    mo.observe(formEl, { subtree:true, childList:true, attributes:true, attributeFilter:['value','id','name','type','style','class'] });
+
+    const onResize = () => scan(formEl);
+    const onScroll = () => scan(formEl);
+    window.addEventListener('resize', onResize, { passive:true });
+    window.addEventListener('scroll', onScroll, { passive:true, capture:true });
+
+    const onChange = (e) => {
+      const t = e.target;
+      if (t && t.tagName === 'INPUT' && t.type === 'radio' && t.name === 'game_answers'){
+        renderForInput(formEl, t);
+      }
+    };
+    document.addEventListener('change', onChange);
+
+    scan(formEl);
+    setTimeout(() => scan(formEl), 60);
+
+    managed.set(formEl, { ro, mo, onResize, onScroll, onChange });
+  }
+
+  function unmountForm(formEl){
+    const st = managed.get(formEl);
+    if (!st) return;
+    try { st.mo.disconnect(); } catch {}
+    try { st.ro.disconnect(); } catch {}
+    window.removeEventListener('resize', st.onResize);
+    window.removeEventListener('scroll', st.onScroll, { capture:true });
+    document.removeEventListener('change', st.onChange);
+    managed.delete(formEl);
+  }
+
+  function mountAllCurrent(){ document.querySelectorAll(OBSERVE_SELECTOR).forEach(mountForm); }
+  function cleanupStale(){
+    // managed.forEach((_, formEl) => {
+    //   if (!document.documentElement.contains(formEl)) unmountForm(formEl);
+    // });
+  }
+
+  const docMO = new MutationObserver(() => { mountAllCurrent(); cleanupStale(); });
+
+  function start(){
+    docMO.observe(document.documentElement, { childList:true, subtree:true });
+    mountAllCurrent(); cleanupStale();
+  }
+
+  const kick = () => { setTimeout(start, START_DELAY_MS); };
+
+  if (document.readyState === 'loading'){
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.requestIdleCallback) requestIdleCallback(kick, { timeout: START_DELAY_MS + 100 });
+      else kick();
+    });
+  } else {
+    if (window.requestIdleCallback) requestIdleCallback(kick, { timeout: START_DELAY_MS + 100 });
+    else kick();
+  }
+  window.addEventListener('load', () => { setTimeout(() => { mountAllCurrent(); cleanupStale(); }, START_DELAY_MS); }, { once:true });
+
+})();
+
+window.setInterval(changechart, 1);
 
 campaignTrail_temp.candidate_image_url = 'https://i.imgur.com/SECFAwO.png';
 campaignTrail_temp.running_mate_image_url = 'https://i.imgur.com/jh1kDOS.png';
@@ -54001,6 +56332,49 @@ e.vpSwitcher = () => {
                 var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(437) // California
                 e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.08;
             }
+            if(selectedRunningMate.pk === 50016){
+                bumpkinChange("Wallace")
+                
+                var id = e.candidate_issue_score_json.map(p=>p.pk).indexOf(41)
+                e.candidate_issue_score_json[id].fields.issue_score = (0.1);
+                var id = e.candidate_issue_score_json.map(p=>p.pk).indexOf(42)
+                e.candidate_issue_score_json[id].fields.issue_score = (0.0);
+                var id = e.candidate_issue_score_json.map(p=>p.pk).indexOf(43)
+                e.candidate_issue_score_json[id].fields.issue_score = (0.1);
+                var id = e.candidate_issue_score_json.map(p=>p.pk).indexOf(44)
+                e.candidate_issue_score_json[id].fields.issue_score = (0.7);
+                var id = e.candidate_issue_score_json.map(p=>p.pk).indexOf(45)
+                e.candidate_issue_score_json[id].fields.issue_score = (0.4);
+                
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(482) // Hawaii
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.12;
+                
+
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(390) // Alabama
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.09;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(367) // Mississippi
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.09;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(373) // Louisiana
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.09;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(381) // Georgia
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.01;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(351) // South Carolina
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.09;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(347) // Utah
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.13;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(340) // Wyoming
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.13;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(379) // Idaho
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.13;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(386) // California
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.13;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(388) // Arizona
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.13;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(363) // Nevada
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.13;
+                var id = e.candidate_state_multiplier_json.map(p=>p.pk).indexOf(362) // New Hampshire
+                e.candidate_state_multiplier_json[id].fields.state_multiplier += 0.23;
+            }
             console.log("Selected Running Mate:", e.selected_running_mate);
         }
 
@@ -54278,7 +56652,12 @@ function changeCandidate(candidateName){
         
         updateHistoricalData(newVpTableHistorical4, newHistHexcolour4, newHistName4, newHistEV4, newHistPV4, newHistPVP4);
         
-        campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 150005, \"fields\": {\"candidate\": 81, \"running_mate\": 50005}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150003, \"fields\": {\"candidate\": 81, \"running_mate\": 50003}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150004, \"fields\": {\"candidate\": 81, \"running_mate\": 50004}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150009, \"fields\": {\"candidate\": 81, \"running_mate\": 50009}}]");
+        if(longOrNot == 1){
+            campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 150005, \"fields\": {\"candidate\": 81, \"running_mate\": 50005}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150003, \"fields\": {\"candidate\": 81, \"running_mate\": 50003}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150004, \"fields\": {\"candidate\": 81, \"running_mate\": 50004}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150009, \"fields\": {\"candidate\": 81, \"running_mate\": 50009}}]");
+        }
+        else{
+            campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 150005, \"fields\": {\"candidate\": 81, \"running_mate\": 50005}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150003, \"fields\": {\"candidate\": 81, \"running_mate\": 50003}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150004, \"fields\": {\"candidate\": 81, \"running_mate\": 50004}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150009, \"fields\": {\"candidate\": 81, \"running_mate\": 50009}}]");
+        }
     }
     else if(candidateName == "agnew"){
         campaignTrail_temp.candidate_image_url = 'https://i.imgur.com/btM3ooK.png';
@@ -54415,7 +56794,7 @@ function changeCandidate(candidateName){
         
         updateHistoricalData(newVpTableHistorical7, newHistHexcolour7, newHistName7, newHistEV7, newHistPV7, newHistPVP7);
 
-        campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 150007, \"fields\": {\"candidate\": 81, \"running_mate\": 50008}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150002, \"fields\": {\"candidate\": 81, \"running_mate\": 50002}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150003, \"fields\": {\"candidate\": 81, \"running_mate\": 50003}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150005, \"fields\": {\"candidate\": 81, \"running_mate\": 50005}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150006, \"fields\": {\"candidate\": 81, \"running_mate\": 50006}}]");
+        campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 150007, \"fields\": {\"candidate\": 81, \"running_mate\": 50008}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150017, \"fields\": {\"candidate\": 81, \"running_mate\": 50017}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150002, \"fields\": {\"candidate\": 81, \"running_mate\": 50002}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150003, \"fields\": {\"candidate\": 81, \"running_mate\": 50003}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150005, \"fields\": {\"candidate\": 81, \"running_mate\": 50005}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150006, \"fields\": {\"candidate\": 81, \"running_mate\": 50006}}]");
     
     }
     else if(candidateName == "nixon"){
@@ -54499,7 +56878,12 @@ function bumpkinChange(candidateName) {
         e.candidate_json[id].fields.first_name = "George"
         e.candidate_json[id].fields.last_name = "Wallace" 
         e.candidate_json[id].fields.color_hex = "#a38568" 
-        if((backlash - (rfkSou*1.5)) < 4){ 
+        if(runningmatefullname == "Hiram Fong"){
+            vpTable["George Wallace"] = "Ronald Reagan";
+            e.candidate_json[id].fields.color_hex = "#54405c" 
+            wallaceveep = 0.7
+        }
+        else if((backlash - (rfkSou*1.5)) < 4){ 
             wallaceveep = -0.2
             vpTable["George Wallace"] = "John Rarick";
         }
@@ -54605,7 +56989,6 @@ function fairyChange(candidateName) {
     }
 }
 
-
 /*
     Change a state's issue score
     var id = e.state_issue_score_json.map(p=>p.pk).indexOf( id of state issue )
@@ -54647,6 +57030,7 @@ var debug = false;
 var EndingCandLN = ""
 var EndingCandFN = ""
 var EndingCandFirstSection = ""
+var EndingCandLastSection = ""
 
 let checkbox, checkboxB, checkboxC;
 
@@ -54860,6 +57244,10 @@ cyoAdventure = function(a) {
         opposition -= 1
         updateCandidates("oppo", -1)
     }
+    if(ans == 9755){
+        opponents.goldwater += 1;
+        updateCandidates("oppo", 0)
+    }
     if(ans == 10053){ 
         goldwater_active = 0  
         let index = menuItemsA.findIndex(item => item.id === 'GOLDWATER_C');
@@ -55042,7 +57430,7 @@ cyoAdventure = function(a) {
             campaignTrail_temp.questions_json[23] = tunnel(10880);
             pictureDict[23] = "https://i.imgur.com/xc0xYaA.png"
             campaignTrail_temp.questions_json[24] = tunnel(10889);
-            pictureDict[24] = "https://i.imgur.com/6RnaYRg.png"
+            pictureDict[24] = "https://i.imgur.com/vg4ibrk.png"
             campaignTrail_temp.questions_json[25] = tunnel(10892);
             pictureDict[25] = "https://i.imgur.com/y2OmXHG.png"
 
@@ -55187,7 +57575,7 @@ cyoAdventure = function(a) {
                 campaignTrail_temp.questions_json[24] = tunnel(13030);
                 pictureDict[24] = "https://i.imgur.com/xZk2iUb.png"
                 campaignTrail_temp.questions_json[25] = tunnel(13036);
-                pictureDict[25] = "https://i.imgur.com/azknFf9.png"
+                pictureDict[25] = "https://i.imgur.com/13AgO0f.png"
             }
 
             if(eminence >= 1 && bumpkin == "Wallace" && backlash > 4){ // Wallace shot
@@ -55200,7 +57588,7 @@ cyoAdventure = function(a) {
                 campaignTrail_temp.questions_json[25] = tunnel(11139);
                 pictureDict[25] = "https://i.imgur.com/GdnEw54.png"
                 campaignTrail_temp.questions_json[26] = tunnel(13036);
-                pictureDict[26] = "https://i.imgur.com/azknFf9.png"
+                pictureDict[26] = "https://i.imgur.com/13AgO0f.png"
             }
         }
         if(republican == "reagan"){
@@ -55593,7 +57981,32 @@ cyoAdventure = function(a) {
     }
     else if(e.noCounter == 26 && (opposition > 1) && vietnam < 0 && shot == 0){ // Saigon falls
         e.global_parameter_json[0].fields.question_count = (27 + qAdder);
-        campaignTrail_temp.questions_json[26+qAdder] = tunnel(11136);
+        
+        if(republican == "rockefeller"){
+            campaignTrail_temp.questions_json[26+qAdder] = tunnel(13997);
+        }
+        else if(republican == "percy"){
+            campaignTrail_temp.questions_json[26+qAdder] = tunnel(14010);
+        }
+        else if(republican == "lindsay"){
+            campaignTrail_temp.questions_json[26+qAdder] = tunnel(14023);
+        }
+        else if(republican == "agnew"){
+            campaignTrail_temp.questions_json[26+qAdder] = tunnel(14036);
+        }
+        else if(republican == "reagan"){
+            campaignTrail_temp.questions_json[26+qAdder] = tunnel(14074);
+        }
+        else if(republican == "goldwater" && vpLeadsTicket != 1){
+            campaignTrail_temp.questions_json[26+qAdder] = tunnel(14112);
+        }
+        else if(republican == "yorty" && vpLeadsTicket != 1){
+            campaignTrail_temp.questions_json[26+qAdder] = tunnel(14150);
+        }
+        else{
+            campaignTrail_temp.questions_json[26+qAdder] = tunnel(11136);
+        }
+
         vietnam = 3
         pictureDict[26+qAdder] = "https://i.imgur.com/rkRIMt3.png"
     }
@@ -55603,7 +58016,7 @@ cyoAdventure = function(a) {
         e.global_parameter_json[0].fields.question_count = (27 + qAdder);
         if(eminence >= 1 && secOfTres == 0){
             campaignTrail_temp.questions_json[26+qAdder] = tunnel(13797);
-            pictureDict[26+qAdder] = "https://i.imgur.com/rkRIMt3.png"
+            pictureDict[26+qAdder] = "https://i.imgur.com/N5LNCmJ.png"
         }
         else if(secOfTres == 0){
             campaignTrail_temp.questions_json[26+qAdder] = tunnel(13793);
@@ -55956,7 +58369,7 @@ cyoAdventure = function(a) {
     if(e.noCounter == 17){
         updateCandidates("econ", -1)
         economy -= 1
-        if(rfkSou > 0){ // Connally - bugged ?
+        if(rfkSou > 0){ // Connally
             pictureDict[17] = "https://i.imgur.com/Fb9X5lh.png"
             campaignTrail_temp.questions_json[17] = tunnel(13885);
             secOfTres = 1
@@ -57505,7 +59918,7 @@ function selectYorty(){
         nixon_active = 0
     }
     republican = "yorty";
-    campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 150007, \"fields\": {\"candidate\": 81, \"running_mate\": 50008}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150002, \"fields\": {\"candidate\": 81, \"running_mate\": 50002}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150003, \"fields\": {\"candidate\": 81, \"running_mate\": 50003}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150005, \"fields\": {\"candidate\": 81, \"running_mate\": 50005}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150006, \"fields\": {\"candidate\": 81, \"running_mate\": 50006}}]");
+    campaignTrail_temp.running_mate_json = JSON.parse("[{\"model\": \"campaign_trail.running_mate\", \"pk\": 150007, \"fields\": {\"candidate\": 81, \"running_mate\": 50008}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150017, \"fields\": {\"candidate\": 81, \"running_mate\": 50017}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150002, \"fields\": {\"candidate\": 81, \"running_mate\": 50002}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150003, \"fields\": {\"candidate\": 81, \"running_mate\": 50003}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150005, \"fields\": {\"candidate\": 81, \"running_mate\": 50005}}, {\"model\": \"campaign_trail.running_mate\", \"pk\": 150006, \"fields\": {\"candidate\": 81, \"running_mate\": 50006}}]");
     closeSurrogates()
 }
 function selectNixon(){
@@ -57812,7 +60225,51 @@ endingConstructor = (a = 1) => {
 }
 
 endingPicker = (out, totv, aa, quickstats) => {
-    
+
+    if (!document.getElementById("ending-slide-style")) {
+        const style = document.createElement("style");
+        style.id = "ending-slide-style";
+        style.innerHTML = `
+            @import url('https://fonts.googleapis.com/css2?family=Gentium+Book+Plus:wght@400;700&display=swap');
+            .ending-slide-2{
+                padding:12px; border:4px double #949492; margin:1rem auto;
+                max-width:647px; min-width:647px;
+                background:#201F1A; color:#fff;
+                font-family:"Gentium Book Plus",Georgia,"Times New Roman",serif;
+                line-height:1.4; text-align:left; -webkit-font-smoothing:antialiased;
+
+                --ws-sq-color:#2DA3D7;
+
+                background-image: url("https://i.imgur.com/MF7omR3.png");
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: auto 100%;
+            }
+            .ending-slide-2 *,
+            .ending-slide-2 *::before,
+            .ending-slide-2 *::after{ box-sizing:border-box; }
+
+            .ending-slide-2 .ws-block{ padding:10px 6px; }
+
+            .ending-slide-2 .ws-title{
+                margin:-20px 0 5px !important;
+                position:relative; display:inline-block;
+                font-family:"Gentium Book Plus",Georgia,"Times New Roman",serif; font-weight:400 !important;
+                font-size:46px !important; color:#fff;
+            }
+            .ending-slide-2 .ws-sq{
+                position:absolute; left:-18px; right:-8px; top:50%; transform:translateY(-20%);
+                height:48px;
+                background:var(--ws-sq-color);
+            }
+            .ending-slide-2 .ws-title .ws-t{ position:relative; }
+
+            .ending-slide-2 .ws-body{ margin:0; color:#fff; font-size:14px; line-height:1.6; }
+        
+        `;
+        document.head.appendChild(style);
+    }
+
     if(CONTINGENT != null){
         if(checkbox.checked || checkboxB.checked || checkboxC.checked){
             endingPickerCONT();
@@ -57891,15 +60348,15 @@ endingPicker = (out, totv, aa, quickstats) => {
 
     if (shot == 1) { // RFK's Torment
         if(exposed == 1){
-            e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-                End</h3><p><span style=\"color:#d6ced6;\">
-                Rogers Morton’s world had burst open like a blister. Inside was nothing but blood, pus, and exposed gore. It oozed from every television station—the images of the president’s near-death—and from the newspapers—whose headlines wrote salaciously about the unprecedented sham of the Howard Hughes campaign. It was all a joke to them. It was a silly, stupid joke.<br><br>Rogers had fled Washington and his infernal, clanging telephone the moment the scam had been exposed. He had not dared to flee to his home in Maryland or his boat on the Chesapeake. Both, he suspected, were being watched by journalists and plain-clothed FBI officials. For this Election, he had taken the first train out of DC to New York where he might be plain, anonymous. True, his height and hulking body made him difficult to miss, but it was the only option he had. It was his only escape.<br><br>He latched the door to his unassuming hotel room. He threw a bag with a few pieces of clothing onto the bed. He retreated into the bathroom and shut the door. With the faucet running, Morton stared at his gaunt face and bloodshot eyes in the mirror. He looked dreadful. He felt worse.<br><br>For four years, he had been entrusted with stewarding his party, of finding a successor. He was meant to be the party’s caretaker. Its protector. An adult. Instead, he had fallen sway to the same mania as millions of other Americans. He had allowed himself to be taken in by a huckster, a charlatan, a con man. A freak. He had gotten hopped-up on hagiography and started dreaming of an imagined past, one where America’s ills would be solved by some tinpot messiah who only talked in platitudes.<br><br>He splashed hot water on his face. Steam formed at the edges of the mirror.<br><br>And all this had led them to—what? A country on the fit of mania. A lunatic had almost killed the president. He had never liked Bobby Kennedy but did any man deserve that? Did any man deserve to be reduced to this spectacle, this awful torrent of images? The America of 1972 had none of the control that 1963 possessed. Late-night hosts poured over individual frames. They interviewed each witness and asked them salacious details about their near-run-in with cataclysm. <br><br>If he’d died, like his brother, they’d be playing the footage in a tawdry Times Square movie theatre. “See the president’s head explode!” emblazoned in lights above it.<br><br>He gripped the sink to prevent himself from punching through the mirror. His reflection was barely visible now.<br><br>He had failed in his mission to save the Republican Party, but the problems ran further than that. This was a sick country. It was one that was obsessed with cheap celebrity and tawdry deaths. It was one that lusted for the images of mangled servicemen and weeping widows. It bore its teeth at the thought of dead presidents bleeding out on the street. Its people believed nothing. It understood nothing. <br><br>He had let himself be used by these people for four years, all the while telling himself he was doing a good and noble thing by being their puppet. All it had done was—.<br><br>A sudden scream shot through the bathroom. Morton let go of the sink and turned toward the door. His heart beat in his throat.<br><br>“Hello?” He called out in his waspish nasal. <br><br>The noise had sounded as though it had come from his bedroom. He took a step forward.<br><br>“Who’s there?”<br><br>Another scream of agony.<br><br>Morton would not be another passive observer to violence, death, and deterioration. He threw open the door.<br><br>He was no longer in his hotel. Before him stretched an enormous, dark theater packed with people. He could not make out their faces, but he could see the glint of their eyes and their leering smiles as they watched some performance.<br><br>Morton turned his head and his heart leapt. On stage was a strange scene, a set representing two rooms, each divided by the suggestion of marble columns. He saw a shadowy imitation of his desk. His chipped phone. His worn leather chair. His paintings of past Republican presidents. On the opposite side, was a scene of carnage. The Oval Office in disrepair. Furniture toppled. A shattered answering machine. And then—.<br><br>Bobby Kennedy. Bobby Kennedy screaming. Bobby Kennedy surrounded by an army of shadows. Men trying to exploit his image, his reputation, his doom. Something boiled within Morton. He took a step forward.<br><br>“HEY!” He yelled. <br><br>Heads turned. He was half-marching, half-running down the theatre toward the stage. The performers around Kennedy had turned toward him.<br><br>“You have no right!” <br><br>He was dimly aware of these observers taking out strange devices from their pockets and pointing them at him. An usher with a flashlight was jogging toward him, trying to block his way onto the stage. Morton thrust his shoulder forward and tackled the boy. The flashlight in his hand went reeling. <br><br>“You have no right to use anyone in this way!”<br><br>He was on stage and Bobby, the president, was staring at him. The performers seemed shocked that he had shattered the barrier. The creature dressed like Byrd opened his mouth, only for Morton to slug him across the face. There were gasps as Morton hurried his way over to Bobby, sticking his foot into the cake in the process. The president looked up at him uncomprehendingly. <br><br>“We have to get out of this. We have to get out of this nightmare,” he muttered as people got to their feet, as the house lights blared to life. “Bobby, we have to—.”<br><br>The president grasped tightly to his arm but seemed unresponsive. His eyes were distant. He stared out at the crowd, at the future stretched infinitely before him.<br><br>“Gosh darn it,” said Morton. Shout “Gosh darn—. Fuck. Fuck. Fuck it.” He saw a glint of movement to his right. The wing. Performers and stagehands fleeing through it. He tightened his grip on the president, the man who until a few days ago he had considered an enemy.<br><br>“Come on!”<br><br>He and the president burst through the wing. Lights flickered. Shouts mingled into the roar of the crowd. A force tried to pull him backwards as he pressed forward, as he felt himself becoming unstuck in time. He was in his Office. The Oval. He was on the streets of Dallas. He and Kennedy were running through the kitchen of the Ambassador Hotel in Los Angeles. There was a small man at the end of the corridor, standing beside the ice machine. He had a revolver in his hand. He leapt down and—.<br><br>There was a crack as he and Kennedy toppled out onto the New York street. He lay there breathing hard as people moved around them both, laughing and joking.<br><br>“Are you okay?” said Morton to Kennedy. He got to his feet unsteadily. His suit had ripped around the sleeve. He must look absurd. He reached out an arm and helped Bobby Kennedy stand. “No one hurt you, right?”<br><br>Bobby said nothing. He only stared. Morton followed his gaze. Around them was an array of people, dressed in strange outfits, beneath lights that were impossibly bright. Signs advertising shows that he had never heard of displayed themselves overhead. Billboards moved, impossibly, and displayed an array of names. Paramount Plus. Nike. Forever 21.<br><br>He took a few feeble steps forward and saw a gift shop advertising red hats and bobbleheads for a president that he did not recognize. Throngs of people moved past him, unaware of his growing anxiety, of the world they had just fled from. They were just another set of faces in the crowd. Robert Kennedy was beside him, looking at Morton with a mix of horror and anticipation.<br><br>“Bobby,” said Morton. “What’s happened?”<br><br>The president looked upward. Morton gripped tightly to his hand.<br><br>“Bobby, what happened to us? What have they done? Where are we?”<br><br>Bobby’s eyes widened. He stared up at the sky and then he began to scream.</p>`)
+            e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+                End</span></h3><p class="ws-body">
+                Rogers Morton’s world had burst open like a blister. Inside was nothing but blood, pus, and exposed gore. It oozed from every television station—the images of the president’s near-death—and from the newspapers—whose headlines wrote salaciously about the unprecedented sham of the Howard Hughes campaign. It was all a joke to them. It was a silly, stupid joke.<br><br>Rogers had fled Washington and his infernal, clanging telephone the moment the scam had been exposed. He had not dared to flee to his home in Maryland or his boat on the Chesapeake. Both, he suspected, were being watched by journalists and plain-clothed FBI officials. For this Election, he had taken the first train out of DC to New York where he might be plain, anonymous. True, his height and hulking body made him difficult to miss, but it was the only option he had. It was his only escape.<br><br>He latched the door to his unassuming hotel room. He threw a bag with a few pieces of clothing onto the bed. He retreated into the bathroom and shut the door. With the faucet running, Morton stared at his gaunt face and bloodshot eyes in the mirror. He looked dreadful. He felt worse.<br><br>For four years, he had been entrusted with stewarding his party, of finding a successor. He was meant to be the party’s caretaker. Its protector. An adult. Instead, he had fallen sway to the same mania as millions of other Americans. He had allowed himself to be taken in by a huckster, a charlatan, a con man. A freak. He had gotten hopped-up on hagiography and started dreaming of an imagined past, one where America’s ills would be solved by some tinpot messiah who only talked in platitudes.<br><br>He splashed hot water on his face. Steam formed at the edges of the mirror.<br><br>And all this had led them to—what? A country on the fit of mania. A lunatic had almost killed the president. He had never liked Bobby Kennedy but did any man deserve that? Did any man deserve to be reduced to this spectacle, this awful torrent of images? The America of 1972 had none of the control that 1963 possessed. Late-night hosts poured over individual frames. They interviewed each witness and asked them salacious details about their near-run-in with cataclysm. <br><br>If he’d died, like his brother, they’d be playing the footage in a tawdry Times Square movie theatre. “See the president’s head explode!” emblazoned in lights above it.<br><br>He gripped the sink to prevent himself from punching through the mirror. His reflection was barely visible now.<br><br>He had failed in his mission to save the Republican Party, but the problems ran further than that. This was a sick country. It was one that was obsessed with cheap celebrity and tawdry deaths. It was one that lusted for the images of mangled servicemen and weeping widows. It bore its teeth at the thought of dead presidents bleeding out on the street. Its people believed nothing. It understood nothing. <br><br>He had let himself be used by these people for four years, all the while telling himself he was doing a good and noble thing by being their puppet. All it had done was—.<br><br>A sudden scream shot through the bathroom. Morton let go of the sink and turned toward the door. His heart beat in his throat.<br><br>“Hello?” He called out in his waspish nasal. <br><br>The noise had sounded as though it had come from his bedroom. He took a step forward.<br><br>“Who’s there?”<br><br>Another scream of agony.<br><br>Morton would not be another passive observer to violence, death, and deterioration. He threw open the door.<br><br>He was no longer in his hotel. Before him stretched an enormous, dark theater packed with people. He could not make out their faces, but he could see the glint of their eyes and their leering smiles as they watched some performance.<br><br>Morton turned his head and his heart leapt. On stage was a strange scene, a set representing two rooms, each divided by the suggestion of marble columns. He saw a shadowy imitation of his desk. His chipped phone. His worn leather chair. His paintings of past Republican presidents. On the opposite side, was a scene of carnage. The Oval Office in disrepair. Furniture toppled. A shattered answering machine. And then—.<br><br>Bobby Kennedy. Bobby Kennedy screaming. Bobby Kennedy surrounded by an army of shadows. Men trying to exploit his image, his reputation, his doom. Something boiled within Morton. He took a step forward.<br><br>“HEY!” He yelled. <br><br>Heads turned. He was half-marching, half-running down the theatre toward the stage. The performers around Kennedy had turned toward him.<br><br>“You have no right!” <br><br>He was dimly aware of these observers taking out strange devices from their pockets and pointing them at him. An usher with a flashlight was jogging toward him, trying to block his way onto the stage. Morton thrust his shoulder forward and tackled the boy. The flashlight in his hand went reeling. <br><br>“You have no right to use anyone in this way!”<br><br>He was on stage and Bobby, the president, was staring at him. The performers seemed shocked that he had shattered the barrier. The creature dressed like Byrd opened his mouth, only for Morton to slug him across the face. There were gasps as Morton hurried his way over to Bobby, sticking his foot into the cake in the process. The president looked up at him uncomprehendingly. <br><br>“We have to get out of this. We have to get out of this nightmare,” he muttered as people got to their feet, as the house lights blared to life. “Bobby, we have to—.”<br><br>The president grasped tightly to his arm but seemed unresponsive. His eyes were distant. He stared out at the crowd, at the future stretched infinitely before him.<br><br>“Gosh darn it,” said Morton. Shout “Gosh darn—. Fuck. Fuck. Fuck it.” He saw a glint of movement to his right. The wing. Performers and stagehands fleeing through it. He tightened his grip on the president, the man who until a few days ago he had considered an enemy.<br><br>“Come on!”<br><br>He and the president burst through the wing. Lights flickered. Shouts mingled into the roar of the crowd. A force tried to pull him backwards as he pressed forward, as he felt himself becoming unstuck in time. He was in his Office. The Oval. He was on the streets of Dallas. He and Kennedy were running through the kitchen of the Ambassador Hotel in Los Angeles. There was a small man at the end of the corridor, standing beside the ice machine. He had a revolver in his hand. He leapt down and—.<br><br>There was a crack as he and Kennedy toppled out onto the New York street. He lay there breathing hard as people moved around them both, laughing and joking.<br><br>“Are you okay?” said Morton to Kennedy. He got to his feet unsteadily. His suit had ripped around the sleeve. He must look absurd. He reached out an arm and helped Bobby Kennedy stand. “No one hurt you, right?”<br><br>Bobby said nothing. He only stared. Morton followed his gaze. Around them was an array of people, dressed in strange outfits, beneath lights that were impossibly bright. Signs advertising shows that he had never heard of displayed themselves overhead. Billboards moved, impossibly, and displayed an array of names. Paramount Plus. Nike. Forever 21.<br><br>He took a few feeble steps forward and saw a gift shop advertising red hats and bobbleheads for a president that he did not recognize. Throngs of people moved past him, unaware of his growing anxiety, of the world they had just fled from. They were just another set of faces in the crowd. Robert Kennedy was beside him, looking at Morton with a mix of horror and anticipation.<br><br>“Bobby,” said Morton. “What’s happened?”<br><br>The president looked upward. Morton gripped tightly to his hand.<br><br>“Bobby, what happened to us? What have they done? Where are we?”<br><br>Bobby’s eyes widened. He stared up at the sky and then he began to scream.</p></div></div>`)
             e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/PNVrJ3o.png'})])
         }
         else{
-            e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-                Anticlimax</h3><p><span style=\"color:#d6ced6;\">
-                It was Election Night and Rogers Morton found himself in a near-empty New York hotel ballroom. The room reserved months ago to commemorate the party’s final conquest over the liberalism of Bobby Kennedy had unexpectedly become a tomb. The president’s lack of achievements, his sputtering popularity, had all been forgotten beneath the crushing weight of his near-death, televised live for all to watch. The images, visceral and haunting, crushed everything beneath its weight and made the issues of the campaign seem pointless. <br><br>Rogers was not even sure if the party’s nominee would even show his face. If there was any silver lining to this situation, it was that no one could blame him or the nominee for this disaster.<br><br>Sighing, Rogers walked across the ballroom and moved toward the bar. He ordered something strong, hoping it might dull his senses and make the night pass by faster. As he waited, he listened to the voices around him. A set of old women talked in hushed voices about how the would-be assassin had been on the Democratic payroll, like Oswald before him. An oil executive complained how severely a second Kennedy term would cut into his profit margins. A car dealer was trying to explain to a visibly uncomfortable woman about how he would enroll his children in Catholic school if Kennedy pushed forward with this bussing business. There was no way he was going to allow his children to go to school with some goddamn—.<br><br>“Sir?”<br><br>Rogers, grateful for the interruption, turned his attention toward the visitor. Beside him was one of his aides, a short pimply-faced boy in an oversized dress shirt and tie. He racked his brain for the child’s name but could not conjure it. Instead, he flashed the boy an uncomfortable smile.<br><br>“Hello,” he said awkwardly.<br><br>“Uh, hello,” said the child, with equal awkwardness.<br><br>“Can I uhh…?”<br><br>The boy aide nodded. “Yes… I uhh… there’s a call for you.”<br><br>A call. The bartender had returned with Rogers’s drink. He sipped it, letting the contents burn the inside of his mouth. “Oh?”<br><br>“Yes… They’ve actually been calling all night. They said something about the future of the party?”<br><br>Ah, the future of the party. Morton looked around at the collection of people surrounding him, the backbone of the institution which he allegedly led. Out of the corner of his eye, he saw the car dealer place an unwanted hand on the woman’s thigh while everyone else pretended not to notice.<br><br>“Did they say who they are? Are we dealing with a man, a woman…?”<br><br>The boy shook his head. “I’m sorry. I… I couldn’t get any details. They’ll only talk to you. I wouldn’t have bothered you except, uh, I figured…”<br><br>Rogers looked around the ballroom. Various reporters were wrapping up their equipment. He was now near-certain the nominee would not show. The few clumps of people had gotten considerably thinner since he last looked. Someone across the room was talking loudly about how ABC had already called the race.<br><br>“Yes, I suppose you’re right,” said Morton. He downed his drink. “Let’s see what our mystery caller wants.”<br><br>Together they trekked across the floor. They ignored the waiters chatting idly among themselves near a far wall and the cleaners, already beginning to disassemble a few unused displays. The aide pointed Rogers at a door. Rogers gave a grunt of appreciation and then stepped inside.<br><br>His first thought was that his aide had taken him into the wrong room, that they had stepped into a second, unused ballroom. Then, he began to notice the rows of seats and the countless people situated in them. They had their attention focused on a stage. On it, sat a man at a desk, his body slumped forward. He was surrounded by a set of odd knick-knacks—a paper American flag, a red telephone, a large portrait of John F. Kennedy, eyes cast downward. Standing before the man, was a group holding a cake.<br><br>“Well, Mr. President, let it never be said that you don’t know how to give a country a lot of bang for their buck,” said a figure at the front of the crowd. “The way I see it, that image is gonna motivate all kinds of bills. I’ll work with Republicans to get legislation on things you aren’t even prepared for.”<br><br>Rogers Morton stared. No one had noticed him. As his eyes adjusted to the darkness, he began to notice that—on the opposite end of the stage—was a replica of his own office with its portraits of Republican presidents and decaying furniture. It was unoccupied, unused.<br><br>“Right now, I’m at the Naval Observatory,” said a second man on stage. “I’m watching it again and again. I’ll talk to people about it my whole life, how I coulda been president. It’s a great story.”<br><br>“I can see it too!” said a third. “And it’s exactly the kind of thing the family needs to keep its image alive! Documentary specials. Late-night interviews. Commemorative stamps...”<br><br>Rogers continued staring as people continued talking, completely unaware of his presence. What was this? What was the point in bringing him here? Was this to show him that it had all been pointless, that his sacrifices, his buffoonery meant nothing? <br><br>The figure at the desk stood up shakily. “And what about them?” He said, pointing a finger past them, toward the teeming figures watching them out there in the dark. “What do they see?”<br><br>Rogers had spent the last year running around, trying to appease the masses, and in the end, it hadn’t even been for his party’s benefit. All of it had been for someone else’s story. He was just as much of a pawn as everyone else. A poor player, fretting his hour, only to be heard no more.<br><br>“A symbol. An icon. A brand. A representation of something that never was…” <br><br>Morton shook his head in disgust. This wasn’t fair—to anyone. He turned to the door that he had entered. He gripped the handle and yanked it open, then walked through. <br><br>“Is everything all right, sir?” <br><br>He was back in his New York hotel. Morton looked down and saw the anxious aide who had first grabbed him. He shook his head and then walked away wordlessly.</p>`)
+            e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+                Anticlimax</span></h3><p class="ws-body">
+                It was Election Night and Rogers Morton found himself in a near-empty New York hotel ballroom. The room reserved months ago to commemorate the party’s final conquest over the liberalism of Bobby Kennedy had unexpectedly become a tomb. The president’s lack of achievements, his sputtering popularity, had all been forgotten beneath the crushing weight of his near-death, televised live for all to watch. The images, visceral and haunting, crushed everything beneath its weight and made the issues of the campaign seem pointless. <br><br>Rogers was not even sure if the party’s nominee would even show his face. If there was any silver lining to this situation, it was that no one could blame him or the nominee for this disaster.<br><br>Sighing, Rogers walked across the ballroom and moved toward the bar. He ordered something strong, hoping it might dull his senses and make the night pass by faster. As he waited, he listened to the voices around him. A set of old women talked in hushed voices about how the would-be assassin had been on the Democratic payroll, like Oswald before him. An oil executive complained how severely a second Kennedy term would cut into his profit margins. A car dealer was trying to explain to a visibly uncomfortable woman about how he would enroll his children in Catholic school if Kennedy pushed forward with this bussing business. There was no way he was going to allow his children to go to school with some goddamn—.<br><br>“Sir?”<br><br>Rogers, grateful for the interruption, turned his attention toward the visitor. Beside him was one of his aides, a short pimply-faced boy in an oversized dress shirt and tie. He racked his brain for the child’s name but could not conjure it. Instead, he flashed the boy an uncomfortable smile.<br><br>“Hello,” he said awkwardly.<br><br>“Uh, hello,” said the child, with equal awkwardness.<br><br>“Can I uhh…?”<br><br>The boy aide nodded. “Yes… I uhh… there’s a call for you.”<br><br>A call. The bartender had returned with Rogers’s drink. He sipped it, letting the contents burn the inside of his mouth. “Oh?”<br><br>“Yes… They’ve actually been calling all night. They said something about the future of the party?”<br><br>Ah, the future of the party. Morton looked around at the collection of people surrounding him, the backbone of the institution which he allegedly led. Out of the corner of his eye, he saw the car dealer place an unwanted hand on the woman’s thigh while everyone else pretended not to notice.<br><br>“Did they say who they are? Are we dealing with a man, a woman…?”<br><br>The boy shook his head. “I’m sorry. I… I couldn’t get any details. They’ll only talk to you. I wouldn’t have bothered you except, uh, I figured…”<br><br>Rogers looked around the ballroom. Various reporters were wrapping up their equipment. He was now near-certain the nominee would not show. The few clumps of people had gotten considerably thinner since he last looked. Someone across the room was talking loudly about how ABC had already called the race.<br><br>“Yes, I suppose you’re right,” said Morton. He downed his drink. “Let’s see what our mystery caller wants.”<br><br>Together they trekked across the floor. They ignored the waiters chatting idly among themselves near a far wall and the cleaners, already beginning to disassemble a few unused displays. The aide pointed Rogers at a door. Rogers gave a grunt of appreciation and then stepped inside.<br><br>His first thought was that his aide had taken him into the wrong room, that they had stepped into a second, unused ballroom. Then, he began to notice the rows of seats and the countless people situated in them. They had their attention focused on a stage. On it, sat a man at a desk, his body slumped forward. He was surrounded by a set of odd knick-knacks—a paper American flag, a red telephone, a large portrait of John F. Kennedy, eyes cast downward. Standing before the man, was a group holding a cake.<br><br>“Well, Mr. President, let it never be said that you don’t know how to give a country a lot of bang for their buck,” said a figure at the front of the crowd. “The way I see it, that image is gonna motivate all kinds of bills. I’ll work with Republicans to get legislation on things you aren’t even prepared for.”<br><br>Rogers Morton stared. No one had noticed him. As his eyes adjusted to the darkness, he began to notice that—on the opposite end of the stage—was a replica of his own office with its portraits of Republican presidents and decaying furniture. It was unoccupied, unused.<br><br>“Right now, I’m at the Naval Observatory,” said a second man on stage. “I’m watching it again and again. I’ll talk to people about it my whole life, how I coulda been president. It’s a great story.”<br><br>“I can see it too!” said a third. “And it’s exactly the kind of thing the family needs to keep its image alive! Documentary specials. Late-night interviews. Commemorative stamps...”<br><br>Rogers continued staring as people continued talking, completely unaware of his presence. What was this? What was the point in bringing him here? Was this to show him that it had all been pointless, that his sacrifices, his buffoonery meant nothing? <br><br>The figure at the desk stood up shakily. “And what about them?” He said, pointing a finger past them, toward the teeming figures watching them out there in the dark. “What do they see?”<br><br>Rogers had spent the last year running around, trying to appease the masses, and in the end, it hadn’t even been for his party’s benefit. All of it had been for someone else’s story. He was just as much of a pawn as everyone else. A poor player, fretting his hour, only to be heard no more.<br><br>“A symbol. An icon. A brand. A representation of something that never was…” <br><br>Morton shook his head in disgust. This wasn’t fair—to anyone. He turned to the door that he had entered. He gripped the handle and yanked it open, then walked through. <br><br>“Is everything all right, sir?” <br><br>He was back in his New York hotel. Morton looked down and saw the anxious aide who had first grabbed him. He shook his head and then walked away wordlessly.</p></div></div>`)
             e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/qbyt4rv.png'})])
         }
         if (songChange != 1) {            
@@ -57930,9 +60387,9 @@ endingPicker = (out, totv, aa, quickstats) => {
         }
     }
     else if ((republican == "hughes" || republican == "Hughеs")) { // Hughes 
-        e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-                Crown</h3><p><span style=\"color:#d6ced6;\">
-                It was Election Night and Rogers Morton was vomiting into the toilet bowl of his New York hotel room. Sweat poured down his face. Flecks of vomit were visible on his tie.<br><br>He felt awful. He felt worse than awful. His insides writhed. His head was on fire. He feverishly remembered a Renaissance pope so foul and amoral that God had caused his heart to blacken and his guts to rot while he still lived. When they held his funeral, his body had become so putrid that no one dared approach his corpse, no devotee kissed his shoes.<br><br>He retched again. A combination of alcohol and bile collided with the rose-colored bowl, along with the few scraps of food he’d managed to force into his system over the last day.<br><br>How had he allowed himself to be so stupid? All this chaos and spectacle. If only he could go back and stop himself from ever meeting Clifford Irving. If only he could stop all of this from happening. If only he could… <br><br>He wiped his mouth against the sleeve of his jacket, leaving a greasy stain on the fabric that glinted in the yellowed light. He got to his feet uneasily, using the wall to steady himself. Then he bent to face the mirror, staring long and hard at his own pale face.<br><br>What was done was done, he told himself. He had made his choice. He had made his choice for the good of the party. There had been no other option. <br><br>He turned the faucet on and splashed water on his face. The coolness felt good against his hot skin.<br><br>It hadn’t been his fault at all. If there was anyone to blame, it was Clifford Irving. That’s right. It was that scumbag Irving and his stories. He had just been one of the many duped into believing his wild stories. He was a performer, a master of his craft. And even if he hadn’t been duped, if a part of him hadn’t suspected something was off, could anyone blame him? In a year when so many Republicans were found lacking? Who wouldn’t do what he did in his situation? He’d only provided what they wanted and needed.<br><br>He grabbed a white towel from the rack and dabbed it against his face. Party officials would be expecting him in the ballroom on the bottom floor just about now. The final returns were coming in and the party would need him in this hour of need. If there was any anger, he could find some arrangement to make it go away. He would figure out a way forward.<br><br>He slapped the towel on the sink and smiled. He could do this. He just needed to put on a brave face as he had always done and face—.<br><br>A soft ring interrupted his thinking. He turned his head. The telephone in his hotel room was ringing a soft musical clang. Though he was certain it was one of his aides—some pimply-faced youth desperate to prove himself—the noise made him shiver. He’d received so many bad phone calls these past two years that he’d come to associate the noise with catastrophe, disaster.<br><br>He shook himself. He was an adult man. He was six foot eight inches tall. He was Chairman of the Republican Party. He could not be afraid of a telephone. He puffed his chest and put his hand on the door handle out of the bathroom. Then, before he could stop himself, he stepped through the threshold.<br><br>But it was not his room on the other side, with its soft yellow lights and its sumptuous  red and gold furniture. He was in the back of an enormous auditorium filled with people who all craned their heads to look at him as he entered. He looked at them, strangely, and then at the single, black telephone in the far distance—on the stage on a desk that looked like an imitation of his own, beneath portraits of three Republican presidents.<br><br>It continued to ring. He took a few uneasy steps forward. Eyes followed him. <br><br>He was aware of a second desk on the stage and a figure standing motionless near it, but he was cloaked in darkness. He could just make out the outlines of a paper American flag and an enormous portrait of John F. Kennedy.<br><br>He did not try to approach the man but instead stepped gingerly onto a set of stairs leading up. He walked onto the stage and pulled the telephone off its cradle. <br><br>“H-Hello?”<br><br>Silence.<br><br>““Sorry,” said Morton is a waspish nasal, he stared at his feet. “This is… You’ve reached the residence of…” He gulped. “Sorry.”<br><br>There were a few giggles in the crowd, but he was only distantly aware of it. He could hear someone breathing on the other end of the receiver.<br><br>“Is this about…” He gulped. “If this is about Hughes, it’s not my fault. If people are mad at me… Look, it’s not a fair world…”<br><br>He sounded ridiculous, but he couldn’t stop himself. More laughter. More breathing.<br><br>“I should be some bit player! I should be sailing yachts on the Chesapeake! It’s not my fault!”<br><br>The audience was now laughing uproariously, at the absurdity, at him. But it wasn’t fair. They didn’t understand. He’d given so much to the party. He’d sacrificed so much. They couldn’t just treat him like a clown for all this, could they? Not after he’d sacrificed his values, his principles, and his dignity for the party. It was outrageous… It all had to be for something, otherwise it—.<br><br>“We were never innocent. You can’t ascribe our fall from grace to any single event or set of circumstances. You can’t lose what you lacked at conception,” said a dry, wispy voice through the receiver. <br><br>Morton felt a coldness wash over him. “What?”<br><br>“A man will write that about us one day. I think he might be right.” The voice was so quiet that he could barely hear it over the laughter. “ Goodbye, Rogers.” <br><br>The click of the receiver was like a gunshot. Rogers dropped the phone and tried to scramble away from the desk, only to trip over the telephone’s long wire. The room laughed uproariously. It was laughing itself to death. He clawed his way off the stage as the building shook around him. He half-ran, half-crawled to a doorway labeled “NO EXIT” at the back of the theatre. He gripped the handle, pulled, and threw himself through.<br><br>He was back in his hotel, in a long hallway, as the door to his room gently shut behind him. He looked around feverishly and breathed hard, but there were no further signs of strangeness. A maid pushed a cart down the hallway. Noise from the party downstairs echoed through the walls.<br><br>When he had finally recomposed himself, Rogers Morton straightened his back. He did not dare to look behind him as he walked toward the elevators and the Election Night party.</p>`)
+        e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+                Crown</span></h3><p class="ws-body">
+                It was Election Night and Rogers Morton was vomiting into the toilet bowl of his New York hotel room. Sweat poured down his face. Flecks of vomit were visible on his tie.<br><br>He felt awful. He felt worse than awful. His insides writhed. His head was on fire. He feverishly remembered a Renaissance pope so foul and amoral that God had caused his heart to blacken and his guts to rot while he still lived. When they held his funeral, his body had become so putrid that no one dared approach his corpse, no devotee kissed his shoes.<br><br>He retched again. A combination of alcohol and bile collided with the rose-colored bowl, along with the few scraps of food he’d managed to force into his system over the last day.<br><br>How had he allowed himself to be so stupid? All this chaos and spectacle. If only he could go back and stop himself from ever meeting Clifford Irving. If only he could stop all of this from happening. If only he could… <br><br>He wiped his mouth against the sleeve of his jacket, leaving a greasy stain on the fabric that glinted in the yellowed light. He got to his feet uneasily, using the wall to steady himself. Then he bent to face the mirror, staring long and hard at his own pale face.<br><br>What was done was done, he told himself. He had made his choice. He had made his choice for the good of the party. There had been no other option. <br><br>He turned the faucet on and splashed water on his face. The coolness felt good against his hot skin.<br><br>It hadn’t been his fault at all. If there was anyone to blame, it was Clifford Irving. That’s right. It was that scumbag Irving and his stories. He had just been one of the many duped into believing his wild stories. He was a performer, a master of his craft. And even if he hadn’t been duped, if a part of him hadn’t suspected something was off, could anyone blame him? In a year when so many Republicans were found lacking? Who wouldn’t do what he did in his situation? He’d only provided what they wanted and needed.<br><br>He grabbed a white towel from the rack and dabbed it against his face. Party officials would be expecting him in the ballroom on the bottom floor just about now. The final returns were coming in and the party would need him in this hour of need. If there was any anger, he could find some arrangement to make it go away. He would figure out a way forward.<br><br>He slapped the towel on the sink and smiled. He could do this. He just needed to put on a brave face as he had always done and face—.<br><br>A soft ring interrupted his thinking. He turned his head. The telephone in his hotel room was ringing a soft musical clang. Though he was certain it was one of his aides—some pimply-faced youth desperate to prove himself—the noise made him shiver. He’d received so many bad phone calls these past two years that he’d come to associate the noise with catastrophe, disaster.<br><br>He shook himself. He was an adult man. He was six foot eight inches tall. He was Chairman of the Republican Party. He could not be afraid of a telephone. He puffed his chest and put his hand on the door handle out of the bathroom. Then, before he could stop himself, he stepped through the threshold.<br><br>But it was not his room on the other side, with its soft yellow lights and its sumptuous  red and gold furniture. He was in the back of an enormous auditorium filled with people who all craned their heads to look at him as he entered. He looked at them, strangely, and then at the single, black telephone in the far distance—on the stage on a desk that looked like an imitation of his own, beneath portraits of three Republican presidents.<br><br>It continued to ring. He took a few uneasy steps forward. Eyes followed him. <br><br>He was aware of a second desk on the stage and a figure standing motionless near it, but he was cloaked in darkness. He could just make out the outlines of a paper American flag and an enormous portrait of John F. Kennedy.<br><br>He did not try to approach the man but instead stepped gingerly onto a set of stairs leading up. He walked onto the stage and pulled the telephone off its cradle. <br><br>“H-Hello?”<br><br>Silence.<br><br>““Sorry,” said Morton is a waspish nasal, he stared at his feet. “This is… You’ve reached the residence of…” He gulped. “Sorry.”<br><br>There were a few giggles in the crowd, but he was only distantly aware of it. He could hear someone breathing on the other end of the receiver.<br><br>“Is this about…” He gulped. “If this is about Hughes, it’s not my fault. If people are mad at me… Look, it’s not a fair world…”<br><br>He sounded ridiculous, but he couldn’t stop himself. More laughter. More breathing.<br><br>“I should be some bit player! I should be sailing yachts on the Chesapeake! It’s not my fault!”<br><br>The audience was now laughing uproariously, at the absurdity, at him. But it wasn’t fair. They didn’t understand. He’d given so much to the party. He’d sacrificed so much. They couldn’t just treat him like a clown for all this, could they? Not after he’d sacrificed his values, his principles, and his dignity for the party. It was outrageous… It all had to be for something, otherwise it—.<br><br>“We were never innocent. You can’t ascribe our fall from grace to any single event or set of circumstances. You can’t lose what you lacked at conception,” said a dry, wispy voice through the receiver. <br><br>Morton felt a coldness wash over him. “What?”<br><br>“A man will write that about us one day. I think he might be right.” The voice was so quiet that he could barely hear it over the laughter. “ Goodbye, Rogers.” <br><br>The click of the receiver was like a gunshot. Rogers dropped the phone and tried to scramble away from the desk, only to trip over the telephone’s long wire. The room laughed uproariously. It was laughing itself to death. He clawed his way off the stage as the building shook around him. He half-ran, half-crawled to a doorway labeled “NO EXIT” at the back of the theatre. He gripped the handle, pulled, and threw himself through.<br><br>He was back in his hotel, in a long hallway, as the door to his room gently shut behind him. He looked around feverishly and breathed hard, but there were no further signs of strangeness. A maid pushed a cart down the hallway. Noise from the party downstairs echoed through the walls.<br><br>When he had finally recomposed himself, Rogers Morton straightened his back. He did not dare to look behind him as he walked toward the elevators and the Election Night party.</p></div></div>`)
                 e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/IFvpydE.png'})])
         if (songChange != 1) {    
             if(quickstats[0] >= 349){
@@ -57996,9 +60453,88 @@ endingPicker = (out, totv, aa, quickstats) => {
         }
     }
     else if (quickstats[0] >= 349) { // Rep Landslide Win
-        e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-                Crescendo</h3><p><span style=\"color:#d6ced6;\">
-                It wasn't even 8:00 PM when it was clear the election was over. They'd started calling states, not even battleground states, for Republicans. By 8:30, the result was clear. A firm, loud, immediate Grand Old Party romp. Morton stood by the curtain for only a moment longer. Then he patted someone on the back, he didn’t even look to see who, and slipped out the side entrance. No one noticed. The hall was too loud. Victory was already pouring through every channel.<br><br>As he made his way down the corridor, past storage closets and doors painted the same bureaucratic beige, he passed something different. A small black door. No sign was on it.<br><br>Inside, muffled, came the rise and fall of laughter. For just a second, Morton opened the door a crack. Just enough to see himself, flailing through a reenactment. A telephone. Wires. The voice. A nasal whine.<br><br>The actor tripped again. Laughter.<br><br>Morton shut the door.<br><br>“Not tonight,” he said to no one. Then he smiled and kept walking.<br><br>The car was waiting. He didn’t even need to give the driver instructions.<br><br>Presqu’isle. Home.<br><br>The road out of D.C. was mostly clear. A few honks, a few glances from people who maybe recognized him, but nothing lingered. He let the driver go two towns before the coast and took the last stretch himself.<br><br>The farmhouse was still there, drowsy in its dusk. The dock creaked like it always had.<br><br>And there, moored exactly where he’d left her.<br><br>A 1948 Trumpy yacht. Forty-eight feet, two diesel engines, teak deck, mahogany trim, and the smell of old varnish and seawater baked in permanent. She was a contradiction: not fast, not new, not especially elegant. But Morton had restored her by hand over the years, piece by patient piece, over the course of so many years that he sometimes forgot where the work had begun.  Every hinge. Every rail. Every cushion. He’d resealed the bilge. Rewired the lighting. Rebuilt the transom with his own fingers.<br><br>He named her after a flood that almost took his barn and didn’t.<br><br>He untied her slowly. Reverently. <br><br>The water welcomed him.<br><br>The Chesapeake was so flat it looked held. As though the whole bay was bracing for some announcement from the sky. Morton took the boat out past the point and killed the engine. There was no sound but the water.<br><br>He wasn’t listening to the returns. Hell, he left his radio at the boathouse. He didn’t need to hear the states fall like dominoes. They would. Of course they would. The numbers had never been close.<br><br>But this was <i>his</i> moment.<br><br>He leaned back against the wheelhouse. Let the wind move through his shirt. Looked up.<br><br>The stars were out now. Just enough to scatter them, just enough space to let them through. They shimmered slowly in old constellations. The stars that guided ships before maps, like the Polynesians he read about as a boy. <br><br>And as he watched them, he could almost see the whole thing staged again. Morton fell again, this time into a bright knot of Orion. The laughter, even imagined, echoed and vanished.<br><br>But it didn’t sting anymore. Because it was over. <br><br>He stood at the helm with one hand on the wheel and the other in the wind, like a blessing of the air. The boat drifted forward in no particular hurry, just a long, slow push across the blackglass of the Chesapeake.<br><br>He could see the lights of the town behind him, electric obelisks blinking like they were uncertain whether they ought to stay on. The farther he went, the more they faded. The world behind him grew small. The one ahead opened wide.<br><br>He closed his eyes.<br><br>For the first time, he was not needed.<br><br>And the future was safe.<br><br>Not in policies or polling numbers or slogans. In the warm salt wind that smelled of oak and night and a thousand tiny summers still to come. In the way the water folded around the hull like it had been waiting for him.<br><br>He would not be remembered like the others. No statues. No schools. No national holidays. But the nation would go on because he’d carried it through this when no one else would.<br><br>He opened his eyes. The constellations above him had moved. He saw them differently now. One of them, just there, to the east, above the mast, almost looked like a hand raised in salute.<br><br>He smiled.<br><br>The future was his.</p>`)
+        if(vpLeadsTicket == 1){
+            if(candidatefullname == "Chuck Percy"){
+                EndingCandFN = "Chuck"
+                EndingCandLN = "Percy"
+            }
+            else if(candidatefullname == "Jim Rhodes"){
+                EndingCandFN = "Jim"
+                EndingCandLN = "Rhodes"
+            }
+            else if(candidatefullname == "John Lindsay"){
+                EndingCandFN = "John"
+                EndingCandLN = "Lindsay"
+            }
+            else if(candidatefullname == "Caspar Weinberger"){
+                EndingCandFN = "Caspar"
+                EndingCandLN = "Weinberger"
+            }
+            else if(candidatefullname == "George Bush"){
+                EndingCandFN = "George"
+                EndingCandLN = "Bush"
+            }
+            else if(candidatefullname == "Bob Dole"){
+                EndingCandFN = "Bob"
+                EndingCandLN = "Dole"
+            }
+            
+            EndingCandFirstSection = "The nominee seemed perplexed as a room full of Republicans applauded him. He stood in front of the lectern for several seconds, surveying the crowds with a look of strange disbelief, before gripping the object with both his hands.<br><br>“I do not have much to say to you all at this hour except to extend the sincere appreciation of my running mate, Mr. Nixon, and myself for this apparent outcome “<br><br>The room whooped and cheered. The nominee tugged at their collar theatrically.<br><br>“It’s been… an unusual contest. I think, after the chaos of ‘68, we all expected some instability, but I don’t think anyone could have expected… uhhh… goodness…” <br><br>He trailed off. There were more shouts from across the room that the nominee ignored. <br><br>“What we need now is reform, not just of the government institutions that allow flagrant abuses of power to occur, but also of the political processes and systems that enabled unvetted candidates to rise to the top. We should feel pleased that catastrophe was averted, but this was not because of the party, which almost failed this country. It is because—.”"
+            EndingCandLastSection = "“Pick up the pieces!” Sang the creatures. “Mend the rift! Glue the elephant back together and we’ll mend the rif—.”"
+            }
+        else if(republican == "rockefeller"){
+            EndingCandFN = "Nelson"
+            EndingCandLN = "Rockefeller"
+            EndingCandFirstSection = "The room fell silent as Nelson Rockefeller took the stage. The ecstasy of victory was paused, as the Republicans gazed upon their new leader. A chill went down Morton’s spine as Rockefeller adjusted his glasses.<br><br>“Ahem,” Rockefeller cleared his throat. <br><br>“I trust we are all pleased with tonight’s outcome.”<br><br>Finally given permission by their emperor, the crowd roared.<br><br>“With this victory we have buried the single greatest enemy to the American life. We have not buried the Soviets, though we will in time, nor have we buried North Viet-nam, though victory with honor will come soon. No, we have all buried something much worse. The American people have said that after long last they are sick and tired of the Democrats’ nonsense.”<br><br>With the zeal of new converts, the crowd wept, wailed, gnashed its teeth, extended their hands towards their leader. It all washed off Rockefeller. <br><br>“I really do find it funny. For twelve lonely years I have maintained this position alone, that the American people just want a leader who shuts up and does his job and delivers them what they want. I held it when all the country told me it was that loser Dick’s turn. I told you that was what the people were desperate for in 64. I begged and begged you to tell the people that in 68 and you went to that loser again. But you know what? I’m not bitter at all. I’m glad you all came to your senses.”<br><br>The crowd seemed to ignore his insults. The Kennedys were buried, and that was what mattered. <br><br>“Now, the work begins. We are going to get the American machine humming again. It’s not going to be told that God loves the criminals and murderers just as much as he loves their victims. We’re not going to apologize and wail when the Soviets tell us we hurt their feelings. Everybody in America knows what we are! We are a superpower, a nation capable fo delivering prosperity to all under its jurisdiction if we just get out of our own way!”<br><br>The crowd could feel his power. <br><br>“We are the emperors of the new world! Let us rejoice in that! For the first time since the 1950s America is going to be a superpower again! Let all the world, from the jungles of Brazil to the North Pole, hear the message that the American people sent tonight! That we are Americans, and we are the greatest country in world history!”"
+            EndingCandLastSection = "“It’s finally ooooooooooooover!” the statue belted. “God’s in his Heaven, and all’s right with the woooooooooooooooorld!”"
+            }
+        else if(republican == "percy"){
+            EndingCandFN = "Chuck"
+            EndingCandLN = "Percy"
+            EndingCandFirstSection = "Despite the excitement of the night, the applause was subdued as Charles Percy walked in front of them all. This was his reward for doing his job.<br><br>“I’m so glad we are turning the page on the last twelve years of Democrat mismanagement,” he said to the crowd.<br><br>“I know these years have been hard, traumatic even, but we did it. We have finally put an end to this living nightmare.” <br><br>The crowd began to clap harder, and a few cheered.<br><br>“I received a phone call from the President just a few minutes ago, and yes, he conceded. I understand that his party is out of touch with reality, but tonight I was well pleased to see the American people sent him a message that even a party apparatchik with his hands covering his ears could not ignore.”<br><br>The crowd started to whistle. <br><br>“We’re done with handouts, and with bowing to the Soviets. The chaos that’s taken over cities like my beloved Chicago is going to be stopped, not encouraged. No, tonight a firm, guiding hand is going to replace the chaos of the last years. We are going to move past all this nonsense and usher in a new world, the world Eisenhower was building before he was so rudely interrupted. Tonight, the Party of Lincoln is finally going to get a real shot at building the modern world.”"    
+            EndingCandLastSection = "“Now we’ve got our chaaaaance!” sang the creature. “ From the oilfields to Wall Street we’re having the world can now daaaaaaance!”"        
+        }
+        else if(republican == "goldwater"){
+            EndingCandFN = "Barry"
+            EndingCandLN = "Goldwater"
+            EndingCandFirstSection = "The cheers were so loud that they brought to mind the walls of Jericho. Goldwater, so serious for so long, seemed unable to repress his grin. He stepped before a lectern.<br><br>“Ladies and gentlemen, I promised I would kick Robert Kennedy in the rear. I am afraid I now must apologize. It seems I missed his rear and instead hit him in another sensitive region around his pants.”<br><br>A roar of laughter went up. Morton bit his lip, alienated by the crudeness. Goldwater continued.<br><br>“Eight years ago, the intellectuals in the press declared our movement dead and buried. They claimed that there was no future for common sense and decency in American politics and told us to accept the dirty pragmatism of the Eastern Establishment. Now, having finally been given a fight—and on fair footing, not like in ‘64—it is the forces of the Eastern Establishment that have been knocked out. It is the forces of the Eastern Establishment that has no future. We have ended the hegemony of monied bankers, media publishers, and machine politicians and restored the Republic to the principles that defined our nation in its first decades—government for the common man, by the common man.”<br><br>A woman in the crowd whooped loudly. Goldwater adjusted his glasses and smiled wider, despite himself.<br><br>“This experiment in New Deal Government has failed and, on Day One, I will work with Republicans and Democrats to dismantle the horrific systems that allowed corrupt men like Robert Kennedy and Lyndon Johnson to take power. I will work with them like I worked with John F. Kennedy, my one-time friend whose memory has—.”"    
+            EndingCandLastSection = "“Beat it back!” Sang the creature. “Beat back the clock! Put on the smock, ignore the blood, beat back the clo—.”"        
+        }
+        else if(republican == "lindsay"){
+            EndingCandFN = "John"
+            EndingCandLN = "Lindsay"
+            EndingCandFirstSection = "A cheer went out as John Lindsay made his grand debut. Despite the night’s excitement the crowd was almost restrained. This was just what happened to people like John.<br><br>“Well ring-a-ding-ding, it’s been a heckuva night hasn’t it folks?” Lindsay shouted.<br><br>“I mean really, we put on quite a show didn’t we fellas?”<br><br>Golf claps ensued. <br><br>“Y’know a few months ago, boy, were we a mess. I mean really, none of you poor bastards believed in me. C’mon, we can all be honest with each other right? None of you did. Hell, not even my own crew believed in me. Bobby Kennedy, y’know I just got off the phone with Robert and he said to me that, and he, should I say, oh I’ll say, he was crying as he said it, he didn’t believe I’d ever do it.”<br><br>The crowd snickered as they imagined the last wailings of their oppressor before he’d be forever condemned to the annals of history.<br><br>“But hey, we sure showed him right? See, that’s what Robert doesn’t get. He thinks he’s a celebrity because he’s so goddamn sad all the time. Well Americans don’t want to be sad! They want to have a good time! They want to see a White House that’s thrumming with energy, where guys and dolls are all leading the charge so that everyone in America can just have one big party! So let’s all set the tone! This is gonna be the first of many parties, in this new world we’ve all created!”"     
+            EndingCandLastSection = "“I’ll tell ya, this ain’t gonna look like Bobby’s New York anymore!” belted the bedazzled shroud. “1973 we’re living in Fun World baby!”"       
+        }
+        else if(republican == "agnew"){
+            EndingCandFN = "Ted"
+            EndingCandLN = "Agnew"
+            EndingCandFirstSection = "Spiro Agnew strode to the podium with a swagger not seen since he was filling his pockets as Baltimore County Commissioner. Morton checked his watch. It wasn’t even 7:00. <br><br>“The American people have spoken,” Agnew thundered. <br><br>The crowd rose in ecstasy. Morton exchanged nervous glances with his own men. Agnew’s supporters did not wear the tailored suits and mod outfits of the party’s youthful aides. They wore slacks and overalls, plaid and denim, they likely did not even know what golf pants were. These were the downwardly mobile middle class who Agnew so eloquently spoke to. He did not do so tonight.<br><br>“And the American people have said, with one clear voice, a very simple message: to hell with Bobby Kennedy!”<br><br>How could he prattle on like this? Morton didn’t understand. What was happening to his party? Had he done this?<br><br>“No more secret police silencing patriots and conservatives! No more! The coddling of criminals and lowlifes will end!” <br><br>The hue and cry from the audience had to be heard to be believed. Morton winced and thought back to scenes from Germany he remembered studying in Yale. Could it happen here?<br><br>Morton looked around.<br><br>No, he thought. No, these were…these were rabble, not…not men wearing Hugo Boss suits driving Volkswagens. You cannot build a movement from these animals. You could not even build an accounting office in Dayton, Ohio. <br><br>Morton stiffened his back as Agnew continued to wail on about the declining cities and rising Soviet threat. He was confident these men would fall on their faces the moment they walked into the White House. Now <i>that</i> made the chairman smile."     
+            EndingCandLastSection = "“Oh! It's bigger than you can imagine!” Shouted the beast. “It won't end here! It won't ever be enough!”"       
+        }
+        else if(republican == "reagan"){
+            EndingCandFN = "Ronald"
+            EndingCandLN = "Reagan"
+            EndingCandFirstSection = "The audience was starstruck as Reagan marched on to his mark, as they gave him a standing ovation. Morton realized he had no idea if Reagan had ever won any awards for his acting. <br><br>“Good morning America!” Ronald said to the audience, grinning ear to ear.<br><br>“I know that for the Democrats right now it’s pretty dark, but I think America is seeing a new dawn today.”<br><br>The crowd applauded.<br><br>“Well, I’m glad to say that Bobby Kennedy just gave me a call, and he very graciously conceded this award. I even gave him a few words of wisdom for his new lame duck period. Bobby sounded real glum, so I told the kid to cheer up. America is celebrating tonight, so why can’t he join them?”<br><br>More clapping, and the crowd began to whistle and holler. <br><br>“No, I think America is really excited tonight. Tonight we’re done with the big government experimentation that has been foisted upon us and our cities for the last forty-eight years. No, the people are ready to go back to basics. Now lemme tell ya, I knew Bobby was bad for business when he started telling criminals that he was going to give them a hug, that he understood why they didn’t want to work. And I think tonight the American people showed they knew Bobby was bad for business too! That’s because they want the thing everybody wants. They want to usher in a country where every man is going to help himself, and where we’re not begging society to fix his problems for him. So tonight on this historic celebration, we’re all going to–”"    
+            EndingCandLastSection = "“It’s morning again in Americaaaaaaaa!” chanted the creature. “No more mourning again in Americaaaaaaaa! You’ll get what you earn in Americaaaaaaa! That’s what’s so great ‘bout Americaaaaaaa!”"        
+        }
+        else if(republican == "nixon"){
+            EndingCandFN = "Richard"
+            EndingCandLN = "Nixon"
+            EndingCandFirstSection = ""   
+            EndingCandLastSection = "“Finally!” belted the hound. “Finally finally finally! It’s mine, all mine!”"        
+        }
+        else if(republican == "yorty"){
+            EndingCandFN = "Sam"
+            EndingCandLN = "Yorty"
+            EndingCandFirstSection = "A cheer went out as Sam Yorty laughed and waved. Hands shot out towards the candidate who reached down to grip them. It was like something out of a rock concert.<br><br>“Year Zero! Year Zero!” Sam shouted.<br><br>“That’s what this is! Year Zero! Anno Domini. Anno Yorty.” <br><br>The crowd roared.<br><br>“I told you I would beat Lil’ Bobby Kennedy and, boy hell, did we whip the bastard. He called to concede to me a few minutes ago, and—I’ll tell you—I think he was crying. He was very formal on the phone, telling me I’d run a good race, but I really think the son of a bitch was crying. And we’re gonna keep him crying as we tear down the rotten structure that he built up!”<br><br>More roars of approval. <br><br>“No more of this media bias against candidates of common sense! No more government telling you where you can and cannot send your children to school! No more of this nonsense about Lennon and King and all those long-haired hippies. Out with the old and in with the new! It’s gonna be a brand new world, ladies and gentlemen. And to commemorate that, I thought I’d pull out an old classic. I know some of you know I play the banjo. Led a band in fact. I thought, in celebration of this historic election, I would—.”"
+            EndingCandLastSection = "“New world!” Sang the creature. “A cruel world! Complain now all you’d like, we’re in a newwww worrrl—.”"
+        }
+
+        e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+                Crescendo</span></h3><p class="ws-body">
+                The Election Night Party at the Waldorf-Astoria in New York had been organized by the Republican National Committee long before November. The site had been the selection of a nervous party establishment, afraid how it would be viewed after four years of Bobby Kennedy, afraid of whether it could fill up a large room, afraid if there was still a place for it in modern American life. The space was selective by nature and allowed officials protection if attendance was sparse or the crowds unenthusiastic.<br><br>By 9:00 PM, those concerns had been proven to be unnecessary. An enormous crowd had packed itself inside the ballroom. Attendees were smiling, almost leering, as the first few precincts reported their votes. A cheer went out among the well-dressed men and women as major states tilted, then swung into the Republican column. The drone of ABC anchors could not be heard by 9:30. The crowd of monied Republican interests was whooping too loud at the scoreboard—the electoral tally. They were laughing as Tom Jarriel, standing outside the White House, came on to indicate that the president would be making a “major statement” within the hour.<br><br>“You must be pleased.”<br><br>Rogers Morton shook himself awake. The party chair had spent the last few hours staring instead of socializing. <br><br>“Yes… I, gosh, it’s just hard to believe.”<br><br>The young party aide had to stare up at his technical leader and employer. He seemed unimpressed. “Oh?”<br><br>“Yes, I mean, goodness, with the deck stacked against us by Kennedy and the Democrats, it’s just—.”<br><br>“It doesn’t seem like it was that difficult to me,” the young man interrupted. He stepped out of the way to allow an ecstatic woman and her husband move past. The two were wearing straw hats decorated with miniature elephants. “All Kennedy ever had was his potential and he was always certain to fall below that impossible threshold. He was buried before he was ever even inaugurated.”<br><br>Rogers blinked. “I’m sorry, what—.”<br><br>“The economy. Vietnam. The South. Really, all he had to do was drop one of those plates. All you had to do was avoid tripping over your own feet.” The child looked up and down at the party chairman as if inspecting him. “But that’s a thing of the past. The last four years will just be like a bad dream. No one is going to remember any of the silliness that we had to subject ourselves to over the last four years to get back into power. We’re at the precipice of a new age. No one’s going to talk about 1968 or ‘Rogers Morton Republicans’. The other guys are gonna be crying about Kennedy forever, I reckon, but on our side they’re going to be talking about—.”<br><br>As if on cue, the nominee stepped out onto the stage set up in the middle of the ballroom. ${EndingCandFirstSection}<br><br>Rogers Morton pushed away. It was one thing to be underappreciated and talked down to. It was another thing to be subject to so much derision. He had no desire to hear anything else about a new world, either from his party or his party’s nominee. He pushed his way toward a large set of double doors that read, “EXIT”. He would get a bit of fresh air, then when the unpleasantness passed, re-enter and make himself invisible. He pushed through the doors when—.<br><br>He blinked.<br><br>Morton was not on the street outside his hotel. He seemed to have stepped out into a large auditorium packed with people. Before the crowd stood a large stage arrayed with characters. They held aloft a cake and in the center was—he didn’t believe his eyes—it was Robert Kennedy. Or it was someone who looked a lot like Robert Kennedy. The figure stared wearily at the cake, the crowd, and then out toward the darkness where Morton stood. Then he turned back to the candle and blew. <br><br>The stage lights went dark. When they came on again, Morton was aware he was staring at a theatrical recreation of his office. His worn leather-backed chair. His chipped, black rotary phone. His faded paintings. Only Rogers Morton was not in the scene. In the scene was the nominee. It was ${EndingCandFN} ${EndingCandLN}.<br><br>${EndingCandLastSection}<br><br>Rogers Morton turned on his heels and fled back through the door he had come from. But no matter where he went, no matter how far he sailed, he would never escape the world he had helped bring into existence.
+                </p></div></div>`)
                 e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/iMHF6tJ.png'})])
         if (songChange != 1) { 
             if(vpLeadsTicket == 1){
@@ -58132,10 +60668,6 @@ endingPicker = (out, totv, aa, quickstats) => {
                 ctsAchievement("Nekyia<br>⠀"); 
             }
 
-            if(turnedDown == 1){
-                ctsAchievement("Tied to the Mast<br>⠀"); 
-            }
-
             if(vpLeadsTicket == 1){
                 ctsAchievement("Eurymachus<br>⠀"); 
             }
@@ -58197,7 +60729,7 @@ endingPicker = (out, totv, aa, quickstats) => {
         else if(republican == "rockefeller"){
             EndingCandFN = "Nelson"
             EndingCandLN = "Rockefeller"
-            EndingCandFirstSection = "It was just after midnight when Nelson Rockefeller walked out into the lights, and for once in his long, relentless life, he looked… well, happy. The crowd exploded. There were tears, sure. But also laughter. They saw the man smile. Hell, he could barely believe it.<br><br>He raised both hands, high and open. Took in the applause like it was owed.<br><br>“Well,” he grinned “everyone’s finally come around.”<br><br>Roars. Rockefeller waited. Smiling. <br><br>“And just in time, too.”<br><br>Another laugh. <br><br>“I’ve spent years, years, being told to wait my turn. That the country wasn’t ready.”<br><br>He gestured wide.<br><br>“But it turns out the country was ready. And our party? Our party remembered what it means to win. We built this. We outworked them. We out-fought them. We beat back the radicals. The cynics. All of them.”<br><br>He was pacing now. Not nervously. Hungrily. Like a man tasting something he’d waited his whole life for.<br><br>“America just picked a leader. Not a myth. Not a tantrum in a suit. A leader.”<br><br>“This country wants balance. It wants competence. It wants a future. And tonight, you told the world that Nelson Rockefeller gets to build i—”"            
+            EndingCandFirstSection = "At 11:00 PM, the man of the hour, Nelson Rockefeller graced the adoring masses with his appearance. Despite the scale of this victory, Morton felt that the Governor was almost being shortchanged. In Ancient Egypt they would have bowed before his gravely countenance and worshipped his name. Instead there were just some rich people drinking. Whether he’d noted this injustice or not, Rockefeller began to speak.<br><br>“Today the United States has chosen to cast away the past and embrace tomorrow,” said the Governor, gazing into the souls of his new subjects. “We’ve been sent a message that we will not accept being second best.”<br><br>For the first time in Rockefeller’s 64 years a crowd of Republicans cheered for him. That comforted Morton somewhat.<br><br>“Gone is the melodrama. Gone is the wringing of hands. No longer will the American people ask for tax relief, or for safety from the Soviets, and be met with a soliloquy on Aquinas or Moore. We will not be asked to limit our expectations for the benefit of the listless or to hear out the feelings of looters in the streets. We are going to have a President Americans deserve. A President who gets up every morning and does his job. I’d like to thank–”<br><br>Morton felt a hand pulling on his jacket sleeve. He looked down. An aide, still-pimply-faced with a dress shirt a size too large for him, looked up at him. For a moment, Morton simply stared. The boy cleared his throat. Morton, half-apologetically, bent down to allow the man to whisper in his ear.<br><br>“I’m sorry to interrupt you, sir,” whispered the man as the candidate continued his speech, “but there’s someone on the line for you.”<br><br>Morton grimaced. Rockefeller continued to deliver his royal proclamation. The crowd, at long last, seemed to be embracing him as their rightful king."            
         }
         else if(republican == "percy"){
             EndingCandFN = "Chuck"
@@ -58208,20 +60740,20 @@ endingPicker = (out, totv, aa, quickstats) => {
         else if(republican == "goldwater"){
             EndingCandFN = "Barry"
             EndingCandLN = "Goldwater"
-            EndingCandFirstSection = "The room was thunder and smoke. Signs shook like rifles held aloft. Somewhere in the back, an old man who’d worked the ‘64 campaign wept into a flag. And then, finally, Barry stepped out.<br><br>No fanfare. No choreographed frenzy. Just a man in a desert suit, tie a little loose, eyes calm.<br><br>He waved once. The crowd roared. He let them have it. <br><br>“Good things,” he said, smirking, “come to those who wait.”<br><br>Laughter. Some cheers. He looked out over the crowd like a man scanning the horizon for horses. A vagrant land of sand and stone.<br><br>“I remember a night like this eight years ago. Except I was on the other side of it. There weren’t many of us then. Just a few stubborn souls with calloused hands and a lot of ink-stained pamphlets. I think we won in ‘64. But it just took eight years to count the votes.”<br><br>He glanced up at the lights.<br><br>“I remember Cato, ’I would rather that the people ask why I have no statue than why I have one.’ I ran then not to be loved. I ran to speak the truth. I run now because the truth, finally, was heard.”<br><br>He adjusted his glasses.<br><br>“Government that governs least. The dignity of the individual. The strength to say no. And the humility to know when to stop.”<br><br>He chuckled, dry and warm.<br><br>“I don’t know what tomorrow holds. But I know what we believe. And I know what we’re going to fight for. Not power for power’s sake. Not tyrants for the sake of tyrants. Just… liberty.”<br><br>He shrugged. Almost bashful.<br><br>“Almost seemed like enough to m—”"
+            EndingCandFirstSection = "At 11:00 PM, the man of the hour, Barry Goldwater, took the stage. The room was rapturous. A small club of donors and staffers holding signs that said “WE HAVE WAITED SINCE 64” began to cry his name, and the room joined them. Goldwater smiled.<br><br>“Well it took them eight years to count the votes but we finally did it.” Whatever he said next was drowned by cheers. Morton’s stomach hurt.<br><br>“I would like to apologize to the American people,” Goldwater said when the room died down. “I am sorry that all my predictions of doom in 1964 came true. Had I won that election I know that we would have averted this lost decade of big government overreach, disorder in the streets, excessive taxation, and weakness abroad. But the good news America is that in January it is all going to end.” <br><br>As the room erupted again, Morton felt a hand pulling on his jacket sleeve. He looked down. An aide, still-pimply-faced with a dress shirt a size too large for him, looked up at him. For a moment, Morton simply stared. The boy cleared his throat. Morton, half-apologetically, bent down to allow the man to whisper in his ear.<br><br>“I’m sorry to interrupt you, sir,” whispered the man as the candidate continued his speech, “but there’s someone on the line for you.”<br><br>Morton grimaced. Goldwater was continuing to assail the golden calves of liberalism. It might have been the first time Morton ever really saw Barry smile. He’d waited so long to leave the desert."
             
         }
         else if(republican == "lindsay"){
             EndingCandFN = "John"
             EndingCandLN = "Lindsay"
-            EndingCandFirstSection = "It was nearly 10:00 PM when the curtain pulled back and John Lindsay finally appeared. Flashes went off. A staffer cried into someone’s shoulder. People kissed. Someone sang. Lindsay stepped into it like a man walking out of a dream. They were already chanting his name. Lin-dsay. Lin-dsay. Lin-dsay. He adjusted his jacket, smiled gracefully, and raised one hand. <br><br><br>“Well,” he said, beaming, “how about that?”<br><br>Laughter rippled through the room. Lindsay waited for it to quiet before continuing.<br><br>“I didn’t write anything down. I never really know what to write in these moments. I always think that I’ll be too tired to say anything meaningful, and now, here I am, wide awake and saying nothing.”<br><br>A bigger laugh. He looked briefly overwhelmed.<br><br>“It’s been a long road. A strange one. A few years ago, if you told me I’d be standing here, I’d have said ‘Oh, come on, I still have subway complaints to answer!’ But you know, I think that’s what I like most about this country. Every once in a while, it surprises, it just surprises everybody.”<br><br>He looked around for a moment, eyes a little glossy.<br><br>“I know there are people who think this is a fluke. That it was a fluke when I was elected mayor, and a fluke that I stood by myself. And tonight, they’re going to tell themselves this is just another lucky break. I say: you don’t get this far on luck. You get here because you’re tired of cruelt—”"
-            
+            EndingCandFirstSection = "At 11:00 PM, the man of the hour, John Lindsay, finally made his appearance. Those few old Birchers in the audience who saw this as an opportunity to bury the Kennedys once and for all grimaced. Lindsay’s eyes were obviously still wet with tears. They’d have thought the President would’ve grown up by now.<br><br>Still, Lindsay had mustered up the courage to speak. “Thank you so much for your, ahh, your patience,” he said, sniffling a little bit. <br><br>The crowd convulsed in cheers. This was his city still. Morton briefly forgot that the President-elect looked like a mess. <br><br>“I really, y’know I was thinking back there. My life can go two directions. I can spend the rest of my life dining with Suharto and hosting Ed Heath, or I can spend it golfing at Key West. And really, I’d convinced myself that Key West was fine.” He paused for laughter that didn’t come. “But no, this is very exciting for the country. We’re finally going to be able to stop the grimacing, stop the handwringing and the melodrama, and get America moving–.” <br><br>Morton felt a hand pulling on his jacket sleeve. He looked down. An aide, still-pimply-faced with a dress shirt a size too large for him, looked up at him. For a moment, Morton simply stared. The boy cleared his throat. Morton, half-apologetically, bent down to allow the man to whisper in his ear.<br><br>“I’m sorry to interrupt you, sir,” whispered the man as the candidate continued his speech, “but there’s someone on the line for you.<br><br>Morton grimaced. Lindsay was talking about how much fun DC was going to become once Sad Old Bobby was gone. Television cameras trained closely on his face.<br><br>“Can it wait? I really don’t think…”<br><br>“They say it’s urgent. It’s about the party’s future.”<br><br>“Who says that?”<br><br>“He wouldn’t give his name, but the phone has been ringing off the hook all night. I tried to handle it but…”"
+                        
         }
         else if(republican == "agnew"){
             EndingCandFN = "Ted"
             EndingCandLN = "Agnew"
-            EndingCandFirstSection = "It was 10:46 PM when the curtain pulled back and Spiro Agnew stepped into the light. The room went electric. Cameras flashed like muzzle fire. A man screamed his name. Another wept. A marine held his cap to his chest like it was the last sacred thing in the world.<br><br>He didn’t wave. Didn’t smile. He stepped forward like the ground belonged to him and looked straight ahead.<br><br>“That shut them up,” he said. “Didn’t it?”<br><br>Laughter. Fierce and angry.<br><br>“You worked. You sweated. You bled. You were mocked, ignored, shamed, and still you came. Still you stood. And tonight, you told them what this country is.”<br><br>He looked out over the crowd like he was reading their bones.<br><br>“They want you drugged and docile. They want you scared and silent. They want you to believe that filth is freedom and shame is virtue. They gave you criminals as martyrs. Addicts as prophets. Perverts as saints. And they said this is progress.”<br><br>The crowd let out a roar. He adjusted the microphone, then leaned into it.<br><br>“Don’t… we wish for something clean?” he asked, quieter now. “God, don’t we just ache for it? In all this filth, all this rot and shouting and glass and blood… don’t we still want clean hands? A clean country?”<br><br>He stopped. Just for a second.<br><br>“The truth is, you don’t win unless you demand it. Unless you are ready to purge the rot and say out loud, once and for all, that this nation is not dying, it’s not sick, it’s not weak, it’s—”<br><br>He looked straight at the cameras. Straight into every living room in America. <br><br>“It’s waking u—”"
-            
+            EndingCandFirstSection = "The clock struck ten and Spiro Agnew slithered up to the podium, leaving a trail of bile and liberal tears in his wake. The networks hadn’t even called it yet. Key states were still counting their votes. It didn’t matter. <br><br>The president-elect tested the mic.<br><br>“Never let the effete snobs in the press tell you what this country is.”<br><br>The crowd nodded its approval. Morton looked around nervously. He stood out from the bunch, not just for, well, you know. But in terms of style and, well, class. He found himself surrounded by men who looked like they just walked off the factory line and women who still had their hair up from Sunday mass. <br><br>A shit-eating grin spread across Agnew’s face. <br><br>“Little Bobby Kennedy said he was doing a lot of listening sessions these last four years,” Agnew intoned. The crowd started booing. Hisses echoed off the auditorium. ‘TRAITOR’ a voice in the back shouted. Agnew motioned for his followers to hush.<br><br>“Well listen to <i>this</i>!”<br><br>On their cue, the giant screens showing the results from ABC, NBC, and CBS all made it official. You barely had time to catch Walter Cronkite saying that Spiro Agnew had just been elected before your eardrums shattered from the cacophony of the teeming masses tucked inside this hall.<br><br>“Things are gonna look real different going forward,” Agnew spat. “We’re gonna enforce law and order come hell or high water! And I will never disrespect our boys in uniform. But most of all, we’re gonna have a First Lady who knows what her job is!”<br><br>A couple of gasps from the galleries were drowned out from the rumbling below. A roar heard for miles. Agnew was feeding this beast, Morton thought. He was handing it heads on a silver platter. But how long would it be before it was Spiro’s turn in the lion’s den?<br><br>Morton couldn’t bear to watch any more. With one last look at the man he elected, he turned away and made a beeline for the nearest washroom. All the perfumes of Fifth Avenue will not sweeten these little hands."
+                        
         }
         else if(republican == "reagan"){
             EndingCandFN = "Ronald"
@@ -58239,12 +60771,11 @@ endingPicker = (out, totv, aa, quickstats) => {
             EndingCandFN = "Sam"
             EndingCandLN = "Yorty"
             EndingCandFirstSection = "At 11:00 PM, the man of the hour, Sam Yorty, finally presented himself accompanied by his wife. The small man smiled widely as applause washed over him. He paused and did a girlish twirl, to allow the cameras to capture every feature, then he approached a microphone. <br><br>“Well, well,” said Sam, licking his lips. “I hope I haven’t kept you all waiting, but you, uh, know it’s important to leave the headliner ‘til the end.”<br><br>Another cheer went up through the crowd. Morton swallowed his discomfort and forced himself to smile.<br><br>“I want, in particular, to thank all of those following along through television and radio. These great inventions are what has made tonight possible. They’ve expanded the world of possibility. They’ve allowed us to reach people directly instead of relying on the elites, the, uh, newspapers to relay that message in their own terms. I hope that over the next few years, we will rely evermore on these new mediums to build a national movement that—.”"
-            
         }
 
-        e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-                Finish</h3><p><span style=\"color:#d6ced6;\">
-                It was Election Night and Rogers Morton found himself in a New York hotel packed with excited Republicans. For twelve years, they had been locked out of power. For twelve years, they had been forced to protest uselessly as the Democrats expanded the national debt, weakened American security, and undermined the social fabric. <br><br>Now, however, they seemed to be on the cusp of triumph. While there were still votes to count, the news stations had shifted from asking if Republicans could “win over” voters to asking if Kennedy could “make up” lost votes nationwide. <br><br>${EndingCandFirstSection}<br><br>Morton felt a hand pulling on his jacket sleeve. He looked down. An aide, still-pimply-faced with a dress shirt a size too large for him, looked up at him. For a moment, Morton simply stared. The boy cleared his throat. Morton, half-apologetically, bent down to allow the man to whisper in his ear.<br><br>“I’m sorry to interrupt you, sir,” whispered the man as the candidate continued his speech, “but there’s someone on the line for you.”<br><br>Morton grimaced. ${EndingCandFN} was continuing to yammer about liberty and tradition and other Republican values. Television cameras trained closely on his face.<br><br>“Can it wait? I really don’t think…”<br><br>“They say it’s urgent. It’s about the party’s future.”<br><br>“Who says that?”<br><br>“He wouldn’t give his name, but the phone has been ringing off the hook all night. I tried to handle it but…”<br><br>Morton bit his lip. Despite being nearly a head taller than everyone in the room, he felt like a schoolboy being called away for a chore.<br><br>“Oh, alright,” he whispered. “Where’s the phone in this place?”<br><br>Together, the pair tried to disentangle themselves from the throngs. They pushed past old women carrying miniature American flags and steely-eyed oil executives. A middle-aged car dealer wept with joy as ${candidatefullname} continued talking, as if he was hearing a sermon from Christ himself. As they approached the back of the room, the aide pointed to a door. Morton gave a nod of appreciation, opened the door, and hurried inside. <br><br>His first thought upon entering was that the room was too large. Instead of the cramped, wood-paneled and cigarette-smelling room he’d imagined, Morton found himself at the back of what seemed like an enormous auditorium. Rows of seats stretched out before him, each packed with people. Their focus was concentrated on the stage in front of them, at the telephone illuminated by a single spotlight. Rogers stared at it. As it began to ring, he saw himself—or a facsimile of himself—emerge from off-stage and answer it.<br><br>“Hello,” said the false Morton is a waspish nasal. “This is… You’ve reached the residence of… Oh goodness me!”<br><br>The audience let out a laugh. Morton said nothing. He felt hot and sickly in the darkness. Sweat formed on the back of his neck.<br><br>“It’s just… I never thought I’d find myself here. I always imagined myself doing something more important… like sailing boats on the Chesapeake.”<br><br>More laughter. The other Morton talked and talked, about the party, about the primary, about Kennedy. He was greeted by other performers who pushed and prodded him, men who urged him to sacrifice his dignity, his principles, his country’s success for victory. And Morton watched as this enormous and powerful man, this hulking figure responsible for stewarding the Republican Party, bent himself over backwards to accommodate them. <br><br>“Oh, golly gee. If that’s what you fellas think would be okay!”<br><br>The room roared but all Morton could hear was his heart thudding in his chest. Was this how people saw him? Was this how they saw Republicans? Had all his humiliations, all his sacrifices been in service of a world that would never like or respect him?<br><br>The false Morton tripped over his own telephone wire. Laughter exploded through the room again.<br><br>No, Morton thought to himself. The longer he watched the dismal performance, the more certain he felt in himself. It was never about being liked. That had been the trap, the illusion. He’d spent years imagining that dignity and sacrifice might one day be rewarded. But that wasn’t what history remembered.<br><br>It didn’t matter if they moved them. It didn’t matter if they’re called fools or monsters. What matters is who wins. What matters is that they lose. He was willing to be the joke — because he knew the joke ends when the applause starts. He did what needed to be done. That was the cost.<br><br>As laughter crackled through the theatre, Morton turned toward the door and stepped through the threshold once more. He was once again back in New York. The candidate was finishing his victory speech. A roar of approval went through the crowd.<br><br>“Is everything all right, sir?” <br><br>Morton looked down and saw the anxious aide who had first grabbed him. He gave the boy a small smile.<br><br>“Let’s just try to enjoy the night.”</p>`)
+        e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+                Finish</span></h3><p class="ws-body">
+                It was Election Night and Rogers Morton found himself in a New York hotel packed with excited Republicans. For twelve years, they had been locked out of power. For twelve years, they had been forced to protest uselessly as the Democrats expanded the national debt, weakened American security, and undermined the social fabric. <br><br>Now, however, they seemed to be on the cusp of triumph. While there were still votes to count, the news stations had shifted from asking if Republicans could “win over” voters to asking if Kennedy could “make up” lost votes nationwide. <br><br>${EndingCandFirstSection}<br><br>Morton felt a hand pulling on his jacket sleeve. He looked down. An aide, still-pimply-faced with a dress shirt a size too large for him, looked up at him. For a moment, Morton simply stared. The boy cleared his throat. Morton, half-apologetically, bent down to allow the man to whisper in his ear.<br><br>“I’m sorry to interrupt you, sir,” whispered the man as the candidate continued his speech, “but there’s someone on the line for you.”<br><br>Morton grimaced. ${EndingCandFN} was continuing to yammer about liberty and tradition and other Republican values. Television cameras trained closely on his face.<br><br>“Can it wait? I really don’t think…”<br><br>“They say it’s urgent. It’s about the party’s future.”<br><br>“Who says that?”<br><br>“He wouldn’t give his name, but the phone has been ringing off the hook all night. I tried to handle it but…”<br><br>Morton bit his lip. Despite being nearly a head taller than everyone in the room, he felt like a schoolboy being called away for a chore.<br><br>“Oh, alright,” he whispered. “Where’s the phone in this place?”<br><br>Together, the pair tried to disentangle themselves from the throngs. They pushed past old women carrying miniature American flags and steely-eyed oil executives. A middle-aged car dealer wept with joy as ${candidatefullname} continued talking, as if he was hearing a sermon from Christ himself. As they approached the back of the room, the aide pointed to a door. Morton gave a nod of appreciation, opened the door, and hurried inside. <br><br>His first thought upon entering was that the room was too large. Instead of the cramped, wood-paneled and cigarette-smelling room he’d imagined, Morton found himself at the back of what seemed like an enormous auditorium. Rows of seats stretched out before him, each packed with people. Their focus was concentrated on the stage in front of them, at the telephone illuminated by a single spotlight. Rogers stared at it. As it began to ring, he saw himself—or a facsimile of himself—emerge from off-stage and answer it.<br><br>“Hello,” said the false Morton is a waspish nasal. “This is… You’ve reached the residence of… Oh goodness me!”<br><br>The audience let out a laugh. Morton said nothing. He felt hot and sickly in the darkness. Sweat formed on the back of his neck.<br><br>“It’s just… I never thought I’d find myself here. I always imagined myself doing something more important… like sailing boats on the Chesapeake.”<br><br>More laughter. The other Morton talked and talked, about the party, about the primary, about Kennedy. He was greeted by other performers who pushed and prodded him, men who urged him to sacrifice his dignity, his principles, his country’s success for victory. And Morton watched as this enormous and powerful man, this hulking figure responsible for stewarding the Republican Party, bent himself over backwards to accommodate them. <br><br>“Oh, golly gee. If that’s what you fellas think would be okay!”<br><br>The room roared but all Morton could hear was his heart thudding in his chest. Was this how people saw him? Was this how they saw Republicans? Had all his humiliations, all his sacrifices been in service of a world that would never like or respect him?<br><br>The false Morton tripped over his own telephone wire. Laughter exploded through the room again.<br><br>No, Morton thought to himself. The longer he watched the dismal performance, the more certain he felt in himself. It was never about being liked. That had been the trap, the illusion. He’d spent years imagining that dignity and sacrifice might one day be rewarded. But that wasn’t what history remembered.<br><br>It didn’t matter if they moved them. It didn’t matter if they’re called fools or monsters. What matters is who wins. What matters is that they lose. He was willing to be the joke — because he knew the joke ends when the applause starts. He did what needed to be done. That was the cost.<br><br>As laughter crackled through the theatre, Morton turned toward the door and stepped through the threshold once more. He was once again back in New York. The candidate was finishing his victory speech. A roar of approval went through the crowd.<br><br>“Is everything all right, sir?” <br><br>Morton looked down and saw the anxious aide who had first grabbed him. He gave the boy a small smile.<br><br>“Let’s just try to enjoy the night.”</p></div></div>`)
         e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/5jMivgP.png'})])
         if (songChange != 1) {
             if(vpLeadsTicket == 1){
@@ -58430,7 +60961,7 @@ endingPicker = (out, totv, aa, quickstats) => {
         else if(republican == "rockefeller"){
             EndingCandFN = "Nelson"
             EndingCandLN = "Rockefeller"
-            EndingCandFirstSection = "It was nearly 1:00 AM when Rockefeller walked out. No smile. No hand to wave. He adjusted his glasses once, looked out over the crowd, and exhaled through his nose like a man trying not to punch a wall.<br><br>“They say it’s a tie.”<br><br>He waited for the cheer. It didn’t come.<br><br>“Deadlocked. Gridlocked. Hung jury. Call it whatever you like. I call it a mistake.”<br><br>He looked off to the side, somewhere backstage, somewhere behind the curtains where the men in suits were already whispering the next steps.<br><br>“This race should have been over hours ago. We should’ve had a mandate. We should’ve walked into tomorrow morning with the map painted red, white, and blue, and Rockefeller.”<br> <br>He turned back to the crowd.<br><br>“But we didn’t. And I’ll tell you why.”<br><br>He took a step forward.<br><br>“Because you didn’t run the campaign we could’ve ran. You didn’t bring anything good. I did the damn work. I hit every state. I smiled when I wanted to scream. And every night, I looked around and thought we’re better than this. But you… you kept saying play it safe.”<br><br>He jabbed a finger toward the seats.<br><br>“Well, congratulations. You got your tie. You got your clean, neat, poll-tested draw.”<br><br>A beat. He looked over the heads in front of him. The donors. The loyalists. The clingers-on.<br><br>“Now you’re going to hold meetings. You’re going to write memos. You’re going to sit in some hotel ballroom tomorrow morning and ask yourselves what went wrong.”<br><br>He leaned into the mic.<br><br>“I’ll save you the trouble.”<br><br>A pause.<br><br>“You ran a goddamn circ—”"
+            EndingCandFirstSection = "Rogers was desolate. This was awful. This was giving power to the country’s worst elements. He was so absorbed in his ruminations that he almost did not notice his party’s nominee, Nelson Rockefeller, take the stage. For all the nightmares of the evening, Rockefeller remained calm, unbothered, like he was made of marble. He began to speak.<br><br>“I understand this is not what you all were hoping for,” said Nelson. “It is not what I was hoping for either.”<br><br>The room simmered with resentment. If they’d just nominated a real Republican, this wouldn’t have happened. Rockefeller didn’t seem to care a bit. <br><br>“But this election is not over. Though it is in Congress’ hands, I am fully confident that our elected representatives will see the wisdom of our cause. We are not going to have any sort of backroom deals or any of the kind of nonsense that Democrats play with. We are going to win this election because we the right side. I trust that come January, we will all be satisfied with how this all ended up. I’d like to thank–”<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton said nothing. He willed himself not to pre-emptively imagine what new emergency could possibly be transpiring. He tried to tune out Rockefeller lecturing the room about what his new administration would do. It occurred to Morton that Nelson was likely used to wealthy and powerful people just giving him whatever he wanted. He did not seem to anticipate a world where he lost a contingent race."
             
         }
         else if(republican == "percy"){
@@ -58442,20 +60973,19 @@ endingPicker = (out, totv, aa, quickstats) => {
         else if(republican == "goldwater"){
             EndingCandFN = "Barry"
             EndingCandLN = "Goldwater"
-            EndingCandFirstSection = "He stepped out just before 1:00 AM. No fist in the air. Just a small smile and a calm wave.<br><br>“Evening,” he said.<br><br>The crowd wasn’t cheering. They were waiting for a signal. He gave it to them with just a nod.<br><br>“Well,” he said, “turns out it’s a tie.”<br><br>Grunts and groans filled the floor. He smiled a little wider.<br><br>“And before anyone starts tearing their hair out, let me just say something simple: this is what the Constitution is for.”<br><br>He leaned both hands on the podium. Easy.<br><br>“We don’t crown kings in this country. We count votes. And when the votes don’t give us a clean answer, we’ve got rules for that, too.”<br><br>A few heads nodded. A quiet applause started up.<br><br>“This is a process. It may be slow, it may be messy, but it’s American. Jefferson had to be elected by the house too, you know.”<br><br>He took a breath.<br><br>“I’ve waited eight years to get back here. I can wait another few days to see where it lands.”<br><br>He gave one last, dry little smile.<br><br>“And besides… if we didn’t have nights like this, the lawyers in Washington would get awful bored.”<br><br>“Good night. Get some rest. We’ve got work to do, whoever ends up do—”"
-            
+            EndingCandFirstSection = "Rogers was desolate. This was awful. This was giving power to the country’s worst elements. He was so absorbed in his ruminations that he almost did not notice his party’s nominee, Barry Goldwater, and his wife take the stage. Despite the frustrations of the evening, Goldwater’s swagger hadn’t diminished a bit. He was wearing a cowboy hat.<br><br>“Well,” sighed Goldwater. “I suppose this is will be an excellent opportunity to explore a too often ignored system crafted by our Founders to ensure our liberty.”<br><br>A few empty laughs resounded, but most were silent. They’d waited so long for this moment just to be denied again. <br><br>“I know that everyone was hoping for a better outcome than tonight. I was too. What I’d wish for a single more electoral vote. But at the same time I am grateful for the 217 extra ones the American people have decided to entrust in me. I promise that we will see this process to its conclusion and that in January, the Congress will send the message America has sent for nearly 200 years, that we are a nation dedicated to the expansion of liberty and the opposition of tyranny. We have fought for this cause too long to–”<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton said nothing. He willed himself not to pre-emptively imagine what new emergency could possibly be transpiring. He tried to tune out Goldwater who was naming a list of members of Congress who he trusted to see this election to its rightful conclusion, something Goldwater should probably have kept private."
+
         }
         else if(republican == "lindsay"){
             EndingCandFN = "John"
             EndingCandLN = "Lindsay"
-            EndingCandFirstSection = "Balloons were half-released, music already swelling, staffers embracing like they’d just seen a miracle unfold. The mayor stepped out into a storm of confetti and goodwill, beaming like a man who’d just saved America.<br><br>Then the numbers came in.<br><br>“I want to thank—” he began, stepping to the podium, but an aide tugged lightly at his sleeve. He leaned down, still smiling. The aide whispered something into his ear. His face didn’t change at first. He just blinked.<br><br>“...Sorry, what?”<br><br>Another whisper.<br><br>“It’s… a tie?”<br><br>The mic picked it up. A few people in the front row froze mid-clap.<br><br>“But you just need to— they said we did. That’s what matters.” <br><br>He turned. <br><br>“State delegations? What does that mean? I don’t— No, I’m sorry, that’s absurd. That’s absurd.”<br><br>The crowd was in total silence now. Lindsay turned back to the podium, trying to project calm.<br><br>“Apparently,” he said, managing a dry laugh, “we’ve entered… an unusual phase of the process.”<br><br>Another whisper. His smile twitched.<br><br>“Yes, yes, I do know what the Electoral College is. I just… assumed it made sens—.”"
-            
+            EndingCandFirstSection = "Rogers was desolate. This was awful. This was giving power to the country’s worst elements. He was so absorbed in his ruminations that he almost did not notice his party’s nominee, John Lindsay, walk out on stage. The crowd was ready to kill him for letting it get this close. The Mayor, somehow, could ignore this to give his speech anyways. <br><br>“Good evening everyone!” chirped Lindsay. “Who here is excited about the good news?”<br><br>He was met with silence. Lindsay, somehow, seemed legitimately shocked by that fact. Morton was already mentally preparing how to explain this to Congress.<br><br>“What’s with the long faces? We didn’t lose! That’s step one to winning in my book. And really, I think the American people are putting a lot of confidence in us! I mean we all knew this would be close, didn’t we? So to start here, well, all we have to do is give Congress a push. And how good is Bobby Longface at that anyways? I mean would any member of Congress really give that sap another four–”<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton said nothing. He willed himself not to pre-emptively imagine what new emergency could possibly be transpiring. He tried to tune out Lindsay who was still somehow spinning this fantastical yarn that everyone would hug and kiss each other at the end of it all and there was no reason to worry about how the Electoral College actually worked."
+                        
         }
         else if(republican == "agnew"){
             EndingCandFN = "Ted"
             EndingCandLN = "Agnew"
-            EndingCandFirstSection = "It was 2:12 AM and nothing was happening. Agnew stepped out anyway. No music. No lights. Just him. He walked to the podium like he’d been sent for. Stared straight into the cameras.<br><br>“Tied.”<br><br>The words were like a dropped piece of cutlery.<br><br>“After all that. After all the rallies, the blood, the sweat, the tears. They say it’s too close to call. That we need to wait. That we need to trust the process.”<br><br>He shook his head, slow. <br><br>“There is no process. There’s power. And there’s who has it when the music stops.”<br><br>He scanned the room. Half the audience flinched. The other half leaned in.<br><br>“They want recounts. Lawsuits. Judges. Deals behind closed doors. But I’m telling you now that this country cannot survive another winter of weakness. We are done waiting, we are done begging.”<br><br>He looked almost calm.<br><br>“I didn’t come this far to lose on a technicality. I didn’t fight this hard to let some Harvard clerk in a black robe hand it over to…”<br><br>He drifted off. Not because he meant to. Because he couldn’t say it. Not yet.<br><br>“You want peace? Count every vote. Because if they think they can steal it with processes and cuts, if they think the people are gonna stand by while the machine grinds out another compromise… then they haven’t heard what I’ve heard. They haven’t felt what’s comi—”"
-            
+            EndingCandFirstSection = "It had gotten late enough that the clock hands were a blur. Morton wandered through the ballroom; he saw partymen who'd fallen asleep after signing off on election-night coverage, and the bloodshot eyes of the faithful who had given their all to the campaign.<br><br>He heard a charge from down the hall as men from the campaign ushered the candidate to his podium. He looked spry, recently awoken from his election night nap, though his eyes remained sunken in the back of his head.<br><br>Those who hadn't shaken themselves awake were punished with a loud ring from the microphone as a staffer adjusted it for the candidate.<br><br>\"We've- uh...\" Agnew's tone matched the dreary mood of the hall the campaign rented out. \"We've received word that votes in some of the cities aren't going to be counted tonight.\" <br><br>Morton watched the candidate turn stiff as the crowd picked themselves up, not bothering to push back.<br><br>\"They're going home... and for your own sakes I think you all should head back too. This election isn't going to be decided tonight.\"<br><br>A groan that had been building since the polls closed flooded the room. Morton felt the tension, though for once it wasn't directed his way.<br><br>\"I want to thank you all for coming out tonight, and in the coming days I hope you'll continue to have my back.\" Morton saw Agnew shake, as if a chill had gone down his spine, or a spectre had entered his body. \"We went up against some powerful forces, and until now, they thought they could ignore us. I want all of you, and the rest of my supporters, to keep up the fight. We can't let them take this from us.\"<br><br>A singular whoop in the back room received a few awkward laughs. This was a lot closer to the Agnew Morton had gotten to know last year.<br><br>The candidate's aides shuffled him back to his quarters as Morton looked to the ceiling. Balloons had been hung for the occasion, ready to drop when Agnew was declared the victor. <br><br>They were deflated; some had popped through the night, but they weren't all gone. This wasn't over."
         }
         else if(republican == "reagan"){
             EndingCandFN = "Ronald"
@@ -58476,9 +61006,9 @@ endingPicker = (out, totv, aa, quickstats) => {
             
         }
 
-        e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-                Follies</h3><p><span style=\"color:#d6ced6;\">
-                It was Election Night and Rogers Morton found himself in a New York hotel packed with angry and confused Republicans. For the last two years, these well-monied men and women had tried to convince themselves that victory in ‘72 would be a surefire thing. They tried to force confidence as press reported on the threat of third party challengers. They had willfully ignored polls warning of close results in key states, of the possibility of historic calamity, of being denied a final, thrilling victory over decadent liberalism.<br><br>Now they were facing the consequences. <br><br>Morton stared bleary-eyed at an empty stage as reporters around him talked into their cameras. They had long-since stopped giving lip service to the two parties, speculating about turn-out in Republican and Democratic strongholds. Now, they talked about the election coming to a “cataclysmic conclusion”, the one Americans had narrowly avoided in 1968. They were careening toward a contingent presidential election, the first since 1824.<br><br>${EndingCandFirstSection}<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton said nothing. He willed himself not to pre-emptively imagine what new emergency could possibly be transpring. <br><br>“It’s just that, someone’s been calling you all night. I’ve been trying to handle it myself, but the phone’s been ringing off the hook.”<br><br>It would be one of the kooks trying to come up with a deal, something to avoid the contingent, he realized. They could sway delegates before they met in December or maybe win over some congressmen for January, but they would want concessions. The thought of it made his stomach lurch.<br><br>“Who is it?” He asked.<br><br>“I- couldn’t make it out. Something about the future of the party?”<br><br>Morton stared at the boy more intently. Why was he hiring people who could not take a message? Still, he forced himself to be polite. He could not afford to alienate another person.<br><br>“Alright. Alright. I’ll handle it. Just tell me where the phone is.”<br><br>Together, the pair tried to disentangle themselves from the throngs. They pushed past old women debating with one another about the constitution they held so dear. They passed furious oil executives, trying to comprehend what was happening. A middle-aged car dealer nodded vigorously as he listened to ${candidatefullname}, as if he were the only man who could make sense of this crisis. <br><br>As they approached the back of the room, the aide pointed to a door. Morton gave a nod of appreciation, opened the door, and hurried inside. <br><br>His first thought upon entering was that the room was too large. Instead of the cramped, wood-paneled and cigarette-smelling room he’d imagined, Morton found himself at the back of what seemed like an enormous auditorium. Rows of seats stretched out before him, each packed with people. Their focus was concentrated on the stage in front of them, at the telephone illuminated by a single spotlight. Rogers stared at it. As it began to ring, he saw himself—or a facsimile of himself—emerge from off-stage and answer it.<br><br>“Hello,” said the false Morton is a waspish nasal. “Oh, a contingent? Oh my goodness, my golly! How dreadful.”<br><br>The audience let out a laugh. Morton said nothing. He felt confused, alienated. His brain was struggling to process what he was seeing.<br><br>“No, no… It’s fine. I just had plans to yacht. Could we perhaps plan the constitutional crisis for next weekend?”<br><br>More laughter as the other Morton nattered endlessly. Oh, it was just awful that this election had reached such a conclusion after all his efforts. Hadn’t he done everything to try to avoid this outcome? Hadn’t he played into every stereotype people had about the party? He’d given up his dignity and his principles. He’d been willing to destroy his country’s success. He’d grown the party as large as he could, tried to accommodate as many awful people as he could. Oh why was he—.<br><br>The false Morton tripped over his own telephone wire. Laughter exploded through the room again. <br><br>Morton felt something strange as he watched. He was not anxious. He was not nervous. He felt unusually calm. This man on stage—this creature—had forced matters into perspective. Maybe people did see him as a clown, a fool, an easily manipulated cretin. Maybe all of that was true. Still, it didn’t matter.<br><br><i>I am willing to be the joke,</i> he thought to himself. The sensation was pure. Crystalline. <i>If that’s what will get people to like me and be on my side, I’ll be the comic relief. I don’t care.</i><br><br>What mattered wasn’t whether you were the butt of the joke or the one telling it, what mattered was getting the crowd on your side, getting them to laugh. History could condemn you as a monster or a fool, but none of that mattered in the short term. If you could just wriggle your way into power, you could set the terms yourself. You could make yourself as big or small as you want.<br><br>As laughter crackled again through the theatre, Morton turned toward the door and stepped through the threshold once more. He was once again back in New York. The candidate was finishing his speech. The crowd in the hotel talked among themselves about the strange futures that might unfold.<br><br>“Is everything all right, sir?” <br><br>Morton looked down and saw the anxious aide who had first grabbed him. He gave the boy a smile.<br><br>“No, but when has that stopped us before? Let’s get to work.”</p><div id="coalitionList"></div>`)
+        e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+                Follies</span></h3><p class="ws-body">
+                It was Election Night and Rogers Morton found himself in a New York hotel packed with angry and confused Republicans. For the last two years, these well-monied men and women had tried to convince themselves that victory in ‘72 would be a surefire thing. They tried to force confidence as press reported on the threat of third party challengers. They had willfully ignored polls warning of close results in key states, of the possibility of historic calamity, of being denied a final, thrilling victory over decadent liberalism.<br><br>Now they were facing the consequences. <br><br>Morton stared bleary-eyed at an empty stage as reporters around him talked into their cameras. They had long-since stopped giving lip service to the two parties, speculating about turn-out in Republican and Democratic strongholds. Now, they talked about the election coming to a “cataclysmic conclusion”, the one Americans had narrowly avoided in 1968. They were careening toward a contingent presidential election, the first since 1824.<br><br>${EndingCandFirstSection}<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton said nothing. He willed himself not to pre-emptively imagine what new emergency could possibly be transpring. <br><br>“It’s just that, someone’s been calling you all night. I’ve been trying to handle it myself, but the phone’s been ringing off the hook.”<br><br>It would be one of the kooks trying to come up with a deal, something to avoid the contingent, he realized. They could sway delegates before they met in December or maybe win over some congressmen for January, but they would want concessions. The thought of it made his stomach lurch.<br><br>“Who is it?” He asked.<br><br>“I- couldn’t make it out. Something about the future of the party?”<br><br>Morton stared at the boy more intently. Why was he hiring people who could not take a message? Still, he forced himself to be polite. He could not afford to alienate another person.<br><br>“Alright. Alright. I’ll handle it. Just tell me where the phone is.”<br><br>Together, the pair tried to disentangle themselves from the throngs. They pushed past old women debating with one another about the constitution they held so dear. They passed furious oil executives, trying to comprehend what was happening. A middle-aged car dealer nodded vigorously as he listened to ${candidatefullname}, as if he were the only man who could make sense of this crisis. <br><br>As they approached the back of the room, the aide pointed to a door. Morton gave a nod of appreciation, opened the door, and hurried inside. <br><br>His first thought upon entering was that the room was too large. Instead of the cramped, wood-paneled and cigarette-smelling room he’d imagined, Morton found himself at the back of what seemed like an enormous auditorium. Rows of seats stretched out before him, each packed with people. Their focus was concentrated on the stage in front of them, at the telephone illuminated by a single spotlight. Rogers stared at it. As it began to ring, he saw himself—or a facsimile of himself—emerge from off-stage and answer it.<br><br>“Hello,” said the false Morton is a waspish nasal. “Oh, a contingent? Oh my goodness, my golly! How dreadful.”<br><br>The audience let out a laugh. Morton said nothing. He felt confused, alienated. His brain was struggling to process what he was seeing.<br><br>“No, no… It’s fine. I just had plans to yacht. Could we perhaps plan the constitutional crisis for next weekend?”<br><br>More laughter as the other Morton nattered endlessly. Oh, it was just awful that this election had reached such a conclusion after all his efforts. Hadn’t he done everything to try to avoid this outcome? Hadn’t he played into every stereotype people had about the party? He’d given up his dignity and his principles. He’d been willing to destroy his country’s success. He’d grown the party as large as he could, tried to accommodate as many awful people as he could. Oh why was he—.<br><br>The false Morton tripped over his own telephone wire. Laughter exploded through the room again. <br><br>Morton felt something strange as he watched. He was not anxious. He was not nervous. He felt unusually calm. This man on stage—this creature—had forced matters into perspective. Maybe people did see him as a clown, a fool, an easily manipulated cretin. Maybe all of that was true. Still, it didn’t matter.<br><br><i>I am willing to be the joke,</i> he thought to himself. The sensation was pure. Crystalline. <i>If that’s what will get people to like me and be on my side, I’ll be the comic relief. I don’t care.</i><br><br>What mattered wasn’t whether you were the butt of the joke or the one telling it, what mattered was getting the crowd on your side, getting them to laugh. History could condemn you as a monster or a fool, but none of that mattered in the short term. If you could just wriggle your way into power, you could set the terms yourself. You could make yourself as big or small as you want.<br><br>As laughter crackled again through the theatre, Morton turned toward the door and stepped through the threshold once more. He was once again back in New York. The candidate was finishing his speech. The crowd in the hotel talked among themselves about the strange futures that might unfold.<br><br>“Is everything all right, sir?” <br><br>Morton looked down and saw the anxious aide who had first grabbed him. He gave the boy a smile.<br><br>“No, but when has that stopped us before? Let’s get to work.”<div id="coalitionList"></div></p></div></div>`)
         e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/Jo2As9Y.png'})])
         if (songChange != 1) {
             const endingSongs = new Playlist();
@@ -58526,7 +61056,7 @@ endingPicker = (out, totv, aa, quickstats) => {
         else if(republican == "rockefeller"){
             EndingCandFN = "Nelson"
             EndingCandLN = "Rockefeller"
-            EndingCandFirstSection = "They called it for Kennedy at 11:39 PM. Rockefeller came out three minutes later. No music. No warm-up. Just the sound of a thousand jaws tensing at once. He walked like a man who couldn’t believe he was upright. But his eyes were wide open. And absolutely pissed.<br><br>He marched up to the microphone.<br><br>“You blew it.”<br><br>The room froze.<br><br>“You blew it.”<br><br>He scanned the crowd. Not with sadness. With contempt.<br><br>“You told me to wait in 1960. I waited. You told me to step aside in 1964 for a landslide defeat. I stepped aside. You ran a clown in ‘68 and told me I was too much. Now, finally, when it was too damn late to fix the damage, you came crawling back for me to save you.”<br><br>His voice rose.<br><br>“Well, I came. I came. I gave it everything. And you, you, couldn’t even show up with a full deck.”<br><br>He pointed directly at the press row. <br><br>“You handed me a party fractured in three directions. You saddled me with a platform stitched with a fishing line. You thought I could clean it up for you. That’d I’d take the hit and smile for the cameras. That I’d lose politely. Well, to hell with that. Screw all of you.”<br><br>A gasp from somewhere in the hall. <br><br>“I don’t lose politely. I don’t lose for you. You don’t get to use me as a fig leaf for your cowardice. You don’t get to prop me up for a ‘unity’ pledge then undercut me with whispers and whining and leaks and knives in the ribs every goddamn day of this campaign.”<br><br>He grabbed the edge of the podium. White-knuckled.<br><br>“You owe me a victory.”<br><br>“I built this party’s last chance. I handed you a path. You spit on it. Don’t talk to me about loyalty. Don’t talk to me about ‘next time’. You had your shot. And now—”"
+            EndingCandFirstSection = "The night had started off with such high hopes, with the party mocking the media for overstating Kennedy’s odds. As the night went on, all but a few true believers had accepted the inevitable. Though there were still votes to count and states to call, Kennedy was on track to victory. At 11:34 P.M., Rockefeller came out to address the crowd. The events of the evening seemed not to weigh on him. For a second, Morton thought he didn’t care. But then Rockefeller began to speak.<br><br>“I hope you’re all happy with yourselves,” Rockefeller said into the microphone. The room fell silent. “I gave you all exactly what you wanted and it got you here. I hope and pray that will inspire some self reflection on all your parts.”<br><br>Some people began to laugh, but Rockefeller stared at the chucklers. Whatever poor wingnut who thought this was a laughing matter fell silent.<br><br>“I came into this race to talk about the deficit, about urban crime, about acquiescence to the Soviets. And you all asked me to rail against the blacks and the indigent, the people the government is meant to serve. So I did. I did what you wanted, what you have always told me that you wanted. And it got us all here. Because that’s not what voters want. I hope we have figured that out after four damn losses–”<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton waved him off. With the way things were going, he was glad for the distraction. Rockefeller was growing angrier and angrier. Somehow the attendees, all of whom would make up the top percentile of angriest people in the country, people who hated the fact that they had to pull the lever for this man, were all silent. Morton was almost relieved he’d lose his job after this loss, for he did not want this to be his problem.  "
             
         }
         else if(republican == "percy"){
@@ -58538,20 +61068,20 @@ endingPicker = (out, totv, aa, quickstats) => {
         else if(republican == "goldwater"){
             EndingCandFN = "Barry"
             EndingCandLN = "Goldwater"
-            EndingCandFirstSection = "He stepped out alone. No music. No wife on his arm. Just Barry.<br><br>“Looks like it wasn’t enough.”<br><br>Silence.<br><br>“I want to thank those of you who stayed. Who worked. Who believed in something bigger than and stages.”<br><br>His voice didn’t crack, but it was close.<br><br>“I gave it everything I had.”<br><br>A pause.<br><br>“I’m going home tomorrow. Back to Arizona. I think I’ve earned a little quiet.”<br><br>He looked down at the podium like he hated the damn thing.<br><br>“I believed in liberty. Still do.”<br><br>He nodded once.<br><br>“Goodnight.”<br><br>And then he turned, before anyone could clap again, before anyone could stop him, and walked off into the wings."
-            
+            EndingCandFirstSection = "At around 10:49 PM, Goldwater and his wife stepped onto the stage. Those in the crowd wearing hats were suddenly compelled to take them off out of respect, as if they were at the funeral of an old friend. Goldwater marched up to the microphone.<br><br>“Good evening everyone. It appears that President Kennedy has won re-election,” Goldwater said with unexpected serenity. “I’m sorry to all of you who expected this night to go differently. I believed it was going to as well. I wish that I had not let you all down again.”<br><br>Someone shouted, “you never do!” and the crowd began to cheer, a half-hearted final attempt to show that the wave had not receded. Goldwater flashed a hollow smile, and let it disappear.<br><br>“Nevertheless, just as we did last time, I trust that nobody here will let the cause of liberty pass into the quiet night. Though we are subject to another four years of big government tyranny, we have seen such a great example from the states across the last years of methods of resistance. Whether it’s resisting the oppression of excessive taxation, or the social engineering of forced bussing, I believe we will not let–”<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton waved him off. With the way things were going, he was glad for the distraction. Barry was stuck quoting a series of Roman Senators whose insights on the forum provided no comfort to the Chairman."
+
         }
         else if(republican == "lindsay"){
             EndingCandFN = "John"
             EndingCandLN = "Lindsay"
-            EndingCandFirstSection = "Lindsay emerged from behind the curtain like a man expecting applause. There wasn’t any. Not really. A few scattered claps, the buzz of a malfunctioning speaker. The ballroom had emptied quickly after the call came in. He approached the podium slowly, like he was expecting to be handed something.<br><br>“They… they called it? He said. Not into the mic. Just out loud. “Oh.”<br><br>He adjusted the mic. Looked at no one in particular.<br><br>“Alright. Um.”<br><br>“Well.”<br><br>“This is a bit unexpected.”<br><br>He gave the audience, what was left of it anyway, a gentle, slightly confused smile.<br><br>“We were doing well,” he said, almost to himself. “The numbers… we had them, didn’t we? Weren’t we close?”<br><br>Someone near the back of the room coughed.<br><br>“I— I thought it was going well. I thought people liked me. Did something happen?”<br><br>He blinked into the silence, hands folded politely on the podium. <br><br>“Well,” he said again. “That’s strange.”<br><br>“Alright then, I suppose I’ll… I suppose I’ll go.”"
-            
+            EndingCandFirstSection = "At 11:00 PM, John Lindsay stepped out on the stage, and for the first time in his life, his hair was a mess. He was trying to smile, but it was clear he’d been crying. <br><br>“I…” Lindsay said before tapering off. He paid for a moment. “I apologize, for, for the wait. I wanted to let all the states be called and didn’t want to jump to conclusions. But it’s become abundantly clear that, uhh. Well we’re Republicans right? We’re used to it not being our night.” <br><br>The crowd didn’t laugh. They were Republicans. They weren’t so sure about him. <br><br>“I really didn’t think this was going to happen. I’ll admit it. I know how important the stakes are, how big a deal it was to beat Bobby, all the terrible, terrible things he’s doing. But just, well. I thought they liked me! I really did! I thought we’d all get along, that people would get it, that the sun would shine. And just, I guess they didn’t like me. But uh, well, at least you all do, right?”<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton waved him off. With the way things were going, he was glad for the distraction. John was talking about how boring it would be to golf at Key Biscayne, somehow immune to the psychic knives the crowd was plunging into his back. "
+                        
         }
         else if(republican == "agnew"){
             EndingCandFN = "Ted"
             EndingCandLN = "Agnew"
-            EndingCandFirstSection = "The numbers were bleeding out across the ticker, and it was just after midnight when Spiro Agnew stormed out onto the stage. He shoved past a handler, yanked the curtain across, and pulled the microphone towards him.<br><br>“They stole it.”<br><br>No warning. Just the shot. And now the chaser.<br><br>“You saw it. We all saw it. Dead men voting in Chicago. Boxes dumped in the harbor. Mobs in Philadelphia. A thousand people are dragging this country into the sewer.”<br><br>He wasn’t looking at the crowd. He was looking somewhere else. Somewhere worse.<br><br>“This was a heist. It was a crime scene. Everyone in the media is on it. They helped it happen. They want it this way. They want you ashamed, broke, obedient, and now they want you quiet.”<br><br>He jabbed a finger toward the back of the room. Toward no one.<br><br>“I ran on law and order, they answered with looting and lies. I ran on pride, they smeared it in filth. And now I gotta come out here and concede? Smile for the cameras?”<br><br>He laughed. One hard, empty bark.<br><br>“No. No, I’m not going to tell them that. I’m going to say the truth. They stole it. They’re gonna try and investigate me, for all sorts of things. They had this lined up from the start.”<br><br>“I won all those states. I won America. But you don’t win when the game’s rigged. You don’t win when the ref’s in on it. You don’t win when they’ve got a file with your name on it marke—”"
-            
+            EndingCandFirstSection = "It was nearly midnight. Morton kept pacing nervously backstage. Agnew’s men had assured him he would be out momentarily. They had been saying that for hours now. Every network had called it, Bobby had already made his victory speech, it was all over. <br><br>So why hadn’t this Governor stuck his head out there, said a few words to his supporters and tucked his tail and ran? Why? Morton couldn’t understand it. He had seen bitter losers up close before. Nobody could top Nixon in ‘60 and ‘62, but this? It was something worse.<br><br>A handful of men in dark uniforms wearing sunglasses indoors stepped out from a freight elevator. <br><br>“Make way!” they announced.<br><br>In slid Spiro Agnew, the man of the hour. Morton tried to get a good look at him, but a wall of humanity was blocking any clear view. His wife was there, the kids, who knows? Maybe they left when it was official. The crowd out there sure didn’t.<br><br><br>It wasn’t quite the funeral atmosphere Morton had come to expect from watch parties that turn dour. It was something stranger. Everyone seemed like they had expected this. Like they knew in their hearts this would always happen to their hero Spiro.<br><br>When Agnew walked out, a solemn round of applause broke out. The kind you give an injured athlete when they get carried off the field in a stretcher.<br><br>Viewing Agnew at the podium, from a backstage view, Morton saw a new side of him. The Governor’s eyes were blotchy, his face red and swollen. He had been crying. This demagogic voice of the declining middle class had been lampooned for as long as he had been on the national stage, and here he was, weeping for his people. It was almost touching, Morton thought. Perhaps he had misjudged the man.<br><br>“I guess it’s official,” Agnew croaked. “Minutes ago, I called President Kennedy to congratulate hi-”<br><br><b><i>“NO!”</b></i> the crowd yelped. There were gasps, there were sobs. Morton was baffled. He thought these men and women had understood what was happening. Were they shocked that Spiro lost? What was going on?<br><br>“No no,” Agnew muttered. “It’s…it’s official, w-we…we have a duty to accept…when things don’t g-go the way we…the way we wanted…”<br><br><b><i>“RIGGED! STOLEN!!!”</b></i> a man in the balconies screeched. A primal scream of approval went up. Agnew was pleading with them now.<br><br>“We have to…have to come together, as…as a country it is our…our responsibility to care for our president…and I will do…everything I can to ensure the next…oh God…the next four years go as…as smoothly as-”<br><br><b><i>“TRAITOR!!!”</b></i><br><br>Morton whirled his head around. It was a young woman, barely looked out of college, standing on her chair, her face contorted in rage. It wasn’t directed at Kennedy, the kind of yelps he had heard so many of Spiro’s crowds partake in throughout the campaign. Oh dear, this was far worse.<br><br>Yet, there was the man defeated by his archnemesis, having his crowd turn on him, and he was…was he grinning? My goodness. My goodness gracious. This was most unexpected. <br><br>The boos and jeers grew louder, and there Agnew stood, reveling in it. The man looked as if a weight had been taken off his chest. Such a peculiar personality, Morton thought, downing his drink before turning away. This would be his problem tomorrow morning. His party in ruins and his candidate in hysterics, oh yes, that would be quite the predicament. But right now, he just needed to find a bottle of scotch."
+        
         }
         else if(republican == "reagan"){
             EndingCandFN = "Ronald"
@@ -58562,8 +61092,8 @@ endingPicker = (out, totv, aa, quickstats) => {
         else if(republican == "nixon"){
             EndingCandFN = "Richard"
             EndingCandLN = "Nixon"
-            EndingCandFirstSection = "It was close to Midnight when Richard Nixon finally took the stage. No music, no cheering. Just the row of tight faces and blinking camera lights. His wife was nowhere to be seen. His eyes had red singes. He reached the podium. Adjusted the microphone. Blinked.<br><br>“Well…. Well. I suppose I’m supposed to say I congratulate the president. That’s the thing. The civilized thing. And I am a civilized man. As you all know.” He cleared his throat, though nothing seemed caught in it. <br><br>“You’ve seen me be civil. For twelve years, I have eaten my dignity with a fork and knife, and smiled. I smiled. I shook hands with men who spit in mine. I stood aside while lesser men were handed the wheel. And I waited. Like a good dog under the table, I waited.”<br><br>“They called me a loser. They laughed at me in ‘60. They tried to bury me in ‘68. And now, now they’ve done it again! Do you think this is fair? This? This? You think this is democracy? You think this is a choice? They gave you another goddamn Kennedy, dressed like a widow, like a child pretending to be a man, and told you to eat up. You pigs.”<br><br>There was a gasp. Involuntary, one that sucked all the air out of the room. <br><br>“Pigs at a trough. You gobbled it down like slop. You want a goddamn prince, not a president. You want the illusion of goodness more than the fact of strength. You want a bedtime story.”<br><br>“I built this party. I gave it teeth. I gave it fists. I kept it alive in the wilderness while the rest of you were bitching about columns. I gave you the fight! And now, when we were this close, this close, you hand it to a man who’s never fought for anything in his life. You want to know why you’re all smiling? Because you don’t understand what you’ve done. Because you still believe the world is fair. It’s not! And it never was!”<br><br>He hit the podium. People flinched.<br><br>“I won this. I did. You don’t lose after what I did. You don’t lose when you fight like I did. You don’t lose like this. That’s now how this works. That’s not—”<br><br>He stopped. His mouth hung open. He suddenly looked very small. Then his voice dropped to a watery rasp.<br><br>“That’s not what this was supposed to be.”<br><br>A beat of silence. Then another. Then he fired up again.<br><br>“They stole it from me. And you—you people—you helped them. You laughed. On the floor, on the news, the monitors—you laughed. You were all in on it. All of you! You were—”"
-            
+            EndingCandFirstSection = "It was well past Midnight, yet Richard Nixon was nowhere to be seen. In fact, few outside his immediate inner-circle had seen the former vice president since early returns began rolling into Republican headquarters a few hours ago. It was obvious enough why.<br><br>Yet again, fate hadn’t sided with Dick Nixon. Morton had to feel terrible for the man, as much as the nominee had openly yearned for another chance at Kennedy, it had been Morton’s failure to recruit a <i>proper</i> candidate, his removal as GOP chair, that forced Nixon into this situation. It was a pity for them all.<br><br>Sitting his empty wine glass on the table, Morton stood up with a sigh, looking over at Bob Dole. “It’s a shame, friend, but I should be getting home. I doubt Mr. Nixon will be giving a statement any time tonight, and the mood is simply dour.” He nodded, eliciting a weak shrug from Dole.<br><br>“Yes, hopefully you’re right. I only got to talk to him for a minute before I got back to the table, but, uh, I offered to give a short speech to close out the party so he can get back home for the night. Dick said he’d think about it.” The Senator from Kansas took Morton’s extended hand before the former RNC chair turned, walking away from the sinking ship.<br><br>And then he stopped at the sound of sudden and loud cheers from other guests.<br><br>“Yes. Yes. Thank you.” Richard Nixon said, sweat rolling down his forehead as he gripped the podium. “It was ah, um… It wasn’t a very long race, with everything considered. I had the misfortune, or perhaps <i>fortune</i>, of entering this thing as late as I did.” <br><br>He broke out into a weak grin. <br><br>“I know that many of the folks in this room were rooting hard for us, and they put in some good work. And, of course, I know that many more were hoping for this result. Yes. My old friends in the media, <i>aha</i>… but even some far closer—in our own party—may have wanted me to lose for their own pursuits. I suppose I can’t be too mad.” <br><br>After half a second of silence, with the former vice president mostly keeping his head down as the crowd whispered, Nixon shot back up, launching into another tirade.<br><br>“There are a few more things I wish to talk about on the nature of politics… and these campaigns... They are tough to run, Lord knows I understand at least that much at this point. I’m sure our friends there in the back will run their articles about how ‘Tricky Dick’ tried one last time to get the best of that Kennedy boy, and these well meaning fellows in Washington, but that I was thwarted by the forces of good and sensible liberalism.”<br><br>He paused, shaking his head. <br><br>“I very much disagree with that assessment. I always have. When you’re going against someone with the connections <i>he</i> has. Something that goes beyond party politics, you know—financial interests—personal relationships, marriages, it’s almost impossible to fight against. That’s how it was in sixty-eight, and that’s how it was in sixty. They never liked me, but I can only imagine how happy they were when the marching orders came down from their bosses, who got theirs from the White House and <i>that</i> family.” <br><br>Morton looked horrified at the speech, looking to Dole with hope they may be able to stop it, but they too were fixated on the nominee and his rambling. <br><br>“They lied. They called me a madman, a hollow politician, a man who has few beliefs outside being elected to the office. They slandered my name with those same rumors about my tax returns or some other damn crock of shit from over the last fifteen years. And then he went out and called me a crook who was willing to do anything to win. It’s projection.” He wagged his finger.<br><br>“But even after all that, I did the honorable thing—what I’ve always done, even though I shouldn’t have to—and I called <i>President Kennedy</i> a few minutes ago to concede the race—” <br><br><i>Clap… Clap… Clap!</i><br><br>Before he even finished, Morton began applauding along with Dole, Rumsfeld, and the rest of RNC leadership, with the rest of the hall following shortly after. Nixon hardly even noticed, continuing to speak, but nobody could hear him, and the audio devices couldn’t pick up his words. <br><br>Morton kept clapping, though with a newfound frown on his face. At least it wouldn’t be his problem to deal with tomorrow."
+                        
         }
         else if(republican == "yorty"){
             EndingCandFN = "Sam"
@@ -58572,9 +61102,9 @@ endingPicker = (out, totv, aa, quickstats) => {
             
         }
         
-        e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-                Closing</h3><p><span style=\"color:#d6ced6;\">
-                It was Election Night and Rogers Morton found himself in a New York hotel packed with anxious Republicans. For the last two years, these well-monied men and women had told themselves that change was on the horizon. They had told themselves that the last twelve years of liberal hegemony would finally be at an end. It had to be. How much longer would they have to endure this expansion of the national debt? How much longer would they have to watch as the Democrats surrendered their country’s imperial possessions? How much longer would these liberals force integration down their throats?<br><br>The night had started off with such high hopes, with the party mocking the media for overstating Kennedy’s odds. As the night went on, all but a few true believers had accepted the inevitable. Though there were still votes to count and states to call, Kennedy was on track to victory. ${EndingCandFirstSection}<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton waved him off. With the way things were going, he was glad for the distraction.<br><br>“It’s just that, someone’s been calling you all night. I’ve been trying to handle it myself, but the phone’s been ringing off the hook.”<br><br>His feeling of nausea intensified. The damn phone. He could not imagine who was calling him tonight of all nights, but it could not be good.<br><br>“Who is it?”<br><br>The boy shrugged. <br><br>“I couldn’t make it out. Something about the future of the party?”<br><br>Morton let out a petulant groan. With how things were tonight, he could not afford to alienate another person.<br><br>“Alright. Alright. I’ll handle it. Just tell me where the phone is.”<br><br>Together, the pair tried to disentangle themselves from the throngs. They pushed past old women who had long-since stopped waving their miniature American flags. They passed exhausted oil executives and priests. A middle-aged car dealer looked furious, refusing to believe that ${candidatefullname} was on the verge of conceding when there were so many states left to call.<br><br>As they approached the back of the room, the aide pointed to a door. Morton gave a nod of appreciation, opened the door, and hurried inside. <br><br>His first thought upon entering was that the room was too large. Instead of the cramped, wood-paneled and cigarette-smelling room he’d imagined, Morton found himself at the back of what seemed like an enormous auditorium. Rows of seats stretched out before him, each packed with people. Their focus was concentrated on the stage in front of them, at the telephone illuminated by a single spotlight. Rogers stared at it. As it began to ring, he saw himself—or a facsimile of himself—emerge from off-stage and answer it.<br><br>“Sorry,” said the false Morton is a waspish nasal. “This is… You’ve reached the residence of… Oh sorry! Sorry. I’m so sorry!”<br><br>The audience let out a laugh. Morton said nothing. He felt hot and sickly in the darkness. Sweat formed on the back of his neck.<br><br>“Oh, it’s not my fault if people are mad at me! It’s just not a fair world. If it were, I’d be some bit player in Washington and doing something important… like sailing boats on the Chesapeake!”<br><br>More laughter at the impotent tantrum. The other Morton talked and talked. It wasn’t his fault, he pleaded. Other performers appeared on stage and dismissed him as he splayed his enormous body out in supplication. Couldn’t they understand how much he’d sacrificed, he pathetically muttered. He’d given up his dignity, his principles. He’d been willing to destroy his country’s future success. He’d done it all to accommodate them, to get the party over the finish line. Oh why couldn’t anyone—.<br><br>The false Morton tripped over his own telephone wire. Laughter exploded through the room again. Morton felt like he might vomit.<br><br>Was this how people saw him? Was this how they saw Republicans? Had all his humiliations, all his sacrifices been in service of a world that would never like or respect him?<br><br>Yes, thought Morton dismally. It was never about being liked. That had been the trap, the illusion. He’d spent years imagining that dignity and sacrifice might one day be rewarded, but that wasn’t what history remembered. It remembered victory and he had failed to deliver. <br><br>He was a joke without a punchline. He was will without power. This entire period, the last four years of his life, would be swallowed up and remembered only as a vehicle for Kennedy’s story. He was Bobby’s comic relief. If Republicans eventually clawed their way back to relevance, it would have to be under the terms Kennedy and his ilk dictated. <br><br>And he wouldn’t be a part of that.<br><br>As laughter crackled through the theatre, Morton turned toward the door and stepped through the threshold once more. He was once again back in New York. The candidate was finishing his concession speech. The crowd in the hotel was beginning to retreat back to their rooms.<br><br>“Is everything all right, sir?” <br><br>Morton looked down and saw the anxious aide who had first grabbed him. He gave the boy a forced smile.<br><br>“As alright as it will ever be.”</p>`)
+        e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+                Closing</span></h3><p class="ws-body">
+                It was Election Night and Rogers Morton found himself in a New York hotel packed with anxious Republicans. For the last two years, these well-monied men and women had told themselves that change was on the horizon. They had told themselves that the last twelve years of liberal hegemony would finally be at an end. It had to be. How much longer would they have to endure this expansion of the national debt? How much longer would they have to watch as the Democrats surrendered their country’s imperial possessions? How much longer would these liberals force integration down their throats?<br><br>The night had started off with such high hopes, with the party mocking the media for overstating Kennedy’s odds. As the night went on, all but a few true believers had accepted the inevitable. Though there were still votes to count and states to call, Kennedy was on track to victory. ${EndingCandFirstSection}<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton waved him off. With the way things were going, he was glad for the distraction.<br><br>“It’s just that, someone’s been calling you all night. I’ve been trying to handle it myself, but the phone’s been ringing off the hook.”<br><br>His feeling of nausea intensified. The damn phone. He could not imagine who was calling him tonight of all nights, but it could not be good.<br><br>“Who is it?”<br><br>The boy shrugged. <br><br>“I couldn’t make it out. Something about the future of the party?”<br><br>Morton let out a petulant groan. With how things were tonight, he could not afford to alienate another person.<br><br>“Alright. Alright. I’ll handle it. Just tell me where the phone is.”<br><br>Together, the pair tried to disentangle themselves from the throngs. They pushed past old women who had long-since stopped waving their miniature American flags. They passed exhausted oil executives and priests. A middle-aged car dealer looked furious, refusing to believe that ${candidatefullname} was on the verge of conceding when there were so many states left to call.<br><br>As they approached the back of the room, the aide pointed to a door. Morton gave a nod of appreciation, opened the door, and hurried inside. <br><br>His first thought upon entering was that the room was too large. Instead of the cramped, wood-paneled and cigarette-smelling room he’d imagined, Morton found himself at the back of what seemed like an enormous auditorium. Rows of seats stretched out before him, each packed with people. Their focus was concentrated on the stage in front of them, at the telephone illuminated by a single spotlight. Rogers stared at it. As it began to ring, he saw himself—or a facsimile of himself—emerge from off-stage and answer it.<br><br>“Sorry,” said the false Morton is a waspish nasal. “This is… You’ve reached the residence of… Oh sorry! Sorry. I’m so sorry!”<br><br>The audience let out a laugh. Morton said nothing. He felt hot and sickly in the darkness. Sweat formed on the back of his neck.<br><br>“Oh, it’s not my fault if people are mad at me! It’s just not a fair world. If it were, I’d be some bit player in Washington and doing something important… like sailing boats on the Chesapeake!”<br><br>More laughter at the impotent tantrum. The other Morton talked and talked. It wasn’t his fault, he pleaded. Other performers appeared on stage and dismissed him as he splayed his enormous body out in supplication. Couldn’t they understand how much he’d sacrificed, he pathetically muttered. He’d given up his dignity, his principles. He’d been willing to destroy his country’s future success. He’d done it all to accommodate them, to get the party over the finish line. Oh why couldn’t anyone—.<br><br>The false Morton tripped over his own telephone wire. Laughter exploded through the room again. Morton felt like he might vomit.<br><br>Was this how people saw him? Was this how they saw Republicans? Had all his humiliations, all his sacrifices been in service of a world that would never like or respect him?<br><br>Yes, thought Morton dismally. It was never about being liked. That had been the trap, the illusion. He’d spent years imagining that dignity and sacrifice might one day be rewarded, but that wasn’t what history remembered. It remembered victory and he had failed to deliver. <br><br>He was a joke without a punchline. He was will without power. This entire period, the last four years of his life, would be swallowed up and remembered only as a vehicle for Kennedy’s story. He was Bobby’s comic relief. If Republicans eventually clawed their way back to relevance, it would have to be under the terms Kennedy and his ilk dictated. <br><br>And he wouldn’t be a part of that.<br><br>As laughter crackled through the theatre, Morton turned toward the door and stepped through the threshold once more. He was once again back in New York. The candidate was finishing his concession speech. The crowd in the hotel was beginning to retreat back to their rooms.<br><br>“Is everything all right, sir?” <br><br>Morton looked down and saw the anxious aide who had first grabbed him. He gave the boy a forced smile.<br><br>“As alright as it will ever be.”</p></div></div>`)
         e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/7din0FG.png'})])
         if (songChange != 1) {
             if(vpLeadsTicket == 1){
@@ -58702,9 +61232,88 @@ endingPicker = (out, totv, aa, quickstats) => {
         }
     }
     else if (quickstats[0] <= 160) { // Rep Landslide Loss
-        e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-                Endgame</h3><p><span style=\"color:#d6ced6;\">
-                It wasn’t even 8:00 when states began to be called. Not a toss-up. Not a maybe. A swift, brutal Democratic cull. There was no music. No cheering. Morton stood by the curtain, one hand resting against the wall. The paint felt cold. He didn’t wait for the full returns. There was no need. It would just make him sick.<br><br>He made it halfway down the hallway before stopping. Just ahead, a small black door. No sign. He could hear the laughter inside, muffled, but no less sharp for it. The rising swell of it. <br><br>Morton stared at the door for a long time. He reached for the handle.<br><br>Then he let his hand drop.<br><br>No. Not tonight.<br><br>Not like this.<br><br>He slipped out the service exit.<br><br>The air outside hit him like a wave. Damp. Cold. Smelling of rot and October. The lot was empty except for his car. He got in and started driving. No motorcade. No aides. No calls. No plan.<br><br>Presqu’isle.<br><br>Home.<br><br>He didn’t remember most of the drive. Only the spotlight near the marina, blinking yellow at no one. And the gate to his farm that had his name on it.. Someone had written SORRY across it in marker.<br><br>The farmhouse windows were dark when he arrived. The gate dragged.<br><br>Down at the dock, the ropes had frayed. But his boat was still there, clinging to her moorings like an old dog waiting to be let in.<br><br>He climbed aboard slowly. The deck gave beneath him. A soft groan.<br><br>The engine turned once, then again. Stalled.<br><br>He waited. Tried again.<br><br>It sputtered.<br><br>A cough of diesel. A tired shudder.<br><br>He cut it.<br><br>Let the water take him.<br><br>The tide was going out.<br><br>Good.<br><br>He sat at the helm, not steering, not watching. Just listening. The lapping of the water. The loose clatter of the rigging. The soft wind.<br><br>He didn’t cry. He didn’t rage.<br><br>It was done.<br><br>The campaign. The party. The cause. The version of America he’d held together with splinters and apologies and negotiations. Gone. Swept under the tidal wave of something newer, crueler, meaner.<br><br>He had been the adult in the room. And the room had burned.<br><br>But it was over now.<br><br>He leaned back. Let the wind through his hair.<br><br>The boat moved slowly, aimlessly, into the bay. Above him, the stars began to appear. Not in triumph. Not in message. Just… there.<br><br>And that was fine.<br><br>He had no legacy to protect. No voice left to raise. No reputation to rescue.<br><br>He had no one to answer to now.<br><br>The water folded around the hull with the gentleness of a hand on his shoulder.<br><br>He closed his eyes.<br><br>The future was his.</p>`)    
+        if(vpLeadsTicket == 1){
+            if(candidatefullname == "Chuck Percy"){
+                EndingCandFN = "Chuck"
+                EndingCandLN = "Percy"
+            }
+            else if(candidatefullname == "Jim Rhodes"){
+                EndingCandFN = "Jim"
+                EndingCandLN = "Rhodes"
+            }
+            else if(candidatefullname == "John Lindsay"){
+                EndingCandFN = "John"
+                EndingCandLN = "Lindsay"
+            }
+            else if(candidatefullname == "Caspar Weinberger"){
+                EndingCandFN = "Caspar"
+                EndingCandLN = "Weinberger"
+            }
+            else if(candidatefullname == "George Bush"){
+                EndingCandFN = "George"
+                EndingCandLN = "Bush"
+            }
+            else if(candidatefullname == "Bob Dole"){
+                EndingCandFN = "Bob"
+                EndingCandLN = "Dole"
+            }
+            
+            EndingCandFirstSection = "“I want to thank you all for trying,” said the nominee. There was no pretension in his voice, no political delicacy. He spoke in a calm and direct manner.<br><br>“The events of the last few months have been historic for many reasons. You were failed tonight not because of anything you did, but because of events beyond your control. We understand that the results are still being tallied up and down the ballot, but given current trends, I think it is clear that—at least at the top of the ticket—events are not moving in our favor.”<br><br>“There will be other elections. I and my running mate, Mr. Nixon, have already begun speaking with party officials to look at serious reforms that might ensure improved candidate vetting and—.”"
+            EndingCandLastSection = ""
+            }
+        else if(republican == "rockefeller"){
+            EndingCandFN = "Nelson"
+            EndingCandLN = "Rockefeller"
+            EndingCandFirstSection = "“I suppose you were all correct,” said Nelson Rockefeller. <br><br>His eyes and voice betrayed no emotion. It was like he had made himself a corpse, eyes drawn tightly, hair perfectly coiffed. If he could not control the world he could control his body. The party’s attendees would’ve delighted in his humiliation, if it wasn’t theirs too. <br><br>“This whole time I have felt it. That you didn’t believe in me. I know you all hesitated when you pulled that lever. That there was something about me that I could never excise which made me wholly objectionable to your very core. Well I suppose everyone felt that way so, fair enough. I guess I never should have even tried.” His cheeks briefly betrayed emotion. Was he going to cry?<br><br>Morton was aware he should try to stop this debacle, but the courage to do anything that might put him anywhere near a camera had long-since abandoned him. He merely slumped over the bar and covered his face.<br><br>“I’m sorry that I had the gall to believe that I could make this country a better place. I promise that I won’t bother anymore. I’m going to go away now, just like you all begged me to for the last twelve years. For my own humiliation I wished I’d listened. You’re all finally going to get what you’ve always wanted. I’ll be–”"
+            EndingCandLastSection = ""
+            }
+        else if(republican == "percy"){
+            EndingCandFN = "Chuck"
+            EndingCandLN = "Percy"
+            EndingCandFirstSection = "“I am uh, I am sorry to all those who supported me for so long through this fight,” murmured Chuck Percy.<br><br>Percy, once a titanic figure, suddenly looked so small. His giant frame was crumpled under the weight of the world and all that was left was a tiny little man, another Republican loser. Attendees at the Election Night Party avoided his gaze, for in his eyes they saw themselves.<br><br>“I know that everybody here poured their hearts into this effort for the last year, because you all believed in something greater than yourselves. And for that, I really am thankful. I cannot express my gratitude enough. But tonight I, I don’t know.” A tear welled up in his eye, and Percy briefly cut himself off. He choked the words out. “I just don’t know what we have to do.”<br><br>Morton was aware he should try to stop this debacle, but the courage to do anything that might put him anywhere near a camera had long-since abandoned him. He merely slumped over the bar and covered his face.<br><br>“I mean is it really that crazy? To say that we should have a limited government which gives everyone an equal chance to get a leg up without giving them a handout? Isn't that just common sense? It’s how I was raised. It’s how we all were raised. What the hell happened to the American people that they can’t get that idea into their heads. Is it, are we wrong? Was something wrong with us? I just don’t understand it, I don’t, I–”"
+            EndingCandLastSection = ""        
+        }
+        else if(republican == "goldwater"){
+            EndingCandFN = "Barry"
+            EndingCandLN = "Goldwater"
+            EndingCandFirstSection = "“In 1964, I made the decision to hold off on acknowledging the results of the Election until the morning after. I did this not just to understand the total but the spread of it and what it might portend.”<br><br>Barry Goldwater was reading off a set of papers in front of the lectern. He did not look at the dismal crowd but instead focused intently downward.<br><br>“Given innovations that have been made in vote tabulation over the past eight years, I think it is possible to identify what current trends indicate. I wish to now deliver to you the full contents of a wire I sent to the president a few moments ago.”<br><br>Goldwater cleared his throat. The noise punctured the heavy atmosphere like a bullet.<br><br>“President Robert F. Kennedy, congratulations on your victory. I recognize with humility that you have made yourself the choice of a majority of Americans and hope to work with you to achieve a growing and better America—a place where dignity triumphs and serious questions about our tax burden, our national debt, our international standing, and other issues may be satisfactorily resolved.” The candidate continued to look downward. “The scourge of international communism remains our number one obstacle and I hope all Americans will join with you in fighting this scourge.”<br><br>Goldwater looked pale and corpse-like beneath the lights. It seemed to take him all his effort to read out the next few lines in his concession speech.<br><br>“I hold in my heart no bitterness. In this, the greatest democracy in the world, I am pleased to see such a clear expression of democratic will. President Kennedy has done a tremendous job in this contest and I do not begrudge him any conduct—.”<br><br>Rogers couldn’t take it. He staggered upward while the room of desolate Republicans remained focused on their losing nominee. He pushed his way past faceless waiters and the idiotic props of a dying party and toward a fire door labeled EXIT. He pushed hard against it, expecting cold night air against his face."    
+            EndingCandLastSection = ""        
+        }
+        else if(republican == "lindsay"){
+            EndingCandFN = "John"
+            EndingCandLN = "Lindsay"
+            EndingCandFirstSection = "“I just don’t know what happened,” gasped John Lindsay. <br><br>His perfectly coiffed hair was a messy mop, and his normally tight suit looked sudednly ill-fitting. The lines along his forehead were suddenly visible, as if there was a new light upon them revealing something everyone had missed. All the attendees at the party could suddenly see the weight of John’s age.<br><br>“I just, I thought I was giving them what they all wanted, right? I mean we were going to make, this was going to be fun. We were going to have fun! Right? I mean after all the handwringing Hamlety bullshit we were going to have a country where everyone could relax and after a long day’s work have a good time! Isn’t that what they wanted? Wasn’t it? Was I wrong?”<br><br>Morton was aware he should try to stop this debacle, but the courage to do anything that might put him anywhere near a camera had long-since abandoned him. He merely slumped over the bar and covered his face.<br><br>“I’m sorry I just, I don’t know! I don’t know what people want! I just don’t get it! Why–why would they choose him? Why? My goodness, I don’t….” He grew silent for a moment. “All I wanted was to live in a country that worked again. Y’know, the way we always thought it would when we were younger. Does anybody know when all of that changed? When everyone got so—.”"     
+            EndingCandLastSection = ""       
+        }
+        else if(republican == "agnew"){
+            EndingCandFN = "Ted"
+            EndingCandLN = "Agnew"
+            EndingCandFirstSection = "“Well well well, Bobby,” Agnew sneered, staring directly into the camera. He didn’t look human anymore. His rough skin was dry, and he was licking his lips slowly, revealing sharp, canine jaws. <br><br>“I know you’re watching.”<br><br>The audience was quiet. Morton felt oh so afraid.<br><br>“I bet you’re really fuckin’ happy right about now aren’t you,” Agnew said. “You got one over us. You and all your little friends in the Chicago graveyards pulled it off again. Ha, ha, ha. Congratulations. This has been a momentous victory for you and your cause. You should be so proud of the transformative change you are about to usher in. Congratulations on earning the popular support of the people, and I hope you serve as a uniter.”<br><br>A draft came in through the window, and it felt so cold, but Ted didn’t seem to notice. <br><br>“Fucking bullshit!” Was he drinking? No. No he wasn’t. That somehow made Morton feel worse. “I knew that you did it again. I knew you were going to the whole time! Fake poll after fake poll saying we were down, and all the dirty fuckin’ tricks, and pulling out this, this, I mean attacking my family. What a joke.”<br><br>“You’re not going to get away with this! I’m gonna stop you! I will! Our lawyers, and our, our, we’re going to figure this out! We know you cheated! You cheated us in 68 and you cheated us again and you think you can just get away with it! It’s not, it’s not true! You can’t, you can’t…” he trailed off. It was like he’d suddenly stopped believing what he was saying. He fell quiet."     
+            EndingCandLastSection = ""       
+        }
+        else if(republican == "reagan"){
+            EndingCandFN = "Ronald"
+            EndingCandLN = "Reagan"
+            EndingCandFirstSection = "“Well, heh, looks like I flubbed my lines,” said Reagan as he took the stage.<br><br>His stage makeup was heavier than ever – the man looked practically bronze. It was as if he hoped to paint over the rigor mortis that was already setting into his body, like that could distract from his dying party. Nancy stood beside him, and while she was forcing a smile, Morton could see her lupine teeth poking through.  <br><br>“I know that uh, this picture didn’t quite turn out the way we wanted it to. Certainly umm, we’re not gonna get an Academy Award for it. But y’know, I think we can turn to history, on a night like this, to comfort ourselves. Y’know, George Washington didn’t do everything right first, and neither did Mr. Griffith. But ultimately, heh, I think we’d all agree they both contributed a lot to the human race.”<br><br>Morton was aware he should try to stop this debacle, but the courage to do anything that might put him anywhere near a camera had long-since abandoned him. He merely slumped over the bar and covered his face.<br><br>“I think that, if we all want to think about what to do next, well, we shouldn’t be doing any finger blaming or infighting. Let’s remember y’know the 11th Commandment on a night like tonight. Thou shalt not speak ill of a fellow Republican. No, I think we should remember the words of the Founders. Thomas Jefferson in his great wisdom once said that his reading of history convinced him that most bad government resulted from too much government. We oughta keep that in mind as–”"    
+            EndingCandLastSection = ""        
+        }
+        else if(republican == "nixon"){
+            EndingCandFN = "Richard"
+            EndingCandLN = "Nixon"
+            EndingCandFirstSection = "“Jesus Christ,” Nixon slurred as he walked onto the stage. Morton was horrified. The man was piss-drunk.<br><br>“What the hell did I ever do to you people to make me go through this?” The words fell out of Nixon’s mouth. He was alone, at least at first, but Morton could see Pat emerge from the curtains, desperately trying to wave Dick back into the green room, the mascara running down her face. He wanted to stop it but his muscles refused to move, forcing himself to watch the disaster he orchestrated.<br><br>“I just got off the phone with Kennedy. I conceded to him, again. What’s that, the third time?” Nixon sneered. “It’s nights like this I, I just hate my father. I do. I’m a sick poor bastard for it but I really do. I hate him because he, he, he didn’t raise quitters. He never did. Even when Harold was sick and dying, coughing up blood and all, he always told him, ‘Harold, just keep at it. You’l get better.’ Well Christ that wasn’t goddamn true at all. I hate that goddamned liar with all my heart. I know it’s wrong but I do.”<br><br>Tears welled up in his eyes. “I grew up with this fairy tale that the man in the arena, who put himself out there, tried to accomplish something, I thought he’d always be rewarded. A kid from Whittier who doesn’t go to the nice schools or get the great opportunities, who gets denied by the Franklins and starts the Orthogonians, that he can do great things. But I guess that was just all a goddamn dream. So congratulations Bobby! You and all your friends at Harvard won! Your sob story has a happy ending! I hope you know that you are the exact kind of poor vulnerable indigent useless guy who needs help in this country, and I hope this victory has given you some great comfort in that. Chrissakes I–”"   
+            EndingCandLastSection = ""        
+        }
+        else if(republican == "yorty"){
+            EndingCandFN = "Sam"
+            EndingCandLN = "Yorty"
+            EndingCandFirstSection = ""
+            EndingCandLastSection = ""
+        }
+
+        e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+                Endgame</span></h3><p class="ws-body">
+                Election night at the Waldorf-Astoria in New York was a dismal affair. For the Republicans dotting the ballroom floor, the question was not whether they would throw out Bobby Kennedy but whether they could keep it close.<br><br>“The fundamentals are on our side,” Rogers Morton overheard one prim donor say to her husband as they approached the open bar. “If it weren’t for the awful, awful leadership, we’d be—.”<br><br>The woman stopped abruptly, noticing the looming figure of Morton. The party chairman gave a bashful wave. The woman grabbed her husband by the arm, turned around, and stalked off in the opposite direction. Morton deflated.<br><br>How had he misread the moment so badly? How had he been so out of touch with the party’s needs? Party aides and donors were scattered across the floor, either avoiding him or glaring. Newspaper men were writing long, pretentious pieces mocking his inadequacy. <br><br>This was a world-historic failure. Abysmal. Catastrophic. Every new report over the wire made him feel like his skin was on fire. Bobby was winning state after state. Democrats were picking up improbable seats up and down the ticket. It was hell, but the night was still young—and he could see the party’s nominee approaching the stage haphazardly set up in the hotel’s ballroom. It was only 8:00 PM.<br><br>${EndingCandFirstSection}<br><br>Rogers couldn’t take it. He staggered upward while the room of desolate Republicans remained focused on their losing nominee. He pushed his way past faceless waiters and the idiotic props of a dying party and toward a fire door labeled EXIT. He pushed hard against it, expecting cold night air against his face. <br><br>Instead, he felt something warm and musty. An old and aging theatre, packed to the brim, while ushers leaned casually against the back walls. No one seemed to see him. Their attention was too focused on the stage where there was a phone ringing. Morton watched, stupefied, as he saw himself—or a facsimile of himself—emerge from stage left and pick it up.<br><br>“Ohhhhh, ohhhhh, Mr. Nominee, oohhhh, I’m so sorry!” said the actor in a shrill, girlish voice. The auditorium cackled. “Oooohh, we were supposed to win this one! It was supposed to be our year! And I was so close to taking my boat out too!”<br><br>The false Morton moved around his own desk, rapidly wrapping it in the telephone chord. It was theatrical, vaudevillian. Morton could not look away.<br><br>“But it’s not a fair world! It’s not a fair world! It’s not my fault! It’s not myyyyy…”<br><br>There was a sudden swell of music and Morton became aware that he was about to see himself burst into some kind of cheap song that would get the audiences rolling in their seats. What he was witnessing now was worse than the contempt of his partymen the Waldorf-Astoria. It was an echo of his failures across history, a reduction of his good-faith efforts into a cheap joke. He wasn’t even the clown in the center of this circus. He was the punchline. <br><br>Somewhere, he was sure, stood Robert Kennedy in the shadows, waiting for a cue to walk on stage and accept his laurels. Seeing that would be one humiliation too many.<br><br>Morton turned on his heel and fled back through the doors. He found himself once again back in the ballroom of his New York hotel. The candidate was finishing his concession speech. The crowd in the hotel was beginning to retreat away.<br><br>He did not wait for anyone to notice him. Instead, Rogers Morton strode purposefully back towards the bar and tried to vanish among the other, historically insignificant men drowning their sorrows.
+                </p></div></div>`)    
         e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/1RvN8GV.png'})])
         if (songChange != 1) {
             const endingSongs = new Playlist();
@@ -58731,9 +61340,9 @@ endingPickerCONT = () => {
     e.pages = []
     e.header = "";
     e.executable = []
-    e.pages.push(`<div style=\"background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;\"><h3><span style=\"color:#d6ced6;\">
-        Follies</h3><p><span style=\"color:#d6ced6;\">
-        It was Election Night and Rogers Morton found himself in a New York hotel packed with angry and confused Republicans. For the last two years, these well-monied men and women had tried to convince themselves that victory in ‘72 would be a surefire thing. They tried to force confidence as press reported on the threat of third party challengers. They had willfully ignored polls warning of close results in key states, of the possibility of historic calamity, of being denied a final, thrilling victory over decadent liberalism.<br><br>Now they were facing the consequences. <br><br>Morton stared bleary-eyed at an empty stage as reporters around him talked into their cameras. They had long-since stopped giving lip service to the two parties, speculating about turn-out in Republican and Democratic strongholds. Now, they talked about the election coming to a “cataclysmic conclusion”, the one Americans had narrowly avoided in 1968. They were careening toward a contingent presidential election, the first since 1824.<br><br>${EndingCandFirstSection}<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton said nothing. He willed himself not to pre-emptively imagine what new emergency could possibly be transpring.<br><br>“It’s just that, someone’s been calling you all night. I’ve been trying to handle it myself, but the phone’s been ringing off the hook.”<br><br>It would be one of the kooks trying to come up with a deal, something to avoid the contingent, he realized. They could sway delegates before they met in December or maybe win over some congressmen for January, but they would want concessions. The thought of it made his stomach lurch.<br><br>“Who is it?” He asked.<br><br>“I- couldn’t make it out. Something about the future of the party?”<br><br>Morton stared at the boy more intently. Why was he hiring people who could not take a message? Still, he forced himself to be polite. He could not afford to alienate another person.<br><br>“Alright. Alright. I’ll handle it. Just tell me where the phone is.”<br><br>Together, the pair tried to disentangle themselves from the throngs. They pushed past old women debating with one another about the constitution they held so dear. They passed furious oil executives, trying to comprehend what was happening. A middle-aged car dealer nodded vigorously as he listened to ${candidatefullname}, as if he were the only man who could make sense of this crisis. <br><br>As they approached the back of the room, the aide pointed to a door. Morton gave a nod of appreciation, opened the door, and hurried inside. <br><br>His first thought upon entering was that the room was too large. Instead of the cramped, wood-paneled and cigarette-smelling room he’d imagined, Morton found himself at the back of what seemed like an enormous auditorium. Rows of seats stretched out before him, each packed with people. Their focus was concentrated on the stage in front of them, at the telephone illuminated by a single spotlight. Rogers stared at it. As it began to ring, he saw himself—or a facsimile of himself—emerge from off-stage and answer it.<br><br>“Hello,” said the false Morton is a waspish nasal. “Oh, a contingent? Oh my goodness, my golly! How dreadful.”<br><br>The audience let out a laugh. Morton said nothing. He felt confused, alienated. His brain was struggling to process what he was seeing.<br><br>“No, no… It’s fine. I just had plans to yacht. Could we perhaps plan the constitutional crisis for next weekend?”<br><br>More laughter as the other Morton nattered endlessly. Oh, it was just awful that this election had reached such a conclusion after all his efforts. Hadn’t he done everything to try to avoid this outcome? Hadn’t he played into every stereotype people had about the party? He’d given up his dignity and his principles. He’d been willing to destroy his country’s success. He’d grown the party as large as he could, tried to accommodate as many awful people as he could. Oh why was he—.<br><br>The false Morton tripped over his own telephone wire. Laughter exploded through the room again. <br><br>Morton felt something strange as he watched. He was not anxious. He was not nervous. He felt unusually calm. This man on stage—this creature—had forced matters into perspective. Maybe people did see him as a clown, a fool, an easily manipulated cretin. Maybe all of that was true. Still, it didn’t matter.<br><br><i>I am willing to be the joke,</i> he thought to himself. The sensation was pure. Crystalline. <i>If that’s what will get people to like me and be on my side, I’ll be the comic relief. I don’t care.</i><br><br>What mattered wasn’t whether you were the butt of the joke or the one telling it, what mattered was getting the crowd on your side, getting them to laugh. History could condemn you as a monster or a fool, but none of that mattered in the short term. If you could just wriggle your way into power, you could set the terms yourself. You could make yourself as big or small as you want.<br><br>As laughter crackled again through the theatre, Morton turned toward the door and stepped through the threshold once more. He was once again back in New York. The candidate was finishing his speech. The crowd in the hotel talked among themselves about the strange futures that might unfold.<br><br>“Is everything all right, sir?” <br><br>Morton looked down and saw the anxious aide who had first grabbed him. He gave the boy a smile.<br><br>“No, but when has that stopped us before? Let’s get to work.”</p>`)
+    e.pages.push(`<div class="ending-slide-2"><div class="ws-block"><h3 class="ws-title"><span class="ws-sq" aria-hidden="true"></span><span class="ws-t">
+        Follies</span></h3><p class="ws-body">
+        It was Election Night and Rogers Morton found himself in a New York hotel packed with angry and confused Republicans. For the last two years, these well-monied men and women had tried to convince themselves that victory in ‘72 would be a surefire thing. They tried to force confidence as press reported on the threat of third party challengers. They had willfully ignored polls warning of close results in key states, of the possibility of historic calamity, of being denied a final, thrilling victory over decadent liberalism.<br><br>Now they were facing the consequences. <br><br>Morton stared bleary-eyed at an empty stage as reporters around him talked into their cameras. They had long-since stopped giving lip service to the two parties, speculating about turn-out in Republican and Democratic strongholds. Now, they talked about the election coming to a “cataclysmic conclusion”, the one Americans had narrowly avoided in 1968. They were careening toward a contingent presidential election, the first since 1824.<br><br>${EndingCandFirstSection}<br><br>There was a sharp tug on his sleeve. Rogers Morton looked down to see one of aides, pimply-faced, wearing a dress shirt too large for him. He stared at the boy. The boy cleared his throat expectantly. Morton, realizing what was happening, gave an apologetic “Oh!” and folded his enormous body to try and reach the aide’s level. Still, the child had to stand on his tip-toes to reach Morton’s ear.<br><br>“Sir, I’m so sorry to bother…”<br><br>Morton said nothing. He willed himself not to pre-emptively imagine what new emergency could possibly be transpring.<br><br>“It’s just that, someone’s been calling you all night. I’ve been trying to handle it myself, but the phone’s been ringing off the hook.”<br><br>It would be one of the kooks trying to come up with a deal, something to avoid the contingent, he realized. They could sway delegates before they met in December or maybe win over some congressmen for January, but they would want concessions. The thought of it made his stomach lurch.<br><br>“Who is it?” He asked.<br><br>“I- couldn’t make it out. Something about the future of the party?”<br><br>Morton stared at the boy more intently. Why was he hiring people who could not take a message? Still, he forced himself to be polite. He could not afford to alienate another person.<br><br>“Alright. Alright. I’ll handle it. Just tell me where the phone is.”<br><br>Together, the pair tried to disentangle themselves from the throngs. They pushed past old women debating with one another about the constitution they held so dear. They passed furious oil executives, trying to comprehend what was happening. A middle-aged car dealer nodded vigorously as he listened to ${candidatefullname}, as if he were the only man who could make sense of this crisis. <br><br>As they approached the back of the room, the aide pointed to a door. Morton gave a nod of appreciation, opened the door, and hurried inside. <br><br>His first thought upon entering was that the room was too large. Instead of the cramped, wood-paneled and cigarette-smelling room he’d imagined, Morton found himself at the back of what seemed like an enormous auditorium. Rows of seats stretched out before him, each packed with people. Their focus was concentrated on the stage in front of them, at the telephone illuminated by a single spotlight. Rogers stared at it. As it began to ring, he saw himself—or a facsimile of himself—emerge from off-stage and answer it.<br><br>“Hello,” said the false Morton is a waspish nasal. “Oh, a contingent? Oh my goodness, my golly! How dreadful.”<br><br>The audience let out a laugh. Morton said nothing. He felt confused, alienated. His brain was struggling to process what he was seeing.<br><br>“No, no… It’s fine. I just had plans to yacht. Could we perhaps plan the constitutional crisis for next weekend?”<br><br>More laughter as the other Morton nattered endlessly. Oh, it was just awful that this election had reached such a conclusion after all his efforts. Hadn’t he done everything to try to avoid this outcome? Hadn’t he played into every stereotype people had about the party? He’d given up his dignity and his principles. He’d been willing to destroy his country’s success. He’d grown the party as large as he could, tried to accommodate as many awful people as he could. Oh why was he—.<br><br>The false Morton tripped over his own telephone wire. Laughter exploded through the room again. <br><br>Morton felt something strange as he watched. He was not anxious. He was not nervous. He felt unusually calm. This man on stage—this creature—had forced matters into perspective. Maybe people did see him as a clown, a fool, an easily manipulated cretin. Maybe all of that was true. Still, it didn’t matter.<br><br><i>I am willing to be the joke,</i> he thought to himself. The sensation was pure. Crystalline. <i>If that’s what will get people to like me and be on my side, I’ll be the comic relief. I don’t care.</i><br><br>What mattered wasn’t whether you were the butt of the joke or the one telling it, what mattered was getting the crowd on your side, getting them to laugh. History could condemn you as a monster or a fool, but none of that mattered in the short term. If you could just wriggle your way into power, you could set the terms yourself. You could make yourself as big or small as you want.<br><br>As laughter crackled again through the theatre, Morton turned toward the door and stepped through the threshold once more. He was once again back in New York. The candidate was finishing his speech. The crowd in the hotel talked among themselves about the strange futures that might unfold.<br><br>“Is everything all right, sir?” <br><br>Morton looked down and saw the anxious aide who had first grabbed him. He gave the boy a smile.<br><br>“No, but when has that stopped us before? Let’s get to work.”</p></div></div>`)
     e.executable.push([0, (() => {e.image = e.image = 'https://i.imgur.com/Jo2As9Y.png'})])
 
     if (CONTINGENT == 1) { // Rep Win -- TIE
@@ -59478,9 +62087,9 @@ function slideTwoSlideThree(){
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/Dgaz4qv.png'})])
         }   
         else if(RFKwon == 1 && e.player_answers.includes(11272) && !(debug)){ // Arresting Nixon Win
-            e.pages.push(`<div style="background: rgba(214, 206, 214, 0.8); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#111111;\">
-                <i style=\"color:#E7131A\">The Atlantic</i> A Nation Rethinks a Villain</h3><p><span style=\"color:#111111;\">
-                <b>By E.L. Hall</b><br>September 1975<br><br>There is something unnerving about reading a man’s thoughts, particularly when those thoughts belong to Richard Nixon. They do not unfold the way one might expect from a politician in disgrace. They are not self-pitying, nor are they self-justifying. They are, instead, restless, unfiled, sprawling across decades like evidence gathered in an abandoned case. Some of them are brilliant. Some are mundane. Some are so odd that one wonders whether they were meant to be read at all. And yet, here they are, bound together in a book that has become a sensation: <i>The Private Notes of Richard Nixon</i>.<br><br>A year ago, his name was an epithet in the similar vein of Burr, Harding, those who sought power but were struck down because they were seen. He was a man who had clawed his way up from nothing, reached for the presidency three times, and had it wrenched from his grasp each time, not by conspiracy or calamity, but by the mundane sin of embezzlement. The case against him was a bureaucratic wreck, millions of dollars of campaign funds moved through personal accounts, a labyrinth of unreported loans, a web of finance so tangled that even seasoned prosecutors struggled to track it. He denied, then delayed, then litigated, until even his closest allies abandoned him. He was found guilty before the judge could issue a final sentence. He lives now in San Clemente, barely leaving his estate, awaiting an appeal that may never come.<br><br>Yet somehow, his writings have made their way into public hands.<br><br>The origins of <i>The Private Notes of Richard Nixon</i> are still a matter of legal dispute, but the basic story is as follows: In the spring of this year, a former aide, some say a ghostwriter, others a secretary, began shopping around a collection of Nixon’s private dictations and handwritten notes to major publishers. Initially, there was little interest. Nixon, after all, was still alive, still litigious, and still, in the eyes of the publishing industry, radioactive. But then the excerpts leaked. A small literary journal printed a handful of passages, the ones about the dog for example. They were reprinted in newspapers. They made the rounds in New York and Washington. Suddenly, the man America had dismissed as a crook and a bore was being reconsidered as something else entirely: fascinating.<br><br>By June, multiple publishing houses were engaged in a quiet but aggressive bidding war for the manuscript. Nixon’s legal team, predictably, threatened to block its release. But the provenance of the documents was murky, many had been dictated to aides, left in files, jotted into government notebooks that technically belonged to no one. And more than a few seemed to have been intentionally discarded, as though Nixon himself had lost track of them, or no longer cared. Ultimately, a deal was struck. The book would be published, and Nixon, facing mounting legal fees and dwindling options, would not contest it.<br><br>They are, like the man himself, impossible to categorize. Some passages are eerily lucid, statesmanlike even. Others spiral into something far more unplaceable. Paranoiac, deeply lonely, almost mystical in their detachment from reality. And some, inexplicably, are charming, as if dictated by an entirely different man.<br><br>The notes, culled from decades of private dictations, scrawled annotations, and half-written letters, span the length of Nixon’s life, but it is the later years that have gripped the public most, his thoughts recorded as he faced trial, the collapse of his empire imminent.<br><br><i><b>September 14, 1973 – San Clemente</b><br>I saw a woman at the grocery store today with a face so familiar I nearly called out to her. Then I realized. She looked like my mother, if my mother had lived a little longer, if she had eaten better, if she had worn jewelry. I followed her for several aisles before realizing she was nobody at all. I left without buying anything.<br><br><b>November 12, 1973 – San Clemente</b><br>The dog understands me. He waits at the door when I come back from my walks. He sighs when I sigh. He knows. People say dogs cannot read human minds but that is a lie.<br><br><b>February 18, 1974 – Sacramento</b><br>Three times. Three times I faced a Kennedy and three times I lost. Jack, I understood. But Bobby? Twice to Bobby? This is a cruel joke. I was smarter. I was more prepared. I had read every book that man never touched. What did he know?<br><br><b>February 19, 1974 – Sacramento (margin note)</b><br>(Perhaps I was never meant to know.)<br><br><b>March 8, 1974 – Sacramento County Courthouse</b><br>Men have survived worse trials than this. Cicero was exiled. Napoleon was humiliated, then crowned again. Christ was crucified. I suspect I am somewhere in that range.<br><br><b>March 9, 1974 – Sacramento County Courthouse (margin note)</b><br>(Delete Christ. Keep Napoleon.)<br><br><b>June 12, 1974 – San Clemente</b><br>I have been watching the seagulls on the beach. It occurs to me that they are the perfect birds. Industrious, resourceful, unliked. No one chooses the seagull, but the seagull persists. One could do worse than to be a seagull.<br><br><b>June 14, 1974 – San Clemente (margin note)</b><br>Perhaps I should have been a seagull.<br><br><b>August 2, 1974 – Sacramento County Courthouse</b><br>There is no history of great men in California. Not real history, not lasting history. This place erases the powerful because it was built for no one. I used to think I would leave my mark here, that I would carve something into the stone. But it is all sand. And when I leave, the wind will take me too.</i><br><br>It is this oscillation between hubris, self-pity, mundane observation, and startling clarity, that has caught the public imagination. The book is less a memoir than a self-diagnosis, written in real time. Even those who despised Nixon cannot deny its pull. He is no longer just a villain. He is something rarer: a man rendered fully, boldly human in his own hand.<br><br>The book’s reception has been more than academic. With the success of <i>Things That Never Were</i> and the new wave of political tragedy dominating the American stage, Nixon, once considered too caustic, too pedestrian for true drama, is suddenly being spoken of in theatrical terms. His life, once a punchline, has been reframed as something grander, sadder, and infinitely more profitable.<br><br>It is only natural that the playwrights are circling. Rumors abound that several major figures, some say Arthur Miller, others whisper Robert Bolt, are considering a Nixonian tragedy for the stage. It is easy to see the appeal. A man who spent his life just outside the gates of history, always a step behind, always reaching, never quite belonging. A man who sees himself as the last guardian of an America that did not want him. A man who, when his moment finally came, could not help but destroy himself.<br><br>Somewhere in the halls of Broadway, someone is drafting monologues for an actor who will stand in low light and pace in clipped, haunted tones. <i>Richard Nixon, the last tragic American</i>.<br><br>There is already speculation about who might play him. Some suggest George C. Scott, others Peter Finch. Some say it must be a younger man, one who can capture the desperation of the earlier years, the raw need to <i>be</i> someone. Perhaps the play will open in Sacramento, at the trial, Nixon looking back, trying to explain. Perhaps it will end in San Clemente, alone, watching the seagulls.<br><br>Nixon will never be absolved. There are still those who remember the rallies, the fraud, the ruined lives. There are still those who will see this book as an indulgence, a rebranding of a man who spent his entire career cutting corners and claiming he was simply misunderstood.<br><br>But history is not in the business of fairness. The villains, eventually, are given their audience. The men who seemed unworthy of tragedy are, one day, reclaimed as tragic. And Richard Nixon, in his final political act, has finally secured a place in the American canon. Not as what he wanted, but as something almost Shakespearean.<br><br>A man forever standing outside the great hall, waiting to be let in.</span></p></div>`)
+            e.pages.push(`
+            <div style="background: rgba(248, 248, 248, 1); color: black; padding: 10px; display: inline-block; border-radius: 5px;"><span style=\"color:#black;\"><html lang="en"><head><meta charset="UTF-8" /><style>body {font-family: Arial, sans-serif;background-color: #fff;color: #222;}.video-container {max-width: 800px;margin: auto;background-color: #f8f8f8;}.video-header {background-color: black;text-align: center;padding: 1px;}.video-header img {max-width: 100%;height: auto;}.video-info {padding: 1px;}.video-info h3 {color: #222;}.channel-info {display: flex;align-items: center;gap: 4px;}.channel-info img {width: 40px;height: 40px;}.subscribe-button {background-color: red;color: white;border: none;padding: 5px 10px;font-size: 12px;cursor: pointer;}.video-stats {border-top: 1px solid #ddd;padding: 10px;display: flex;justify-content: space-between;align-items: center;color: #8B8091;}.comment {display: flex;align-items: flex-start;gap: 10px;max-width: 500px;padding: 10px;}.comment img {width: 40px;height: 40px;}.comment-content {font-size: 0.9em;}.comment-content p {margin: 5px 0;color: #262626;}.comment-content span {color: #2745B6;text-decoration: none;}.comment-footer {display: flex;align-items: center;gap: 8px;font-size: 0.9em;color: #262626;}</style></head><h3><i>The Atlantic</i> | 40 Years Later, How America's Greatest Villain Won</span></h3><div class="video-stats"></div><p>Former Vice President <u>Richard Nixon</u> died in 1990, forgotten by the American public, and living on the dime of foreign backers who he served as an intermediary for them and the nascent bay area tech scene. Yet, there was a time when the former convict was seen as the boogeyman of the nation's 'liberal elite,' and nearly elected President twice. Recently declassified files, however, have painted a haunting image of Nixon's later life, just before he gained clemency.<br><br>At the time, Richard Nixon was that nation's top villain. His battle with the courts over a dodgy tax scheme had landed him in a low-security prison, and his political allies had abandoned him after a historic defeat in last year's election. If anything, they wanted him in jail more than the Kennedy Administration, but the world just couldn't look away.<br><br>First detailed in <u>David Frost</u>'s multi-year project with the vice president, it was noted the 'fight' Nixon once had was fading. In 1975 he was described as 'unstable' and 'touchy' when the conversation approached his political past, almost as if he truly believed that he would leave prison to one day be elected President. Nixon did himself no favors, almost getting the chronicle cancelled with how unpleasant he appeared, unapologetic for his disregard of the law and repeated insistence he had been 'fucked' (a word inspiring controversy of its own) by the White House.<br><br>Today, however, Frost's work takes on new meaning. Notably, a 1977 interview, where Nixon is asked about <u>Robert Kennedy</u>'s recent departure from the White House. Nixon's look appears blank, with Frost having to guide most of the conversation and accidentally leading Nixon to agree Kennedy is a 'great man' of history, which the Vice President seemingly forgets he said minutes later.<br><br>The Frost interviews faded into obscurity, alongside Nixon, who served the remainder of his 5 year sentence in silence. <br><br>Interest has spiked in video recordings of the interviews following a revelation in files declassified as part of the FBI's Civil Liberties Watch Dogs that Nixon underwent "chemical treatment" in 1976 to treat his 'disagreeability', in a way, lobotomizing the prisoner.<br><br>While then-President Robert Kennedy's involvement in the operation is unknown, as just 30% of the document goes unredacted, calls have already begun to rename federal institutes named after the former President for similar violations, with the University of Vermont's dean, <u>Bernard Sanders</u>, removing the President's name from the school's Institute for Governmental Affairs.<br><br>On Broadway, the decade-long run of <i>Things That Never Were</i> had always been one to attract controversy, though it had the excuse of always being buoyed by tourism. The musical, which paints Kennedy as a righteous man forced to do bad for the sake of a greater good, had long made the historians in the audience wince. Yet it was the revelation of the treatment of the musical's villain that finally brought an end to its 6-year stay at the New Amsterdam Theater.  <br><br>Although the statute of limitations has passed, the ACLU has stated its intention to sue the justice department, seeking damages and a full declassification of all related files. Notably, signatories of the case included former Attorney General <u>Ramsey Clark</u>, who in 1981 won a suit against Nixon for mediating illegal contracts between IBM and the Marcos government which utilized labor camps.</p></p></div>
+            `)
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/xYpu50E.png'})])
         } 
         else if(RFKwon == 1 && FAP == 2 && longOrNot == 1 && !(debug)){ // Unruh FAP + Byrd Win
@@ -59504,26 +62113,28 @@ function slideTwoSlideThree(){
         else if(RFKwon == 1 && longOrNot == 0 && !(debug)){ // Generic Long Win
             e.pages.push(`<div style="background: rgba(25, 39, 52, 0.5); color: white;  padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#FFFFFF;\">
                 <u style="text-decoration: underline; text-decoration-color: #1D9BF0;">For You</u></h3><p><span style=\"color:#FFFFFF;\">
-                <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>body {font-family: Arial, sans-serif;background-color: #15202b;color: #e1e8ed;padding: 20px;}.tweet-container {max-width: 600px;margin: auto;background-color: #192734;border: 1px solid #38444d;border-radius: 10px;padding: 15px;position: relative;margin-top: 20px;}.profile {display: flex;align-items: center;}.profile img {border-radius: 50%;width: 48px;height: 48px;margin-right: 10px;}.username {font-weight: bold;}.handle, .timestamp {color: #8899a6;margin-left: 5px;}.tweet-content {margin-top: 10px;margin-bottom: 10px;}.tweet-image img {width: 450px;border-radius: 10px;margin-top: 10px;}.tweet-actions {display: flex;justify-content: space-around;margin-top: 10px;color: #8899a6;}.tweet-actions span {cursor: pointer;}</style></head><body><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/Kt5AiYT.jpeg" alt="Profile Picture"><div><div class="username">Pop Crave<span class="handle">@PopCrave</span></div><div class="timestamp">2h ago</div></div></div><div class="tweet-content"><p><i>Things That Never Were</i> (2024) is facing backlash online following its streaming debut, with viewers criticizing the portrayal of President Robert F. Kennedy as “soft,” “weirdly quiet,” and “nothing like how he actually was.”</p></div><div class="tweet-image"><img src="https://i.imgur.com/QhROFzq.png" alt="Tweet Image"></div><div class="tweet-actions"><span>💬 1.1k</span><span>🔁 18.4k</span><span>❤️ 71.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/Zt7J9Eq.png" alt="Profile Picture"><div><div class="username">Eagle Vision Podcast<span class="handle">@eaglevisionpod</span></div><div class="timestamp">1h ago</div></div></div><div class="tweet-content"><p>NEW EPISODE: Why TTNW Hates Good Presidents<br>→ Did Sandlin tank the movie to humiliate Joe Kennedy ahead of Iowa?<br>→ Special guest: A guy who used to write ads for the Kennedy Institute<br>→ Why did the movie have the President cry in a stairwell?<br>LISTEN NOW | Spotify | LibertyCast | NTS</p></div><div class="tweet-actions"><span>💬 13</span><span>🔁 2.9k</span><span>❤️ 14.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/EetdA6t.png" alt="Profile Picture"><div><div class="username">Still Kenough in 2024!<span class="handle">@bleetken</span></div><div class="timestamp">56m ago</div></div></div><div class="tweet-content"><p>no bc the president cutting RFK's legacy from this movie bc her challenger’s last name is kennedy is soooooo unserious. sandlin presidency been running on girlboss fumes since that joint address and u know it</p></div><div class="tweet-actions"><span>💬 98</span><span>🔁 7.3k</span><span>❤️ 30.1k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/anJo0sY.png" alt="Profile Picture"><div><div class="username">Senator Gerald Long<span class="handle">@SenGeraldLong</span></div><div class="timestamp">3h ago</div></div></div><div class="tweet-content"><p>It is personally distressing to witness the portrayal of Vice President Russell Long in the recently released film Things That Never Were. The depiction is inaccurate, insulting, and wholly disconnected from the record of public service he upheld under President Kennedy. I have contacted the production studio.</p></div><div class="tweet-actions"><span>💬 67</span><span>🔁 4.2k</span><span>❤️ 18.9k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/RLrmxBK.png" alt="Profile Picture"><div><div class="username">ART FIGHT OPEN!!!<span class="handle">@tentpolefailures</span></div><div class="timestamp">19m ago</div></div></div><div class="tweet-content"><p>remember when TTNW was just that weird 70s play about power and now it’s like “what if the president just needed a hug (but we never actually give it to him)”</p></div><div class="tweet-actions"><span>💬 3</span><span>🔁 327</span><span>❤️ 685</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/1gkrsjR.png" alt="Profile Picture"><div><div class="username">Miffys<span class="handle">@Miffys</span></div><div class="timestamp">4h ago</div></div></div><div class="tweet-content"><p>he ended a war and you made him sadgirlwalk in an elevator</p></div><div class="tweet-actions"><span>💬 90</span><span>🔁 4.9k</span><span>❤️ 33.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/ZLSGFCA.png" alt="Profile Picture"><div><div class="username">check pinned<span class="handle">@firstwomanofoutremont</span></div><div class="timestamp">8h ago</div></div></div><div class="tweet-content"><p>lmao if they made LBJ this whiny in a movie half of you would be in my mentions calling it assassination 2.0</p></div><div class="tweet-actions"><span>💬 475</span><span>🔁 900</span><span>❤️ 2.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/XABXsTC.png" alt="Profile Picture"><div><div class="username">Ethelstan<span class="handle">@ttAlwayswillb</span></div><div class="timestamp">20m ago</div></div></div><div class="tweet-content"><p>If JOHN JR was still alive today this version of TTNW would have ended with a lesson on morality and a flag. Instead we get vfx fog and sad flute music while jeremy strong stares into a sink.</p></div><div class="tweet-actions"><span>💬 291</span><span>🔁 501</span><span>❤️ 1.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>ok. i’ve tried not to say anything about the TTNW movie because i didnt want to be that gal. but the way they portrayed president kennedy is actually obscene. (1/???)</p></div><div class="tweet-actions"><span>💬 14</span><span>🔁 2</span><span>❤️ 100</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(2/???) like do people understand this man was PRESIDENT during the MOST INFLUENTIAL POINT of the 20th century? Do they even understand what that means? He stared down the senate majority leader WHO WAS A KLAN MEMBER and held the country together with less than half a working Congress</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 1</span><span>❤️ 16</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(3/???) and the movie’s like “here he is in a hallway, breathing heavy” THAT’S IT. nothing about the civil rights. Nothing about the war.</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 4</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(4/???) and DONT even get me STARTED on the Long stuff. He wasn’t a henpecked aide. He ran the fucking senate. He kept the coalition alive. He stopped the southern senators from staging a revolt. You think he did nothing???</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 2</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(5/???) but nooo. In this movie he coughs “gee i dont know bobby” then disappears for 50 minutes. Sorry who greenlit this?? Who signed off on turning a once-in-a-generation governing team into two nervous men shuffling down stairwells. Who did that.</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(6/???) and dont say its prestige cinema. Because you know what? Sometimes things ACTUALLY HAPPENED. and they DESERVE to be remembered correctly. Not filtered through 2020s mope-core aesthetics where every world leader is a dad who forgot your birthday</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(7/???) this man stood on the steps of union station and said “if justice is convenient, it isnt justice at all” and you replaced that with “do you think they like me?” IN A VOICEOVER???</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">23h ago</div></div></div><div class="tweet-content"><p>(8/???) and yes. I know this is dumb. Yes it's a movie. Yes i know the “vibes are the point”. But this is historical violence. You dont take a man’s most public, most courageous moments and turn them into sad mopey jazz. Its dishonest</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">23h ago</div></div></div><div class="tweet-content"><p>(9/???) they show him CRYING in a bathroom. Not giving his 1975 veto statement. Not hugging that farmer in New Mexico during the price freeze. Just vibes. Just pissing and crying</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">23h ago</div></div></div><div class="tweet-content"><p>(10/???) and im SORRY but yeah im mad. If this was layne collins or truman or literally anyone else, thered be a 6-part miniseries, a library, and 12 new postage stamps but because its RFK its all “eh he was erm… complicated.” HE WASNT. HE WAS RIGHT!!!</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">23h ago</div></div></div><div class="tweet-content"><p>(11/???) again, maybe if more of you actually read American Blood and Civic Grace (Paulsen, 2003) you’d understand why this matters. but i guess that’s not on google giggles so y’all don’t care.</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">23h ago</div></div></div><div class="tweet-content"><p>(12/???) but hey. enjoy your sad little metaphor movie. enjoy your elegy about nothing. enjoy your “vibe-based historiography.” i’ll be over here, watching that grainy clip of RFK in the hurricane zone, sleeves rolled up, telling that woman, “you didn’t deserve this.”</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">23h ago</div></div></div><div class="tweet-content"><p>(13/13) anyway thanks for reading. sorry. i’m gonna go listen to the bootleg inauguration speech again and cry in a parking garage like a normal person.</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 1</span></div></div>	<div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/ouNtcEm.png" alt="Profile Picture"><div><div class="username">Republican Party<span class="handle">@RepublicanPartyUSA</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>Maybe if President Kennedy had spent less time crying in bathrooms and more time defending American values, he wouldn’t need a movie to make people remember him.</p></div><div class="tweet-actions"><span>💬 2</span><span>🔁 4,172</span><span>❤️ 602</span></div></div></body></html></span></p></div>`)
+                <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><style>body {font-family: Arial, sans-serif;background-color: #15202b;color: #e1e8ed;padding: 20px;}.tweet-container {max-width: 600px;margin: auto;background-color: #192734;border: 1px solid #38444d;border-radius: 10px;padding: 15px;position: relative;margin-top: 20px;}.profile {display: flex;align-items: center;}.profile img {border-radius: 50%;width: 48px;height: 48px;margin-right: 10px;}.username {font-weight: bold;}.handle, .timestamp {color: #8899a6;margin-left: 5px;}.tweet-content {margin-top: 10px;margin-bottom: 10px;}.tweet-image img {width: 450px;border-radius: 10px;margin-top: 10px;}.tweet-actions {display: flex;justify-content: space-around;margin-top: 10px;color: #8899a6;}.tweet-actions span {cursor: pointer;}</style></head><body><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/Kt5AiYT.jpeg" alt="Profile Picture"><div><div class="username">Pop Crave<span class="handle">@PopCrave</span></div><div class="timestamp">2h ago</div></div></div><div class="tweet-content"><p><i>Things That Never Were</i> (2024) makes mind numbing breaks with its Broadway counterpart, portraying President Robert F. Kennedy as “soft,” and “weirdly quiet.”<br><br>Read our review: https://t.co/I9mNUFpwIh</p></div><div class="tweet-image"><img src="https://i.imgur.com/QhROFzq.png" alt="Tweet Image"></div><div class="tweet-actions"><span>💬 1.1k</span><span>🔁 18.4k</span><span>❤️ 71.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/Zt7J9Eq.png" alt="Profile Picture"><div><div class="username">Eagle Vision Podcast<span class="handle">@eaglevisionpod</span></div><div class="timestamp">1h ago</div></div></div><div class="tweet-content"><p>NEW EPISODE: Does TTNW Hates Good Presidents?<br>→ Did critics put out the hit like they did for John?<br>→ We tested the sound proofing in the capitol to see if you can sob and go unnoticed?<br>→ Special guest Mad Men co-creator Michael Kennedy talks adapting history.<br>LISTEN NOW | Spotify | LibertyCast | NTS</p></div><div class="tweet-actions"><span>💬 13</span><span>🔁 2.9k</span><span>❤️ 14.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/EetdA6t.png" alt="Profile Picture"><div><div class="username">Still Kenough in 2024!<span class="handle">@bleetken</span></div><div class="timestamp">56m ago</div></div></div><div class="tweet-content"><p>censoring a movie about RFK because one of his kids is running for president by removing him from the movie is so unreal</p></div><div class="tweet-actions"><span>💬 98</span><span>🔁 7.3k</span><span>❤️ 30.1k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/anJo0sY.png" alt="Profile Picture"><div><div class="username">Senator Gerald Long<span class="handle">@SenGeraldLong</span></div><div class="timestamp">3h ago</div></div></div><div class="tweet-content"><p>I am aware of the discourse surrounding Vice President Russell Long's portrayal in Things That Never Were and are deeply hurt by the baseless attacks on my family.<br><br>Read my office's full response below: <a>https://long.senate.gov/newsroom/press-releases/</a></p></div><div class="tweet-actions"><span>💬 67</span><span>🔁 4.2k</span><span>❤️ 18.9k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/RLrmxBK.png" alt="Profile Picture"><div><div class="username">ART FIGHT OPEN!!!<span class="handle">@tentpolefailures</span></div><div class="timestamp">19m ago</div></div></div><div class="tweet-content"><p>call me a purist idc but i preferred the wacky 70s adaptation about power and grief over the 3 minute bathroom scene ham fisting how sad kennedy is. gmafb</p></div><div class="tweet-actions"><span>💬 3</span><span>🔁 327</span><span>❤️ 685</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/1gkrsjR.png" alt="Profile Picture"><div><div class="username">Miffys<span class="handle">@Miffys</span></div><div class="timestamp">4h ago</div></div></div><div class="tweet-content"><p>14 year old me would be going nuclear over ttnw getting dragged on the tl but i just cant be bothered anymore</p></div><div class="tweet-actions"><span>💬 90</span><span>🔁 4.9k</span><span>❤️ 33.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/ZLSGFCA.png" alt="Profile Picture"><div><div class="username">check pinned<span class="handle">@firstwomanofoutremont</span></div><div class="timestamp">8h ago</div></div></div><div class="tweet-content"><p>if lbj stans werent so focused on his dick theyd realize theyve got until next year before they make him sob on screen about never getting the wh</p></div><div class="tweet-actions"><span>💬 475</span><span>🔁 900</span><span>❤️ 2.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/XABXsTC.png" alt="Profile Picture"><div><div class="username">Ethelstan<span class="handle">@ttAlwayswillb</span></div><div class="timestamp">20m ago</div></div></div><div class="tweet-content"><p>The atf did john jr us all a favor by making him swiss cheese before he could make rfk hump a flag pole on camera</p></div><div class="tweet-actions"><span>💬 291</span><span>🔁 501</span><span>❤️ 1.3k</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>i was aoviding speaking out too much about the ttnw movie and i didnt want to go off of the cam rip i watched. so first.thank you to the iranian website i got to watch the 1080p reupload on, second fuck that website for making me watch that garbage again. (1/???)</p></div><div class="tweet-actions"><span>💬 14</span><span>🔁 2</span><span>❤️ 100</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(2/???) im still pissed about how people dont understand the most influential president of the past like 6 decades, did more civil rights stuff after his brother - winded down vietnam - tried to do welfare(!!!) isnt some sob story about how hard government is. government is easy as fuck if you understand it</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 1</span><span>❤️ 16</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(3/???) that pisses me off even more how they talk about long as some fucking sponge for the "dying fringe of the party" taking all this abuse from some hicks they dont even name, because no doubt they made up all this just to make him look pathetic despite him getting everything moving. He ran the fucking senate. For fucks sake.</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 4</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(4/???) put anyone else in his shoes and they shrivel up instantly, trying to add nuance to these figure who arent the least bit complicated. you dont need some miniseries to talk about depth. and all the depth you show is someone having some annoying fucking voice despite being a good fucking human</p></div><div class="tweet-actions"><span>💬 1</span><span>🔁 0</span><span>❤️ 2</span></div></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/t6G1gbK.png" alt="Profile Picture"><div><div class="username">Walt Minnick Stan🏗️🇱🇻🇳🇬<span class="handle">@waltminnickstan</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>(5/???) im just so fukcing tired of all these people pretending talking about depth and richness for people you dont even know like an amatuer historian like myself can feel how these people moved, like way better than people likemy professor even does. Im putting all these historians on alert that when im done sobbing through my rereading of the rfk inauguration address that i'm updating my substack with a full review of the oversights they made.</p></div><div class="tweet-container"><div class="profile"><img src="https://i.imgur.com/ouNtcEm.png" alt="Profile Picture"><div><div class="username">Republican Party<span class="handle">@RepublicanPartyUSA</span></div><div class="timestamp">1d ago</div></div></div><div class="tweet-content"><p>Call your congressman and ask them to vote YES for protecting your children' s bathrooms from strange men like President Kennedy: (202) 224-3121</p></div><div class="tweet-actions"><span>💬 2</span><span>🔁 4,172</span><span>❤️ 602</span></div></div></body></html></span></p></div>`)
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/wvVRP2C.png'})])
         }
         else if(RFKwon == 1  && longOrNot == 1 && !(debug)){ // Generic Byrd Win
-            e.pages.push(`<div style="background: rgba(90, 173, 142, 0.6); color: #001D2A; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#111111;\">
-                <b style=\"background-color:#FFD35B; color:#260C92;\">The New York Review of Books</b><br>Gore Vidal’s Latest Play, Things That Never Were, Is a Hatchet Job</h3><p><span style=\"color:#111111;\">
-                By <b>Thomas Winchell</b><br>March 10 1994 Issue<br><br>It begins, as all great tragedies do, in the Oval Office. The curtains are drawn. A storm rages outside. <i>Richard F. Kennington, the last real President, the only man who ever suffered</i>, stands at his desk in a state of anguish and contemplation, his hands clenched, his jaw rigid. Behind him, <i>Wesley Tolliver</i>, the milk-fed Appalachian choirboy, watches in helpless admiration.<br><br>This is Gore Vidal’s <i>Things That Never Were</i> (<i>Ciò che mai fù</i>), an Italian-made retelling of an obscure 70s musical about President Kennedy and the 1972 election. In Vidal’s version however, it is a following of a sulking, brooding manchild making his ascension to the presidency only to prove himself the worst of his brothers, a snarling martinet with a messianic complex, a tin-pot Napoleon in a St. Sebastian costume. His vice president, the drawling, Bible-clutching southerner, is the reluctant object of Kennington’s obsessive, tortured, Catholic guilt-ridden lust and his <i>droit du seigneur</i>. <br><br>It must be said that the protagonist, “Richard F. Kennington,” is a wisp of a disguise, as convincing as a mustache drawn on with kohl. Here is Robert F. Kennedy, or more succinctly, Robert F. Kennedy of Vidal’s nightmares. A priggish autocrat, a monastic brute, a man who punishes and repents in equal measure, one moment ranting about moral decay and the next gripping Tolliver’s arms so firmly it hurts him. That Vice President — Wesley Tolliver — is Robert Byrd in all but name, but Vidal reimagines him less as a segregationist and more as a doomed, reluctant beloved, a southern Patroclus caught in the long shadow of Kennington’s Achilles.<br>Vidal, of course, cannot resist the temptation to insert his usual hobbyhorses. Kennington's court is a mess of fallen angels and opportunists, a White House turned bathhouse, where the Lincoln Bedroom has seen more betrayals than the Senate floor. In Vidal's hands, history becomes a sordid chamber drama, and one cannot shake the feeling that he is less interested in politics than in the aesthetics of a toppled empire.<br>By the second act, the play has descended into something between a constitutional crisis and a bodice ripper. Kennington broods over Tolliver like a 19th-century governess, haunted by feelings he cannot name. He is forever catching his reflection in the Oval Office windows, pacing in monologues so Byzantine they require footnotes, lamenting the burden of power and the temptations of flesh, demanding loyalty while gripping Tolliver by the chin. In another scene, he drunkenly laments Tolliver “will never understand” him before slamming a fist against the Resolute Desk and weeping into a tumbler of Cutty Sark.<br>The third act is Kennington, fully absorbed into his own megalomania, unveiling a sweeping vision of America’s moral purification, an executive order to end all executive orders. “No republic survives without discipline!” he roars, his hands balled into fists, his hair damp with messianic fervor. Tolliver, in a final, trembling confrontation, asks, “And what about love?” Kennington hesitates. The stage is silent. Then, at last, he mutters, “Love is the worst tyranny of all.”<br><br>The house lights rose to stunned silence. Critics shuffled out, dazed, as if emerging from a very particular kind of fever dream, one populated by toga-clad senators whispering innuendos in smoky corridors, power being transacted in glances, the long arc of history bending, as always, towards this man’s personal obsessions.<br><br>Following the play’s opening night, I sought an audience with the man himself. Vidal, ensconced in his Italian villa, <i>La Rondinaia</i>, received me with the same amusement of a Roman senator watching the Visigoths breach the gates.<br><br><b>Winchell</b>: Surely you realize people will see this as a grudge play? A particularly florid way of getting revenge on Robert Kennedy for, let’s say, declining to invite you to dinner?<br><br><b>Vidal</b>: Thomas, what is history but a grudge? Caesar had his Brutus, Christ had his Judas, and I had that little Massachusetts bantam with a persecution complex. But how sad to live in a nation so starved of imagination that any story of a doomed Republic must, by necessity, be about the Kennedys. How sad, indeed, that when one writes of power and betrayal, of moral failure dressed in piety, of men who clutch their rosaries with the same fervor as they clutch their secret shames, one must endure the tiresome accusation that it is about Robert Francis Kennedy.<br><br><b>Winchell</b>: All very poetic. But what about the endless, inescapable suggestion that President Kennington was in love with Vice President Byr—pardon me, Tolliver?<br><br><b>Vidal</b>: Did I suggest it? I merely observed. If you find the idea so compelling, so persuasive, so impossible to ignore, well, what does that say about you? <br><br><b>Winchell</b>: But surely you can admit that “Kennington” bears more than a passing resemblance to Robert Kennedy? That Tolliver is, rather obviously, Robert Byrd?<br><br><b>Vidal</b>: Look, it is not about Bobby Kennedy any more than Julius Caesar is about actual Romans. That you insist on seeing it as such only proves how deeply the mythology of that dreary little man has lodged itself in the American brain. How sad for you all.<br><br><b>Winchell</b>: So you are saying, definitively, that Things That Never Were is not about Robert Kennedy?<br><br><b>Vidal</b>: Nope.<br><br><b>Winchell</b>: Mr. Vidal, this play already existed. In the seventies. Same title. It was explicitly about Robert Kennedy. It flopped, badly.<br><br><b>Vidal</b>: The past, Thomas, is a country best ruled by those with imagination. If I have rescued a forgotten work from the graveyard of bad ideas and given it a more compelling life, well, that is simply the duty of an artist.<br><br><b>Winchell</b>: You lifted a play about Robert Kennedy and just… did it again.<br><br><b>Vidal</b>: If one cannot improve upon history, one must at least make it more amusing.<br><br><b>Winchell</b>: So you admit it is about Kennedy.<br><br><b>Vidal</b>: Not unless he thought it was. And if he did… one must wonder why</span></p></div>`)
-            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/li32XND.png'})])
+            e.pages.push(`
+            <style>  .polygon-card{ display:inline-block; max-width:620px; background:#ffffff; color:#121212;    padding:14px 18px; border-radius:5px; font-family:Georgia,"Times New Roman",serif;    line-height:1.55; text-align:left; }  .polygon-card *{ box-sizing:border-box; }  .polygon-card h3{ margin:0 0 6px; font-size:21px; line-height:1.25; font-weight:700; }  .polygon-card .vc-dek{ margin:0 0 12px; font-size:13px; color:#555; }  .polygon-card .vc-rule{ border:0; border-top:1px solid #d6d6d6; margin:0 0 14px; }  .polygon-card p{ margin:0 0 12px; font-size:14px; }  .polygon-card p:last-child{ margin-bottom:0; }  .polygon-card i{ font-style:italic; }  .polygon-card a{ color:#2563eb; text-decoration:underline; }</style><body>  <div class="polygon-card">    <h3><span style=\"font-family: Arial, Helvetica, sans-serif !important; color:#E20B67\">Polygon</span> | <i>Hellaverse</i> creator Vivienne Medrano answers our biggest questions on upcoming projects, Broadway, and her mainstream success</h3>    <p class="vc-dek"><span style=\"font-family: Arial, Helvetica, sans-serif !important; background-color: #66FF75 !important; color: black !important;\">INTERVIEW</span></p>    <hr class="vc-rule"><p>It all started with Robert Byrd and Bobby Kennedy. Or, rather, the short-lived Broadway musical based on their lives. <br><br>The Google Video animation star Vivienne Medrano (Vivziepop) has had a meteoric rise since she released “Only You - Fan Animated Music Video” in 2014. The three-minute short depicts several of her original, anthropomorphic characters dancing to part of the Act One closer of <i>Things That Never Were</i>, a 1970s musical about the marriage between North and South, populism and institutionalism, and good and evil that defined American politics for almost three decades.<br><br>During its original life on Broadway, <i>Things</i> was savaged by critics for its heavy homoerotic overtones, with the <i>New York Times</i> writing that it seemed more interested in, “turning men into Barbie dolls than engaging with politics”. <br><br>Today, with politics more divisive than ever and social attitudes a little more lax, those same qualities have attracted a new cohort of fans to <i>Things</i> and the <i>Hellaverse</i>—Medrano’s extended adult animated musical media franchise that includes a popular Google Video show, a two-season animated series on HBO Go, a gacha game, and a spin-off boy’s love comic series.<br><br>But all that is only the tip of the iceberg. Once you start looking into Medrano’s work, it becomes apparent that joy of the Hellaverse is not just its profane, heartfelt depiction of Hell and the demons leading it, but also the fan community around it. There’s <a>merch</a>, <a>fan-made</a> and <a>brand-made collectibles</a>, and <a>virtual encyclopedias</a> painstakingly pieced together from fans analyzing individual frames of animation and Medrano’s <a>convention panels</a> and <a>social-media posts</a>.<br><br>At time of publication, there are <a>literally millions</a> of pieces of fan art and fan fiction further expanding her elaborate world based on the demonic Ars Goetia with a cast drawn from the Broadway stage. Fans regularly discuss their favorite pairings—including the compatibility between Lucifer and Stolas.<br><br>Ahead of the release of the fourth season of <i>Helluva Job</i>, Polygon sat down with Medrano to discuss where she and her team are going and how this helluva good franchise got started.<br><br>—-<br><br><b>Polygon</b>: First of all, I want to thank you for getting Mandy Patinkin, the original George, sing about being “a power bottom”.<br><br><b>Moreno</b>: [laughing] Yeah, we had a lot of fun with that one. Mandy was very game.<br><br><b>Polygon</b>: How does it feel to be in a position to realize this passion project on such a grand scale? <br><br><b>Moreno</b>: Sometimes I have to pinch myself because it feels unreal. It seems like yesterday that I was trying to maintain a webcomic while putting together a thesis film. Now I’m working on a much larger scale and I feel so, so grateful for the opportunity to do that.<br><br><b>Polygon</b>: The interest in musicals is something that I’ve noticed in your work going back a decade. What are some of your biggest influences?<br><br><b>Moreno</b>: Well, I think I got interested in animated musicals from Disney like a lot of people. It was actually <i>Bambi</i> that got me interested in making animations myself. That and <i>Invader Zim</i>.<br><br>But I’ve always been interested in Broadway. <i>Chicago</i> was a huge influence, as was <i>Little Shop of Horrors</i>. There’s a lot of good, villany characters in both those. And then one of my favorites as a kid was <i>Annie</i>. I based Balam’s voice off the soundtrack.<br><br>In terms of more recent shows, <i>Here We Are</i> is great. I like <i>Crack in the Wall</i> and <i>Shakespeare’s Omelette</i>. The recent Beetlejuice adaptation on Broadway deals with a lot of similar material but obviously came out long after we were working on the latest season of <i>Helluva Job</i>, so it’s less of a direct inspiration and more “oh, neat, here’s something else I can glomp onto.”<br><br><b>Polygon</b>: And you know I have to ask about <i>Things That Never Were</i>.<br><br><b>Moreno</b>: Well, I was definitely a big fan back in high school. And the show has been a “meme” for a while on social media, with, you know, a lot of people finding inspiration in its portrayal of gay, male love.<br><br>I actually don’t know if it was the intention of the writers back in the 70s to make it so, so angsty and romantic and, truth be told, I didn’t know it was about politics for the longest time. But I was really compelled by the songs that depict this very intense relationship between two people who should hate each other but find themselves drawn to each other. We do a similar thing with Lucifer and Stolas, where we see them forced to work together and get closer over time.<br><br><b>Polygon</b>: A lot of people have suggested that the relationship between Lucifer, King of Hell, and Stolas, a bird demon, bears a lot in common with how Robert Kennedy and Robert Byrd are depicted in the musical.<br><br><b>Moreno</b>: Well, you know, I had a lot of inspirations and I guess <i>Things</i> is one of them. But, like, it’s not one-to-one. I mean, there’s none of the… the… race… We’re very inclusive. And Lucifer is a little bit of a dark prince, but in Season 3, he actually loses his title to Stolas, who becomes the new ruler of hell. And Robert Kennedy never did that. I’m not a history person but I think he finished two terms.  <br><br><b>Polygon</b>: But I think a lot of people view his second term as becoming hostage to Byrd, with the welfare cuts and the civil rights stuff. So he obviously served two terms, but I think metaphorically people find a lot of overlap. And the angst and tragedy has a lot in common. <br><br><b>Moreno</b>: I think most musicals, with the score, with the lyrics, are about creating emotions. And I think <i>Things</i>, with the way it portrays Kennedy’s first term—that tragedy, those sacrifices—does that well. And I think <i>Helluva Job</i> does that  too. But they’re two fundamentally different projects and I’m very proud of what my team has accomplished and the imagination in our depiction.<br><br><b>Polygon</b>: Are you reluctant to talk about the inspiration because of the recent viral video of Robert F. Kennedy being asked to react to a clip of the show?<br><br><b>Moreno</b>: You know, I don’t think I’ve seen that.<br><br><b>Polygon</b>: Really? I’m surprised you didn’t see it circulating around considering you were tagged multiple times. The former president was shown a sequence of “Dirty Bird”, where Lucifer describes his love of pegging to Stolas, and appeared to grow enraged when he heard Mandy’s West Virginian impression. He apparently thought it sounded very similar to the late Robert Byrd and was not appreciative.<br><br><b>Moreno</b>: HBO has advised me to not engage further on this line of questioning.<br><br><b>Polygon</b>: Okay. Let’s move on. What are some of the biggest takeaways you hope audiences take away from this.<br><br><b>Moreno</b>: My hope is that people resonate to our message about redemption and second chances. It’s about accepting people as they are, accepting their capacity to grow, accepting their flaws and failures. <br><br>People need to learn to judge less. It doesn’t matter if you’re the prince of hell, a powerful member of the hierarchy of hell, or a former member of the army of heaven. It’s important to drone out the noise and look for any opportunity to build a found family.<br><br><b>Polygon</b>: Is there anything you look forward to audiences seeing in this upcoming season?<br><br><b>Moreno</b>: No spoilers, but I think we’ve come up with a really compelling solution to the occupation of heaven and Rob—. I mean, Lucifer’s approach to working with Stolas to withdraw the infernal armies. We have a great number to go with that too. And, for the fans, yes we include humiliation kink discourse.<br><br>—-<br><br><i>The latest season of Helluva Job is now <a>streaming on HBO Go</a>.</i></p>  </div></body>
+            `)
+            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/CpYWwBt.png'})])
         }        
         else if(RFKwon == 0 && republican == "percy" && vpTable["Chuck Percy"] != "John Lindsay" && vpTable["Chuck Percy"] != "Richard Nixon" && !(debug)){ // Percy-Weinberger/OtherR Win
-            e.pages.push(`<div style="background: rgba(214, 206, 214, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#111111;\">
-                COME SEE A NEW STAGING OF…<br>       ✴︎ THINGS THAT NEVER WERE ✴︎</h3><p><span style=\"color:#111111;\">
-                <i>A guerilla theatre resurrection of the man they buried in a tie.</i><br>Writer unknown, probably Iris<br><span style="font-family: 'Patrick Hand', cursive; font-size: 24px;"><link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">Yes, me - Iris</span><br><br>Hi. Welcome. Come on in.<br><br>You probably heard the drums. Or maybe someone handed you a flyer in Santa Cruz. Or maybe you saw a burned-out school bus with “THINGS LIVES!” painted on the side in eucalyptus oil and love.<br><br>Either way, welcome. You made it. Thank you for being here.<br><br>We are the Dust Harp Players and the <i>Redland Light Cooperative</i> and the <i>Bobby Bus Family</i> and sometimes also the <i>Marin Tuesday Night Improvised Orchestra</i> and <i>Cactus Love Players of Taos</i> (depending on who’s awake and where we are).<br><br>We are not a theatre company. We are a procession!<br><br>A ritual.<br><br>A really long, beautiful sigh about what this country could’ve been.<br><br>Robert Francis Kennedy, yeah. You probably know him from the coin jars or the freeway or the documentaries.<br><br>But our Bobby?<br><br>He’s not marble. He’s <i><b>wild</i></b>. He laughs too hard. He loses his speeches. He wants better and means it. And in ‘72, he tried to run for president. And America said no. Percy won instead. The country gave him everything. And poor Bobby, he was regulated to nothing.<br><br>The show opens in 1972, but not the one from your books. This is the scorched, moonbitten 1972 where Percy wins not because he is good but because he is <b>beautifully hollow</b>. He is glass. He is a mirror. The perfect man for a country afraid of feeling.<br><br>Chairman Morton, the true monster of the piece, is depicted as a retriever in men’s shoes. He fetches policies. He barks on command. He snaps at the ankles of the press and begs for rubs. (He receives them.) He represents the Men Who Knew Better. The ones who told the country to “soften.” Who warned us about “tone.” Who smiled at the rallies and took notes in private.<br><br>The Party Men. The Builders. The Groomers of the Next Cycle.<br><br>In last year’s San Luis Obispo rendition, he was performed by four actors in a trench coat, each speaking one syllable at a time. In Ventura, he was a talking punching bag. The audience was invited to “contribute” mid-scene.<br><br>We’ve been staging this play every summer since 1974.<br><br>The first performance happened after the Percy administration deregulated the arts endowment and shuttered the LA performance grant program. We took over a burned-out rec center. We built a stage from shipping pallets and painted it with crushed berries.<br><br>Now, each summer, somewhere between Joshua Tree and the Rockies and the Washington Rainforest and the edge of New Fresco, we put it on again. Sometimes on a stage. Sometimes in a barn. Once on a canoe.<br><br>Every town has made its own version.<br><br>In Watsonville, Percy was a butcher who speaks only in stock quotes.<br><br>In Echo Park, Morton is performed by an actual dog in a child’s suit jacket.<br><br>In Chico, the set is a gas station. Kennedy gives his monologue through a payphone.<br><br>And this is not a flattering role. It is not a messiah role. It is not presidential.<br><br>Kennedy is broken. He screams too early. He apologizes too much. He doesn’t win.<br><br>But he is allowed to feel. And that is the point.<br><br>In the North Fork edition, he is played by a 20-year-old trans girl who wore her father’s dress shoes and sobbed through the second act. In the Oakland Black Box, he was portrayed by a 52-year-old ex-union leader, who smoked through the entire performance and changed none of the pronouns.<br><br>He is always in the wrong outfit. Always underfed. Always pacing.<br><br>He is grief without solution. But he tries anyway.<br><br>It’s the story of Bobby trying to get back to us.<br><br>It’s the story of what would’ve happened if we’d let love win the election.<br><br>There are puppets. There are lanterns. There is a dog who plays Morton and a girl named Zuzu who plays six senators at once. The Secret Service is just a guy on roller skates with a bubble gun. Charles Percy floats in on a helium cloud and offers people bland unity. Nobody takes it.<br><br>The ending changes every night depending on the stars.<br><br>NOW IS IT SERIOUS?<br><br>Yeah.<br>No.<br>Kind of.<br><br>You’ll laugh. You’ll cry. You’ll forget what year it is. And then, after Bobby loses again, because he always does… you’ll help us raise the flag.<br>It’s hand-stitched. 84 feet long.<br>It reads,<br><br><i>MAYBE NEXT TIME.</i><br><br>If you want to host us, let us know. If you have an orchard, a parking lot, a nice wide patch of desert, we’re already on our way.<br>We’ll trade you admission for:<br>– fruit<br>– beads<br>– gasoline<br>– poetry books<br>– weed<br>– patchouli<br>– bread<br>– stories from the road<br><br>All performances are BYOB (bring your own blanket.. AND BEER!!!) and last somewhere between two hours and a lifetime.<br><br>MUSIC?<br><br>Yes. Always. Banjo, cello, singing bowls, harmonium, goat bell, tambourine, harmonica, toy piano, voice, wind, earth, <i><b>you</i></b>.<br>WHY DO THIS?<br>Because we miss him. <br>Well, he's not dead! But the era.<br>But everything we never got.<br>The world where it mattered that a man cried.<br>The world where grief made you worthy.<br>The world where <i><b>you could love your country and still want it to be better.</i></b><br>Because when Zuzu does her “I Am The Electoral College” dance in an inflatable star costume, the kids go feral.<br>Because when the puppet Nixon screams “YOU’RE TOO SOFT, BOBBY,” someone always yells back, “AND YOU’RE TOO HARD.”<br>Because <i><b>someone has to remember.</i></b><br><br>Find us on Channel 96.7 FM between dusk and dawn. Look for the flyers in coffee shops with dirt floors. Follow the glowstick trail off Route 1. We’ll be at the end of the line.<br>Look, the world we wanted didn’t happen.<br><br>So we built it anyway. Out of blankets and light and the sound of someone trying.<br>See you in the field.<br>Bobby loves you.<br>We do too. 💖</span></p></div>`)
-            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/LDlsgBK.png'})])
+            e.pages.push(`
+                <style>  .gq-card{ display:inline-block; max-width:620px; background:#ffffff; color:#121212;    padding:14px 18px; border-radius:5px; font-family:Georgia,"Times New Roman",serif;    line-height:1.55; text-align:left; }  .gq-card *{ box-sizing:border-box; }  .gq-card h3{ margin:0 0 6px; font-size:21px; line-height:1.25; font-weight:700; }  .gq-card .vc-dek{ margin:0 0 12px; font-size:13px; color:#555; }  .gq-card .vc-rule{ border:0; border-top:1px solid #d6d6d6; margin:0 0 14px; }  .gq-card p{ margin:0 0 12px; font-size:14px; }  .gq-card p:last-child{ margin-bottom:0; }  .gq-card i{ font-style:italic; }  .gq-card a{ color:#C6A348; }</style><body>  <div class="gq-card">    <h3><b style=\"font-family: Arial, Helvetica, sans-serif !important; color:#000000\">G</b><b style=\"font-family: Arial, Helvetica, sans-serif !important; color:#C6A348\">Q</b> | Seth MacFarlane Talks His <i>Brigadoon</i> and Its Impact</h3>    <hr class="vc-rule"><p>In the 10 years since its Broadway debut, <i><a>Brigadoon</a></i> has changed how the theater industry was run in New York in ways its accidental-playwright, <a>Seth MacFarlane</a>, never could've dreamed. The Grammy and Tony winner had a lot to say on the strike that pushed him out of network television, how the stars invaded Broadway, and reflections on the legacy he's had so far. <br><br><b>GQ: Take us back to where you were before you had the idea to revive <i>Brigadoon</i>.</b><br>Seth MacFarlane: When <i><a>Larry and Steve</a></i> wrapped up and I was done with the <a>Cartoon Network</a> I did kind of enter a wilderness of sorts.<br><br><b>Right. And this is before—</b><br>Sorry no, they did pitch me a <a>Flintstones</a> reboot. <br><br><b>Flintstones, really?</b><br>Oh my God, it was a mess. In hindsight it probably was even a worse idea than it seemed at the time cause we would’ve entered production right as everyone was trying to include cellphones in their shows. <br><br><b>So this is around 2007?</b><br>Right. And it’s not that I think we would’ve done a good job with it, I mean I had the best staff at the time, I just don’t think we could’ve said anything new, and more importantly really have been that funny.  <br>But around that time I ran into some trouble with <a>Warner Bros</a> and the networks in general. <br><br><b>What was their problem, if you could say it here?</b><br>I probably won’t get in trouble if I say it here, it was like 10 years ago and nothing was signed. <br>At the time you know there was a writers strike which basically made finding any network who wanted to buy us up impossible. We're not even supposed to be negotiating separately from the writers' guild.<br><br><b>Did you?</b><br>No, I mean- (laughter) That's the stuff that could actually get me in trouble. (laughter)<br>It was a tough time for me and my staff. It made me incredibly angry that we were basically out of work because we didn't want to do every single thing the networks wanted when they wanted it.<br><br><b>Were you still getting compensated?</b><br>No. No, by that time the money had dried up so we were just running on empty. I wasn't going to be pitching good ideas to the same companies that some of my buddies were out picketing every day for, right.<br>So television was a no go, but obviously a lot of my work had incorporated musical elements before then. This wasn't just some passion I randomly discovered trying to make a quick buck like all the other playwrights. I came into this with some connections and a resume.<br><br><b>Getting into your revival of <i>Brigadoon</i>. You brought along a lot of the talent you previously worked with on other shows with. Was that always the plan?</b><br>No, not at all. Not to try and invite the wrath of those broadway actor unions, but they don't make doing that stuff easy. <br>Seth Green was basically living off of my couch at the time, so he was involved in this like it or not, but as the strikes carried on and checks bounced it traveled by word of mouth that this was something I was wanting to put together. <br><br><b>Broadway at the time was struggling with tourism troubles, the industry was coming off of one of its worst years in recent history. What did you have that made them take a chance on you?</b><br>I think I was maybe the least important part of the musical making its way to New York. When you're known for cartoons it's going to be hard to break through like it or not, but the season wasn't bringing in any money, and the musical came packed with stars willing to work for peanuts. At that point it didn't really matter that I was adapting a musical from the 40s. <br><br><b>They say imitation is the best form of flattery. <i>Brigadoon</i> changed the way the street was run and it seems like now every show is trying to imitate something you did. Are you flattered?</b><br>God, no. I'm usually the one doing the imitating, so when I see something I pulled from <i><a>Things That Never Were</a></i> showing up in a restaging of <i>Things That Never Were</i>, but it's trying to do it like I did in <i>Brigadoon</i> or <i><a>Sinatra at Christmas</a></i> a little part of me dies.<br><br><b>Now you brought up <i>Things That Never Were</i> almost as if it were in anticipation that we were going to bring it up. Your work has often integrated political messaging, either overt or covertly. Does that show interest you in any way?</b><br>When you're burying a political message in something I think you really need to do it in a way where the medium isn't overtaken by it. <i>Brigadoon</i> only happened because my peers were being forced out of work by crummy wages, but I didn't think it was relevant to start cursing out Charles Percy, or I guess Mitch Daniels, because I was mad.<br>I get it, I'm what the show hates. The commercialization of art is the target, you sprinkle in something about Kennedy being some hero of the culture and how he was replaced by a pretty-boy look alike. I'm not blind to it, but it's like how are you going to get mad at that but slap Chris Pratt on RFK and not see the issue?<br><br><b>Would you ever be interested in doing your own take on the script?</b><br>I think I have to let these things sit in my mind before I can produce anything usable. I still don't have a good smartphone joke yet, and they've been out for ages. So I can sit here and say what I don't like about what they did for ever, but it's going to take me 30 years to do anything I'd be happy with.<br>I'm pretty lucky that most of the people whose work I've taken a shot at are dead and aren't going to see me desecrate their life's achievement.</p>  </div></body>            
+            `)
+            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/Jn8C35z.png'})])
         }
         else if(RFKwon == 0 && republican == "percy" && vpTable["Chuck Percy"] == "John Lindsay" && !(debug)){ // Percy-Lindsay Win
-            e.pages.push(`<div style="background: rgba(214, 206, 214, 0.8); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#111111;\">
-                <i>EXCLUSIVE: “I Am That Man”: Mel Gibson On Playing RFK, American Cowardice, and His New Favorite Role</i></h3><p><span style=\"color:#111111;\">
-                By <b>Jeri Costa</b> | American Heat | July 2014<br><br>Mel Gibson is not here to apologize. He is here to be heard.<br><br>When I meet him at a hotel bar in Manhattan, barely disguised in a trench coat and straw hat, he greets me not with a handshake but with a line from Robert F. Kennedy’s 1968 Cleveland speech. “This mindless menace of violence!” he growls, pounding his fist once on the table. “That’s the guy. That’s the guy I'm playing.”<br><br>The guy in question: RFK, as imagined in <i>Broken Plinth</i>, the new eight-part political psychodrama from WeCrave Originals. It’s a raw, jittering take on the twilight days of Kennedy’s presidency, and Gibson, 58 and wild-eyed, is in every scene. Literally.<br><br>“There are no cutaways,” he says proudly. “I told them, ‘You keep that camera on me. Even if I’m just breathing. Especially if I’m just breathing.’ That’s the real man. That’s Bobby.”<br><br>The show opens in a half-lit West Wing hallway, where Kennedy mutters to himself and punches a portrait of Charles Percy. From there, it spirals. Gibson’s Bobb is frayed, furious, barely clinging to the illusion of civility. He hisses. He whispers. He breaks a glass in his hand in Episode 2 and bleeds all over the Cabinet Room. In Episode 4, he screams ”<i>DO YOU THINK I CARE ABOUT ILLINOIS?</i>” before tackling an aide to the ground.<br><br>“I improvised that,” Gibson says. “He <i>didn’t</i> care about Illinois. The people don’t understand that. He wasn’t playing the game. He was the game.”<br><br>Gibson speaks of Kennedy not like a president, or even a political martyr, but like an unfinished character, one he’s been waiting decades to play. He tried to buy the rights to <i>Things That Never Were</i> in the '90s (he says he was blocked by “a coalition of cowards and liars”), and claims to have a first edition of <i>To Seek a Newer World</i> in his bathroom and a framed photograph of the 1972 concession speech on his bedroom wall.<br><br>When asked if he relates to Kennedy, Gibson leans back and gives me the look, the one that says, you already know.<br><br>“They ruined him,” he says. “They wanted sweaters. They wanted cardigan men. They chose Percy. Lindsay. Smiling men with no real blood in them. But Bobby, Bobby was a beast. He carried America on his back and it broke him.”<br><br>The real Kennedy, of course, never commented on Gibson. But sources close to the former president (now 89 and living in near-total seclusion in Hyannis Port) say he once threw a remote across the room during a trailer for the series. The Kennedy Foundation filed three separate statements distancing itself from the production. “I don’t care,” says Gibson. “You think I’m doing this for approval? He <i>lost</i>. I’m the one telling the story now.”<br><br>While Gibson’s RFK is practically Shakespearean in his blood-soaked fury, the series portrays Charles Percy and John Lindsay as distant, technocratic functionaries, sipping tea while Rome burns. In one particularly viral scene, Lindsay offers Kennedy a “cool towel” as the president collapses on the floor.<br><br>“It’s about the war for America’s soul,” says showrunner Vince Vaughn. “And what happens when the wrong side wins.”<br><br>Gibson says he doesn’t care about awards. But his team is already quietly positioning <i>Broken Plinth</i> for Emmy season.<br><br>“It’s not about recognition,” he says, removing his sunglasses to reveal two glassy, red-rimmed eyes. “It’s about giving the man his due. Let them smear my name. Let them blacklist me. I played the last president who <i>meant it</i>.”<br><br>He leans over my drink.<br><br>“And I’d play him again.”</span></p></div>`)
-            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/4nhf9OZ.png'})])
+            e.pages.push(`
+            <div style="background: rgba(255, 255, 255, 0.8); color: #121212; padding: 10px; display: inline-block; border-radius: 5px;"><span style=\"color:#111111;\">
+            <h3><i>Variety</i> | Kelsey Grammer dishes on ‘<i>Frasier</i>’ revival, the Kennedys, and being a conservative in Hollywood</h3><br><small>Kelsey Grammer’s got advice for you.</small><br><br>“We all should have been listening to Robert Kennedy a lot more the past forty years,” the multimillionaire actor sighs. “I think if this country had elevated men like him instead of the metrosexual sissies we’ve got running things now, we’d be in a better place.”<br><br>The ‘Frasier’ star is at the top of the world right now, with the revival of his smash hit series heading for syndication after NBC picked it up for a second season without a single episode airing yet, but Grammer is as restless as it gets. <br><br>“I’m trying to avoid the easy roles. I don’t want to be remembered as a man who took the lazy way out. We’ve lost something in this culture when that’s not an aspirational goal anymore. Maybe it was the decline of the church or the family but I just refuse to go the way of everyone else.”<br><br>Grammer, now nearing his eighth decade, still kicks himself thinking about where it all went wrong. Plenty of conservatives agree, just don’t look very hard for them in the entertainment industry.<br><br>“They’re out there,” Grammer laughs. “It’s a little bit like a secret society. We all know each other and sort of nod whenever we spot the other at a restaurant or something.”<br><br>When pressed on the contradiction between his statements on making hard choices while staying friends with so many people who refuse to speak their mind publicly, Grammer blows it off.<br><br>“A lot of folks have families they’ve gotta look out for. They don’t need to get dragged into some mess by the networks.”<br><br>But Grammer? He thinks he’s got enough weight to throw around. That’s exactly why the aging star is unafraid to pick fights with ostensible allies, even the White House.<br><br>“I think this administration has done a lot of bad things,” Grammer says mournfully. “I had high hopes, like every other patriot, that this time it would be different. I think the Republican Party is a voice of reason in this country, on taxes and defense, but I can’t stand the kind of cultural connotations it comes with.”<br><br>When pressed on specifics, Grammer again turns it back to the Kennedys.<br><br>“I really think where things started to go past the point of return was when a God-fearing American like Kennedy, great family man, hard on crime, not giving the welfare cheats a break, once he was defeated by the dilettantes like Charles Percy? It was irreparable after that, I hate to say it.”<br><br>But Grammer isn’t planning to endorse his hero’s son any time soon. Asked about Robert F. Kennedy Jr’s potential campaign for the White House, Grammer swatted it aside. His publicist confirmed that the star isn’t planning to endorse the Democrat.<br><br>“Kelsey is a beloved American institution and stands for values the Republican Party represents. No matter how much he disagrees with their stances on cultural issues like the erosion of marriage, he believes they’re the only ones who support common sense goals.”<br><br>Is all of this political talk giving Grammer any ideas about running for office?<br><br>“Absolutely not,” Grammer said with a chuckle. “I’d rather saw my own arm off before running for office. Clint [Eastwood] can take that one, thanks.”<br><br>So what exactly is all this rumination on the Seventies about?<br><br>Turning suddenly serious, Grammer begins to go on an unbroken twenty minute spiel about <i>Things That Never Were</i>, an obscure decades-old musical about the RFK administration.<br><br>“It’s a dream role, honestly, playing Bobby. I’d love to get the chance to play him just once. I think he stood for all that was right in this country. It’s a shame there aren’t men like him around anymore, including in my own party.”<br><br>When reached for comment, the White House shot down any of Grammer’s criticism of the president.<br><br>“Another failed washed up actor can spin whatever crap he likes, the fact of the matter is that we are delivering win after win for the American people, from protecting reproductive rights to putting millions of new law enforcement officers on the streets. President Castle gets results.”
+            </span></p></div>
+                `)
+            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/fPmYbUd.png'})])
         }
         else if(RFKwon == 0 && republican == "percy" && vpTable["Chuck Percy"] == "Richard Nixon" && !(debug)){ // Percy-Nixon Win
             e.pages.push(`<div style="background: rgba(0, 0, 0, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#d6ced6;\">
@@ -59562,10 +62173,10 @@ function slideTwoSlideThree(){
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/oirCMY2.png'})])
         }
         else if(RFKwon == 0 && republican == "goldwater" && lastMinSel == 0 && !(debug)){ // Goldwater Non-Culture Warrior Win
-            e.pages.push(`<div style="background: rgba(233, 230, 234, 0.8); color: black; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#6A0432;\">
-                <strong style="color:#2C0022">Slateview</strong> | <u style="text-decoration: underline; text-decoration-color: #FF0E50;">Culture</u> - The Anti-Conservative Bias of Incredible</h3></span><p><span style=\"color:#111111;\">
-                In the closing weeks of a presidential election defined almost entirely by sameness (“security, “values”, “normalcy”), Pixar has released a film that is, whether it means to be or not, a sharp rebuke to the culture of good-enoughness. <i>Incredible</i>, directed by Brad Bird and featuring the most stylized family of costumed idealists since <i>The Rocketeer</i>, doesn’t feel like a product of this moment. It feels like something else: a dispatch from a future we were promised and never received.<br><br>Bird has made no secret of his inspiration. In an interview with <i>FilmTone</i>, he admitted that portions of the emotional structure of <i>Incredible</i> were lifted from <i>Things That Never Were</i>, the failed stage play based on the collapse of the Robert Kennedy campaign in 1972. The play, long out of print, imagines RFK as a man out of time, brilliant but unwelcome, consumed by a nation that no longer rewards greatness. Stating that Kennedy was “the last gifted man in a country that decided it didn’t like gifts.”<br><br>Bird sees this as tragedy. Conservative press sees it as elitism.<br><br>They hate it.<br><br>They hate Bob Parr (Mr. Incredible), whom they call “entitled.” They hate the son, Dash for being, “insubordinate.” They hate the daughter, Violet, for being “gothic.” They hate Elastigal most of all, for having an, what the <i>Clarion Ledger</i> called “the unwholesome figure of a campaign ad housewife gone rogue.” This is what happens when a film tries to be actually complicated in 2004. Conservatives freak about the iconography (the family! the politics! the thighs!), and others don’t read between the lines. Neither is seeing for what it is: a lonely eulogy for a world that never got to happen.<br><br>Every aesthetic decision in <i>Incredible</i>, from the brutalist architecture to the jazz-inflected score, is being read as hostile to the values of the Goldwater Era. And in many ways, they’re not wrong. The film begins with superheroes being forced into hiding by litigation and ends with them breaking the law to stop a washed up prairie-born tech villain from flattening the world into the same sameness. The message is that giftedness is real, and we’re wrong to deny it. <br><br>It isn’t a film that critiques superhero regulation. It’s a critique of <i>cultural regulation</i>. Of the creeping ideology that says you shouldn’t stand out. Your best qualities should be hidden, softened, equalized.<br><br>And if you’ve lived under the Goldwater Doctrine for the last 32 years, this will sound very familiar. The president himself, son of the same Barry Goldwater who brought this on, elected with slogans like “A Safe Course”, has made a point not to chase big dreams. His State of the Union earlier this year called for “expanding the highway program” and “humility in American schooling.”<br><br>And when asked about <i>Incredible</i>? The White House said: “<i>We don’t comment on cartoons.</i>”<br><br>Is <i>Incredible</i> politically dangerous? No, as the White House said, it’s a cartoon. But it’s a cartoon that suggests something deeply unfashionable now. That the world owes something to those who can make it better. And maybe, we don’t need to apologize for being the best at something.<br><br>That doesn’t mean we return to dynasty politics or hero-worship. God knows the Kennedy nostalgia has been chewed through twice. But it does mean we reckon with what we’ve lost in our relentless, bipartisan struggle to make the world streamlined.<br><br>It is not trying to fix the country. It is mourning.<br><br>Something we never got. Because Bird, in his own strange, retro-futurist way, is imagining a world where Kennedy <i>didn’t</i> lose. Where talent still mattered. Where ambition wasn’t a sin. Where we were allowed to stand out.<br><br>And in an America that’s spent the last three decades telling us not to stand out, maybe that’s the most radical thing of all.</span></p></div>`)
-            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/PBqF1yh.png'})])
+            e.pages.push(`
+                <style>  .vf-card{ display:inline-block; max-width:620px; background:#ffffff; color:#121212;    padding:14px 18px; border-radius:5px; font-family:Georgia,"Times New Roman",serif;    line-height:1.55; text-align:left; }  .vf-card *{ box-sizing:border-box; }  .vf-card h3{ margin:0 0 6px; font-size:21px; line-height:1.25; font-weight:700; }  .vf-card .vc-dek{ margin:0 0 12px; font-size:13px; color:#555; }  .vf-card .vc-rule{ border:0; border-top:1px solid #d6d6d6; margin:0 0 14px; }  .vf-card p{ margin:0 0 12px; font-size:14px; }  .vf-card p:last-child{ margin-bottom:0; }  .vf-card i{ font-style:italic; }  .vf-card a{ color:#2563eb; text-decoration:underline; }</style><body>  <div class="vf-card">    <h3><span style=\"font-family: Arial, Helvetica, sans-serif !important; color:#000000\">VANITY FAIR</> | Things That Now Could Be? How Brad Bird Got Pixar To Shell Out Big Money For The Music From This Little Known Musical.</h3>    <p class="vc-dek"><span style=\"font-family: Arial, Helvetica, sans-serif !important; color: #E7131A !important;\">MOVIES</span></p>    <hr class="vc-rule"><p><b>By Andrew Ryan</b><br><br>When Stephen Schwartz first got the call about working on an animated movie, he was baffled. “Really, of all my works, this was the one I didn’t expect to get a call about,” said Schwartz to me. <br><br>“I mean, <i>Things That Never Were</i> almost ruined my career. Y’know I was hot off Godspell, and Pippin, and all of my friends were so sad about Barry winning, I thought everyone would be. And clearly I was wrong, I mean people didn’t see it, so I just sort of assumed nobody would care.”<br><br>But Brad Bird did. One of the biggest new names in animation, whose 1999 <i><a>Iron Giant</a></i> was a critical success (even if it was less successful at the box office), Bird had always had a soft spot for Schwartz’s 1976 presidential musical, <i>Things That Never Were</i>, which depicted President Kennedy’s ultimately doomed effort to move the nation past the traumas of the 1960s and resist the burgeoning conservative order sweeping the nation after the wild sixties.<br><br>“Ultimately it’s a really human story, about one man trying to stand up against the whole world, and even though he fails he still makes himself known, right? Like this guy fought the entire world and he didn’t win, but at least he asserted himself, said that being special was worth something. And I suppose that was something that I’d been thinking about while writing my new movie, and I felt it could be worth incorporating.” <br><br>Bird’s upcoming release, an animated superhero film called <i><a>The Incredibles</a></i>, centers around a family of superheroes burdened by government regulations after a series of major personal injury cases. Bird’s family of heroes are forced underground, into hiding, which complicates their efforts to stop a major threat to humanity.<br><br>What does that have to do with President Kennedy? “Really, RFK was this, this animating force of history, right? There’s this theory that historians have called Great Man Theory, which says that history is propelled primarily by a few singular men who make events happen, and I always felt that RFK himself, he was kind of one of those men. Even if he didn’t pull it off, he was really punished for that, I think, for wanting to sort of move the country on, y’know heal it from the death of his brother, heal himself. I always thought that was very sad, and it kind of inspired my storywriting for this.”<br><br>“And obviously, y’know, Pixar isn’t known for musicals, but I felt like, like we have to have this music in. Like every song, at some point, should at least show up in the background. So we have <i>It’s Not A Fair World</i> while we’re seeing the hero go about his daily life when he could be a superhero, and we have <i>Oh! The Humanity!</i> when the villain is done giving his big sort of monologue, about how nobody should be special or have control over others.”<br><br>I was piqued by that, so I did ask: if you gave the whole election another look, President Goldwater’s whole ethos was that liberalism was flattening Americans, not giving anybody the opportunity to be special, right? Bird’s answer was illuminating. <br><br>“I don’t think so. It was sort of a great lowering of expectations, I think philosophically. Now life is dedicated to just survival under him. It wasn’t about people aspiring to be something else the way President Kennedy said it should be. Goldwater really wanted to create a world where nobody had the tools to be a sort of Great Man of History, which is sort of the goal of our movie’s villain too.” <br><br>The price tag of doing all this, of course, was a hurdle for Bird. “Yeah, before we asked Schwartz for the rights, we figured that the musical was so obscure this wouldn’t be a big deal. But after Wicked came out, naturally, he really jacked up the price, which really made Pixar throw a fit. So please go see it!” <br><br>Schwartz did not seem to have any regrets about that. “I’m glad he and I are both getting something out of the musical,” he said wistfully. “Really, it always made me so sad, in retrospect. I mean I’d written this sort of paean to a President I really did like, and it was just, too painful for all of us real bleeding hearts to reflect on. I mean even he didn’t like it, and that just crushed me. So now I’ve always tried to avoid politics. But I suppose if it’s relevant to today, that’s not such a bad thing either.” <br><br>Schwartz touched on a difficult topic – Robert Kennedy famously did not like the musical based on his life, saying the original run “wasn’t worth thinking about.” When reached for comment, Kennedy sent only a brief email saying “It’s all a shame.”</p>  </div></body>
+                `)
+            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/7tuIoEX.png'})])
         }
         else if(RFKwon == 0 && republican == "goldwater" && lastMinSel == 1 && !(debug)){ // Goldwater Culture Warrior Win
             e.pages.push(`<div style="background: rgba(214, 206, 214, 0.5); color: black; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#111111;\">
@@ -59580,15 +62191,15 @@ function slideTwoSlideThree(){
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/FnviQm7.png'})])
         }
         else if(RFKwon == 0 && republican == "reagan" && vpTable["Ronald Reagan"] == "George Bush" && !(debug)){ // Reagan-Bush Win
-            e.pages.push(`<div style="background: rgba(255, 255, 255, 0.7); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#111111;\">
-                BetarLive.Com Manifesto</h3><p><span style=\"color:#111111;\">
-                <span style="font-size: 16px;">Despite the centuries long oppression of Israel, it is seemingly not enough for the opponents of our nations. Our oppression and segregation continues even in the public forum. Today, we see it continued with the new staging of Things That Never Were. <br><br>This mockery of a play, now, completely mischaracterizes the best President this nation ever had, Robert F. Kennedy. Instead of rightfully being portrayed as a Zionist and strong man, he is portrayed as a weak-willed, morally grey character. Made even worse is the portrayal of President Reagan, who now acts as a foil to the Kennedy-Long presidential cabinet.<br><br>Reagan’s crimes against the Jewish community of Israel cannot be ignored. The holding back of Jewish soldiers and patriots during the 1973 war permanently affected the morale of the nation, destroying hope in the blossoming nation that we wished desperately to see grow. In this, every single person and actor who continue to defend and use the Reagan legacy, and participate in this mockery of a presentation, are completely complacent in the terroristic acts of the Fatah and the Palestinian peoples.<br><br>We cannot allow this to go on any longer. For every day this show is held, we shall be protesting. We have posted the address of every single actor in the show online. It must be understood that everything in this place is anti-semetic. To encourage it, or to even go see it, is supporting the enemy. We encourage all of you to boycott it in the name of Israel.<br><br>No longer will President Kennedy’s legacy be disrespected. This is the announcement of a new movement.<br><br>Sincerely, <i>Anonymous</i></span></span></p></div>`)
-            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/Lm8Hesw.png'})])
+            e.pages.push(`
+                <style>  .cm-card{ display:inline-block; max-width:620px; background:#ffffff; color:#121212;    padding:14px 18px; border-radius:5px; font-family:Georgia,"Times New Roman",serif;    line-height:1.55; text-align:left; }  .cm-card *{ box-sizing:border-box; }  .cm-card h3{ margin:0 0 6px; font-size:21px; line-height:1.25; font-weight:700; }  .cm-card .vc-dek{ margin:0 0 12px; font-size:13px; color:#555; }  .cm-card .vc-rule{ border:0; border-top:1px solid #d6d6d6; margin:0 0 14px; }  .cm-card p{ margin:0 0 12px; font-size:14px; }  .cm-card p:last-child{ margin-bottom:0; }  .cm-card i{ font-style:italic; }  .cm-card a{ color:#2563eb; text-decoration:underline; }</style><body>  <div class="cm-card">    <h3><span style=\"font-family: Arial, Helvetica, sans-serif !important; color:#000000\">SPIRIT OF 73<br>PROFILES<br>ORGANIZATION</span><br><br><b>JAX! COMMUNITY THEATER COMPANY</b></h3>    <hr class="vc-rule"><p>Founded: 1993<br>Officers/Board Members: Chris Hidalgo, Oliver (Leslie) Stitts, Henrietta (Michael) Dalton, Lana Hernandez<br>Infamous Activists: Oliver (Leslie) Stitts, Henrietta (Michael) Dalton<br>Founded: 1993<br>Officers/Board Members: <a>Chris Hidalgo</a>, <a>Oliver (Leslie) Stitts</a>, <a>Henrietta (Michael) Dalton</a>, <a>Lana Hernandez</a><br>Infamous Activists: <a>Oliver (Leslie) Stitts</a>, <a>Henrietta (Michael) Dalton</a><br><br><a>JAX! Community Theater Company</a> is a Jacksonville, Florida based anti-Israel artistic production group. The group operates solely in Jacksonville, Florida, but has a history of holding anti-Israel and anti-semitic productions that jeopardize Jewish safety in Northeastern Florida.<br><br>In December 2023, <a>JAX! Community Theater Company</a> held a production of the widely criticized, anti-semitic 1970s musical <i><a>Things That Never Were</a></i>, which leading Jewish civil rights groups have called “the most hateful musical in American history.” The musical portrays Israeli national hero President Robert F. Kennedy as a tortured man who is perhaps unfit for the presidency, and his opponent, future President <a>Ronald Reagan</a>, as a happy go lucky do-gooder without acknowledging his role in measures that actively jeopardized Israeli safety, such as his conditions on sending arms to Israel during the Yom Kippur War. When local Israeli civil rights group Betar attempted to hold a community dialogue with JAX over the production, the director, <a>Henrietta (birth name Michael) Dalton</a>, told them to “fuck off.”<br><br>Despite repeated protests outside of <a><i>Things That Never Were</i></a> screenings, <a>JAX! Community Theater Company</a> has repeatedly refused to apologize for their role in spreading harmful anti-semitic tropes and refusing to acknowledge America’s long history of anti-semitic foreign policy. <br><br><b>UPDATE:</b> <a>JAX! Community Theater Company</a> sent us a statement in response to this article which refused to acknowledge their role in spreading anti-semitism in Northeastern Florida. <a>JAX! Community Theater Company</a> claimed that the article was “blatantly unfair,” and that the musical, “didn’t even bring up your settler colonialist apartheid state,” saying that they, “hate <a>George Bush</a> as many of the producers are members of the queer community.” Their deflection of their anti-semitism by referring to their membership in a separate protected class is another classical anti-semitic trope. <br><br><b>UPDATE:</b> In June 2025, Governor <a>Ron DeSantis</a> signed the JAX Act, a bill to ban community funding from going to artistic productions or venues for artistic productions that criticize vulnerable countries, as based on a list provided by the Governor’s office.<hr class="vc-rule"><b>ABOUT OUR GROUP</b><br><br>The Spirit of 73 is an advocacy group dedicated to defending Israel’s right to exist and exposing anti-zionist terror advocates within the United States. Formed in 2015 on the 42nd anniversary of the Yom Kippur War, and named for the brave fighters who fought to protect Israel without speedy American assistance, The Spirit of 73 is dedicated to tracking and documenting anti-zionist organizations in places Americans would not normally expect to find them, to expose structural anti-zionism within America. The Spirit of 73 has produced pages on over 300 college organizations, community groups, and other seemingly innocuous anti-zionist groups that jeopardize the safety of advocates for Israel. </p>  </div></body>
+                `)
+            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/QQjNL97.png'})])
         }
         else if(RFKwon == 0 && republican == "reagan" && vpTable["Ronald Reagan"] == "John Tower" && !(debug)){ // Reagan-Tower Win
-            e.pages.push(`<div style="background: rgba(137, 155, 158, 0.5); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#white;\">
-                “Things That Never Were” and the Man Who Was</h3><p><span style=\"color:#111111;\">
-                <b><i>By Candace Fox-Heller</i><br>May 1997 | American Circuits</b><br><br>It’s the one where Kenmore won’t salute the flag.<br><br>Season five, episode seven. The president, played, of course, by Stacy Keach in his most iconic role, is seated at the breakfast table in his bathrobe, complaining about “the shallow symbolism of star-spangled nationalism.” Across from him, his steely, patient wife (Shelly Long) pours coffee and reminds him that America isn’t perfect, but it’s still the country he presides over. His youngest, played by former <i>Growing Pains</i> actor Kirk Cameron, salutes the toaster just to make a point.<br><br>By the time Chuck Norris enters as General Lansing, shoving a pocket Constitution into Kenmore’s hands and declaring, “You want to live here? You salute it!” the audience is on its feet.<br><br>Each week, President Kenmore is presented with a dilemma. Be it a runaway daughter, a dishonest secretary, or an offer from the “Hennessey Caucus” to legalize something unseemly, and each week, through tears, pride and the firm hand of his wife, he learns a lesson.<br><br>It is, by every metric, the most successful dramatic morality-comedy in American television history.<br><br>And no one is more upset about it than Robert F. Kennedy.<br><br>In production notes for <i>Things That Never Were</i>, he’s not referred to at all. <br>“Kenmore is fictional,” the writers insist. “Any resemblance is coincidence.”<br><br>Even if Kenmore is Kennedy, <i>TTNW</i> has become the defining cultural afterimage for his era, a parable for American righteousness and executive humility. The show has run for six seasons, spun off two-made-for-TV movies (<i>Kenmore: The Long Winter</i> and <i>Kenmore’s Wild Rockies Ride!</i>), and is the most requested syndicated program at faith-based video rental outlets nationwide.<br><br>It wasn’t always this way.<br><br>The original <i>TTNW</i> premiered in 1974 as an avant-garde stage production. Small, cryptic, riddled with monologue and fluorescent lighting. It depicted a self-important indictment of the American republic, with President Kennedy writhing in angst over power, masculinity, and his inability to feel anything “real.” The play was messy, and it closed in under a year.<br>But Asa Earl Carter, media magnate, former screenwriter, and visionary architect of the <i>Faith & Family Hour</i> brand, saw the play live during its disastrous Los Angeles run in 1981, which he called “a pile of self-pity and soft treason dressed up in stage lighting.” <br><br>But, he also saw an opportunity. By 1983, he had begun to publicly float the idea of “reclaiming” the text as something useful, <i>patriotic</i>, even. “There’s a soul in that play,” he wrote in a <i>Reader’s Digest</i> editorial, “you just have to scrape off all the sin.”<br><br><br>When Carter Enterprises acquired the full rights to the script in 1985 (in a batch sale that also included several minor pamphlets and an incomplete Norman Mailer manuscript), it was seen as a minor asset to most.. except Carter. He saw a character study in hubris. A lesson about what happens when ambition outpaces virtue.<br><br><i>Things That Never Were</i> premiered on CBS in the fall of 1992, reimagined as a weekly morality play with high production value and simple truths. “Kenmore” was no longer a misunderstood genius. He was a man who had once wanted to be good... and had failed. The show’s tagline: “<i>When you forget who you serve, you serve only yourself.</i>”<br><br>It was a hit. A massive one.<br><br>By 1995, <i>Things That Never Were</i> was a household staple, the linchpin of a Friday night lineup that included The McClintocks, Family Allegiance, and Thicker Than Blood (But Not Thicker Than God). It won two Emmys for Outstanding Lead Actor in a Comedy Series (Keach, 1994 and 1996) and was named “Most Wholesome Program” by the Heritage Council for Broadcast Morality. President Reagan himself, in a 1996 interview, cited the character of Kenmore as “a better Kennedy than the real one.”<br><br>Conservatives have since embraced it. Churches aired it during youth group nights. <i>The Southern Journal</i> called it “a landmark in televised instruction.” It is currently syndicated in eleven countries.<br><br>Which brings us to the lawsuit.<br><br>In late 1996, President Robert F. Kennedy filed suit against Carter Studios, alleging that “Kenmore” was a deliberate and defamatory impersonation of himself, used for profit and ridicule. He claimed emotional harm, professional damage, and a loss of “intellectual and civic dignity.”<br><br>The judge’s ruling, issued in February of this year, held that “Kenmore is wholly a fictional character who may, at times, resemble the public caricature of Mr. Kennedy, but is no more defamatory than Colonel Sanders is to actual poultry farmers.”<br><br>Kennedy’s team responded with a press release. No one has run it. Carter, for his part, has celebrated by writing a guest episode in which Kenmore teaches his youngest son about abstinence using a story about Thomas Jefferson. Laxalt did not comment on the court case, only stating that <i>TTNW</i> was the “best education you can get on a Thursday night.”<br><br>A recent <i>Parade</i> magazine survey revealed that 33% of Americans under 30 believe “Robert Kenmore” was a real president. Syndicated reruns are shown in military bases and airport terminals. In several school districts, clips from <i>TTNW</i> have been approved as civics material.<br><br>Robert Kennedy, now in his seventies, has largely vanished from public life. A grainy photo circulated last year of him shopping for bananas in Vermont. He writes occasionally. He teaches some. He speaks at conferences that no longer make headlines. At a recent appearance in Toronto, he was introduced as “the inspiration for Kenmore.” He did not object.<br><br>America, meanwhile, watches the sitcom. And learns its lessons. And as the credits roll, every week, we hear the same closing line:<br><br>“Character is what remains when power fades.”<br><br>Someone wrote it for the show. No one remembers who. Maybe Carter. Some people think Kenmore said it in season three. Others insist it was a real quote from Kennedy.<br><br>But as any fan will tell you, that’s just one of those <i>Things That Never Were</i>.</span></p></div>`)
+            e.pages.push(`
+            <div style="background: rgba(248, 248, 248, 1); color: black; padding: 10px; display: inline-block; border-radius: 5px;"><span style=\"color:#black;\"><html lang="en"><head><meta charset="UTF-8" /><style>body {font-family: Arial, sans-serif;background-color: #fff;color: #222;}.video-container {max-width: 800px;margin: auto;background-color: #f8f8f8;}.video-header {background-color: black;text-align: center;padding: 1px;}.video-header img {max-width: 100%;height: auto;}.video-info {padding: 1px;}.video-info h3 {color: #222;}.channel-info {display: flex;align-items: center;gap: 4px;}.channel-info img {width: 40px;height: 40px;}.subscribe-button {background-color: red;color: white;border: none;padding: 5px 10px;font-size: 12px;cursor: pointer;}.video-stats {border-top: 1px solid #ddd;padding: 10px;display: flex;justify-content: space-between;align-items: center;color: #8B8091;}.comment {display: flex;align-items: flex-start;gap: 10px;max-width: 500px;padding: 10px;}.comment img {width: 40px;height: 40px;}.comment-content {font-size: 0.9em;}.comment-content p {margin: 5px 0;color: #262626;}.comment-content span {color: #2745B6;text-decoration: none;}.comment-footer {display: flex;align-items: center;gap: 8px;font-size: 0.9em;color: #262626;}</style></head><h3><b style=\"color:#BF5700\">THE DAILY TEXAN</b><br>YEAH, IT’S CORPORATE SLOP: OUR REVIEW OF “THE COWBOYS”</span></h3><div class="video-stats"></div>By Luke Jon | August 18th, 2026<p>I went to see this weekend’s showing of “The Cowboys,” our esteemed theater program’s newest musical production written by none other than megadonor (both to our university and to President Haley) and oil millionaire Dick Style, and yeah, it sucked. Not really sure what else you would’ve expected me to write. It’s a racist and imperialistic hagiography of the Reagan administration, written with seething resentment towards anybody who has ever thought that any rich person should ever contribute to anything ever, that was only shown because Style donates the university a shitton of money. The only reason that I am even going to commit my thoughts on it to paper are because I think the historical record should reflect the fact that this esteemed university put on a play that sucked that bad, in the hopes that future generations will not repeat the same mistake.<br><br>The plot of the play is pretty simple. Ronald Reagan gets elected in 1972, and he kicks fucking ass. With his trusty mentor in congressional politics, Vice President John Tower, Reagan embarks on an incredible journey to make the country a better place by cutting taxes to create “The Future of Innovation,” a great song title by the way, make peace with civil rights activists by getting them to realize how great America is (“Color Blind,” I swear it’s really called that), and to get Brezhnev to tear down the Berlin Wall (“Tear Down This Wall,” which is the closest thing the musical has to a good song). The musical blatantly ignores real history (it doesn’t say a thing about South Africa), and papers over the real racial injustices the Reagan administration perpetrated to create a feel good story about a “guy who just thinks Americans will do the right thing if someone lets it.”<br><br>The show even spins Reagan’s real world loss. When the election results come in, Reagan goes, “you can lead a horse to water, but you can’t make it drink,” before he and Tower ride off into the sunset. When Milton Shapp does appear in the show, his biggest line is, “maybe, if we just gave them a chance, the Soviets could be more than a friend. They could be a partner.” If you couldn’t note by the construction of that sentence, it’s impossible to ignore the fact that Styles obviously wrote the whole thing using <i>Bush</i>. It’s not just distracting – it’s infuriating that these tech companies are giving the least talented murderers of our environment the opportunity to just pump out garbage. <br><br>The whole thing for how saccharine it is just reeks of resentment. Styles was obviously mad about <i>Things That Never Were</i>. You can’t watch the musical without observing that. The fact that this little musical about Bobby Kennedy is still mildly popular with some groups of gay kids (you can read our review of the indie theater company’s production earlier this year <a>here</a>) seems to drive the guy nuts. When Reagan says that the President needs to have a good attitude as he launches strikes on North Vietnam, you can’t help but think of RFK’s sorrow when he sings about the dead soldiers coming home. When Reagan says that the little guy can take care of himself if you let him, you can’t help but think of RFK’s whole number about his visit to Mississippi. <br><br>It makes you wonder why Styles even cares so much. RFK lost. His tradition of the Democratic Party faded away, as it became a mirror image of the Republicans. Yet for some reason, his ghost, the real person he could’ve been if he wasn’t forced to carry the world, haunts this nation’s elites. The idea that anybody can look fondly on him in any way, or think positively about the world he wanted, drives them mad. I suppose “The Cowboys” is useful for that reason alone; it’s the real, raw, unvarnished look into the neuroses of our overlords, and their fear of our ability to imagine any other kind of world than the one they built for themselves.</p></p></div>
+                `)
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/9j8Nnx3.png'})])
         }
         else if(RFKwon == 0 && republican == "reagan" && vpTable["Ronald Reagan"] != "John Tower" && vpTable["Ronald Reagan"] != "George Bush" && !(debug)){ // Reagan-Other Rep Win
@@ -59604,10 +62215,10 @@ function slideTwoSlideThree(){
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/w78QVCu.png'})])
         }
         else if(RFKwon == 0 && republican == "lindsay" && FBIRFK == 1 && !(debug)){ // Lindsay wins, FBI Powers
-            e.pages.push(`<div style="background: rgba(237, 178, 255, 0.6); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#2D1733;\">
-                <i>“The People’s President” and the Beautiful, Illicit Trans Rewriting of Presidential Power</i></h3><span style=\"color:#2D1733;\">
-                <p style="font-family: 'Times New Roman', Times, serif;">Skye Jane Cormorant<br><i>December 6, 2022 - <a>glassgrowl.zone</a></i><br><br>When <i>The People’s President</i> dropped on WeStream (for 67 minutes before the takedown notice hit), it felt like being in the room when the bomb went off. I was at a bar in Bed Stuy. They were projecting it on the side of a wall, subtitles only. We screamed. We sobbed. We recognized ourselves. <br><br>People didn’t leave when it went dark. They stayed. One person threw their phone across the floor and yelled, “I knew it wouldn’t last.” I watched a girl in a bubble coat walk out into the rain like she had just witnessed her own death three days early.<br><br>By the time I got home, the Dropbox was already dead. The drive link went to a 404 page that said “<i>This File Has Violated Community Integrity Policies.</i>” A bot on Telegram posted a cropped .webm of the bathroom scene.<br><br>The takedown order from Alder Entertainment came fast. Blunt. Barely legalese. The studio, which owns the ‘72 Campaign Archives and a few errant fragments of Things That Never Were, cited “unauthorized use of protected material” and “substantial thematic proximity to disputed political content.” They didn’t name names. They didn’t have to.<br><br>There is, as of this writing, no legal way to see the film.<br><br><i>The People’s President</i>, a low-budget, largely crowdfunded trans retelling of the 1972 presidential election, written, directed and starred in by an anonymous team, was removed from all digital platforms within 24 hours. No press rollout. No festival circuit. No premiere. Just a single post that read: “The Girlhood of power. 91 minutes. Up now.”<br><br>What Alder Entertainment has failed to understand is that no one is watching this film for the candidates or the campaigns. Sure, they own the footage. But no one watching this film thought it was official.<br><br>Because <i>The People’s President</i> is not official. It is not real, and it is not trying to be. It is a glitch. A hallucination. A queer cinematic experience burrowed into the national archive, whispering: <i>what if he had been her?</i><br><br>In this version, Mayor John Vliet Lindsay, the liberal republican who beat RFK in 1972 and served a single, infamous term, is reimagined as a trans woman. She is never named John. She is never named anything, really. The credits call her “Lindsay,” and her campaign posters just say “Vote Like You Mean It.”<br><br>And against her is the Kennedy polycule (not satire, actually what the film calls them): Bobby, Bobby, and Pat, in what is already being called the “most offensive portrayal of dynastic masculinity since The Crown.” The entire Democratic campaign is portrayed as a love triangle turned death cult, hellbent on exposing Lindsay for being a “performance in heels.”<br><br>There is an extended scene where the three confront Lindsay in a debate hall constructed entirely of CRT televisions. “We know what you were,” they say in union. She responds, “Then you know I never wanted to be that.”<br><br>The film does not explain her transition. It is not a metaphor. It is not subtext. It is just apart of the individual. Something reclaimed awkwardly, angrily, urgently. At one point, a journalist asks her what changed. She replies: “I stopped asking what version of myself they’d understand.”<br><br>There are montages of failure. Leaked phone calls. Incoherent interviews. A four-minute sequence of her eating campaign donuts in silence. The original ending was apparently longer. Sources say it included real footage of Lindsay’s 1972 election night speech, projected over a grainy hallway shot of the actress staring into a mirror. That version has been scrubbed.<br><br>The issue, according to the takedown, is the songs. Apparently the film contains unauthorized musical reinterpretations of <i>TTNW: The Broadway Experience (2002)</i>, including a remix of “Filibuster Heart” and an ambient cover of “Hold the Line, Bobby” performed entirely in synth.<br><br>The director, one “Salvia Halberd,” has stated that the takedown is nothing but “proof that Kennedyism and Lindsayism are ghosts that still want to eat our names.”<br><br>Critics are split. An <i>Atlantic</i> op-ed called it “deranged, brilliant, and possibly illegal.” National Review called it “cinematic graffiti” and the “worst depiction of the Kennedy family since the 1997 MadTV sketch.” Kurt Eichenwald tweeted “what happened to movies.”<br><br>The surviving Kennedy family has released a statement condemning the film’s “intentional defamation of the President,” as well as “the egregious mischaracterization of the succeeding President, John Lindsay, who had a wonderful working relationship with Robert in the following years.”<br><br>A guy on Letterboxd, @righteousforbobby, left a 2,000 word review about how the film “defamed an American dynasty.” He ended it by claiming he had emailed <i>press@robertkennedyarchive.foundation</i> demanding a “full repudiation.” The next day, he posted a screenshot: WeStream banned him for “attempting to provoke harassment of a public figure’s estate.”<br><br>The email, for what it’s worth, is real. It still works. I tried it. No reply.<br><br>No one knows if the former president has been notified of the film. At 97, he reportedly lives between the Kennedy Compound and a private residence in Dublin. When asked by the <i>Boston Review</i> if the Kennedy family if President Kennedy had any comment, a spokesperson for the estate replied, “<i>We find it inappropriate to dignify fictional insults with real answers.</i>”<br><br>When asked in turn if the team would contest the takedown, an anonymous spokesperson for the film simply replied, “<i>We’re used to being removed.</i>”<br><br>We are not supposed to imagine Lindsay this way. We are not supposed to care. He’s a blip. A failed compromise. A ghost of a party that no longer exists.<br><br>But we do care. In this version, she loses differently. She wins differently. She means differently.<br><br>She is not a paragon of saintly virtue. She is not the message. She is someone who changed everything and still wasn’t forgiven. She is a woman who made herself real and paid for it.<br><br>Is the movie good? That’s the wrong question.<br><br>It exists. That’s what matters.<br><br><b>GLASSGROWL.ZONE GUIDE: HOW TO FIND A BOOTLEG BEFORE IT DISAPPEARS</b><br><i>for educational purposes only, obviously!!</i><br><br>*seriously, be careful, there are takedowns being scraped in real time by a legal subcontractor (reportedly a firm that used to work on dennis quaid divorce cases). Instead, search for things like PPres72, vote_like_her, or LXXNYcut. Telegram and PeerTube are your best bet.<br><br>YES YOU DO HAVE TO OPEN THE README. YES ITS IN BASE64. <br><br><i>glassgrowl is not responsible for any deleted harddrives, cease-and-desists, or accidental downloads of a RFK ripped miniseries from 1988.</i></p></span></div>`)
-            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/LV9cP2r.png'})])
+            e.pages.push(`
+                <style>  .cm-card{ display:inline-block; max-width:620px; background:#ffffff; color:#121212;    padding:14px 18px; border-radius:5px; font-family:Georgia,"Times New Roman",serif;    line-height:1.55; text-align:left; }  .cm-card *{ box-sizing:border-box; }  .cm-card h3{ margin:0 0 6px; font-size:21px; line-height:1.25; font-weight:700; }  .cm-card .vc-dek{ margin:0 0 12px; font-size:13px; color:#555; }  .cm-card .vc-rule{ border:0; border-top:1px solid #d6d6d6; margin:0 0 14px; }  .cm-card p{ margin:0 0 12px; font-size:14px; }  .cm-card p:last-child{ margin-bottom:0; }  .cm-card i{ font-style:italic; }  .cm-card a{ color:#2563eb; text-decoration:underline; }</style><body>  <div class="cm-card">    <h3><span style=\"font-family: Arial, Helvetica, sans-serif !important; color:#000000\">35 Years Later: A tale of two cities & America’s new crown jewel</span></h3>    <p class="vc-dek">By: <b>CHICAGO TRIBUNE</b><br><span style=\"font-size:10px !important; font-family: Arial, Helvetica, sans-serif !important; color: black !important;\">Published: November 8, 2007 at 1:00 AM CST | UPDATED: June 4, 2012 at 3:00 PM CST</span></p>    <hr class="vc-rule"><p>It has been said that America at large realized Chicago (and indeed the state of Illinois in general) political power when Senator Paul Simon won the 1992 Presidential election over Jack Kemp, the Governor of New York by an unexpectedly large margin. <br><br>Much of that surprise came down to the reallocation of electoral votes after the 1990 census, which saw Illinois gain representation in the electoral college for the first time in nearly 80 years, giving Simon 29 electoral votes, rather than 24. While this, naturally, wasn’t what made the difference between Simon and Kemp during that raucous race, it was the first time most people noticed a change that the state had been going through since the 1970s. <br><br>Some say it started the day Mayor Daley, who to most of the nation personified the gritty, corrupt, dark-side of politics since his actions during the Democratic National Convention, died, allowing a new generation to take the reigns, but many more point towards the presidential campaign four years before Daley died, and a city nearly 700 miles away. <br><br>In many respects, it is a story about the downfall of America’s most important city, how a corrupt government and an overly-ambitious mayor turned “The Heart of The World” into a city of economic oblivion and daily riots, and how New York City came to be known as a town that can’t be saved, no matter how much Governor Rick Lazio (R) hates the nickname. <br><br>For those of us here in Chicago, though, it’s the story of how we became America’s new cultural capitol, and how that influx of new opportunity and business changed the outside view of Illinois as a whole from corrupt den to perhaps the single most influential state with the exception of California.<br><br>Robert F. Kennedy and John V. Lindsay are two men known to everyone, even three-decades removed from their time in the White House from 1969-1973, and 1973-1981 respectively. Cultural icons during their time, handsome New Yorkers, one a Senator and Prince of Clan Kennedy, the other a lackadaisical-yet-charismatic Mayor, both men having overcome great adversity within their own party to secure the presidency. <br><br>Their brief but awesome rivalry has been covered verbatim, with made-for-TV movies like ‘Checkmate’ (1974), modern political blockbusters like ‘<i>Kennedy</i>’ (1999) which won ten academy awards for its telling of the investigation into Kennedy and his use of the FBI after 1972, and was screened by President Simon at the White House, and even stage-performances like ‘<i>Things That Never Were</i>’ (1977). <br><br>It’s a naturally compelling story about Robert Kennedy, struggling for his political life against New York’s Mayor, John Lindsay, who personified the culture and New Politics of the late 60s and early 70s, going so far as to use the FBI for his perverse purposes, causing a major crisis in New York City and casting the blame on Lindsay. <br><br>Although his personal involvement in the incident wouldn’t be uncovered until Carl Bernstein’s book ‘<i>All The President’s Men</i>’ published in 1978, the chaos would not deter America’s voters from supporting Mayor Lindsay over the incumbent, even though he had been criticized for not returning home to solve the trouble soon enough. <br><br>“It was, frankly, one of the worst election results in the history of our country, but especially for New York.” Rudy Giuliani, the Democratic Mayor of Brooklyn said in an interview last fall. “Not only did Robert Kennedy, my political idol, deserve a second term, but New Yorkers deserved a Mayor who wouldn’t run away from the job. He did. And he doomed us.” <br><br>Giuliani, as well as New York City’s President Anthony Weiner, who holds the largely powerless role succeeding Mayor of New York City when the position was abolished in 2000, disagree with critics who blame Kennedy and years of Democratic governance for the city’s financial despair during the 1970s, and its failure to properly recover in the aftermath.<br><br>“They started taking away our power, you know?” Weiner, a Democrat, said. “Mayor [Mario] Biaggi went too far on the crackdowns, and he got caught for corruption, and even most of the Democrats here asked Governor Kemp to figure out a way to remove him from power. I didn’t think we’d be neutered for the rest of time after that.”<br><br>After he became President John Lindsay in January 1973, the former mayor paid little attention to his former city, even as officials began pleading that New York was heading towards “financial and societal ruin” itself. Over his first term in office, Lindsay grew so annoyed by the meddling that he changed his residence to Virginia, and began leaning into conservative talking points about NYC’s fiscal policy, and saying he wouldn’t sign a bailout for his former home.<br><br>This combination of factors would doom New York CIty over the next few decades, and it would cause a population and business flight from East to West. While most expected Miami, Dallas, or Los Angeles to benefit the most from this situation, Chicago put up a strong fight, thanks to the efforts of Governor Richard B. Ogilvie who managed to attract much of the business to Illinois. <br><br>While some criticized his outreach at the time, it has proven to be a fruitful effort for both economics and culture in the state. Chicago’s Theatre District, where on Thursday governor Jim Edgar and Senator Carol Moseley Braun sat beside each other at a production to promote the cultural area, has replaced New York’s Broadway as America’s premier stage for plays and musicals. <br><br>Elsewhere in the city, JB Pritzker, still in his first year as Mayor of Chicago, has been touring the downtown promoting the city’s business friendly policy, still working with companies such as JPMorgan Chase and Verizon, who moved to the city some years ago and are hoping to give back after the Sears Tower Attack six years ago.<br><br>While some feel the city has grown too big, other Chicago residents recognize the momentous opportunity that has been given to it by fate, says Barack Obama, a lawyer and historian at the University of Chicago. <br><br>“Look, It’s just incredible to consider that Illinois and Chicago are going through what is effectively a second renaissance because of, you know, some politics from Bobby Kennedy and John Lindsay. I think we have to appreciate it for what it is.”</p>	<hr class="vc-rule"><b>MORE IN NEWS</b><br><span style=\"font-size:10px\">Chicago Jets owner Richard Daley asked to sell team after another weak season<br>Senator Evan Bayh to announce for 2008; will campaign on being a “Simon Democrat”<br>Rod Blagojevich, infamous corrupt lawyer, disbarred and sentenced to life in prison for fraud<br>Sam Raimi’s <i>Flash</i> opens to historic Box Office numbers in Midwestern-inspired story<br>‘He’s taking our Chicago all around the world’: Senator Clinton on Kanye West</span>  </div></body>
+            `)
+            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/uT97V1K.png'})])
         }
         else if(RFKwon == 0 && republican == "lindsay" && longOrNot == 0 && !(debug)){ // Lindsay beats Kennedy/Long
             e.pages.push(`<div style="background: rgba(0, 0, 0, 0.8); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#FFFFFF;\">
@@ -59622,10 +62233,10 @@ function slideTwoSlideThree(){
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/tnlSPt6.png'})])
         }
         else if(RFKwon == 0 && republican == "agnew" && FBIRFK == 1 && !(debug)){ // Agnew Win, FBI powers
-            e.pages.push(`<div style="background: rgba(255, 255, 255, 0.8); color: #121212; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#111111;\">
-                <span style="color:#02ADEF;">Hyperallergic Magazine</span> | <i>Mr. Agnew</i> and the Politics of Pure Spectacle</h3><p><span style=\"color:#121212;\">
-                End Times Issue #21, February 2015. <br><small><i>Originally posted unedited on Tumblr in six parts by wawawowah (Helly R.), edited for grammar and brevity</i></small><br><br>[video: Scene from <i>Mr. Agnew</i>, bootlegged Broadway performance, shaky iPhone quality, 2.4M views]<br><br>(Agnew is center stage, backlit by a massive, glowing VICTORY sign. His arms are outstretched, palms up, bathed in the golden light of television history. The music swells, a marching band motif with a synthy cover.)<br><br>AGNEW (Matthews Rhys): “Now they tell me, Spiro, Spiro, you must answer for your crimes! Answer? <i>Answer?</i>”<br><br>(He pivots, pacing, placing his hand over his chest like a game show host. The audience is dead silent, breathless)<br><br>AGNEW: “My friends. I have already <i>answered</i>. I answered with every vote you cast for me. I answered with every cheer that rang through this hall. I answered the moment you let me get away with it.”<br><br>(A standing ovation ensues.)<br><br>This is not a <i>good</i> moment, morally speaking. It’s not a <i>good</i> moment politically, historically, or democratically. It’s a line ripped straight from the pages of a nightmare. A thesis statement from a campaign that, in reality, should have buried itself under the weight of its own corruption. But just like real life, Agnew wins. <br><br>There is something profoundly cursed about the fact that <i>Mr. Agnew</i> exists at all. That someone, somewhere, sat down and thought, <i>you know what Broadway is missing</i>? A <i>three-hour political spectacular about President Spiro Agnew turning his corruption trial into a fight</i>, and then actually convinced people to <b>pay money to see it</b>.<br><br>And the worst part? <i>It absolutely rules</i>.<br><br>Like, listen. I know. I KNOW. Spiro Agnew. bad guy. Enemy of all things good. Openly contemptuous of the press in ways that were not fashionable, but would later become a blueprint. But <i>Mr. Agnew</i>, the production, the spectacle, the phenom, is not about historical accuracy. It’s not even about President Agnew. It’s about a <i>character</i> named Spiro Agnew, a <i>performance</i> of Spiro Agnew, the version of him that exists only in televised Kennedy-era broadcasts, grainy news footage, and the garish, sweaty aesthetics of his own era. <br><br>It is Agnew <i>as he would have wanted to be seen</i>, a walking broadcast, a man whose entire personality is live in front of a studio audience, and in the show… he is. <br><br>Because <i>Mr. Agnew</i> is not a courtroom drama. <i>Mr. Agnew</i> is an election. A campaign stop. A debate that never ends, where the audience is forced into the role of delegates and voters, participating in a process that has already been decided. The prosecution presents their case, and Agnew, played with breathtaking, almost psychotic confidence by Matthew Rhys in the role of a lifetime, performs his way out of it. Not by disproving the allegations, but by turning into entertainment. A joke, a punchline, an alliterated one-liner. He doesn’t argue his innocence. He makes you cheer for his guilt. <br><br>And people do. They love it. Not because they like Agnew, but because the show understands the deep, hideous truth about this country’s politics. If you make a performance, they will clap.<br><br>Which is, obviously, why the Republican administration fucking hates it.<br><br>It is hilarious watching them try and denounce it, by the way. There have been press releases, actual press releases from the GOP, calling <i>Mr. Agnew</i> a “deliberate insult to the integrity of the American legal system,” which is rich coming from a party that just got out of a legal dispute over whether or not President Tancredo had the constitutional authority to use FEMA funds to commission a nationwide reprint of <i>Gone With the Wind</i> with a foreword written by himself. (The courts ruled against him, <span style="text-decoration: underline; text-decoration-color: #551A8B;">prompting a week-long rant</span> delivered from Voice of America about the “erosion of cultural heritage.”)<br><br>But for a man who has a LOT to say, President Tancredo, who, I would like to remind everyone, ran on bringing back “Agnew-style” leadership and yet is extremely mad about how it looks in most forms of media, has been suspiciously quiet on the matter, though White House insiders claim he is deeply, personally offended by how the play portrays “one of our great presidents.” (this implies he went and saw it LOL). The Agnew Family has also released an official statement, calling it “a slanderous, grotesque misrepresentation” of the man who gave America eight ‘great’ years. <br><br>Matthew Rhys, for his part, does not seem bothered. When asked about the criticism, he simply smiled and said, “They should have cast me in the biopic instead.”<br><br>Speaking of which…<br><br>Because <i>Mr. Agnew</i> is not subtle. It is not satire. It is not even <i>critique</i>, not in the traditional sense. It is a gleeful, maximalist, neon-drenched spectacle that understands that politics has already become theatre, so why not lean in? Why not stage the corruption trial of a governor and president-to-be like a Super Bowl halftime show, complete with pyrotechnics, musical numbers on receiving a kickback in-office, and an actual, physical stage transformation when Agnew wins the case and the set morphs into the Oval Office?<br><br>Does the show <i>endorse</i> Agnewism? As if that matters. As if Agnew, in the world of the play, is a <i>man</i> and not a <i>brand</i>. Because the real horror of Mr. Agnew is not that the audience matters. It’s that it <i>doesn’t matter</i> if they love him or not. They still stand when he enters. They still laugh at the punchlines. They still vote when the play asks him to vote. The audience participates in his absolution, because <i>that is what they have been trained to do</i>.<br><br>And now, because nothing ever dies, because we are incapable of letting a single cultural moment remain on stage where it belongs…<br><br>Because if Broadway can have <i>Mr. Agnew</i>, then Republican Hollywood, in its infinite wisdom, must respond in kind. Enter <i><b>SPIRO: THE FINAL MAN</i></b>, a gritty, revisionist biopic that asks the question, <i>what if Agnew was the only man in Washington</i>? (He wasn’t but the film is deeply committed to pretending otherwise.) Directed by Sean McNamara and starring John Hamm in his most “my agent made me do this” role yet, the movie follows Agnew as a cigar-smoking, whiskey drinking, tough-talking crusader against “The System” (checks and balances). The script, <span style="text-decoration: underline; text-decoration-color: #00AEEF;">if the leak by Anonymous is to be believed</span>, features at least one scene where Agnew personally fistfights a journalist outside of a Baltimore diner, which, I must stress, never happened, but does feel spiritually correct. The movie reportedly ends with a montage set to Johnny Cash’s <i>God’s Gonna Cut You Down</i>, because of course it does.<br><br>God Help us All. <br>Links To Other Articles by wawahwowah (Helly R.)<br><br>➡ Tancredo Staffer Resigns After Leaked Email Describes Mr. Agnew as “Historically Bad But Lowkey Hot” <br>➡ The Agnew Aesthetic: How 70s Reactionary Sleaze Has Become This Year’s Hottest Runway Trend<br>➡ Mr. Agnew’s Soundtrack is Unreasonably Good and I need to Talk About It<br>➡ I was a Bisexual Malkavian: how the VTM theatre-show saved me during the Bauer-era. <br>➡ Were These Two Characters in VTM Inspired by the Dynamic Between Presidents Agnew and Kennedy?</span></p></div>`)
-            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/Z74TOuT.png'})])
+            e.pages.push(`
+            <style>  .cm-card{ display:inline-block; max-width:620px; background:#ffffff; color:#121212;    padding:14px 18px; border-radius:5px; font-family: Arial, Helvetica, sans-serif;    line-height:1.55; text-align:left; }  .cm-card *{ box-sizing:border-box; }  .cm-card h3{ margin:0 0 6px; font-size:21px; line-height:1.25; font-weight:700; }  .cm-card .vc-dek{ margin:0 0 12px; font-size:13px; color:#555; }  .cm-card .vc-rule{ border:0; border-top:1px solid #d6d6d6; margin:0 0 14px; }  .cm-card p{ margin:0 0 12px; font-size:14px; }  .cm-card p:last-child{ margin-bottom:0; }  .cm-card i{ font-style:italic; }  .cm-card a{ color:#3572A1; text-decoration:underline; }</style><body>  <div class="cm-card">    <h3><span style=\"font-family: Arial, Helvetica, sans-serif !important; color:#000000\">Plan A Rhodesian Christmas Through <b style=\"color:#3572A1\">Travela</b></span></h3>    <p class="vc-dek"><span style=\"font-size:10px !important; font-family: Arial, Helvetica, sans-serif !important; color: black !important;\">Whether you're looking to spend Christmas break in the warm climate of <a>Salisbury</a> or go on safari from <a>Agnewvale</a>, <i style=\"color:#3572A1\">Travela</i> has your back. With over 500 dedicated premium trip planners, our staff can help you build the vacation of your dreams.</span></p>    <hr class="vc-rule"><p>	We get it. The holidays can be a hectic time for families. Whether it's in-laws coming or not knowing just what to ask Santa to deliver under your tree, don't you just wish you could be whisked to some far off land and leave the trouble to someone else?<br>Since the 1990s, <a>Rhodesia</a> has been a premier holiday destination for the most prestigious of guests. From ambassadors to celebrities, and one former president, there's always a new experience waiting for you at the heart of civilization in <a>Africa</a>.<br><br><b style=\"font-size:16px;\">What to Pack</b><br>If you're traveling to Africa for the holidays, you're likely not looking for a white Christmas in the first place. You'll be glad to hear that the Salisbury climate is comparable to that of <a>Los Angeles</a>! So pack for moderate to warm weather, and don't be afraid to dip your toes in the pool at some of our partnered resorts.<br>For the more adventurous of you looking at our game hunting package, winter is when malaria is often transmitted, so pack long sleeves and skip out on the classic shorts fashion.<br><br>Due to trade restrictions from other countries, travelers' bags are subject to search and seizure. Pack light. Avoid bringing any items on the list of contraband, especially political memorabilia deemed "incendiary." <br>This has been known to include:<br><ul><li>Amazon Firestick: Due to concerns over piracy and the potential importation of banned content, customs have been known to seize the smart TV add-on.</li>   <br><li>Political memorabilia: Dating back to the country's declaration of independence, the Rhodesians have been a proud people unswayed by international opinion. If you're to travel through Travela, it's expected that you not bring along anything critical of the government, as the company is not subject to any detention or deportation you may face.</li><br><li>Oprah Literature: The talk show host found herself embroiled in international controversy when she hosted actor Richard E. Grant on the media circuit for his role as former President and anti-apartheid speaker Robert F. Kennedy in <i>Things That Never Were</i>. Due to that, as well as her political leanings, her books have been classified as "incendiary."</li></ul><br><br><b style=\"font-size:16px;\">Meals</b><br>It wouldn't be the holidays without a feast for the family! Through your trip, you'll experience the world-renowned African-Anglo fusion in every meal. From Full English for breakfast to Fish and Chips at dinner, leave the cooking to someone else this season at our partnered restaurants.<br>You won't find your usual fast food in Salisbury. Due to international boycotts, only a select few international businesses continue operating in the country.<br>Looking for a special Christmas dinner? Look no further than the <a>Jameson Hotel</a>'s restaurant! This multi-racial establishment can accommodate all guests and is renowned by local critics for its French bistro style, as well as exclusive importation of ingredients from the USA!<br><br>Ask your travel agent about any inquiries you may have regarding dietary restrictions.<br><br><b style=\"font-size:16px;\">Hotels</b><br>Salisbury is home to some of the premier hotels in Africa. <a>The Ambassador's Suite</a> is a historic site that previously housed diplomats from across the globe, most notably former President Spiro Agnew following his resignation and departure from the country.<br>The President's former private suite can be rented for $6,350 a night, depending on availability. <br>Looking for something more budget-friendly? The Jameson Hotel does plenty more than serve dinner! A night for a room with a queen bed will only cost you $2,000.  <br><br><b style=\"font-size:16px;\">Pricing</b><br>Through Travela, you can book a holiday vacation short notice and without breaking the bank! Email us at <a>booking@travela.com</a> with inquiries, and we'll set you up with one of our experienced travel agents who can accommodate budget and time restraints, and for groups small and large!<br><br><b>NOTICE:</b> Rhodesia has a <b>Level 2</b> travel advisory from the US State Department, advising tourists to exercise increased caution due to local gangs and generally unreliable security. <br>If you are planning to book your trip through Travela, it's required that you complete the travel waiver <a>linked here</a>.	</p>  </div></body>
+            `)
+            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/qsEt4bm.png'})])
         }
         else if(RFKwon == 0 && republican == "agnew" && !(debug)){ // Agnew Win -- Slime Tutorials That Never Were
             e.pages.push(`<div style="background: rgba(251, 251, 251, 1); color: white; padding: 10px; display: inline-block; border-radius: 5px;"><h3><span style=\"color:#262626;\">
@@ -59634,10 +62245,8 @@ function slideTwoSlideThree(){
             e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/PNcNfmg.png'})])
         }
         else if(RFKwon == 0 && republican == "nixon" && CONTINGENT == 2 && !(debug)){ // Nixon Wins Contingent
-            e.pages.push(`<div style="background: rgba(248, 248, 248, 1); color: black; padding: 10px; display: inline-block; border-radius: 5px;"><span style=\"color:#black;\">
-                <html lang="en"><head><meta charset="UTF-8" /><style>body {font-family: Arial, sans-serif;background-color: #fff;color: #222;}.video-container {max-width: 800px;margin: auto;background-color: #f8f8f8;}.video-header {background-color: black;text-align: center;padding: 1px;}.video-header img {max-width: 100%;height: auto;}.video-info {padding: 1px;}.video-info h3 {color: #222;}.channel-info {display: flex;align-items: center;gap: 4px;}.channel-info img {width: 40px;height: 40px;}.subscribe-button {background-color: red;color: white;border: none;padding: 5px 10px;font-size: 12px;cursor: pointer;}.video-stats {border-top: 1px solid #ddd;padding: 10px;display: flex;justify-content: space-between;align-items: center;color: #8B8091;}.comment {display: flex;align-items: flex-start;gap: 10px;max-width: 500px;padding: 10px;}.comment img {width: 40px;height: 40px;}.comment-content {font-size: 0.9em;}.comment-content p {margin: 5px 0;color: #262626;}.comment-content span {color: #2745B6;text-decoration: none;}.comment-footer {display: flex;align-items: center;gap: 8px;font-size: 0.9em;color: #262626;}</style></head><body><div class="video-container"><div class="video-info"><h3>This Ancient Meme Game Was Just... About a Government Meltdown??</h3><div class="channel-info"><img src="https://i.imgur.com/i4wqgmg.jpeg" alt="Channel Icon"><div><p><strong>Izzzyzzz</strong></p><button class="subscribe-button">▶ Subscribe 1.02M</button></div></div></div><div class="video-stats"><span>148K views</span><div><span>👍 11K</span></div></div><p>[Intro music — vaporwave MIDI version of “Hail to the Chief”]<br><br>It’s 2004, President Hollings has just won reelection with the first majority seen in decades, two weeks later, an account is made on Newgrounds, and uploads something they call a “political project.” <br><br>[Jump cut: screencap of site that reads: “Can you win a contingent election? – Click to Enter”]<br><br>Today we’re talking about a game that only existed in 2004, only ran on Windows 2000, and only made sense if you were already deeply online and moderately aware of post-deadlock constitutional law. And that game is called <i>BallotSnatchers.exe</i>.<br><br>[Jump cut to black screen with flashing red text: ‘IT IS THE FAULT OF THE DEADLOCK’]<br><br>The basic premise is you’re a ballot auditor trying to prevent the ascension of Nixon during the quote, <i><b>Third Recount</i></b>. Which sounds like satire, but isn’t, because, and I know everyone learns this in school, but Nixon did actually win in '72 through a deadlocked Electoral College after Congress melted down for 9 weeks.<br><br>[Cut to her holding up a whiteboard with squiggly arrows between dates]<br><br>Yeah. So RFK was president first, and he ran for re-election in ’72, but it was super close, and neither of them got to 270. So it went to the House. And Nixon won. And then RFK tried to do… some things…<br><br>[Cut to footage of President Kennedy outside the White House with a crowd of people]<br><br>He was just straight-up yelling outside the Capitol in a parka like ‘I’m the people’s mandate!’ and the press was like, ‘Sir, this is a Wendy’s.’”<br><br>[Overlay image: photoshopped RFK in a parka with a megaphone, caption: “#MandateMyAss”]<br><br>Anyway, he ran again in 1976 and Nixon absolutely demolished him. Like it wasn’t even close. It was a landslide. Nixon retired in 1981, died like 20 years later, and President Kennedy is still kicking around to this day, probably very salty.<br><br>So <i>BallotSnatchers.exe</i> is basically all of that but rewritten as this deeply broken isometric stealth game where you sneak into federal archives and throw spoiled ballots into a cartoon fire while avoiding Nixon clones. The game files used like, 13 separate WAVs from public domain footage. Oh! And a random ferret character named Bob who says ‘Habeas Corpus? I barely know her!’ Like. Why was everything in the early 2000s like this?<br><br>[Zoom in on bootleg plush of Bob the Ferret]<br><br>Okay, okay, it was made by one person. A 19-year-old from Vermont named ElectoralDagger who was a huge fan of that 70s play <i>Things That Never Were</i>, aka that really chaotic off-Broadway RFK-as-tragic-hero play that made every drama student in the '90s cry on stage once.”<br><br>[Overlay image: grainy VHS promo still of TTNW, with actor-RFK sobbing under a single spotlight]<br><br>Yeah. <i>That</i> play. <i>BallotSnatchers.exe</i> is, like, what happens when someone gets so mad at Richard Nixon they try to code their way into justice.<br><br>[Cut to game’s credits, where the line “In memory of the republic we deserved” fades across a waving American flag]<br><br>They wrote that with their whole chest. Like this was not satire. This was revenge art. There is a boss fight called <i><b>The Checkpoint of Procedural Betrayal</b></i>. There is a Nixon final form where his arms turn into gavels. It’s insane. I love it.<br><br>[Cut to her dramatically sipping a drink:]<br><br>Oh! And I cannot believe I forgot this—okay, so the game has a secret ending. If you find all the hidden electoral votes, you unlock a cutscene of Nixon and Kennedy just. Sitting together. In total silence. On a train. And the Nixon sprite says, ‘You remember Baltimore?’ and RFK says ‘I always do.’<br><br>And, um. There is a lot of fanfiction about that. I will not be linking it. But it exists. Just trust me.<br><br>The wildest part is there’s still people, like, every few years, who say that Nixon only won because of the '72 deal and that the deadlock was fake. Like there are message boards about this. There are zines. It’s a whole conspiracy rabbit hole. There’s also the theory that Nixon was a twin, and one of them was switched before the election, which is why he was evil.<br><br>[Screenshot of a forum thread titled “The Vote Was a Coup: RFK Had the Numbers” — user comment reads “anyone mention Richard Vixon yet?”]<br><br>Anyway, <i>BallotSnatchers.exe</i> was banned in a Swedish county and used in a civics class in Connecticut for a week before someone found the ferret. 9/10, should be in the Smithsonian.</p><br><strong>Top Comments</strong></div><div class="comment"><img src="https://i.imgur.com/vqKSJ7H.png" alt="Profile"><div class="comment-content"><p><strong>@lesbianvixon</strong> <span style="color: #666; font-size: 0.9em;">1 day ago</span></p><p>RFK walking out of a snowstorm holding a pocket constitution was my gay awakening</p><div class="comment-footer"><span>👍 7k</span><span>👎</span><span style="font-weight: bold;">Reply</span></div><span>▼ 39 replies</span></div></div><div class="comment"><img src="https://i.imgur.com/sk0nRnB.png" alt="Profile"><div class="comment-content"><p><strong>@fedlandia</strong> <span style="color: #666; font-size: 0.9em;">19 hours ago</span></p><p>my brother thought the ferret was real and cited it in a high school essay, we are not allowed to talk about it</p><div class="comment-footer"><span>👍 1.2k</span><span>👎</span><span style="font-weight: bold;">Reply</span></div><span>▼ 15 replies</span></div></div><div class="comment"><img src="https://i.imgur.com/qBnw4ZF.png" alt="Profile"><div class="comment-content"><p><strong>@civicchthonic</strong> <span style="color: #666; font-size: 0.9em;">20 minutes ago</span></p><p>“WE STILL HAVE THE COUNT” is my ringtone!!! I’ve used it in some way shape or form since ‘07.</p><div class="comment-footer"><span>👍 12</span><span>👎</span><span style="font-weight: bold;">Reply</span></div><span>▼ 0 replies</span></div></div><div class="comment"><img src="https://i.imgur.com/8c1TBDu.png" alt="Profile"><div class="comment-content"><p><strong>@Ingolstaa</strong> <span style="color: #666; font-size: 0.9em;">12 minutes ago</span></p><p>Honestly, with how last year’s election went… I'd take 1972 any day.</p><div class="comment-footer"><span>👍 0</span><span>👎</span><span style="font-weight: bold;">Reply</span></div><span>▼ 1 reply</span></div></div><div class="comment"><img src="https://i.imgur.com/2rRscFJ.png" alt="Profile"><div class="comment-content"><p><strong>@Dontblamemeivotednovick</strong> <span style="color: #666; font-size: 0.9em;">7 minutes ago</span></p><p><span style="color:#2754B8;">@Ingolstaa</span> No you absolutely would fucking not</p><div class="comment-footer"><span>👍 0</span><span>👎</span><span style="font-weight: bold;">Reply</span></div><span>▼ 1 reply</span></div></div></body></html>
-                </span></p></div>`)
-            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/oE383bW.png'})])
+            e.pages.push(`<div style="background: rgba(248, 248, 248, 1); color: black; padding: 10px; display: inline-block; border-radius: 5px;"><span style=\"color:#black;\"><html lang="en"><head><meta charset="UTF-8" /><style>body {font-family: Arial, sans-serif;background-color: #fff;color: #222;}.video-container {max-width: 800px;margin: auto;background-color: #f8f8f8;}.video-header {background-color: black;text-align: center;padding: 1px;}.video-header img {max-width: 100%;height: auto;}.video-info {padding: 1px;}.video-info h3 {color: #222;}.channel-info {display: flex;align-items: center;gap: 4px;}.channel-info img {width: 40px;height: 40px;}.subscribe-button {background-color: red;color: white;border: none;padding: 5px 10px;font-size: 12px;cursor: pointer;}.video-stats {border-top: 1px solid #ddd;padding: 10px;display: flex;justify-content: space-between;align-items: center;color: #8B8091;}.comment {display: flex;align-items: flex-start;gap: 10px;max-width: 500px;padding: 10px;}.comment img {width: 40px;height: 40px;}.comment-content {font-size: 0.9em;}.comment-content p {margin: 5px 0;color: #262626;}.comment-content span {color: #2745B6;text-decoration: none;}.comment-footer {display: flex;align-items: center;gap: 8px;font-size: 0.9em;color: #262626;}</style></head><h3><b>The Athletic</b> | <i>'Kennedy Out!'</i> and How Robert F. Kennedy Invented Sportswashing</span></h3><div class="video-stats"></div>				<p>Plenty has been said about President Robert Kennedy's life work since his passing, with most obituaries and articles reflecting on the glamorous side of his life after the presidency. The humanitarian, the socialite, and of course, the elder bachelor. But often overlooked is President Kennedy’s overseas experiment within soccer (or football as they put it) club ownership, when the former president purchased Chelsea Football Club, or as The Sun put it, “<i>The Blue Kennedy Buys The Blues</i>.”<br><br>Buried in the archives you’ll find the story of a club Kennedy built up from relative obscurity, taken to the top, but denied the ultimate prize and how the fans never forgave him for it.<br><br>Rolling the clock back to 2000, the Millennium Bug had just taken 26 people off life support, John Jr was preparing to announce his own campaign for the White House, and if you’re English, Manchester United were all the talk in the football world. <br><br>The reds were at the height of their game, just barely losing out on the top prize of the football world in that year’s Champions League, but with money flooding into the English league, notably toward top clubs Arsenal and Liverpool, there was a belief the dynasty they had built throughout the 90s wouldn’t survive into the decade. While the chatter was correct, few expected just which club they’d fall to. <br><br>News first broke that the then-74-year-old Robert Kennedy was shopping for a sports team in early 1999. Just a year after his brother’s side of the family spent a reported $12 million to investigate the “real” circumstances of Edward’s death in a car accident, negative press followed the former President wherever he went. After a deal with the Baltimore Orioles fell through, family friends advised Kennedy to look into the growing market of European football. <br><br>While juggernaut Manchester United wasn’t for sale, it was reported at the time that discussions with London-based Arsenal Football Club were a done deal. That was until a more attractive proposal came Kennedy’s way. <br><br>Half the price, in the same city, and just 2 points below Arsenal rested the humble Chelsea, the blue underdog to the top 3’s red banners. <br><br>Eager to buy and hopeful to shift the narrative away from his brother’s complicated death ahead of his nephew’s run for the Republican nomination, Chelsea Football Club would have a new owner at the start of the season.<br><br>The rest is history. A well-funded Chelsea turned the league on its head. Cornering the market on new talent and bleeding the big dogs dry and a shocking run from the reigning champions in Manchester contributed toward Chelsea's leap from 4th all the way to 1st. Soon enough, it would be Chelsea's turn to compete for the same trophy Manchester United had failed at the last moment to achieve.<br><br>Until this point, Kennedy's finger prints on the club were a non-factor. While the novelty of being owned by a former president gave the club some pride that they'd boast about in games against the less affluent London clubs, it hadn't yet reached the point where they would be singing his name in the streets. And when they finally did, it was what brought his tenure at the club to an end.<br><br>Despite an earlier bid from Kennedy to play UEFA's Champions League final on home turf in the United States falling flat, the President would leave a massive mark on the final, choosing to bench star players in an uproar. <br><br>A week before the final game of Chelsea's post-season, a group of first-team players, as well as youth prospects, were involved in a drunk driving accident. While every player emerged unscathed, the victim, a 58-year-old local, was hospitalized for the night. A fan of the club, she greeted the embarrassed (and hungover) players in her room the next morning and allowed them to cover the bill for her broken arm.<br><br>A happy ending to some, Robert Kennedy was furious. When the American press caught wind of Kennedy's name being tied to another drunken wreck, the team owner in him interfered, demanding a team suspension for all involved players. The first team would be without one of its top scorers heading into the biggest game in the club's history.<br><br>The story of Kennedy's last game as owner doesn't have the goldilocks ending you'd expect from 2000's <i>Remember the Titans</i>. Down at one at the half, the Chelsea team failed to rally, ultimately losing the Champion's League to the Italian team Juventus with a final score of 2-1. There wasn't a lesson to be learned for the Chelsea team; to the rest of the players, they had been punished for a controversy blown out of proportion. Evidently the fans back home in London felt the same. Not only had the team broken their fan's arm, but they broke her heart.<br><br>Amplified by President John Jr's calls for a withdrawal of British forces from South Africa, Chelsea fans wanted their club back, to be set free from the ebb and flow of American politics. <br><br>Demonstrations across London were met with police action, with streets being shut down and bars emptied for "repetitive disruption." Demonstrations worsened across the south of London, with rival fans joining the hysterics believing they'd be written off as Chelsea fans. One case saw a fan of local club Millwall being arrested for brandishing a sign declaring "Don't Free South Africa, Free Rhodesia!" <br><br>West End productions of Things That Never Were, the story of President Kennedy's loss in the 1972 election, were similarly infiltrated, with the show briefly pausing its theatrical run after a Saturday show faced jeers at the play's Kennedy breaking down after ceding the contingent to Richard Nixon after being faced with a "moral quandary," and the following day's being cancelled during intermission after repeated interruptions to "let Jody Morris have a go."<br><br>For Robert Kennedy, sports ownership was never going to be a long-term venture. He had given the press a fun venture to toy with and took the heat off of his family while they passed their political legacy onto the next generation. His nephew was President, and all it cost him was $190 million dollars. After a meeting with the board in June of 2001, he organized a sale of the club to Gazprom manager Rem Viakhirev and never looked back.<br><br>On the opening day of the 2001/2002 season, Chelsea fans celebrated the sale on their first goal over the Wolverhampton Wanderers, sending Kennedy off with a, final, disgruntled chant:<br><br><i>It's happened again, it's happened again! First it was Dallas, then the West End!</i></p></p></div>`)
+            e.executable.push([2, (() => {e.image = e.image = 'https://i.imgur.com/Vnd9cPS.png'})])
         }
         else if(RFKwon == 0 && republican == "nixon" && vpTable["Richard Nixon"] == "Strom Thurmond" && !(debug)){ // Nixon-Thurmond Win
             e.pages.push(`<div style="background: rgba(234, 234, 234, 1); color: black; padding: 10px; display: inline-block; border-radius: 5px;">
@@ -59732,9 +62341,9 @@ function createMutationObserver(imagesArray) {
     });
 }
 
-let NguyenFile              = { img: 'https://i.imgur.com/5GwNGR1.png', selected: 'https://i.imgur.com/JLazxd9.png', unlocked: 1, desc: "<p>White House Briefing on Nguyễn Cao Kỳ, President of Vietnam<br><br>November 21, 1970<br><br>TO: President Robert Kennedy<br><br><i>Nguyễn Cao Kỳ, a former Air Force General, has long been a key player in South Vietnam’s military and political landscape. Initially, he gained prominence through his role in the 1965 coup that removed President Dương Văn Minh, a coup which, though ostensibly driven by domestic South Vietnamese military discontent, was conducted under the tacit approval and assistance of U.S. advisers. Since that time, Kỳ has held the post of Vice President, maintaining strong connections with the U.S. military establishment and gaining significant influence within the armed forces.<br><br>Kỳ's political ambitions, however, have been increasingly evident. This year, following the weakening of President Thiệu’s position, due in part to his failure to effectively address both domestic unrest and military setbacks, Kỳ engineered a political realignment that ultimately resulted in his replacement of Thiệu as President. Widely regarded as a \"cowboy\" and \"hooligan\" within Vietnam, Kỳ’s hardline ideological beliefs will set back any attempts to conduct negotiations with Hanoi, and his stance on a potential peace settlement is one of unyielding opposition to any form of compromise with the Communists. This has increasingly been at odds with U.S. efforts to seek any form of peace.<br><br>His policies, thus, will center on the continuation of aggressive military tactics, including increased reliance on U.S. bombing campaigns, search-and-destroy missions, and larger-scale operations aimed at suppressing Communist forces in the rural countryside. While Kỳ’s leadership may be less than ideal, it remains preferable to the alternative of an ungoverned, Communist-ruled Vietnam. To withdraw now would signal a retreat from our global responsibilities and would irreparably damage American credibility. A failure in Vietnam would send the signal that we are willing to abandon our commitments, emboldening Soviet and Chinese expansionism.<br><br>Personal Note to President Kennedy<br><br>I would be remiss if I did not make clear the absolutes of the decisions before us. Kỳ’s leadership will further complicate the delicate balance of power we have strived to maintain in that region, and our continued support of a regime under his rule, should it come to that, must be considered with the real and dangerous risks of entrenching us further in something we cannot handle. I urge you to continue to support South Vietnam militarily, but with the understanding that we must manage Kỳ’s leadership carefully and ensure that the broader strategy does not falter. It is a difficult balancing act, but it is one that we cannot afford to not do.<br><br>The cost of failure is not simply a matter of military defeat; it is the collapse of the international order, the loss of credibility for the United States, and the spread of Communist tyranny across the globe. This is the larger fight in which we are engaged, and it is one that we cannot afford to lose.</i><br><br>Respectfully,<br><br>Arthur M. Schlesinger Jr.<br><br>National Security Advisor</p>" }
-let HooverFile              = { img: 'https://i.imgur.com/PsqWs34.png', selected: 'https://i.imgur.com/RQCpnlL.png', unlocked: 1, desc: "<p>OFFICE OF SPECIAL COUNSEL<br><br>MEMORANDUM<br><br>TO: The President of the United States, Robert Kennedy<br><br>FROM: Leo Cherne, Special Counsel<br><br>DATE: March 3, 1970<br><br><i>Mr. President,<br><br>There are men in public life whose longevity in office is matched only by the scope of their self-mythologizing, and the persistence of J.E Hoover as both a bureaucratic institution and an adversarial force against the Executive Branch compels this memorandum. The Director, whose tenure at the Federal Bureau of Investigation has long surpassed the bounds of conventional public service, continues to engage in acts of political subterfuge that demand your immediate and sustained attention.<br><br>The Director’s opposition to your administration is not a matter of conjecture. It is evidenced by his deliberate dissemination of inflammatory rhetoric through trusted intermediaries on Capitol Hill and his enduring alliances with a network of conservative legislators, operatives, and media figures. These individuals, many of whom owe their political survival to Hoover’s patronage, have become vocal critics of your policies. The recent allegations of \"radicalism\" and \"destabilization\" that have emerged in the press are not spontaneous eruptions of dissent; they are the fruits of a calculated campaign orchestrated by Hoover to de-legitimize your presidency.<br><br>His methods, as always, are deniable. Leaks are funneled through back-channels. Rumors are planted with plausible distance from their source. But for a man who has spent his career exploiting the private lives of others, Mr. Hoover is conspicuously vulnerable to scrutiny of his own. His relationship with Associate Director Clyde Tolson has long been a subject of whispered speculation, yet it remains shielded from public examination by Hoover’s unrivaled command of the levers of fear and loyalty.<br><br>While their association is ostensibly professional, there exists compelling circumstantial evidence to suggest a deeper connection—one that may yet yield actionable leverage. Recent inquiries into their social habits, including their frequenting of exclusive dining establishments and private clubs, have uncovered inconsistencies in the public narrative surrounding their relationship. Should definitive proof emerge of conduct that contradicts Hoover’s carefully cultivated image, it would provide a powerful means of neutralizing his influence without resorting to direct confrontation.<br><br>It is not the intention of this office to engage in prurient or vindictive pursuits. The objective is to expose the hypocrisy of a man who has spent decades building a fortress of secrets while wielding those of others as instruments of control. Therefore, intensified surveillance of Hoover’s private and professional activities should be increased. This includes monitoring his communications, financial transactions, and social engagements. Care must be taken to ensure that these efforts remain entirely confidential and insulated from public disclosure.<br><br>Mr. President, the mantle of leadership that rests upon your shoulders is one borne by those who recognize the gravity of their moment and rise to meet it. The American presidency is not a refuge for caution, nor a sanctuary for complacency. You are no stranger to the fight against entrenched power. Your career, your victories, and your very presence in this office are a testament to your ability to face down forces that others deemed immovable. This is such a moment.<br><br>To act is to affirm that no man, no matter how deeply entrenched, is above the principles that bind us as a nation.<br><br>I submit this memorandum with the utmost respect for your judgment and with unwavering confidence in your resolve. The Republic depends on it.</i><br><br>Yours in service,<br>Leo Cherne<br>Special Counsel</p>" }
-let PompFile                = { img: 'https://i.imgur.com/QOUEyMz.png', selected: 'https://i.imgur.com/eeSUbvs.png', unlocked: 1, desc: "<p>CENTRAL INTELLIGENCE AGENCY<br><br>OFFICE OF THE DIRECTOR<br><br>MEMORANDUM<br><br>TO: Robert Kennedy, The President of the United States<br><br>FROM: General Maxwell D. Taylor, Director<br><br>DATE: June 10, 1970<br><br>SUBJECT: Pompidou, Gold, and the Future of Bretton Woods<br><br>EX. SUMMARY<br><br>President Georges Pompidou is pursuing a deliberate strategy aimed at reasserting French control over international monetary policy, a continuation of Charles de Gaulle’s efforts to undermine the Bretton Woods system. France remains committed to gold as a monetary cornerstone and deeply skeptical of the U.S. dollar’s dominance. While Pompidou has moderated de Gaulle’s antagonistic tone, his actions are no less destabilizing, posing a direct challenge to the credibility of American economic leadership.<br><br>Recent intelligence confirms that Pompidou is quietly accumulating gold reserves while pressuring allies to reconsider their reliance on the dollar. Pompidou’s strategy is pragmatic but rooted in Gaullist political nationalism, leveraging both symbolism and substance to bolster France’s geopolitical standing. His standing on monetary sovereignty is reflective of a broader aim: to reduce U.S. influence in European and global affairs.<br><br>Under President de Gaulle, France adopted an adversarial approach to Bretton Woods, challenging the dollar’s role as the global reserve currency. De Gaulle’s administration converted substantial dollar reserves into gold, citing a lack of faith in U.S. monetary policy. This move was both ideological and strategic, aimed at elevating France’s international standing. Since coming into power at the Élysée Palace, Pompidou has retained much of de Gaulle’s skepticism regarding the dollar but has tempered it with a technocrat’s understanding of global markets. His administration maintains France’s policy of accumulating gold reserves.<br><br>France has steadily increased its gold reserves, now holding approximately 4,300 metric tons—second only to the United States. Recent acquisitions, though modest, send a signal to international markets and reinforce France’s narrative of monetary prudence.<br><br>A conversation on May 24 between Secretary of State John Connally and President Pompidou displays the current state of U.S.-French monetary relations. It is as follows;<br><br>CONNALLY: “You’ve got a good thing going in the system as it is, Mr. President. The whole world does. But you start pulling threads on the dollar, and you’ll find the whole thing unravels faster than you think.”<br><br>POMPIDOU: “Monsieur Connally, France does not intend to rely on promises alone, nor shall we place our future in the hands of a printing press.”<br><br>CONNALLY: “With respect, Mr. President, you pull too hard on that thread, and you’ll be holding it alone.”<br><br>Pompidou offered no direct response but reportedly later described Connally’s demeanor as “intensely American”.<br><br>Ultimately, France views the dollar’s dominance as a structural imbalance that disproportionately benefits the United States. Pompidou has subtly encouraged European nations to adopt a more critical stance, advocating for greater reliance on gold and European currencies. French policymakers are intent on reducing their dependency on U.S. monetary decisions, which they perceive as reckless. This is evident in their ongoing gold accumulation and calls for tighter fiscal discipline from the United States. While Germany and the rest of the European Coal and Steel Community remains cautious, smaller nations have shown interest in diversifying reserves, aligning with France’s vision of a gold-centered system.<br><br>RECOMMENDATIONS<br><br>Covert assets within the Banque de France and French Ministry of Finance will provide insights into Pompidou’s gold strategy, including acquisition plans, international negotiations, and reserve management policies. France’s gold purchases and transfers must be monitored closely. This requires cooperation with allied intelligence services and the deployment of assets within international gold markets.<br><br>Key figures within Pompidou’s administration—particularly those involved in economic policy—should be identified and, where feasible, compromised. Personal vulnerabilities, financial irregularities, and illicit activities could provide leverage.<br><br>On the foreign relations front, public and private measures should also be taken to reaffirm confidence in the dollar. This includes disciplined monetary policy at home and strategic outreach to international stakeholders to emphasize U.S. commitment to global financial stability.<br><br>CONCLUSION<br><br>Mr. President,<br><br>There are moments when diplomacy, however well-meaning, reaches its natural limit.<br><br>France’s maneuvers are not just monetary in nature; they are a direct assault on the postwar order that the United States constructed and has led for nearly three decades. Bretton Woods was never merely a matter of financial policy. It was a declaration of intent: that the United States would stabilize the global economy, ensure prosperity for its allies, and contain the forces of disorder, whether they be Marxist dogma or nationalist provocateurs. Pompidou seeks to test the resilience of that system by cutting at its linchpin—the dollar.<br><br>This is not an isolated issue; it is a challenge to the very framework of American leadership. If Pompidou is allowed to succeed, if France’s campaign turns doubts into fractures, the repercussions will cascade far beyond the realm of finance. Allies will falter. Adversaries will pounce. The world will begin to wonder whether America is still willing to enforce the order it once demanded.<br><br>It is my firm belief that we cannot afford to allow him to set the pace or the terms of this confrontation. To outmaneuver him, we must know him—his plans, his weaknesses, his fears—before he even acts. The tools of the Agency are precise, proven, and indispensable. I urge you to deploy them without reservation.<br><br>Pompidou respects power, as all men of his stripe do. He does not respect hesitation.<br><br>Respectfully submitted,<br>Maxwell D. Taylor<br>Director of Central Intelligence</p>" }
+let NguyenFile              = { img: 'https://i.imgur.com/5GwNGR1.png', selected: 'https://i.imgur.com/JLazxd9.png', unlocked: 1, desc: "<p>NATIONAL SECURITY COUNCIL <br><br>TO: POTUS<br><br>FROM: National Security Advisor Arthur Schlesinger<br><br>DATE: February 21st, 1970<br><br>SUBJECT: Reflecting on the Coup in Vietnam and President Kỳ<br><br><i>It has been four months since American intelligence removed President Thieu from power and installed his rival, now-President Nguyễn Cao Kỳ, which in our estimation is officially enough time to determine that, like everything else we have tried in Vietnam for the last eight years, this has not changed much. Our hopes that Kỳ would be willing to obtain concessions from the North have been dashed time and time again. Hanoi has found Kỳ to be an unsuitable leader in the same mold as Thieu, and our contacts have assessed that Kỳ is far more interested in playing cowboy or rockstar with his newfound wealth and power than actually ending the conflict.<br><br>Morale in the Vietnamese forces is at an all time low. Civilians continue to join the VC cause at an alarming rate. Kỳ is under the impression that his personal lifestyle can be infinitely subsidized by American blood, and is pulling every string in the Vietnam lobby to keep American troops there. While he did not have any role in the collapse of the Paris Peace Talks – that was all Thieu – it is obvious that he did not oppose the Nixon campaign’s efforts.<br><br>The Agency has informed us that they have no compunction against removing Kỳ and starting fresh, but we continue to struggle to find suitable replacements. While we certainly could do so to restore civilian morale, it may come time to admit we should find a different approach. Kỳ is barely an ally; he is a hostile political actor whose interests are diametrically opposed to ours on both humanitarian grounds and broader strategic ones.<br><br>Securing victory in South Vietnam under Kỳ is almost certainly impossible. The more troops we send, the more emboldened Kỳ’s personal indiscretions get, the more civilians join the VC cause. The best situation for the administration would be to secure a sort of decent interval between our exit and the collapse of Kỳ's government. If we give Vietnam enough support slowly, while withdrawing our troops, it is entirely possible that we can remove American troops and Kỳ can keep the tinpot republic alive enough that the administration will not be blamed for it.<br><br>What we cannot find under Kỳ is a real military victory. It may be time to admit that Johnson’s war was doomed from the start. The NSC recommends that we do what we can to rip the bandaid off, no matter how painful it may be.</i><br><br>CLASSIFIED<br><br>Arthur Schlesinger</p>" }
+let HooverFile              = { img: 'https://i.imgur.com/PsqWs34.png', selected: 'https://i.imgur.com/RQCpnlL.png', unlocked: 1, desc: "<p>SPECIAL MEMORANDUM<br><br>CLASSIFIED<br><br>TO: POTUS-Elect<br><br>FROM: Transition Board Member Leon Cherne<br><br>DATE: DECEMBER 3, 1968<br><br>POTUS<br><br><i>Per your request, we have expedited a review of FBI Director J. Edgar Hoover's record and recent activities since your exit from the Executive Branch. As expected, there is no reason to expect that your relationship has become any less adversarial since your departure from the Johnson administration. Hoover remains entrenched in the FBI's bureaucracy, surrounded by layers and layers of yes-men, loyalists, and agency veterans who all remain perfectly aware who is responsible for their careers. Johnson administration allies have also confirmed that the Director does indeed still loathe you, and is insistent on stonewalling your every move.<br><br>Hoover has, according to insiders, repeatedly stonewalled investigations into your opponents in the mob, and rumored interference by the Nixon team into the Paris Peace Conference of this fall. Even President Johnson has, reportedly, expressed dismay at the Director's recalcitrance to investigate obvious wrongdoing on behalf of your opponents. Source after source continues to confirm that this is motivated entirely by Hoover's personal loathing towards you, and his personal conservative politics.<br><br>Hoover reportedly believes you will be soft on Black radicalism, and on labor union agitation. He thinks that you were elected by student groups and VC-sympathizers. He reportedly floated an attempt to deport John Lennon, before you could theoretically intercede and help him stay in the country, before backing down for fear of inspiring youth outrage. Already he is preparing investigations into both your family, with agents keeping tabs on Edward, and the Longs, suspecting corruption in Louisiana (which our lawyers fear could be substantiated).<br><br>Most sources also believe Hoover remains untouchable. Business interests continue to feel more comfortable with him managing criminal investigations, he has strong allies on the Hill and in top committees, and every veteran agent in DC who does not remain a personal loyalist of his has been reassigned to far-off stations in Montana, the Dakotas, or Alaska. Directly firing the Director without cause would alarm all these interest groups and stoke a firestorm of investigations, fury from donors, shake the stock market, and cause a mass exodus of agents from the bureau, to say nothing of the enormous opposition file Hoover almost certainly keeps on you and your family. We have reason to suspect he has numerous cases of illicit sexual encounters by close members of the family, and a long file on your father, ready for the press the second he is out of office.<br><br>There is, however, one hole in his armor. You are almost certainly correct in your assertion that the Director is an active homosexual, in a committed homosexual relationship with Clyde Tolson. How Hoover has navigated the national security implications remains unclear, but it is an open secret among bureau agents that Hoover and Tolson are engaged in illicit congress and even live together. If possible, we recommend finding avenues of investigation, direct proof, that the two men are engaging in homosexual conduct, to put together a national security or moralistic case for his firing and replacement.<br><br>Further efforts will be made to tail Hoover and to develop a case file on his and Tolson's relationship. In the meantime, we will attempt to mitigate Hoover's excesses and navigate our relationship with the Director, but we anticipate it will be hard to both placate him and interest groups.</i><br><br>TOP SECRET - FOR YOUR EYES ONLY<br><br>Leon Cherne</p>" }
+let PompFile                = { img: 'https://i.imgur.com/QOUEyMz.png', selected: 'https://i.imgur.com/eeSUbvs.png', unlocked: 1, desc: "<p>CENTRAL INTELLIGENCE AGENCY<br><br>OFFICE OF DIRECTOR MAXWELL TAYLOR<br><br>TO: POTUS<br><br>FROM: CIA Director Maxwell D. Taylor<br><br>DATE: March 19th 1971<br><br>SUBJECT: Pompidou, France, Bretton Woods<br><br>NAME: Georges Jean Raymond Pompidou<br><br>DOB: July 5, 1911, in Montboudif, France<br><br>POSITION: President of France<br><br>PARTY: Union for the Defence of the Republic (Conservative)<br><br>LAST ELECTION RESULT<br><br>Pompidou, UDR, 11,064,371, 58.21%<br><br>Alain Poher, CD, 7,943,118, 41.79%<br><br><i>Georges Pompidou is in many ways the heir of Charles de Gaulle. This is unfortunate. De Gaulle had no patience for our management of the Bretton Woods System, and Pompidou shares that frustration, even if he pays lip service to the idea of restoring good relations with America. If Pompidou is alarmed enough by our handling of the global economy, it is entirely possible that he could call in America’s obligations regarding the gold window, and crash the global economy as a result of it. It is a pity that the French are not known for their foresight.<br><br>A modernizer, invested in industrializing his country and bringing it into the 21st century, Pompidou has pursued a course of moderate stability, investing in local infrastructure and famously using a new plane to travel the nation. For some reason the idea of a President traveling in a high speed jet amuses the French populace. Why, I do not know.<br><br>Pompidou has been convinced that the gold window and global inflation are frustrating these plans. Instead of working with the US like he claims he wishes to, Pompidou continuously threatens to shut the gold window, and call in gold at $35 an ounce, an effort that could collapse the Western economy and validate every concern that Brezhnev has ever raised about our handling of the economy. The Treasury Department has used every trick in its arsenal to delay Pompidou’s impetuous decision, but drastic measures must be taken if we wish to avoid economic calamity.<br><br>Our path moving forward leads us between a rock and a hard place. Central Intelligence does not believe that seizing on Pompidou’s personal life could distract him enough from pursuing a calamitous course of action. The French are inured to such stories and see them as more adding character than some sort of serious moral failing. While we could certainly drum up such stories if we wished, we are unconvinced that the French civilians will care.<br><br>The United Kingdom similarly struggles to deal with Pompidou, who has pursued a moderately pro-European course in regards to continental affairs. While we are skeptical that his administration continues a serious pro-Soviet contingent, it is almost more frightening that a rogue agent with loyalty only to itself holds our fate in its hands.<br><br>We recommend that Treasury pursue any course in regards to Pompidou with serious care. The only things that man seems to respect, at the end of the day, are power and money. Anyone expected to deal with him should be expected to wave around both things with ease. Internal dissent in the administration or any scent of a disunited front could trigger Pompidou to call our bluff regarding gold. Our analysts, to retain their ability to sleep, have asked me to express their gratitude that Treasury will write reports outlining what that would look like for the global economy if it occurs.</i><br><br>CLASSIFIED<br><br>Maxwell Taylor</p>" }
 
 let RockefellerLocked       = { img: 'https://i.imgur.com/7BzDwA9.png', unlocked: 0, desc: "" }
 let RockefellerUnlocked     = { img: 'https://i.imgur.com/6vmkOpw.png', selected: 'https://i.imgur.com/d8XSVUm.png', unlocked: 1, desc: "<p>Memo to “Re-elect President Kennedy” committee on Gov. Rockefeller candidacy<br><br>January 6, 1972<br><br>TO: President Robert Kennedy, Campaign Staff<br><br>FROM: Ted Sorensen<br><br><i>Gov. Nelson Rockefeller announced his intention to seek the Republican nomination at a press conference a few nights ago. This wasn't unexpected, nor was his late entry into the race, becoming what will likely be the last major candidate to announce before the convention in a few months. Although a serious threat in the general election, his chances at the nomination must be deemed slim at best.<br><br>Nelson Aldrich Rockefeller has been campaigning for the presidency since virtually the day he was elected Governor of New York back in 1958. Considered a character of interest, and already a party leader in 1960, he openly sought his party's nomination in 1964, although character issues, plus the divorce of his wife and subsequent marriage to \"Happy\" Rockefeller turned him against the conservative roots of the Republican Party. -- many still angry abt today -- Despite this controversy, his credibility with the establishment of the party allowed him to mount a second, and perhaps more credible, campaign for the presidency in 1968. As you remember, there was quite a lot of fretting over the Gallup polls.<br><br>For the first time in many years, there is no truly \"obvious\" Republican candidate. Despite the whispers of some within his party, Richard Nixon is a figure of the past, -- see memo on RN's moves -- and many of the party's illustrious names like General Eisenhower are dead, thus the field appears to be more open than ever. This is to say that, despite his past difficulties with finding a base within the GOP, Republican voters can no longer look away from a candidate with such a strong electoral record, and general popularity amongst the American people. They have not won the presidency since 1956, who knows what they are willing to do.<br><br>I see no need to lecture you on his political positions, as you know the man well, but it should be said that his announcement speech took a far more confrontational approach to Vietnam compared to four years ago, and there's no doubt he'll continue to press on law and order as the campaign prolongs.</i><br><br>PRIVATE MEMO </p>" }
@@ -59751,11 +62360,11 @@ let ReaganLocked            = { img: 'https://i.imgur.com/MsIodvW.png', unlocked
 let ReaganUnlocked          = { img: 'https://i.imgur.com/S7vxNRm.png', selected: 'https://i.imgur.com/WWp1RSn.png', unlocked: 1, desc: "<p>UPDATE to Reagan File<br><br>March 27, 1971<br><br>TO: President Robert Kennedy, Campaign Staff<br><br>FROM: Ted Sorensen<br><br><i>The old file on Gov. Reagan was written in August 1970, seemingly under the assumption he'd lose to Sec. Unruh, decided to update missing info.<br><br>Gov. Ronald Reagan of California has made an early start to the next campaign, announcing his presidential bid only months after the midterm elections. His 1970 re-election organization has been outfitted into an operation to take the White House, and he's already making moves to solicit key endorsements within his party. In 1969 this file on Reagan was commissioned, the first of many I've done thus far, which speaks to his power within the Republican Party. However, since then, the arch-conservative party leader has made his fair share of mistakes.<br><br>Although he scored a strong win against Sec. Unruh, his immediate decision to launch a presidential campaign encapsulates well his greatest weakness in the eyes of his Republican allies: an almost incomprehensible overconfidence. Being both a front-runner and the only major candidate for the nomination, Reagan almost immediately pelted with attacks from both Democrats and prospective Republican opponents. Governor Agnew told the press in Maryland he had no reaction to Reagan's announcement, exclaiming, \"I have a job to do, the job that the people of Maryland elected me to. Maybe [Governor] Reagan ought to look into that.\"<br><br>Although most chalk it all up to Reagan being in over his own head, it all may be a part of a larger strategy by his team to mend fences ahead of the primary contests. Over the course of his short political career, Reagan has gained a reputation as an extremely conservative firebrand, one who can even make Barry Goldwater blush with his gaffes. In 1970, and now with this next campaign, the Californian Governor has openly moderated on some rhetoric, hoping to play nice with a party deeply scared of losing another election. This has left him open to attacks from the right, which many potential opponents have gladly partaken in. This change hasn't been overwhelming, and in his first week on the campaign trail he openly pondered selling the TVA, and privatizing social security (if the chance were to arise, he said.) Even worse, his public stances on Vietnam only seem to grow more unpopular by the day.<br><br>Another point of concern is a potential alliance between Reagan and Gov. George Wallace, who, despite clearly harboring a certain distaste for Reagan, has suggested throwing his support behind the Governor of California wouldn't be close to impossible.<br><br>Still, even through it all, the decision to run an early campaign seems to have been a mistake for the Reagan campaign. Those old wounds with party leaders reportedly run deep. Even Richard Nixon, a Reagan ally, told reporters he was worried about what a general election with him as the candidate would look like. \"Well, you have to have a winner... a winner... someone strong and confident. I think Governor Reagan can, uh, show them he's the right choice.\"</i><br><br>PRIVATE MEMO</p>" }
 
 let YortyLocked             = { img: 'https://i.imgur.com/6W417r7.png', unlocked: 0, desc: "" }
-let YortyUnlocked           = { img: 'https://i.imgur.com/GqsUMDL.png', selected: 'https://i.imgur.com/tlMPc4x.png', unlocked: 1, desc: "<p>Memo to “Re-elect President Kennedy” committee on Mayor Yorty candidacy<br><br>August 1, 1972<br><br>TO: President Robert Kennedy, Campaign Staff<br><br>FROM: Ted Sorensen<br><br>Mr. President,<br><br><i>It is no longer a question of if LA Mayor Sam Yorty secures the Republican nomination, but when. What was once a passing amusement, a fringe candidacy held together by grudges, cheap theatrics, and the erratic force of his personality, has metastasized into something worse: a movement. A spectacle. A slow-motion disaster for the party that will, in all likelihood, land him atop the ticket in Omaha.<br><br>And it is a ticket built entirely, almost pathologically, on opposing you. There is no principle guiding his campaign, no ideological foundation, no economic vision. There is only Yorty, pacing behind a podium, sneering into microphones, spitting insults about the \"Kennedy Machine\" with the deranged fervor of a man whose entire life has been reduced to a single, all-consuming vendetta. He does not care about the Republican Party. He does not even seem to care about winning. What he wants—what he needs—is to run against you.<br><br>What makes this particularly difficult is that Yorty is not an easy candidate to define. He is not a Goldwater Republican, nor a Nixon Republican, nor even a Wallace Republican (though that may soon change—more on that below). He is simply Sam: an opportunist, a showman, a man whose politics are dictated entirely by the need to stand at the center of the conversation. He was a left-wing New Dealer before he was an anti-communist. He was a liberal reformer before he was a law-and-order warrior. He was a Democrat before he became the Republican nominee. There is no guiding belief system beyond his own resentments.<br><br>And, crucially, he is good at this. He is not thoughtful, nor particularly coherent, but he knows how to entertain. He knows how to provoke, to turn press conferences into arena performances, to make himself impossible to ignore. <br><br>Yorty, as you know, remains the sitting Mayor of Los Angeles. His grip on city politics has been defined by precisely the same erratic, attention-hungry behavior that now defines his presidential bid. His tenure has been marked by open feuds with the press, wild accusations against his political enemies, and a total inability to resist the urge to grandstand. The city, meanwhile, is falling apart under him, though his supporters do not seem to notice. Or care.<br><br>On the ground, there is increasing concern that Yorty will select George Wallace as his running mate. It is not yet confirmed, but Wallace’s surrogates have been seen at multiple Yorty events, and the governor himself has been unusually complimentary in recent weeks. The problem is that the Republican Party is already reeling from the whole affair, and a Yorty-Wallace ticket would only accelerate the process. The donor class is horrified, and Representative McCloskey is holding private meetings about an independent alternative. But none of it matters unless someone actually stops him in Omaha. And as of today, no one has.<br><br>It is worth noting that while Yorty is a political lunatic, he is also a deeply strange man in ways that have little to do with politics. He loves mediating on the bathroom floor every morning, and adores his Dalmatian, Astrojet, more than he has ever seemed to adore a human being. He will spend entire campaign interviews scratching behind the dog’s ears, feeding him from a plate, talking to him like a confidant. His wife, Betts, is a different matter. She is camera-shy, awkward, meek and often out of place at campaign events. Yorty, however, enjoys parading her around the country and abroad. The exception to her character seems to be that dog, whom she dotes greatly on. The two seem made for each other, if anything.<br>Mr. President, I will be blunt. Yorty hates you. Not politically, not ideologically, but personally. It radiates off him in every speech, every interview, every moment he is on camera. It is the defining principle of his candidacy. You could announce a tax cut tomorrow, and Yorty would be against it. If you said the sky was blue, Yorty would gather his advisors to draft a statement in furious opposition.<br><br>His campaign is not a national conversation. It is an elaborate, deeply unhealthy one-sided argument with you. But the convention in Omaha will either confirm his control of the party or tear it apart trying to stop him. Our campaign should be prepared for both outcomes.<br><br>I will update you as Omaha approaches.</i><br><br>PRIVATE MEMO</p>" }
+let YortyUnlocked           = { img: 'https://i.imgur.com/GqsUMDL.png', selected: 'https://i.imgur.com/tlMPc4x.png', unlocked: 1, desc: "<p>Memo to 'Re-elect President Kennedy' Committee on Sam Yorty campaign<br><br>July 21, 1972<br><br>TO: President Robert Kennedy, campaign staff<br><br>FROM: Ted Sorensen<br><br><i>Politics is a fickle thing, as you know. It was still less than a decade ago we believed Jack was on the verge of winning a second term, and the tragedy that ended up happening wasn't a thought in our brains. Likewise, we couldn't have imagined a scenario where Republicans won Dixie and nothing else. Four years ago, you entered 1968 believing it was Lyndon Johnson's race to lose, and that you would be running to replace him this year. Politics on the electoral side of things is awfully unpredictable, and at this point it's evident in Sam Yorty's impending victory at the Republican convention in Omaha we've been thrown another curveball. <br><br>There's truly no need for me to introduce you to Mayor Yorty of Los Angeles, as the man has taken every chance in recent years to mock and torment you, not only to further his career but simply to make your day-to-day life worse. Yorty's very entrance into the Republican Party was born from his natural desire to oppose everything and anything Robert F. Kennedy related, and both the platform and issues he's campaigning on reflect this fact. Indeed, most of his platform boils down to one simple formula:<br><br>Does RFK support it? If he does, oppose it. <br><br>But it's all fluff, as he has few personal beliefs outside a desire for bigger and better things for Mayor Sam. He is a showman and opportunist with the grime and personality of a door-to-door salesman. In every television appearance, it is obvious that Yorty greatly enjoys the attention on himself. Of course, that's why he jumped at the very chance to join the Republican Party when RNC leaders made it clear their doors were open. He went state-to-state and TV set to TV set telling people what they wanted to hear, and promising that he's the only man who understands their pain and humiliation. He promises to send it back, and then some. <br><br>He holds no loyalties within the Republican Party, with his recent conversion and only limp support for Nixon against Jack in 1960, yet he manages to hold the worst qualities of our worst potential foes. The sneering self-loathing of Agnew, the gross personality of Nixon, the insanity of Reagan, and the coy-racism of Goldwater, yet Sam Yorty is content to find depths none of those men felt safe to look for. <br><br>Yes, that earlier report we forwarded was correct, as it certainly seems like George Wallace is the heavy favorite to be Mayor Yorty's running-mate at the convention, even though Chairman Morton, Donald Rumsfeld, as well as both Nelson Rockefeller and John Lindsay have said they don't think the little-tyrant would secure enough votes in Omaha. If it's not bad enough to have the man who hates you most on the opposing ticket, does having the second make it much worse? <br><br>The Mayor of Los Angeles holds few things dear outside himself. He loves his little Dalmatian, Astrojet, even more than he loves his camera-shy wife Betts. Even though he would assuredly lash out at any attack so much as mentioning their names, he has not reflected those same values in sparing the Kennedy family from his awful attacks. <br><br>It would be easy, sir, too look upon all I've typed above and say Mayor Yorty doesn't have a chance against us in a general election, with an incoherent campaign that runs closer (and with) George Wallace than Richard Nixon or Ike in their elections, but we all know hatred is popular these days. My best advise would be to drive him nuts right back, and show the entire world how demented Sam Yorty is when taken to the brink. Look into his scandals as Mayor, look into the family, leave no rock unturned. <br><br>I think we all know he can't be allowed to win, no matter the cost.</i><br><br>PRIVATE MEMO</p>" }
 let NixonLocked             = { img: 'https://i.imgur.com/6kan0a5.png', unlocked: 0, desc: "" }
 let NixonUnlocked           = { img: 'https://i.imgur.com/O1yX2V9.png', selected: 'https://i.imgur.com/5LrpBqY.png', unlocked: 1, desc: "<p>MEMO: RE: NIXON, RNC<br><br>August 7, 1972<br><br>TO: President Robert Kennedy, Campaign Staff<br><br>FROM: Ted Sorensen<br><br><i>I apologize for this on such short notice, but please ignore all proceeding memos when relating to the various Republican candidates for President, as there are rumors that none of them will end up being our opponent come November. It has recently come to my attention — through old friends in the machine — that all of our prospective challengers have failed the smell test for conservative leaders, and as such, an insider plot is brewing to put one of their own on the ballot. There’s only one serious name popping up in these discussions, that of former Vice President Richard M. Nixon. (Note – Completely unconfirmed rumors; probably false)<br><br>There were always whispers of a third Nixon campaign, but by the time major names started announcing the effort seemed hopeless, and eventually Mr. Nixon openly declined to run for the Republican nomination only last September. Still, given his tenacity to plot in the dark, we’ve kept tabs on Nixon since his loss four years ago. In between television interviews, speaking opportunities, and legal work, the former Vice President has taken up a big role in the internal workings of the RNC, where he clearly hoped to have influence over whom the nominee would be this year — whether that was truly an effort to crown himself — or if he hoped to pass the baton to a younger member of the party is unclear, but what is obvious is his continued passion for the political process.<br>The ‘New’ New Nixon has finally landed on his role in public affairs; elder statesman. His snide comments towards administration policy in South Africa and Vietnam caused us some trouble a few months back. Mr. Nixon’s public persona can only be described as calculated, more scheming and thoughtful of his words and actions than ever before. There’s a new calm that comes with his politics, a fragile peace that threatens to break out at any moment — just as it did to a group of young hecklers during a live TV interview — when he shouted them down rather than the awkward shrugs of Nixon past. Behind his passive tones remain an insane man, clearly running to spite you more than much else.<br><br>Truth be told, we don’t see much of an electoral threat in Mr. Nixon, as he has been routinely rejected by the American people every time he’s been on the ballot since 1960. We beat him in 1968, even if it was close. His campaign — this year's — will be nothing more than a grocery list of personal and political grievances that he hopes to air out for the public to see, a way to get attention from those who don’t care otherwise. Nixon has never been a popular figure, and his worst traits that allowed Jack to beat him have only gotten worse. The most fragile ego you’ve ever seen, as the ‘Washington Post’ described him at a meeting with Sen. Bob Dole only last week. <br><br>Once again, I apologize for putting this on your desk, as our team agrees it’s <u>highly unlikely</u> that Mr. Nixon will be the nominee, even as he appears to be setting a trap for his Republican opponents as you read this, but it may prove important on the off-chance pigs begin to fly. <br><br>If you find yourself up against Richard Nixon, aim for the balls. Shatter his ego and let the campaign crumble.</i><br><br>PRIVATE MEMO</p>" }
 let HughesLocked            = { img: 'https://i.imgur.com/4dn32fo.png', unlocked: 0, desc: "" }
-let HughesUnlocked          = { img: 'https://i.imgur.com/7zPqrEt.png', selected: 'https://i.imgur.com/Pto4udd.png', unlocked: 1, desc: "<p>FEDERAL BUREAU OF INVESTIGATION<br>UNITED STATES DEPARTMENT OF JUSTICE<br>WASHINGTON, D.C.<br>INTERNAL MEMORANDUM<br><br>TO: The President of the United States, Robert Kennedy<br>FROM: Leo Cherne, Director<br>SUBJECT: The Hughes Campaign and the Activities of Clifford Irving<br>DATE: August 2, 1972<br><br><i>Mr. President,<br><br>As of this writing, industrialist Howard R. Hughes has, through means still not entirely understood by this office, secured the Republican nomination for President of the United States at the Las Vegas convention. This has occurred without any confirmed public appearance, without participation in a single debate, and without the candidate himself issuing so much as a statement of intent. Our findings indicate that the key orchestrator of this activity is Clifford Michael Irving, an author and self-appointed intermediary who has now expanded his role to that of campaign surrogate, strategist, and, in all practical terms, the man leading the Republican ticket.<br><br>You may recall Mr. Irving's name from the Hughes autobiography published last year. An alleged firsthand account that remains, despite every reasonable doubt, widely believed. The book has transformed Hughes into something mythic: a messianic capitalist recluse, a billionaire turned prophet, an architect of destiny. Irving, who wrote it, has now leveraged that myth into something even stranger. He claims to be Hughes’s closest aide, his only true conduit to the outside world. People believed him.<br><br>Upon his return from Switzerland in January, Irving began laying the groundwork for this campaign, dropping Hughes’s name into conversations with party officials, political financiers, and the press, constructing a narrative in which Hughes is the only man who can ‘save the country’ from the ‘morass of Washington.’<br><br>Our investigation suggests he has spent the last two months embedding himself within various Republican networks, forging connections with disillusioned Goldwater-era donors, stealing internal RNC messaging, and, in some cases, outright lifting strategy documents from their private offices. We suspect Irving has copied confidential donor lists, stolen polling information, and—most audaciously—hijacked state-level organizing structures meant for the eventual Republican nominee.<br><br>Polling from the last three weeks suggests that a Hughes candidacy has cut deeply into the Republican electorate. In states where Irving has been most active, California, Nevada, Texas, Hughes is polling at nearly 48%. Republican officials, already struggling to mount a serious challenge to your reelection, are reportedly going \"all in\" on his candidacy. The RNC has no idea how to counter a candidate who may or may not even be running. Worse, they don’t know if they’re running against him or for him.<br><br>We know he is lying. We know Hughes is not involved in any formal way. But we cannot prove it. Not yet.<br><br>Intelligence review of media outlets suggests a coordinated effort to lend legitimacy to the campaign, despite no verified participation from Hughes. Op-eds and televised debates increasingly frame Hughes as a serious political figure, rather than a fugitive from his own existence.<br><br>Furthermore, this office has no confirmed sightings of Howard Hughes outside of controlled environments since 1968. Reports continue to place him at multiple locations within Nevada, with secondary intelligence suggesting he has not left the upper floors of certain private properties in years. Our best source suggests he is in one of his Las Vegas properties, possibly the Desert Inn or the Sands, but we cannot say for certain. What we do know is that he is physically and mentally deteriorating. Reports from our source describes him as unrecognizable, emaciated, erratic, refusing to allow anyone in his presence without surgical masks and gloves, consumed by obsessive rituals, unwilling or unable to engage in direct conversation.<br><br>We have confirmed that Hughes’s associates have planted decoys—impostors, hired men who resemble him just enough to keep the press chasing ghosts. These false Hugheses have been seen leaving casinos in the dead of night, dining in private rooms at exclusive clubs, checking into penthouse suites before vanishing by morning. These men have been strategically placed in key locations to throw off investigators, journalists, and, we suspect, even Hughes’s own former allies.<br><br>But the real Hughes does not leave his suite. The real Hughes does not speak. And yet, we have received multiple accounts from those who have seen something. A figure at a window, bone-thin, covered in hair, watching, unblinking. A glimpse of something unwell. <br><br>There are perhaps five or six people, not including us, living who truly know what is happening with Hughes. Irving is not one of them.<br><br>Mr. President, I am advising immediate, full-scale action. This is beyond a campaign fraud case. It is beyond an election anomaly. What is happening is destabilizing, surreal, and, I believe, dangerous. We believe the Bureau should begin the following steps:<br><br>Locating Irving. We currently believe he is operating out of Los Angeles, though he has been seen in New York and Miami in recent weeks. We have assigned personnel to track his movements and identify his network. We will also begin investigating precisely how Irving accessed Republican strategy materials and donor information. If he has inside help, we will find it.<br><br>Assessing how much Hughes actually knows. Direct contact with Hughes is likely impossible, we are monitoring his aides and legal representatives. If there is even a trace of real involvement, we need to know.<br><br>Neutralizing the Hughes Campaign. Irving’s operation cannot be allowed to continue unimpeded. Every tool available to the Bureau must be used to disrupt and dismantle this movement before it reaches an irreversible momentum.<br><br>We will continue to monitor and act where we can. But I would strongly advise preparing for the reality—however impossible it seems—that Howard Hughes may not only appear on a ballot this fall but may win. And I do not believe anyone—least of all Hughes himself—knows what happens after that.<br><br>The Bureau remains committed to ensuring the continued function of lawful democratic processes and will escalate efforts accordingly. Immediate authorization of expanded operations is requested.<br><br>A full updated intelligence report will be provided in 72 hours.</i><br><br>Yours,<br>Leo Cherne<br>Director, Federal Bureau of Investigation</p>" }
+let HughesUnlocked          = { img: 'https://i.imgur.com/7zPqrEt.png', selected: 'https://i.imgur.com/Pto4udd.png', unlocked: 1, desc: "<p>Memo to “Re-elect President Kennedy” Committee on Howard Hughes campaign<br><br>July 21, 1972<br><br>TO: President Robert Kennedy, campaign staff<br><br>FROM: Ted Sorensen<br><br><i>After its defeat in 1968, many newspapermen noted that the Republican Party had lost its way. It had picked the wrong candidate. It had misread the national mood. It had no compelling drive or agenda that it could use to regain public support after almost two decades out of power.<br><br>Heading into 1972, it is no exaggeration to say that the Republican Party has lost its mind. Instead of selecting a real politician that might articulate a coherent message, the party has found itself entranced by Howard Hughes—the reclusive aviator and business magnate—and his apparent representative Clifford Irving, about whom we have scant detail other than that which has been publicly reported.<br><br>You will have seen many of Mr. Irving’s press appearances by now and note that the campaign has little to say about taxation, welfare, foreign policy, and other serious matters of state. What he offers instead is a counter to your own popularity. Gallup polling from last year lists Mr. Hughes as one of the nation’s most admired men—citing his business acumen and the book he published with the assistance of Mr. Irving. That same book complains about your leadership and the system you supposedly represent but is remarkably scant on real, substantive detail. It offers no solutions that could actually survive Congress, let alone be translated into policy.<br>Very little about the Hughes operation coheres with our understanding of what one should expect from a serious campaign. While the Republican Party has lined up behind Hughes due to a lack of compelling alternatives, the candidate has not done anything to address serious concerns raised by our allies in the press. He has not addressed rumors about his health, his sexual immorality, his criminal ties, nor the conflict of interests created by his campaign. He has not sat down with TIME or serious reporters to explain what he would do if elected. He has, in all matters, deferred to his aide, Mr. Irving, who is unmistakably charismatic but not the party’s nominee. While various miscellaneous personalities claim to be in close contact with Hughes, there are no verifiable reports that he has been seen by anyone in decades.<br><br>Given these facts, there is little reason to believe Mr. Hughes is much of a threat. Logic would suggest that his candidacy is at most a fad, not dissimilar to the “Sea-Monkeys” and “Pong” that have captured the attention of the nation’s youth. No serious person would waste their time on such a transparently silly endeavor. The man seems as insubstantial as his public appearances. My professional opinion would be to dismiss Hughes and to turn our attention to questions of governance that will arise after November.<br>And yet, there is something about this I cannot fully dismiss. Many of the rallies organized under Hughes’s name have taken on an anti-democratic, almost cult-like character. This is not helped by Mr. Irving who seeks every opportunity to rile up the crowds with lavish promises about the affair in Vietnam, the economy, and other matters. That these promises cannot practically be fulfilled (his statements are frequently contradictory) does not seem to concern him, nor do the antics of his supporters (who you will recall have tried to interrupt your speeches). If anything, Irving seems delighted by the chaos he is kicking up. He is spending little money on traditional ads but has enjoyed enormous press. <br><br>I have on a personal basis tried to reach out to my contacts in Las Vegas and the publishing industry to learn more about the relationship between Irving and Hughes, if only to understand what their “vision” might be in the unlikely event that Hughes proves to be a serious contender. Publishers note that they have coordinated with Hughes over the wire. My Las Vegas contacts have told me that the Summa Corporation that Hughes owns has gone completely dark since the start of the campaign. What little activity has been recorded there relates primarily to document disposal.<br><br>Something is foul here, Robert. I don’t yet know what but I urge you to take this campaign seriously. Hughes is not a serious candidate and it is that fundamental unseriousness that shows why he can not be allowed anywhere near the presidency.</i><br><br>PRIVATE MEMO</p>" }
 
 const imagesArray = [
     NguyenFile,
@@ -60090,7 +62699,7 @@ newHistEV9 = [486,52,0,0];
 newHistPV9 = ["31,032,786", "6,319,885", "5,990,181", "479,953"];
 newHistPVP9 = ["70.8%", "14.4%", "13.7%", "1.1%"];
 
-newVpTableHistorical10 = {
+newVpTableHistorica10 = {
     "⠀Richard Nixon" : "Spiro Agnew",
     "⠀George McGovern" : "Sargent Shriver",
     "⠀John Schmitz" : "Thomas Anderson",
@@ -60172,6 +62781,7 @@ function onGameWindowChangeCandidates() {
         }
     }
 }
+
 let candidateWatcherConfig = { attributes: true, childList: true, subtree: true };
 const candidateObserver = new MutationObserver(onGameWindowChangeCandidates);
 candidateObserver.observe(gameWindowNode, candidateWatcherConfig);

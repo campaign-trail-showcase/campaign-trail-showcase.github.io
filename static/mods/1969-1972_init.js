@@ -357,7 +357,6 @@ const creditListB = [
     { photo: 'https://i.imgur.com/DDNKTeK.png', text: '<b>Atom_Heart_Mother</b><br><b>CLASS: <span style="color: #D3C683;">B</b></span><br>', button: 'Defer', id: 'ATOMHEART_A'},
     { photo: 'https://i.imgur.com/q65bK0A.png', text: '<b>StockdaleForTCT</b><br><b>CLASS: <span style="color: #D3C683;">B</b></span><br>', button: 'Defer', id: 'STOCKDALE_A'},
     { photo: 'https://i.imgur.com/dVVbMnO.png', text: '<b>River</b><br><b>CLASS: <span style="color: #D3C683;">B</b></span><br>', button: 'Defer', id: 'RIVER_A'},
-    { photo: 'https://i.imgur.com/SE6OXzj.png', text: '<b>Bonbishka</b><br><b>CLASS: <span style="color: #D3C683;">B</b></span><br>', button: 'Defer', id: 'BONBISHKA_A'},
     { photo: 'https://i.imgur.com/CGUIcAG.png', text: '<b>RouteVenus</b><br><b>CLASS: <span style="color: #D3C683;">B</b></span><br>', button: 'Defer', id: 'ROUTEVENUS_A'},
 ]
 
@@ -1758,6 +1757,71 @@ async function appendStyle() {
     .person_button{
     margin-top:0.2em
     }
+            #advisors{
+                font-size: 1.8em;
+            }#inner_window_2,
+            #inner_window_3{
+
+                height:82%;
+            }
+            .inner_window_question{
+              max-height:395px;
+            }
+            #headquarter{
+            overflow:auto;
+            font-size:1.5em;
+            }
+            #inner_window_2 select,
+                #inner_window_3 select,
+                #inner_window_4 select {
+                    font-size: 1em;
+                    padding: 10px;
+                }
+
+                #inner_window_2 button,
+                #inner_window_3 button,
+                #inner_window_4 button,
+                #game_window button,
+                #headquarter button,
+                #advisorsDiv button{
+                    font-size: 1em;
+                    line-height: 2em;
+                }
+
+            #inner_window_2,
+            #inner_window_3,
+            #inner_window_4{
+                overflow:auto;
+            }
+            #opponent_selection_description_window,
+            #election_year_form,
+            #candidate_description_window,
+            #running_mate_description_window,
+            #opponent_selection_description_window{
+                height: auto;
+                overflow: visible;
+                line-height: 1 !important; /* Adjust the number to your desired line height */
+            }
+            .person_summary#running_mate_summary p {
+                line-height: 1 !important; /* Adjust the number to your desired line height */
+            }
+            #title_container{
+              font-size:1.2em
+            }
+            #visit_window {
+                font-size: 1.8em;
+                width: 90%;
+                left:5%;
+            }
+            .mobile-hide {
+                display: none;
+            }
+            #drop_down_area_state {
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+
         .tooltip-container {
           opacity: 1;
           transition-delay: 0.5s;
@@ -1820,7 +1884,7 @@ async function appendStyle() {
         #game_window{
           display: flex;
           flex-direction: column;
-          min-height: 597px;
+          min-height: 587px;
         }
         #new_footer {
             margin: 0;
@@ -1829,7 +1893,7 @@ async function appendStyle() {
             transform: translateY(-8px); 
         }
         .inner_window_question {
-            min-height: 331px;
+            min-height: 321px;
             height: auto !important;
             display: flex;
             flex-direction: column;
@@ -1901,9 +1965,6 @@ async function appendStyle() {
         }
 
         @media only screen and (max-width: 768px) {
-            #opponent_selection_description_window p {
-                display: none !important;
-            }
             .inner_window_question {
                 height: auto !important;
                 min-height: 0 !important;
@@ -2022,7 +2083,7 @@ async function appendStyle() {
 
             #game_window {
                 flex: 1 1 auto;
-                min-height: clamp(360px, 40vh, 597px); 
+                min-height: clamp(360px, 40vh, 587px); 
                 height: auto;
                 align-self: stretch;
                 overflow: visible;
@@ -2053,10 +2114,11 @@ async function appendStyle() {
             #new_footer img,
             #new_footer video,
             #new_footer canvas {
-                max-width: 100%;    
-                height: auto;      
+                width: 100%;       
+                height: auto; 
+                max-width: 100%;
                 display: block;
-                object-fit: contain; 
+                object-fit: contain;
             }
 
             #new_footer {
@@ -2074,6 +2136,14 @@ async function appendStyle() {
                 text-overflow: ellipsis;           
                 font-size: clamp(12px, 3.2cqw, 16px);
                 line-height: 1.2;
+            }
+
+            #question_form input[type="radio"] {
+                width: 1.3em;
+                height: 1.3em;
+                margin: 0 10px 0 0;
+                transform: none;
+                align-self: center;
             }
 
             #question_form input[type="radio"] {
@@ -2104,15 +2174,10 @@ async function appendStyle() {
                 min-height: 44px;
             }
 
-            #question_form input[type="radio"] + label:hover,
-            #question_form input[type="radio"] + label:focus {
-                font-size: clamp(16px, 4.2vw, 20px);
-                line-height: 1.3;
-                padding: 10px 12px;
-                font-weight: 400;
-                background: #f1f1f1; /* only change background */
-            }
-
+            // img.person_image {
+            //     transform: scale(0.7);
+            //     transform-origin: top left;
+            // }
             #final_results_description {
                 font-size: initial !important;   
                 line-height: normal !important; 
@@ -2154,14 +2219,13 @@ const startScreenUpdater = setInterval(function() {
   const candbackb = document.getElementById("candidate_id_back");
   var selectElement = document.getElementById('candidate_id');
   var gamemodElem = document.getElementById('game_type_id');
-  
-  if(selectElement && !(localStorage.getItem("hasWon"))){
-        for (let i = selectElement.options.length - 1; i >= 0; i--) {
-            if (selectElement.options[i].value === '81') {
-                selectElement.remove(i);
-            }
-        }
+  if(!(localStorage.getItem("hasWon"))){
+    for (let i = selectElement.options.length - 1; i >= 0; i--) {
+      if (selectElement.options[i].value === '81') {
+          selectElement.remove(i);
+      }
     }
+  }
 
 	if(initialButton) { // reset theme at main menu
 		document.getElementById("header").src = "https://i.imgur.com/o3dxdIc.png";
@@ -2177,12 +2241,14 @@ const startScreenUpdater = setInterval(function() {
 		// if(e.candidate_id == 81) {
 			console.log("clicked");
 			runningMateButton.click();
+      observer.disconnect()
 		// }
 	}
 	if(runningMateButton) { // skip VP for Republican
 		if(e.candidate_id == 81) {
 			console.log("clicked");
 			runningMateButton.click();
+      observer.disconnect()
 		}
 	}
 	if(candidateButton) { // change theme on candidate viewing
@@ -2325,7 +2391,8 @@ const startScreenUpdater = setInterval(function() {
             }
 
             .is-vertical {
-              writing-mode: rl-tb; /* bottom to top */
+              writing-mode: bt-lr; /* bottom to top */
+              -webkit-appearance: slider-vertical;
               appearance: none;
               width: 20px;
               height: 200px;
@@ -2519,7 +2586,8 @@ const startScreenUpdater = setInterval(function() {
             }
 
             .is-vertical {
-              writing-mode: rl-tb; /* bottom to top */
+              writing-mode: bt-lr; /* bottom to top */
+              -webkit-appearance: slider-vertical;
               appearance: none;
               width: 20px;
               height: 200px;
@@ -2604,13 +2672,10 @@ const startScreenUpdater = setInterval(function() {
           }
         }
     }, 15);
-	
-	if(gamemodElem) {
-        for (let i = gamemodElem.options.length - 1; i >= 0; i--) {
-            if (gamemodElem.options[i].value === '2') {
-                gamemodElem.remove(i);
-            }
-        }
+    for (let i = gamemodElem.options.length - 1; i >= 0; i--) {
+      if (gamemodElem.options[i].value === '2') {
+          gamemodElem.remove(i);
+      }
     }
   }
 	if(finalScreenID) { // delete back button and delete the interval
@@ -3165,7 +3230,8 @@ function setupMusicPlayer() {
     }
 
     .is-vertical {
-      writing-mode: rl-tb; /* bottom to top */
+      writing-mode: bt-lr; /* bottom to top */
+      -webkit-appearance: slider-vertical;
       appearance: none;
       width: 20px;
       height: 200px;
@@ -3240,18 +3306,18 @@ function setupMusicPlayer() {
 
   function addAltColorDropDown() {
     var difficultyDiv = document.getElementById("difficulty_level");
-    if (difficultyDiv && !document.getElementById("AltColorsCheckbox")){
-      var altColorsForm = document.createElement("form");
-      altColorsForm.name = "realistic_polls_selection";
+    if (difficultyDiv && !AltColors){
+      var AltColors = document.createElement("form");
+      AltColors.name = "realistic_polls_selection";
       var AltColorsHeader = document.createElement("h3");
       AltColorsHeader.textContent = "⠀⠀Alt. Colors⠀⠀";
-      altColorsForm.appendChild(AltColorsHeader);
+      AltColors.appendChild(AltColorsHeader);
       var AltColorsCheckbox = document.createElement("input");
       AltColorsCheckbox.type = "checkbox";
       AltColorsCheckbox.id = "AltColorsCheckbox";
       AltColorsCheckbox.checked = e.altcolors;
-      altColorsForm.appendChild(AltColorsCheckbox);
-      difficultyDiv.appendChild(altColorsForm);
+      AltColors.appendChild(AltColorsCheckbox);
+      difficultyDiv.appendChild(AltColors);
       difficultyDiv.style.display = "flex";
       difficultyDiv.style.flexDirection = "row";
       difficultyDiv.style.justifyContent = "center"; 
@@ -3381,7 +3447,8 @@ function setupMusicPlayer() {
                   }
 
                   .is-vertical {
-                    writing-mode: rl-tb; /* bottom to top */
+                    writing-mode: bt-lr; /* bottom to top */
+                    -webkit-appearance: slider-vertical;
                     appearance: none;
                     width: 20px;
                     height: 200px;
@@ -3562,7 +3629,8 @@ function setupMusicPlayer() {
                   }
 
                   .is-vertical {
-                    writing-mode: rl-tb; /* bottom to top */
+                    writing-mode: bt-lr; /* bottom to top */
+                    -webkit-appearance: slider-vertical;
                     appearance: none;
                     width: 20px;
                     height: 200px;
@@ -3744,7 +3812,8 @@ function setupMusicPlayer() {
                   }
 
                   .is-vertical {
-                    writing-mode: rl-tb; /* bottom to top */
+                    writing-mode: bt-lr; /* bottom to top */
+                    -webkit-appearance: slider-vertical;
                     appearance: none;
                     width: 20px;
                     height: 200px;
@@ -3925,7 +3994,8 @@ function setupMusicPlayer() {
                   }
 
                   .is-vertical {
-                    writing-mode: rl-tb; /* bottom to top */
+                    writing-mode: bt-lr; /* bottom to top */
+                    -webkit-appearance: slider-vertical;
                     appearance: none;
                     width: 20px;
                     height: 200px;
@@ -3986,6 +4056,7 @@ function setupMusicPlayer() {
             }
           }
       });
+      masterObserver.disconnect();
     }
   }
 
@@ -4230,7 +4301,7 @@ REPtooltipList = [
   {searchString: "Dr. Kissinger", explanationText: "<img src=https://i.imgur.com/CF5FryM.png> One of Rockefeller's."},
   {searchString: "The National Review", explanationText: "<img src=https://i.imgur.com/KYSvzDK.png> An idea of an intellectual."},
   {searchString: "Buckley", explanationText: "<img src=https://i.imgur.com/KYSvzDK.png> An idea of an intellectual."},
-  {searchString: "William F. Buckley", explanationText: "<img src=https://i.imgur.com/KYSvzDK.png> An idea of an intellectual."},
+  {searchString: "William F. Buckley", explanationText: "<img src=https://i.imgur.com/b9e7gBH.png> An intellectual."},
   {searchString: "Joseph P. Kennedy, Sr.", explanationText: "<img src=https://i.imgur.com/OQ62Yyw.png> The patriarch."},
   {searchString: "Saturday Night Specials", explanationText: "<img src=https://i.imgur.com/cgYGWGY.png> The patriarch."},
   {searchString: "The National Rifle Association ", explanationText: "<img src=https://i.imgur.com/SsHxPg6.png> Getting a bit crazy."},
@@ -4285,6 +4356,15 @@ REPtooltipList = [
   {searchString: "Ike", explanationText: "<img src=https://i.imgur.com/TrFlQvh.png> Half-blood."},
   {searchString: "Eisenhower", explanationText: "<img src=https://i.imgur.com/TrFlQvh.png> Half-blood."},
   {searchString: "John Singlaub", explanationText: "<img src=https://i.imgur.com/Igy1Gse.png> A brave man, a thorough patriot, and a keen observer."},
+  {searchString: "George Beall", explanationText: "<img src=https://i.imgur.com/Rr7rhFw.png> U.S. Attorney for Maryland. Leading a probe in hopes of toppling Baltimore County's Democratic political boss, but he's found something else along the way."},
+  {searchString: "Chesapeake Bay Bridge", explanationText: "<img src=https://i.imgur.com/4xBFwbx.png> A complicated land deal Agnew was entangled in during the 1966 election. He was forced to sell his stake and won anyway."},
+  {searchString: "Lester Matz", explanationText: "<img src=https://i.imgur.com/PiI9RIk.png> An old friend and associate of Agnew's. Very mod, very dapper, and <i>very</i> guilty."},
+  {searchString: "J. Walter Jones", explanationText: "<img src=https://i.imgur.com/QJvcU13.png> A wealthy real-estate man and banker in Towson. As county executive, Agnew used Jones' bank for deposits."},
+  {searchString: "Matz", explanationText: "<img src=https://i.imgur.com/PiI9RIk.png> An old friend and associate of Agnew's. Very mod, very dapper, and <i>very</i> guilty."},
+  {searchString: "Jones", explanationText: "<img src=https://i.imgur.com/QJvcU13.png> A wealthy real-estate man and banker in Towson. As county executive, Agnew used Jones' bank for deposits."},
+  {searchString: "Hubert Humphrey", explanationText: "<img src=https://i.imgur.com/zaKd26t.png> Yesterday's men."},
+  {searchString: "Humphrey", explanationText: "<img src=https://i.imgur.com/zaKd26t.png> Yesterday's men."},
+  {searchString: "XXX", explanationText: "<img src=https://i.imgur.com/Igy1Gse.png> XXX"},
 ]
 
 DEMtooltipList = [
@@ -4364,4 +4444,5 @@ DEMtooltipList = [
   {searchString: "Beijing", explanationText: "<img src=https://i.imgur.com/a4tqIT2.png> Worth something."},
   {searchString: "Edmund Muskie", explanationText: "<img src=https://i.imgur.com/F85DJ5l.png> Missed out."},
   {searchString: "Jane Fonda", explanationText: "<img src=https://i.imgur.com/ybtVaXJ.png> Better than that Hayden."},
+  {searchString: "Russell Means", explanationText: "<img src=https://i.imgur.com/j6y1us9.png> AIM national director and protester for indigenous causes."},
 ]
