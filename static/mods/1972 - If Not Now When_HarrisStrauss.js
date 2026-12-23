@@ -11418,7 +11418,7 @@ const mccarthyWinsEnding = `
 
   <div style="margin-top:20px;text-align:center;">
     <button onclick="goToDemPart1()">Back</button>
-    <button onclick="goToChisholmWinsPart3()">Continue</button>
+    <button onclick="goToMcCarthyWinsPart3()">Continue</button>
   </div>
 
 </div>
@@ -12893,7 +12893,7 @@ You drive the rest of the way home.</p>
 <p style="text-align:center; margin-top:18px;"><i> - Anonymous</i></p>
 
   <div style="margin-top:20px;text-align:center;">
-    <button onclick="goToChisholmWinsPart3();">Back</button>
+    <button onclick="goToMinkWinsPart3();">Back</button>
   </div>
 </div>
 `;
@@ -27866,20 +27866,16 @@ style.innerHTML = `
   margin: 20px auto 0 auto;
 }
 div.inner_window_sign_display {
-  height: 185.5px;
+  height: 175px;
 }
 img.person_image {
   filter: sepia(33%);
 }
 img#candidate_pic {
   filter: sepia(33%);
-  height: 24% !important;
-  margin-left: 13.75em !important;
 }
 img#running_mate_pic {
   filter: sepia(33%);
-  height: 24% !important;
-  margin-right: 13.75em !important;
 }
 div#running_mate_image.person_image {
   filter: sepia(33%);
@@ -27887,11 +27883,27 @@ div#running_mate_image.person_image {
 div.person_image {
   filter: sepia(33%);
 }
-  .inner_window_question {
-    max-height: 70%;
-    min-height: 52%;
+/*
+img#candidate_pic {
+  height: 175px;
 }
-  .inner_window_question h3 {
+img#running_mate_pic {
+  height: 175px;
+}
+#campaign_sign p {
+  font-size: 3.0em;
+  line-height: 0.45;
+}
+div.container {
+    width: 87.5%;
+}
+#map_container svg {
+  width: 800px;
+  height: 400px;
+  margin-left: 50px;
+}
+*/
+ .inner_window_question h3 {
     background-color: #7f9a77;
     border-color: #b8c7b3;
     border-width: 3px;
@@ -27911,39 +27923,15 @@ div.person_image {
     filter: sepia(33%) !important;
 }
 div#visit_window.overlay_window
-  min-height: 52% !important;
-  max-height: 65% !important;
-  height: auto;
-  overflow: auto;
+    height: auto;
+    overflow: auto;
 }
 div#game_window {
-  padding-bottom: 7.25em;
+    height: auto;
 }
 div#visit_content.overlay_window_content {
     height: auto;
     overflow-y: auto;
-}
-div#feedback_window.overlay_window {
-  max-height: 62%;
-  min-height: 45%;
-  height: auto;
-}
-div#feedback_content.overlay_window_content {
-  max-height: 76%;
-  height: auto;
-}
-div#inner_window_4 #running_mate_form h3 {
-  margin-top: 1.5em;
-}
-select#running_mate_id {
-  margin-top: 0.5em;
-  margin-bottom: 0.5em;
-}
-.person_summary ul {
-  margin-bottom: 2em;
-}
-div#campaign_sign p {
-  margin: .15em 0.1em 0.1em 0.1em
 }
 #overall_result h3 {
     background-color: #7f9a77;
@@ -27982,7 +27970,7 @@ div#campaign_sign p {
     color: #3e2c22;
 }
 div#final_results_description {
-    height: 33.5em;
+    height: 40em;
     overflow-y: auto;
     width: auto;
     margin: 1em;
@@ -28002,11 +27990,6 @@ div#final_results_description {
 #main_content_area_reading p {
     color: #3e2c22;
 }
-#map_container {
-  height: 80%;
-  width: 77.5%;
-  margin-left: 0.25em;
-}
 #map_footer {
   clear: both;
   padding-top: .2em;
@@ -28017,8 +28000,7 @@ div#final_results_description {
   width: 100%;
 }
 #menu_container {
-  background-color: #f2e6c6;
-  margin-left: 0.45em;
+    background-color: #f2e6c6;
 }
 #state_info {
     height: auto; 
@@ -28033,12 +28015,12 @@ div#question_form {
   min-height: 200px;
 }
 .inner_window_w_desc {
-  background-color: #f2e6c6;
+    background-color: #f2e6c6;
 }
 button#ExportFileButton {
-  position: absolute;
-  margin-top: 30px !important;
-  margin-left: -50px !important;
+    position: absolute;
+    margin-top: 10px !important;
+    margin-left: -64px !important;
 }
 #overall_election_results p b a {
     margin-top: 10px;
@@ -35760,8 +35742,8 @@ const addAchievementsButton = setInterval(() => {
         button.textContent = 'Achievements';
 
         button.style.position = 'absolute';
-        button.style.marginTop = '30px';
-        button.style.marginLeft = '10px';
+        button.style.marginTop = '-50px';
+        button.style.marginLeft = '-46px';
 
         target.appendChild(button);
 
@@ -35885,23 +35867,18 @@ document.addEventListener("click", function (e) {
 
   console.log("OK clicked");
 
+  // Try to find ANY visible overlay-like container
+  const overlays = document.querySelectorAll(".overlay_window, #feedback_window, [class*='overlay']");
 
+  overlays.forEach((el) => {
+    const style = window.getComputedStyle(el);
+
+    // Only act on visible ones
+    if (style.display !== "none" && style.visibility !== "hidden" && style.opacity !== "0") {
+      console.log("Removing overlay:", el);
+
+      // HARD REMOVE (bypasses state bugs)
+      el.remove();
+    }
+  });
 });
-
-function fixMap() {
-    requestAnimationFrame(() => {
-        const svg = document.querySelector("#map_container svg");
-        if (!svg) return;
-
-        const bbox = svg.getBBox();
-        if (!bbox.width || !bbox.height) return;
-
-        svg.setAttribute("viewBox", `0 0 ${bbox.width} ${bbox.height}`);
-        svg.setAttribute("preserveAspectRatio", "xMidYMid meet");
-
-        svg.style.width = "750px";
-        svg.style.height = "400px";
-    });
-}
-
-setInterval(fixMap, 1);
