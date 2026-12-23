@@ -1035,187 +1035,31 @@ campaignTrail_temp.running_mate_issue_score_json = [
 ];
 
 campaignTrail_temp.candidate_state_multiplier_json = [
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43687,
-        "fields": {
-            "candidate": 300,
-            "state": 43686,
-            "state_multiplier": 1.06
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43688,
-        "fields": {
-            "candidate": 301,
-            "state": 43686,
-            "state_multiplier": 0.94
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43689,
-        "fields": {
-            "candidate": 302,
-            "state": 43686,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43690,
-        "fields": {
-            "candidate": 303,
-            "state": 43686,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43697,
-        "fields": {
-            "candidate": 300,
-            "state": 43696,
-            "state_multiplier": 1.08
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43698,
-        "fields": {
-            "candidate": 301,
-            "state": 43696,
-            "state_multiplier": 0.92
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43699,
-        "fields": {
-            "candidate": 302,
-            "state": 43696,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43700,
-        "fields": {
-            "candidate": 303,
-            "state": 43696,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43707,
-        "fields": {
-            "candidate": 300,
-            "state": 43706,
-            "state_multiplier": 1.05
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43708,
-        "fields": {
-            "candidate": 301,
-            "state": 43706,
-            "state_multiplier": 0.95
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43709,
-        "fields": {
-            "candidate": 302,
-            "state": 43706,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43710,
-        "fields": {
-            "candidate": 303,
-            "state": 43706,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43717,
-        "fields": {
-            "candidate": 300,
-            "state": 43716,
-            "state_multiplier": 1
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43718,
-        "fields": {
-            "candidate": 301,
-            "state": 43716,
-            "state_multiplier": 1
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43719,
-        "fields": {
-            "candidate": 302,
-            "state": 43716,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43720,
-        "fields": {
-            "candidate": 303,
-            "state": 43716,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43727,
-        "fields": {
-            "candidate": 300,
-            "state": 43726,
-            "state_multiplier": 0.98
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43728,
-        "fields": {
-            "candidate": 301,
-            "state": 43726,
-            "state_multiplier": 1.02
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43729,
-        "fields": {
-            "candidate": 302,
-            "state": 43726,
-            "state_multiplier": 0
-        }
-    },
-    {
-        "model": "campaign_trail.candidate_state_multiplier",
-        "pk": 43730,
-        "fields": {
-            "candidate": 303,
-            "state": 43726,
-            "state_multiplier": 0
-        }
-    }
-]
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43687, "fields": { "candidate": 300, "state": 43686, "state_multiplier": 1.01 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43688, "fields": { "candidate": 301, "state": 43686, "state_multiplier": 0.99 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43689, "fields": { "candidate": 302, "state": 43686, "state_multiplier": 0 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43690, "fields": { "candidate": 303, "state": 43686, "state_multiplier": 0 } },
+
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43697, "fields": { "candidate": 300, "state": 43696, "state_multiplier": 1.04 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43698, "fields": { "candidate": 301, "state": 43696, "state_multiplier": 0.96 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43699, "fields": { "candidate": 302, "state": 43696, "state_multiplier": 0 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43700, "fields": { "candidate": 303, "state": 43696, "state_multiplier": 0 } },
+
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43707, "fields": { "candidate": 300, "state": 43706, "state_multiplier": 1.00 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43708, "fields": { "candidate": 301, "state": 43706, "state_multiplier": 1.00 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43709, "fields": { "candidate": 302, "state": 43706, "state_multiplier": 0 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43710, "fields": { "candidate": 303, "state": 43706, "state_multiplier": 0 } },
+
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43717, "fields": { "candidate": 300, "state": 43716, "state_multiplier": 0.98 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43718, "fields": { "candidate": 301, "state": 43716, "state_multiplier": 1.02 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43719, "fields": { "candidate": 302, "state": 43716, "state_multiplier": 0 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43720, "fields": { "candidate": 303, "state": 43716, "state_multiplier": 0 } },
+
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43727, "fields": { "candidate": 300, "state": 43726, "state_multiplier": 1.01 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43728, "fields": { "candidate": 301, "state": 43726, "state_multiplier": 0.99 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43729, "fields": { "candidate": 302, "state": 43726, "state_multiplier": 0 } },
+    { "model": "campaign_trail.candidate_state_multiplier", "pk": 43730, "fields": { "candidate": 303, "state": 43726, "state_multiplier": 0 } }
+];
 
 campaignTrail_temp.answer_score_global_json = [
     // Hendrick
@@ -1267,20 +1111,20 @@ campaignTrail_temp.answer_score_global_json = [
     { "model": "campaign_trail.answer_score_global", "pk": 41456, "fields": { "answer": 6087, "candidate": 300, "affected_candidate": 300, "global_multiplier": 0.008 } },
 
     // Joven
-    { "model": "campaign_trail.answer_score_global", "pk": 41460, "fields": { "answer": 41458, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.012 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 41460, "fields": { "answer": 41458, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.015 } },
     { "model": "campaign_trail.answer_score_global", "pk": 41520, "fields": { "answer": 41518, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.004 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 41581, "fields": { "answer": 41579, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.014 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 41581, "fields": { "answer": 41579, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
-    { "model": "campaign_trail.answer_score_global", "pk": 41643, "fields": { "answer": 41641, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.010 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 41643, "fields": { "answer": 41641, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.015 } },
     { "model": "campaign_trail.answer_score_global", "pk": 43677, "fields": { "answer": 41702, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.016 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 43678, "fields": { "answer": 41762, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.022 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 43678, "fields": { "answer": 41762, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 41825, "fields": { "answer": 41823, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.006 } },
     { "model": "campaign_trail.answer_score_global", "pk": 41889, "fields": { "answer": 41887, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.002 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 41953, "fields": { "answer": 41951, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.008 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 41953, "fields": { "answer": 41951, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 42018, "fields": { "answer": 42016, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.013 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 43679, "fields": { "answer": 42076, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.018 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 43679, "fields": { "answer": 42076, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
     { "model": "campaign_trail.answer_score_global", "pk": 42137, "fields": { "answer": 42135, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.010 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 42197, "fields": { "answer": 42195, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.010 } },
@@ -1289,27 +1133,27 @@ campaignTrail_temp.answer_score_global_json = [
 
     { "model": "campaign_trail.answer_score_global", "pk": 42314, "fields": { "answer": 42312, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.008 } },
     { "model": "campaign_trail.answer_score_global", "pk": 42375, "fields": { "answer": 42373, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.004 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 42436, "fields": { "answer": 42434, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.015 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 42436, "fields": { "answer": 42434, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 42498, "fields": { "answer": 42496, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.016 } },
     { "model": "campaign_trail.answer_score_global", "pk": 42559, "fields": { "answer": 42557, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.004 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 42620, "fields": { "answer": 42618, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.018 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 42620, "fields": { "answer": 42618, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 42682, "fields": { "answer": 42679, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.012 } },
     { "model": "campaign_trail.answer_score_global", "pk": 42795, "fields": { "answer": 42793, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.010 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 42855, "fields": { "answer": 42853, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.016 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 42855, "fields": { "answer": 42853, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 42916, "fields": { "answer": 42914, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.010 } },
     { "model": "campaign_trail.answer_score_global", "pk": 42976, "fields": { "answer": 42974, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.004 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 43036, "fields": { "answer": 43034, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.018 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 43036, "fields": { "answer": 43034, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 43097, "fields": { "answer": 43095, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.014 } },
     { "model": "campaign_trail.answer_score_global", "pk": 43208, "fields": { "answer": 43206, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.004 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 43268, "fields": { "answer": 43266, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.016 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 43268, "fields": { "answer": 43266, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 43380, "fields": { "answer": 43378, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.012 } },
     { "model": "campaign_trail.answer_score_global", "pk": 43441, "fields": { "answer": 43439, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.002 } },
-    { "model": "campaign_trail.answer_score_global", "pk": 43500, "fields": { "answer": 43498, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.015 } },
+    { "model": "campaign_trail.answer_score_global", "pk": 43500, "fields": { "answer": 43498, "candidate": 301, "affected_candidate": 301, "global_multiplier": -0.030 } },
 
     { "model": "campaign_trail.answer_score_global", "pk": 43560, "fields": { "answer": 43558, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.004 } },
     { "model": "campaign_trail.answer_score_global", "pk": 43619, "fields": { "answer": 43617, "candidate": 301, "affected_candidate": 301, "global_multiplier": 0.009 } }
