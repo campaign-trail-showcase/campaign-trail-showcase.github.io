@@ -1757,6 +1757,14 @@ async function appendStyle() {
     .person_button{
     margin-top:0.2em
     }
+        @media only screen and (max-width: 768px) {
+            .inner_window_question,
+            #results_container,
+            #overall_details_container,
+            #main_content_area_reading,
+            #inner_window_2,
+            #inner_window_3,
+            #inner_window_4,
             #advisors{
                 font-size: 1.8em;
             }#inner_window_2,
