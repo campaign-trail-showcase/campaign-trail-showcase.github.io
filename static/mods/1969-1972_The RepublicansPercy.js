@@ -1462,7 +1462,7 @@ campaignTrail_temp.questions_json = [
         "pk": 12484,
         "fields": {
             "priority": 0,
-            "description": "You've never had a problem campaigning under the Confederate flag, having dealt with the fringes of the conservative movement ever since you first campaigned for Barry Goldwater in 1964, but President Kennedy's withdrawal from Vietnam has changed something on the right. Fear about the economy, crime, and taxes has been replaced by a prime rage, lashing out at the government, accusing Kennedy of being a Soviet agent. These people are a bit much, but they could be a key base of support if you advertise to them. How far are you willing to go?",
+            "description": "You've never had a problem campaigning under the Confederate flag, having dealt with those fringes since you first campaigned for Barry Goldwater in 1964, but President Kennedy's withdrawal from Vietnam has changed something on the right. Fear about the economy, crime, and taxes has been replaced by a prime rage, lashing out at the government, accusing Kennedy of being a Soviet agent. These people are a bit much, but they could be a key base of support if you advertise to them. How far are you willing to go?",
             "likelihood": 1
         }
     },
@@ -1660,7 +1660,7 @@ campaignTrail_temp.questions_json = [
         "pk": 13033,
         "fields": {
             "priority": 0,
-            "description": " There was only one endorsement you truly craved. One who you resented and cursed, but longed for all the same. It won't come. Instead, you get a different call, not from Albany, but from Key Biscayne. \"Christ, Govermor, heh, you're really...really socking it to those sons-of-bitches,\" Nixon breathes into the receiver. You can practically hear him sweating. \"Good God, the way the bastards in the press are going after you...you think they'd want me out there for the campaign? And then maybe the White House...\" You are having trouble unclenching your teeth to get any words out. This can't be how this ends.",
+            "description": " There was only one endorsement you truly craved. One who you resented and cursed, but longed for all the same. It won't come. Instead, you get a different call, not from Albany, but from Key Biscayne. \"Christ, Governor, heh, you're really...really socking it to those sons-of-bitches,\" Nixon breathes into the receiver. You can practically hear him sweating. \"Good God, the way the bastards in the press are going after you...you think they'd want me out there for the campaign? And then maybe the White House...\" You are having trouble unclenching your teeth to get any words out. This can't be how this ends.",
             "likelihood": 1
         }
     },
@@ -5458,7 +5458,7 @@ campaignTrail_temp.answers_json = [
         "pk": 12485,
         "fields": {
             "question": 12484,
-            "description": "This withdrawal from Vietnam will forever be a great shame on the American story. We left untold numbers of our own men there, and are allowing a morally bankrupt communist regime to do whatever they want to them. Well, I tell you, we're going to get those boys back home, no matter the cost, regardless of what it takes."
+            "description": "This withdrawal from Vietnam will forever be a great shame on the American story. We left untold numbers of our boys there, and are allowing a communist regime to do whatever they want to them. I'll tell you, we're going to get those boys back home, regardless of what it takes."
         }
     },
     {
@@ -5554,7 +5554,7 @@ campaignTrail_temp.answers_json = [
         "pk": 12567,
         "fields": {
             "question": 12484,
-            "description": "It isn't just about what has happened in Vietnam, it's about what it means for the rest of the world. We've emboldened the Russians, and communist revolutionaries all around the globe. Even in America, I've heard about a great network of communists preparing for the day their monstrous revolution begins here. I won't let that happen. Ever."
+            "description": "It isn't just about what has happened in Vietnam, it's about what it means for the rest of the world. We've emboldened the Russians, and communist revolutionaries all around the globe. Even in America, I've heard about a network of communists preparing for their revolution."
         }
     },
     {
