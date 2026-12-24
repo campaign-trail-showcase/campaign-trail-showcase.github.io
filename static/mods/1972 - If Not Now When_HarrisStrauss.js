@@ -28542,7 +28542,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -28553,7 +28554,8 @@ applyEffects({
     left: -4,
     minorities: -4,
     south: 4,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: -1
 });
 }
 
@@ -28564,7 +28566,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -28575,7 +28578,8 @@ applyEffects({
     left: 0,
     minorities: 2,
     south: -2,
-    partyUnity: -1
+    partyUnity: -1,
+    reformers: -1
 });
 }
 
@@ -28590,7 +28594,8 @@ applyEffects({
     left: 2,
     minorities: 4,
     south: -6,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 2
 });
 }
 
@@ -28601,7 +28606,8 @@ applyEffects({
     left: -2,
     minorities: -4,
     south: 4,
-    partyUnity: 0
+    partyUnity: 0,
+    reformers: -1
 });
 }
 
@@ -28612,7 +28618,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: -2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -28623,7 +28630,8 @@ applyEffects({
     left: 0,
     minorities: -2,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -28638,7 +28646,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: 0
+    partyUnity: 0,
+    reformers: 2
 });
 }
 
@@ -28649,7 +28658,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -28660,7 +28670,8 @@ applyEffects({
     left: -2,
     minorities: -1,
     south: 2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -28671,7 +28682,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 2
 });
 }
 
@@ -28686,7 +28698,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -4,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
 
@@ -28697,7 +28710,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -28708,7 +28722,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -28719,7 +28734,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -28734,7 +28750,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -2,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 4
 });
 }
 
@@ -28745,7 +28762,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: -2
 });
 }
 
@@ -28756,7 +28774,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 2
 });
 }
 
@@ -28767,7 +28786,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -28782,7 +28802,8 @@ applyEffects({
     left: -2,
     minorities: -1,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -28797,7 +28818,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 4
 });
 }
 
@@ -28808,7 +28830,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 2
 });
 }
 
@@ -28819,7 +28842,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -2
 });
 }
 
@@ -28830,10 +28854,10 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 4
 });
 }
-
 
 /* =========================
    QUESTION 1009 — Draft Amnesty
@@ -28846,7 +28870,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -4,
-    partyUnity: -6
+    partyUnity: -6,
+    reformers: 0
 });
 }
 
@@ -28857,7 +28882,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 1
 });
 }
 
@@ -28868,7 +28894,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -28879,10 +28906,10 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1010 — Cambodia
@@ -28895,7 +28922,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
 
@@ -28906,7 +28934,8 @@ applyEffects({
     left: -4,
     minorities: -2,
     south: 2,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 0
 });
 }
 
@@ -28917,7 +28946,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -28928,10 +28958,10 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1011 — Kent State
@@ -28944,7 +28974,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 1
 });
 }
 
@@ -28955,7 +28986,8 @@ applyEffects({
     left: -4,
     minorities: -2,
     south: 2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -1
 });
 }
 
@@ -28966,7 +28998,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -28977,10 +29010,10 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 1
 });
 }
-
 
 /* =========================
    QUESTION 1012 — Midterm Strategy
@@ -28993,7 +29026,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: -1
 });
 }
 
@@ -29004,7 +29038,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -29015,7 +29050,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 2
 });
 }
 
@@ -29026,10 +29062,10 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: -1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1013 — Great Society
@@ -29042,7 +29078,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: -2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 2
 });
 }
 
@@ -29053,7 +29090,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -29064,7 +29102,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -2,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 4
 });
 }
 
@@ -29075,7 +29114,8 @@ applyEffects({
     left: -1,
     minorities: 0,
     south: 1,
-    partyUnity: 0
+    partyUnity: 0,
+    reformers: 1
 });
 }
 
@@ -29090,7 +29130,8 @@ applyEffects({
     left: 1,
     minorities: 2,
     south: -4,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 2
 });
 }
 
@@ -29101,7 +29142,8 @@ applyEffects({
     left: -2,
     minorities: -2,
     south: 2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -2
 });
 }
 
@@ -29112,7 +29154,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -29123,10 +29166,10 @@ applyEffects({
     left: -2,
     minorities: -2,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -1
 });
 }
-
 
 /* =========================
    QUESTION 1015 — McGovern-Hatfield Amendment
@@ -29139,7 +29182,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -6,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 0
 });
 }
 
@@ -29150,7 +29194,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
 
@@ -29161,7 +29206,8 @@ applyEffects({
     left: -2,
     minorities: -2,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -29172,10 +29218,10 @@ applyEffects({
     left: -1,
     minorities: -4,
     south: 2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1016 — May Day Protests
@@ -29188,7 +29234,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -4,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -29199,7 +29246,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -29210,7 +29258,8 @@ applyEffects({
     left: -1,
     minorities: -2,
     south: 2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
 
@@ -29221,10 +29270,10 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1017 — Consumer Movement
@@ -29237,7 +29286,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 4
 });
 }
 
@@ -29248,7 +29298,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -2
 });
 }
 
@@ -29259,7 +29310,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -29270,10 +29322,10 @@ applyEffects({
     left: -4,
     minorities: -2,
     south: 2,
-    partyUnity: 0
+    partyUnity: 0,
+    reformers: -1
 });
 }
-
 
 /* =========================
    QUESTION 1018 — Pentagon Papers
@@ -29286,7 +29338,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: 0
+    partyUnity: 0,
+    reformers: 2
 });
 }
 
@@ -29297,7 +29350,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -29308,7 +29362,8 @@ applyEffects({
     left: -4,
     minorities: -2,
     south: 2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -2
 });
 }
 
@@ -29319,10 +29374,10 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
-
 
 /* =========================
    QUESTION 1019 — Nixon Shock
@@ -29335,7 +29390,8 @@ applyEffects({
     left: -1,
     minorities: 0,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -29346,7 +29402,8 @@ applyEffects({
     left: -1,
     minorities: 0,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
 
@@ -29357,7 +29414,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: -1
+    partyUnity: -1,
+    reformers: 0
 });
 }
 
@@ -29368,10 +29426,10 @@ applyEffects({
     left: -1,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1020 — War on Drugs
@@ -29384,7 +29442,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -4,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 1
 });
 }
 
@@ -29395,7 +29454,8 @@ applyEffects({
     left: -2,
     minorities: -1,
     south: 2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -2
 });
 }
 
@@ -29406,7 +29466,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -29417,10 +29478,10 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
-
 
 /* =========================
    QUESTION 1021 — Abortion
@@ -29433,7 +29494,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -1,
-    partyUnity: -1
+    partyUnity: -1,
+    reformers: 4
 });
 }
 
@@ -29444,7 +29506,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -29455,7 +29518,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -29466,10 +29530,10 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
-
 
 /* =========================
    QUESTION 1022 — Muskie Letter
@@ -29482,7 +29546,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -29493,7 +29558,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -29504,7 +29570,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -29515,10 +29582,10 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 0,
-    partyUnity: -1
+    partyUnity: -1,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1023 — China
@@ -29531,7 +29598,8 @@ applyEffects({
     left: -1,
     minorities: 0,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -29542,7 +29610,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -29553,7 +29622,8 @@ applyEffects({
     left: 2,
     minorities: 0,
     south: -1,
-    partyUnity: 0
+    partyUnity: 0,
+    reformers: 0
 });
 }
 
@@ -29564,10 +29634,10 @@ applyEffects({
     left: -4,
     minorities: -2,
     south: 2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1024 — Wallace Shot
@@ -29580,7 +29650,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -29591,7 +29662,8 @@ applyEffects({
     left: 1,
     minorities: 2,
     south: -4,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 0
 });
 }
 
@@ -29602,7 +29674,8 @@ applyEffects({
     left: -1,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -29613,10 +29686,12 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
 
+// Phase 1 Alt Questions
 
 /* =========================
    QUESTION 1214 — Wallace lost
@@ -29629,7 +29704,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: -2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -29640,7 +29716,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 2
 });
 }
 
@@ -29651,7 +29728,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -29662,10 +29740,10 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1224 — Fractured South
@@ -29678,7 +29756,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -29689,7 +29768,8 @@ applyEffects({
     left: 0,
     minorities: 2,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
 
@@ -29700,7 +29780,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 2
 });
 }
 
@@ -29711,10 +29792,12 @@ applyEffects({
     left: -2,
     minorities: -2,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -1
 });
 }
 
+// Phase 2
 
 /* =========================
    QUESTION 1209 — Détente with USSR
@@ -29727,7 +29810,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -29738,7 +29822,8 @@ applyEffects({
     left: 2,
     minorities: 0,
     south: -2,
-    partyUnity: 0
+    partyUnity: 0,
+    reformers: 0
 });
 }
 
@@ -29749,7 +29834,8 @@ applyEffects({
     left: -4,
     minorities: 0,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
 
@@ -29760,10 +29846,10 @@ applyEffects({
     left: -4,
     minorities: 0,
     south: 2,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1409 — Chicago 7 Convictions
@@ -29776,7 +29862,8 @@ applyEffects({
     left: 2,
     minorities: 4,
     south: -4,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 2
 });
 }
 
@@ -29787,7 +29874,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -29798,7 +29886,8 @@ applyEffects({
     left: -2,
     minorities: -2,
     south: 2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: -2
 });
 }
 
@@ -29809,10 +29898,10 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
-
 
 /* =========================
    QUESTION 1609 — Forced Busing
@@ -29825,7 +29914,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -4,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 2
 });
 }
 
@@ -29836,7 +29926,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 2
 });
 }
 
@@ -29847,7 +29938,8 @@ applyEffects({
     left: -4,
     minorities: -2,
     south: 4,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -29858,10 +29950,10 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -1
 });
 }
-
 
 /* =========================
    QUESTION 1809 — Equal Rights Amendment
@@ -29874,7 +29966,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 4
 });
 }
 
@@ -29885,7 +29978,8 @@ applyEffects({
     left: -4,
     minorities: -1,
     south: 2,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: -4
 });
 }
 
@@ -29896,7 +29990,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -29907,10 +30002,10 @@ applyEffects({
     left: -2,
     minorities: -2,
     south: 1,
-    partyUnity: 0
+    partyUnity: 0,
+    reformers: -2
 });
 }
-
 
 /* =========================
    QUESTION 11009 — Welfare Rights
@@ -29923,7 +30018,8 @@ applyEffects({
     left: 4,
     minorities: 3,
     south: -2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 4
 });
 }
 
@@ -29934,7 +30030,8 @@ applyEffects({
     left: -3,
     minorities: -2,
     south: 2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -4
 });
 }
 
@@ -29945,7 +30042,8 @@ applyEffects({
     left: -1,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -29956,10 +30054,10 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
-
 
 /* =========================
    QUESTION 1220 — Rehnquist Nomination
@@ -29972,7 +30070,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -2,
-    partyUnity: -4
+    partyUnity: -4,
+    reformers: 2
 });
 }
 
@@ -29983,7 +30082,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 0,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -29994,7 +30094,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 0
 });
 }
 
@@ -30005,10 +30106,10 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 0,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -1
 });
 }
-
 
 /* =========================
    QUESTION 1420 — Attica Prison Uprising
@@ -30021,7 +30122,8 @@ applyEffects({
     left: 4,
     minorities: 3,
     south: -3,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 4
 });
 }
 
@@ -30032,7 +30134,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
 
@@ -30043,7 +30146,8 @@ applyEffects({
     left: -4,
     minorities: -3,
     south: 3,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -4
 });
 }
 
@@ -30054,10 +30158,10 @@ applyEffects({
     left: 3,
     minorities: 2,
     south: -1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 2
 });
 }
-
 
 /* =========================
    QUESTION 1620 — Military Spending
@@ -30070,7 +30174,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 0
 });
 }
 
@@ -30081,7 +30186,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -30092,7 +30198,8 @@ applyEffects({
     left: -4,
     minorities: -1,
     south: 4,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -1
 });
 }
 
@@ -30103,10 +30210,10 @@ applyEffects({
     left: -1,
     minorities: 0,
     south: 2,
-    partyUnity: 4
+    partyUnity: 4,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1820 — Title IX / Equal Education
@@ -30119,7 +30226,8 @@ applyEffects({
     left: 3,
     minorities: 2,
     south: -2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 4
 });
 }
 
@@ -30130,7 +30238,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -30141,7 +30250,8 @@ applyEffects({
     left: -3,
     minorities: -1,
     south: 2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -2
 });
 }
 
@@ -30152,10 +30262,10 @@ applyEffects({
     left: -2,
     minorities: -1,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
-
 
 /* =========================
    QUESTION 11020 — Federal Aid to Private/Parochial Schools
@@ -30168,7 +30278,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 2,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -2
 });
 }
 
@@ -30179,7 +30290,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -30190,7 +30302,8 @@ applyEffects({
     left: 2,
     minorities: 0,
     south: -1,
-    partyUnity: -1
+    partyUnity: -1,
+    reformers: 2
 });
 }
 
@@ -30201,10 +30314,10 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 1
 });
 }
-
 
 /* =========================
    QUESTION 1221 — Universal Healthcare
@@ -30217,7 +30330,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 4
 });
 }
 
@@ -30228,7 +30342,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 2
 });
 }
 
@@ -30239,7 +30354,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -30250,10 +30366,10 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -2
 });
 }
-
 
 /* =========================
    QUESTION 1421 — Affirmative Action
@@ -30266,7 +30382,8 @@ applyEffects({
     left: 2,
     minorities: 4,
     south: -4,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 4
 });
 }
 
@@ -30277,7 +30394,8 @@ applyEffects({
     left: -2,
     minorities: -2,
     south: 2,
-    partyUnity: -1
+    partyUnity: -1,
+    reformers: -2
 });
 }
 
@@ -30288,7 +30406,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 2
 });
 }
 
@@ -30299,10 +30418,10 @@ applyEffects({
     left: 0,
     minorities: 2,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
-
 
 /* =========================
    QUESTION 1621 — Southern Strategy
@@ -30315,7 +30434,8 @@ applyEffects({
     left: 2,
     minorities: 2,
     south: -4,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 2
 });
 }
 
@@ -30326,7 +30446,8 @@ applyEffects({
     left: -1,
     minorities: -1,
     south: 2,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -30337,7 +30458,8 @@ applyEffects({
     left: 1,
     minorities: 1,
     south: 0,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -30348,10 +30470,10 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: 0
 });
 }
-
 
 /* =========================
    QUESTION 1821 — Abortion
@@ -30364,7 +30486,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -1,
-    partyUnity: -1
+    partyUnity: -1,
+    reformers: 4
 });
 }
 
@@ -30375,7 +30498,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
 
@@ -30386,7 +30510,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -30397,10 +30522,10 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: -1
 });
 }
-
 
 /* =========================
    QUESTION 11021 — Universal Healthcare
@@ -30413,7 +30538,8 @@ applyEffects({
     left: 2,
     minorities: 1,
     south: -2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 4
 });
 }
 
@@ -30424,7 +30550,8 @@ applyEffects({
     left: 1,
     minorities: 0,
     south: 1,
-    partyUnity: 1
+    partyUnity: 1,
+    reformers: 2
 });
 }
 
@@ -30435,7 +30562,8 @@ applyEffects({
     left: 0,
     minorities: 0,
     south: 2,
-    partyUnity: 2
+    partyUnity: 2,
+    reformers: 1
 });
 }
 
@@ -30446,7 +30574,8 @@ applyEffects({
     left: -2,
     minorities: 0,
     south: 1,
-    partyUnity: -2
+    partyUnity: -2,
+    reformers: -2
 });
 }
 

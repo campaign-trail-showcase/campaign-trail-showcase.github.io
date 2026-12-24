@@ -2421,7 +2421,7 @@
   {
     "value": "1969-1972",
     "text": "Things That Never Were",
-    "mode": "",
+    "mode": "new",
     "tags": "Althist DBA_2025",
     "awards": "#2 2025 DBA Writer of the Year (QuoProQuid), #3 2025 DBA Coder of the Year (Mangolith), #1 2025 DBA for Most Fun Candidate to Play (Rogers Morton), #1 2025 Bache Award for Most Immersive Mod, #2 2025 DBA for Technical Innovation, #1 2025 DBA for Best CYOA Implementation, #1 2025 DBA for Best Gameplay, #1 2025 DBA for Best Writing, #1 2025 DBA for Mod of the Year",
     "awardimageurls": "/static/dba2025/DBA-Personal-2nd.png, /static/dba2025/DBA-Personal-3rd.png, /static/dba2025/DBA-Most-Fun-Candidate-1st.png, /static/dba2025/DBA-Bache-2024-1st.png, /static/dba2025/DBA-Most-Innovative-2nd.png, /static/dba2025/DBA-Best-CYOA-1st.png, /static/dba2025/DBA-Best-Gameplay-1st.png, /static/dba2025/DBA-Best-Writing-1st.png, /static/dba2025/DBA-MOTY-2025-1st.png",
@@ -3241,7 +3241,7 @@
   {
     "value": "2020 - A Billionaire A Revolutionary",
     "text": "A Billionaire, A Revolutionary",
-    "mode": "",
+    "mode": "new",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": "",
