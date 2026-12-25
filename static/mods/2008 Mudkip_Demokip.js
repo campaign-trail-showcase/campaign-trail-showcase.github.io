@@ -2126,7 +2126,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 6270,
             "candidate": 100,
-            "answer_feedback": "What were you thinking with this stance? You’ve gone further than even John McCain and you sound more like a preacher than a politician. Expect a big hit from support among the base."
+            "answer_feedback": "What were you thinking with this stance? You’ve gone further than even John McKip and you sound more like a preacher than a politician. Expect a big hit from support among the base."
         }
     },
     {
@@ -18153,7 +18153,7 @@ campaignTrail_temp.multiple_endings = true;
         },
         "6270": {
             "next": 29,
-            "feedback": "What were you thinking with this stance? You’ve gone further than even John McCain and you sound more like a preacher than a politician. Expect a big hit from support among the base.",
+            "feedback": "What were you thinking with this stance? You’ve gone further than even John McKip and you sound more like a preacher than a politician. Expect a big hit from support among the base.",
             "matchup": {
                 "roles": {
                     "4": "Opponent",
@@ -33723,6 +33723,260 @@ campaignTrail_temp.multiple_endings = true;
         return groups
     }
 
+    function matchCampaignAchievements(achievements,groups,timing,values,answers,ending,ev){
+        const selected=new Set((answers||[]).filter(id=>id!=null).map(String))
+        const compare=(rule,actual)=>{
+            const wanted=Number(rule.value)
+            if(!Number.isFinite(actual)||!Number.isFinite(wanted))return false
+            return {ge:actual>=wanted,gt:actual>wanted,eq:actual===wanted,lt:actual<wanted,le:actual<=wanted}[rule.op]
+        }
+        const passes=rule=>{
+            if(rule.metric==="answer")return selected.has(String(rule.target))
+            if(rule.metric==="ending")return ending===rule.target
+            return compare(rule,rule.metric==="ev"?ev:values[rule.target])
+        }
+        return achievements.filter(item=>item.timing===timing&&groups(item.rules).some(group=>group.every(passes)))
+    }
+
+    (function installCampaignAchievements(game,data,match,groups){
+        const attempted=new Set()
+        game.scenarioUiCheckAchievements=(timing,ending,ev)=>{
+            if(typeof window.unlockAchievement!=="function")return
+            for(const item of match(data,groups,timing,game.trailValues||[],game.player_answers,ending,ev)){
+                if(attempted.has(item.name))continue
+                // Showcase blocks protected achievements when cheats are active. Leave them eligible for a later check.
+                const cheating=typeof cheatsActive!=="undefined"&&cheatsActive
+                if(cheating&&game.achievements?.[item.name]?.cannotBeCheated)continue
+                window.unlockAchievement(item.name)
+                attempted.add(item.name)
+            }
+        }
+    })(campaignTrail_temp, [
+        {
+            "name": "Yorknew City",
+            "timing": "answer",
+            "rules": [
+                {
+                    "metric": "variable",
+                    "target": 4,
+                    "op": "eq",
+                    "value": 1
+                }
+            ]
+        },
+        {
+            "name": "No More Ramen",
+            "timing": "answer",
+            "rules": [
+                {
+                    "metric": "variable",
+                    "target": 9,
+                    "op": "eq",
+                    "value": 1
+                }
+            ]
+        }
+    ], matchCampaignAchievements, conditionGroups);
+
+    // In-game tracker name, description, and variables.
+    const trackerSettings = {
+        "title": "Variables",
+        "description": "The following variables correspond to the scenario's secret endings. Hovering over either variable will reveal hints on how to reach that ending, so if you prefer to play blind, then don't hover over them.\n\nIf you wish to find the endings faster, the Benefit Checker is a good tool to have on.",
+        "entries": [
+            {
+                "index": 0,
+                "name": "Boredom",
+                "flag": false,
+                "description": "The first of two variables determines whether Secret Branch 1 is toggled. \nAnswer choices for this variable, one per question, appear from Q9 to Q14. Boredom must reach 3 by either Q12 or Q14 to trigger the branch.\nHint: The feedback is more personal for whatever reason."
+            },
+            {
+                "index": 1,
+                "name": "Pizza",
+                "flag": false,
+                "description": "The second of two variables determines whether Secret Branch 2 is toggled. \nAnswer choices corresponding to this variable, one per question, appear on Q11, Q13, and Q15. All three answer choices must be selected to activate the ending. \nHint: The Benefit Checker shows variable effects."
+            }
+        ]
+    };
+
+    campaignTrail_temp.scenarioUiUpdateTracker = (function installCampaignTracker(game,config,valueText,css,createTracker){
+        const id="scenario-ui-campaign-tracker"
+        document.getElementById(id)?.scenarioUiDispose?.()
+        const root=document.getElementById("game_window")
+        if(!root||!config.entries.length)return
+        const tracker=createTracker(config,valueText,css,{},id)
+        const {panel,button}=tracker
+        // Match the inline whitespace between Showcase's existing question buttons.
+        const separator=document.createTextNode(" ")
+        document.body.append(panel)
+        function update(){
+            const active=window.campaignTrail_temp===game
+            const polls=active?root.querySelector("#view_electoral_map"):null
+            if(polls&&polls.nextElementSibling!==button){
+                // Continue may have extra margin in the Showcase theme.
+                const continueButton=polls.previousElementSibling
+                if(continueButton?.id==="answer_select_button"){
+                    const continueMargin=getComputedStyle(continueButton).marginInlineEnd
+                    const pollsMargin=getComputedStyle(polls).marginInlineEnd
+                    button.style.marginInlineStart=`calc(${continueMargin} - ${pollsMargin})`
+                }
+                polls.after(separator,button)
+            }
+            if(!polls){separator.remove();button.remove()}
+            tracker.update(game.trailValues,Boolean(polls||active&&root.querySelector("#resume_questions_button,#visit_window")))
+        }
+        const observer=new MutationObserver(update)
+        observer.observe(root,{childList:true,subtree:true})
+        panel.scenarioUiDispose=()=>{observer.disconnect();separator.remove();tracker.dispose()}
+        update()
+        return update
+    })(
+        campaignTrail_temp,
+        trackerSettings,
+        function trackedValue(value,flag){
+         return flag?(value?"On":"Off"):String(value??0)
+        },
+        `.campaignTracker{position:fixed;z-index:2100;right:14px;top:clamp(62px,16vh,150px);width:min(280px,calc(100vw - 20px));max-height:72vh;overflow:auto;box-sizing:border-box;padding:0 10px 9px;border:1px solid #919cad;border-radius:6px;background:#f8f8f8;color:#1c2536;font:13px/1.4 system-ui,sans-serif;text-align:left;box-shadow:0 4px 18px #0003}
+    .campaignTracker[hidden]{display:none!important}
+    .campaignTrackerHeading{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:5px;margin:0 -10px 6px;padding:4px 5px;background:#e3e8ef;border-bottom:1px solid #a9b2c0;cursor:move;touch-action:none;user-select:none}
+    .campaignTrackerHeading strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:move}
+    .campaignTracker button{font:inherit;color:inherit;background:transparent;border:1px solid transparent;padding:1px 4px;border-radius:3px}
+    .campaignTracker .campaignTrackerHeading button{display:grid;place-items:center;box-sizing:border-box;width:26px;height:26px;margin:0;padding:0;font-size:16px;line-height:1}
+    .campaignTrackerHeading button:hover{border-color:#8092a8;background:#f8f8f8}
+    .campaignTrackerMove{cursor:move}
+    .campaignTracker :is(.campaignTrackerDescription,.campaignTrackerTip){white-space:pre-wrap;overflow-wrap:anywhere}
+    .campaignTrackerDescription{margin:6px 0 8px}
+    .campaignTracker dl{margin:0}
+    .campaignTrackerRow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;margin:0;padding:5px 0;border-top:1px solid #dde2e8}
+    .campaignTracker dt,.campaignTracker dd{margin:0;overflow-wrap:anywhere}
+    .campaignTracker dd{font-weight:650;font-variant-numeric:tabular-nums}
+    .campaignTracker .campaignTrackerTerm{margin:-1px -4px;text-align:left;text-decoration:underline dotted;text-underline-offset:3px;cursor:help}
+    .campaignTrackerTip{display:none;padding:3px 0;color:#3d4b60}
+    .campaignTrackerTerm:hover+.campaignTrackerTip,.campaignTrackerTerm:focus+.campaignTrackerTip,.campaignTrackerTip:hover{display:block}`,
+        function createCampaignTracker(config,valueText,css,state,id){
+            const {title:trackerTitle,description,entries}=config
+            const panel=document.createElement("aside")
+            panel.id=id
+            panel.className="campaignTracker"
+            panel.setAttribute("aria-label",trackerTitle)
+            panel.hidden=true
+            const heading=document.createElement("div")
+            heading.className="campaignTrackerHeading"
+            const title=document.createElement("strong")
+            title.textContent=trackerTitle
+            title.title=trackerTitle
+            const move=document.createElement("button")
+            move.type="button"
+            move.textContent="⠿"
+            move.className="campaignTrackerMove"
+            move.title="Drag or use the arrow keys to move the tracker"
+            move.setAttribute("aria-label","Move campaign tracker")
+            move.setAttribute("aria-keyshortcuts","ArrowUp ArrowDown ArrowLeft ArrowRight")
+            const close=document.createElement("button")
+            close.type="button"
+            close.textContent="×"
+            close.title="Close tracker"
+            close.setAttribute("aria-label","Close campaign tracker")
+            heading.append(move,title,close)
+            panel.append(heading)
+            if(description){
+                const intro=document.createElement("p")
+                intro.className="campaignTrackerDescription"
+                intro.textContent=description
+                panel.append(intro)
+            }
+            const list=document.createElement("dl")
+            panel.append(list)
+            const values=entries.map(({name,description},i)=>{
+                const row=document.createElement("div")
+                row.className="campaignTrackerRow"
+                const label=document.createElement("dt")
+                const value=document.createElement("dd")
+                if(description){
+                    const term=document.createElement("button")
+                    term.type="button"
+                    term.className="campaignTrackerTerm"
+                    term.textContent=name
+                    const tip=document.createElement("span")
+                    tip.id=id+"-description-"+i
+                    tip.className="campaignTrackerTip"
+                    tip.setAttribute("role","tooltip")
+                    tip.textContent=description
+                    term.setAttribute("aria-describedby",tip.id)
+                    term.onclick=()=>term.focus()
+                    label.append(term,tip)
+                }else label.textContent=name
+                row.append(label,value)
+                list.append(row)
+                return value
+            })
+            const style=document.createElement("style")
+            style.textContent=css
+            document.head.append(style)
+            const button=document.createElement("button")
+            button.type="button"
+            button.textContent=trackerTitle
+            button.className="campaignTrackerButton"
+            button.setAttribute("aria-controls",id)
+            button.setAttribute("aria-expanded","false")
+            let available=true,drag
+            function place(left,top){
+                const gap=8,maxX=window.innerWidth-panel.offsetWidth-gap,maxY=window.innerHeight-panel.offsetHeight-gap
+                state.position={left:Math.max(gap,Math.min(maxX,left)),top:Math.max(gap,Math.min(maxY,top))}
+                panel.style.left=state.position.left+"px"
+                panel.style.top=state.position.top+"px"
+                panel.style.right="auto"
+            }
+            function clampPosition(){
+                if(!panel.hidden&&state.position)place(state.position.left,state.position.top)
+            }
+            function sync(){
+                panel.hidden=!available||!state.open
+                button.setAttribute("aria-expanded",String(!panel.hidden))
+                clampPosition()
+            }
+            function setOpen(open,focus){
+                state.open=open
+                sync()
+                if(focus)(open?close:button).focus({preventScroll:true})
+            }
+            button.onclick=()=>setOpen(!state.open,true)
+            close.onclick=()=>setOpen(false,true)
+            panel.addEventListener("keydown",event=>{
+                if(event.key==="Escape"){event.preventDefault();event.stopPropagation();setOpen(false,true)}
+            })
+            move.addEventListener("keydown",event=>{
+                const step={ArrowLeft:[-12,0],ArrowRight:[12,0],ArrowUp:[0,-12],ArrowDown:[0,12]}[event.key]
+                if(!step)return
+                event.preventDefault()
+                const box=panel.getBoundingClientRect()
+                place(box.left+step[0],box.top+step[1])
+            })
+            heading.addEventListener("pointerdown",event=>{
+                if(event.button!==0||event.target===close)return
+                const box=panel.getBoundingClientRect()
+                drag={id:event.pointerId,x:event.clientX-box.left,y:event.clientY-box.top}
+                heading.setPointerCapture(event.pointerId)
+            })
+            heading.addEventListener("pointermove",event=>{
+                if(drag?.id===event.pointerId)place(event.clientX-drag.x,event.clientY-drag.y)
+            })
+            heading.addEventListener("lostpointercapture",()=>{drag=null})
+            window.addEventListener("resize",clampPosition)
+            return {
+                panel,button,
+                update(current,visible=true){
+                    available=visible
+                    for(const [i,{index,flag}] of entries.entries()){
+                        const value=valueText(current?.[index],flag)
+                        if(values[i].textContent!==value)values[i].textContent=value
+                    }
+                    sync()
+                },
+                dispose(){window.removeEventListener("resize",clampPosition);button.remove();panel.remove();style.remove()}
+            }
+        }
+    );
+
     (function runtime(e,rules,values,flags,resolve,options,installMatchup,shift,opening,installPhotos,progress,applyScoreMap){
         const chosen=opening.tickets[e.candidate_id]?Number(e.candidate_id):opening.candidate
         const mates=opening.tickets[chosen]
@@ -33805,6 +34059,8 @@ campaignTrail_temp.multiple_endings = true;
                 if(next>=0)e.question_number=next-1
             }
             switchMatchup?.(id,response)
+            e.scenarioUiCheckAchievements?.("answer")
+            e.scenarioUiUpdateTracker?.()
         }
         window.cyoAdventure=advanceTurn
         const nextQuestion=window.nextQuestion?.scenarioUiOriginal||window.nextQuestion
@@ -34227,6 +34483,7 @@ campaignTrail_temp.multiple_endings = true;
 
         const endingRules = [
             {
+                "id": "e1",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Yes We Can!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">Some people thought it inevitable, but that does nothing to take away from the historic nature of your victory. <b>Republikip congratulates you with a \"Kip.\"</b>, and congressional Democrats ride your coattails to strengthen their majority in both chambers.<div><br></div><div>On the domestic front, the outlook is stormy. You have the political capital to pass sweeping reforms of the finance sector and healthcare. You can go big on your campaign promises, or water them down to appeal to the powerful moderate wing of the Democratic caucus. Good luck with the war in <b>Hoenn</b>, and with catching <b>Maxie</b>.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.pokemon.com/us/animation/seasons/6\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Pokémon Advanced</a></li></ul>",
                 "requirements": [
@@ -34245,6 +34502,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e2",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Country First!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">In a comeback for the ages, you have beat out <b>Demokip's&nbsp;</b>seemingly unbeatable machine, and reasserted the Republican Party’s dominance in modern America. From the Hanoi Hilton to the White House over the course of forty years, you have made your fellow vets, <b>Mudkippers&nbsp;</b>everywhere, and especially your mother, very proud. <b>Demokip</b>&nbsp;congratulates you, and your old rival <b>Kipservative</b> begins the preparations for you to move into the White House.<div><br></div><div>You will begin your term with a lot on your plate. The economy is in the ditch, and Democrats still control both houses of Congress. It is now up to you to work with legislators to deliver on the promises you made to the American people. You also have to worry about the situation in <b>Hoenn</b>, and catching <b>Maxie</b>. But if there’s anyone out there up to the task, it’s the <b>Mudkip.</b></div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.pokemon.com/us/animation/seasons/6\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Pokémon Advanced</a></li></ul>",
                 "requirements": [
@@ -34263,6 +34521,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e3",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/UeUuTkw.png\" style=\"display:flow-root\"><h3>Yes We Can! Sort-of.</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">This is an entirely bizarre and unexpected situation. On the one hand, you underperformed expectations and have managed to bring about the most unlikely of scenarios, leaving party insiders worried about the strength of your mandate. On the other, the Democrats still have solid control over the House and Senate, and will undoubtedly elevate you to the Presidency, making you President.<div><br></div><div>There’s a chance you’ll have the sting of not winning the popular vote, but if you’re successful maybe you can rectify that in four years as your predecessor did. Congratulations Mr. President, you did it... just barely.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.pokemon.com/us/animation/seasons/6\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Pokémon Advanced</a></li></ul>",
                 "requirements": [
@@ -34281,6 +34540,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e4",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Yes We Can!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\"><div style=\"text-align:left\">The map was slowly filling in. Some red, then blue, and then, at the end...</div><div style=\"text-align:left\"><b>Congratulations! You won this year's election! Click OK to view the rest of the returns, or skip straight to the final results. We hope you have a nice victory speech prepared for your supporters.</b></div><div style=\"text-align:left\">\"Hmph!\" Killua exclaimed.&nbsp; \"Easy-peasy.\"</div><div style=\"text-align:left\">\"Wow, congrats!\" Gon said.</div><div style=\"text-align:left\">\"Nah, don't mention it.\"</div><div style=\"text-align:left\">\"Can I try?\"</div><div style=\"text-align:left\">Killua paused. Gon didn't know anything about the game, but it <i>could</i>&nbsp;be entertaining.</div><div style=\"text-align:left\">\"Sure.\" Killua stood from his chair. \"But not this scenario.\"</div><div style=\"text-align:left\">\"Why not?\" Gon asked as Killua scrolled down to the mod page and selected a mod titled <i>Things That Never Were.</i></div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=faqmNf_fZlE\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening Intro 1</a></li></ul>",
                 "requirements": [
@@ -34305,6 +34565,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e5",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Country First!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The map was slowly filling in. Some red, then blue, and then, at the end...<div><b>Sorry. You have lost the election this time. Click OK to view the rest of the returns, or skip straight to the final results. We hope you have a nice concession speech prepared.</b></div><div>Killua slumped down into his seat.&nbsp;</div><div>\"What happened?\" Then Gon was hit by a verbal barrage.</div><div>\"WHAT KIND OF MOD IS THIS WHERE I DON'T MESS UP AND SOMEHOW STILL <i>LOSE</i>?!\"&nbsp;</div><div>\"Whoa, calm down, geez.\"&nbsp;</div><div>He sighed. It wasn't his fault. But he was the only one playing the game... unless...&nbsp;</div><div>They turn towards you.</div><div>You <i><b>bastard</b></i>.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=faqmNf_fZlE\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening Intro 1</a></li></ul>",
                 "requirements": [
@@ -34329,6 +34590,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e6",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/UeUuTkw.png\" style=\"display:flow-root\"><h3>Yes We Can! Sort-of.</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The map was slowly filling in. Some red, then blue, and then, at the end...<div>\"Wha?\" Killua blinked. The map was filled in, and both candidates had <i>269</i>&nbsp;votes. He clicked to continue, and it showed a page explaining that Kipbama had been elected President because Democrats held majorities in the House and Senate.&nbsp;</div><div>\"So does that mean you won?\" Gon asked.</div><div>\"Well... I <i>guess. </i>But I thought I did better than that.\"</div><div>\"A win's a win!\"</div><div>\"Yeah.\" They exchanged high-fives. \"Want to play something else?\"</div><div>\"Sure! Can I choose this time?\"</div><div>They eventually landed on a mod entitled <i>1972: More Than Ever</i>. This time, neither of them had any clue who anyone was or what it was.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=faqmNf_fZlE\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening Intro 1</a></li></ul>",
                 "requirements": [
@@ -34353,6 +34615,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e7",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Yes We Can!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The map was slowly filling in. Some red, then blue, and then, at the end...<div><b>Congratulations! You won this year's election! Click OK to view the rest of the returns, or skip straight to the final results. We hope you have a nice victory speech prepared for your supporters.</b></div><div>\"Yay!\" Gon exclaimed. \"I won!\"</div><div>\"<i>Pft</i>. Only because I did well enough in the first place.\"&nbsp;</div><div>\"Man, this is fun. Let's play something else now.\" Gon hit the <b>Play Again</b>&nbsp;button and clicked the first button. \"Wait, why is this the same-\"</div><div>Killua took control of the computer and refreshed the page. \"Here.\" He resigned to his seat as Gon scrolled down the mod list and selected <i>The Major Leagues</i>.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=qibSkLoSVAA\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening 2</a></li></ul>",
                 "requirements": [
@@ -34377,6 +34640,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e8",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Country First!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The map was slowly filling in. Some red, then blue, and then, at the end...<div><b>Sorry. You have lost the election this time. Click OK to view the rest of the returns, or skip straight to the final results. We hope you have a nice concession speech prepared.</b></div><div>\"Aw man...\" Gon groaned.</div><div>\"<i>Hmph</i>.\" This was what Killua expected. Of course, he'd messed up too, and perhaps that was the real cause, but that didn't matter. Gon was the last person sitting in the chair, and he wasn't.</div><div>\"I'm gonna try again!\"&nbsp;</div><div>\"Go ahead.\" Killua stood up and walked to the door. \"I'm gonna grab some food.\" (he's a real candy addict). Then, as he walked out, he recognized someone outside, someone whose Nen was <i>petrifying</i>. A shiver went down his spine.</div><div><i>\"Hm? Hello there, Killua. ♥\"</i></div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=qibSkLoSVAA\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening 2</a></li></ul>",
                 "requirements": [
@@ -34401,6 +34665,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e9",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/UeUuTkw.png\" style=\"display:flow-root\"><h3>Yes We Can! Sort-of.</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The map was slowly filling in. Some red, then blue, and then, at the end...<div>Gon leaned into the screen.</div><div>\"Did anything pop up?\" Killua asked. \"On the map?\"</div><div>\"I don't think so.\"</div><div>\"Like, did it say you won, or you lost?\"</div><div>\"No.\"</div><div>Killua looked at the ending screen. Gon had somehow neither won nor lost and somehow <i>tied</i>&nbsp;with McKip. He had never seen that before.&nbsp;</div><div>\"That's <i>crazy</i>.\" He muttered.</div><div>\"What's so crazy about that?\" The innocuous Gon asked. He would never understand.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=qibSkLoSVAA\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening 2</a></li></ul>",
                 "requirements": [
@@ -34425,6 +34690,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e10",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Yes We Can!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The map was slowly filling in. Some red, then blue, and then, at the end...<div><b>Congratulations! You won this year's election! Click OK to view the rest of the returns, or skip straight to the final results. We hope you have a nice victory speech prepared for your supporters.</b></div><div>\"Well, well, would you look at that? I won. ♣\"</div><div>Gon looked upset. \"You burst in here and pushed us away!\"</div><div>\"And? I noticed you two were having a little <i>trouble</i>. ♠\"</div><div>Suddenly, something hit the nearby window. Everyone looked over, but nobody was there.</div><div>\"Guess it's time for me to leave,\" Hisoka said. \"See you next time. ❤\"</div><div><br></div><div>Then he left the room, leaving Gon and Killua dumbfounded.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=PsklRGotMnQ\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening 3</a></li></ul>",
                 "requirements": [
@@ -34449,6 +34715,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e11",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Country First!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The map was slowly filling in. Some red, then blue, and then, at the end...<div><b>Sorry. You have lost the election this time. Click OK to view the rest of the returns, or skip straight to the final results. We hope you have a nice concession speech prepared.</b></div><div>Hisoka frowned. Turns out those kids had screwed up so badly that even he couldn't fix it.</div><div>\"What a shame,\" he remarked. He leaned in close to Gon and whispered something in his ear.</div><div>\"Bigshot?\"</div><div>\"Yes, <i>Bigshot</i>.\" Hisoka walked towards the door. \"Use it next time you're in a pickle. You'll always win.\"</div><div>Once he was gone, Gon turned to Killua. \"How'd he even get in here?\"</div><div>Killua shrugged. \"Beats me.\"</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=PsklRGotMnQ\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening 3</a></li></ul>",
                 "requirements": [
@@ -34473,6 +34740,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e12",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/UeUuTkw.png\" style=\"display:flow-root\"><h3>Yes We Can! Sort-of.</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The map was slowly filling in. Some red, then blue, and then, at the end...<div>\"Hm?\" Hisoka looked at the map.</div><div>\"Looks like you didn't&nbsp;<i>win</i>,\" Killua remarked. \"But you didn't <i>lose</i>&nbsp;either.\"</div><div>\"So, it's a draw?\" Gon asked.</div><div>Hisoka opened the ending page. Kipbama was indeed elected, but only with Democratic majorities in both chambers. \"A <i>somewhat</i>&nbsp;win. How interesting. We should try again and see if we can actually win.\"</div><div>Gon raised his eyebrows. \"Who's <i>we</i>?\"</div><div>\"Yeah,\" Killua said. \"How'd you even get in here?\"</div><div>Hisoka smiled. \"A true magician never runs out of tricks.\"</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=PsklRGotMnQ\" target=\"_blank\" rel=\"noopener noreferrer\">Hunter x Hunter (2011) Opening 3</a></li></ul>",
                 "requirements": [
@@ -34497,6 +34765,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e13",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>Screw You.</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">None of this matters. You're playing <b>Mudkip 2008</b>. You hear that? <i>Mudkip 2008</i>. A mod created because of some random-ass meme from 20 years ago, made by someone who spent weeks making a&nbsp;<i>joke</i>&nbsp;mod that's probably bugged and broken. How did you even <i>get</i>&nbsp;to this screen? Why can't you just grab your <b><i>frozen pizza</i></b> that <i>Naruto </i>is about to overcook, huh? Hurry up and close the-<div>...</div><div><i>That's the wrong ending?</i></div><div>...</div><div>I said too much. That whole Naruto thing is a joke. Why would I put some other anime in this mod? It's not like I would do that... believe it.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GY3VKX1MR/hunter-x-hunter-2011\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Hunter x Hunter</a></li><li><a href=\"https://www.youtube.com/watch?v=LHsWHX99jJM\" target=\"_blank\" rel=\"noopener noreferrer\">Bungee Gum</a></li></ul>",
                 "requirements": [
@@ -34515,6 +34784,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e14",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/laKVYjA.png\" style=\"display:flow-root\"><h3>The Slippery Mind of Kiplizabeth Holmes</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">The nominal subject of the trippy “You Can See Everything” is Kiplizabeth Holmes, the celebrated entrepreneur turned celebrity jailbird. As a portrait, the movie is intimate and analytic, informative and incomplete. It’s also off-the-charts bonkers, which isn’t surprising given the participants. Directed by the comic Mudhan Fielder and the filmmaker Lance Kippenheim, the movie is, among other things, a wily, disturbing, self-aware exploration of the relationship between documentarians and their subjects. It’s often funny, even if the questions that it raises about truth, reality and knowledge can make it feel like a tragedy — few movies speak as uncannily to the pathos and destabilizing confusions of the present moment.<div><br></div><div>- Mudohla Davis,&nbsp;<b>The New York Times</b></div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://www.nytimes.com/2026/10/15/movies/you-can-see-everything-review-elizabeth-holmes.html\" target=\"_blank\" rel=\"noopener noreferrer\">You Can See Everything, NYT Review</a></li></ul>",
                 "requirements": [
@@ -34533,6 +34803,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e15",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/HfSFuJ1.png\" style=\"display:flow-root\"><h3>The Odyssey</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">Kipstopher Nolan‘s “The Odyssey” begins with a man standing on a table in a banquet hall, telling a story. It’s a perfect way to start a movie that’s about the importance of stories and the manner of their telling, and how stories can deceive and liberate us, comfort and disturb us, split us apart and bind us together.<div><br></div><div>The story that the man in the banquet hall tells is not “The Odyssey,” though. That would be the film you are presently watching. The storyteller—played by musician Kipvis Scott, who cowrote and performed the closing credits music—is but one tiny piece of it. We’re further along than in medias res, close to the cathartic final bloodbath. The storyteller’s selection covers a key event in the Trojan War, featuring the fearless warrior Odysseus (Mud Damon) and the fabled Trojan Horse. Here, as throughout this majestic new feature from Nolan, you may expect to see again what so many other filmmakers have shown you, and instead are presented with a new take on an old tale. There’s plenty to see here. Some of it will leave folks wondering, “Hold on, did I forget about that part?”<br><div><br></div><div>- Matt Zoller Kipz, <b>RogerEbert.com</b></div></div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://www.rogerebert.com/reviews/the-odyssey-christopher-nolan-matt-damon-film-review-2026\" target=\"_blank\" rel=\"noopener noreferrer\">The Odyssey, RogerEbert Review</a></li></ul>",
                 "requirements": [
@@ -34551,6 +34822,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e16",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/4GgGQux.png\" style=\"display:flow-root\"><h3>Cosmic Adventure That Finds Its Soul in Friendship, Science, and the Simple Act of Hope</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">There is a certain kind of film that reminds you why you fell in love with cinema in the first place. Not just the spectacle, not just the scale, but the feeling. That quiet, overwhelming sense that movies can hold wonder, humor, heartbreak, and meaning all at once. Project Hail Mary is that kind of film.<div><br></div><div>Directed by Mud Lord and Kipstopher Miller and written by Drew Muddard, adapting Kippy Weir’s novel, this is a film that carries enormous expectations and somehow meets them with disarming sincerity. It is a true science fiction adventure, grounded in believable science, but never weighed down by it. It understands something crucial. Intelligent storytelling does not have to come at the cost of entertainment. It respects the audience while also knowing exactly how to keep them engaged.</div><div><br></div><div>- Rahul Mudnon, <b>Script Magazine</b></div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://scriptmag.com/project-hail-mary-review\" target=\"_blank\" rel=\"noopener noreferrer\">Project Hail Mary, Script Magazine Review</a></li></ul>",
                 "requirements": [
@@ -34569,6 +34841,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e17",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/a620423.png\" style=\"display:flow-root\"><h3>Woah, Why'd You Select This One?</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">There's no movie here. Or additional easter eggs.<div>I ran out of ideas for a fourth movie, but I'm sure you can think of something that Shikamaru would watch. Would he watch the options that were listed? Probably not. Actually, he might be too lazy to bother watching a movie.</div><div><br></div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://www.youtube.com/watch?v=dQw4w9WgXcQ\" target=\"_blank\" rel=\"noopener noreferrer\">secret of the universe</a></li></ul>",
                 "requirements": [
@@ -34587,6 +34860,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e18",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/oQRPXJu.jpeg\" style=\"display:flow-root\"><h3>&quot;Did You Even Cook The Pizza Or What?&quot;</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">Both of them were utterly dumbfounded. Somehow, the pizza was still frozen despite, well, everything.<div>\"Was the oven on?\" Shikamaru asked.</div><div>\"It was, I swear.\"&nbsp;</div><div>He walked over to the ripped-open box. Were the instructions wrong? Did Naruto fiddle with the oven? Who knows.</div><div>\"Should we put the pizza back in the oven?\"</div><div>\"Yeah.\"&nbsp;</div><div>\"Alright.\" Naruto took the pizza, put it back in the oven, and checked extra carefully this time. \"By the way, what were you talking about on the phone?\"</div><div>He never received a response.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://www.youtube.com/watch?v=BylkQHFemTw\" target=\"_blank\" rel=\"noopener noreferrer\">Naruto Shippuden Opening 13</a></li></ul>",
                 "requirements": [
@@ -34611,7 +34885,8 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
-                "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/FmtDxQm.png\" style=\"display:flow-root\"><h3>A Premature Pizza</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">\"Is it cooked?\" Shikamaru asked.<div>\"Yeah,\" Naruto replied, struggling to cut open a slice. \"It looks good.\"</div><div>He stared at him. \"I can feel the chill coming from the pizza.\"</div><div>\"Nah, it's fine.\" Naruto began to eat the pizza. \"Warm enough-\" he said, then suddenly paused.&nbsp;</div><div>Shikamaru rolled his eyes and grabbed the pizza. \"Whatever. Let's just heat it up a little more.\" Thankfully, the oven was still a little warm.</div><div><br></div><div>As the pizza warmed up again in the oven, they sat at the table.</div><div>\"So what did you talk about with Temari?\" Naruto asked.</div><div>Shikamaru leaned his head against the wall. \"Well... stuff.\"</div></div></div>",
+                "id": "e19",
+                "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/FmtDxQm.png\" style=\"display:flow-root\"><h3>A Premature Pizza</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">\"Is it cooked?\" Shikamaru asked.<div>\"Yeah,\" Naruto replied, struggling to cut open a slice. \"It looks good.\"</div><div>He stared at him. \"I can feel the chill coming from the pizza.\"</div><div>\"Nah, it's fine.\" Naruto began to eat the pizza. \"Warm enough-\" he said, then suddenly paused.&nbsp;</div><div>Shikamaru rolled his eyes and grabbed the pizza. \"Whatever. Let's just heat it up a little more.\" Thankfully, the oven was still a little warm.</div><div><br></div><div>As the pizza warmed up again in the oven, they sat at the table.</div><div>\"So what were you up to on the phone?\" Naruto asked.</div><div>Shikamaru leaned his head against the wall. \"Well... stuff.\"</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://www.youtube.com/watch?v=P1yJ51DH-18\" target=\"_blank\" rel=\"noopener noreferrer\">Naruto Shippuden Opening 8</a></li></ul>",
                 "requirements": [
                     {
@@ -34641,6 +34916,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e20",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/FJO625f.png\" style=\"display:flow-root\"><h3>Pizza!!!</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">Naruto was almost salivating over the pizza. He tried to take a slice, but was jolted by how hot it was.&nbsp;<div>\"This is definitely pizza,\" Naruto remarked as he tasted a pinched-off slice of pepperoni.</div><div>Shikamaru was quite satisfied with how it turned out, despite all of the potential mishaps along the way. Sure, there were probably some minor oops here and there, but for the most part, what was in front of them was like what the box suggested. He grabbed two plastic plates and a pair of scissors from the kitchen for them both, and together they began carving the pizza.&nbsp;</div><div>\"You know who would enjoy this?\" Shikamaru said, taking a bite.</div><div>\"Who?\"</div><div>\"Choji.\"</div><div>The aromatic smell of deliciousness emanated from the pizza.<br>\"I could see that,\" Naruto replied. Smell it, even.</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://www.youtube.com/watch?v=r6EPMvIhtyA\" target=\"_blank\" rel=\"noopener noreferrer\">Naruto Shippuden Opening 2</a></li><li><a href=\"https://www.youtube.com/watch?v=o5AdccIuFnE\" target=\"_blank\" rel=\"noopener noreferrer\">Shikamaru Cheers Naruto Up (Warning: Spoilers)</a></li></ul>",
                 "requirements": [
@@ -34671,6 +34947,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e21",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/aRWAd0I.png\" style=\"display:flow-root\"><h3>The Enemy of Perfection</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">\"Oh man, I can't wait to eat this,\" Naruto said, walking back with scissors and two paper plates.<div>The pizza looked alright at first. Shikamaru noticed that the edges were noticeably dark and, when biting into the tip of a slice, found that the pizza was a little drier than anticipated.</div><div>\"Shikamaru, what do ya think?\"</div><div>\"It's a little off,\" Shikamaru replied. \"But at least it's not burnt.\"</div><div>Naruto took another slice. \"At least I got it this time.\"</div><div>\"Yeah, sure.\"</div><div><br></div><div>\"By the way, what were you talking about on the phone?\"</div><div>\"Oh, uh,\" Shikamaru paused. \"It's nothing.\"</div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://www.youtube.com/watch?v=BTLFZ2DCjn0\" target=\"_blank\" rel=\"noopener noreferrer\">Naruto Shippuden Opening 4</a></li></ul>",
                 "requirements": [
@@ -34701,6 +34978,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e22",
                 "html": "<div data-scenario-ui-ending-content data-scenario-ui-result-portrait=\"https://i.imgur.com/HOfuaxw.png\" style=\"display:flow-root\"><h3>What a Drag.</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">Naruto looked panicked. The pizza was ashen and dark. He was too scared to even imagine what Shikamaru was thinking.<div>\"Wait, I think it's edible. Maybe a little burnt, but it's better than-\"</div><div>\"Get over it.\" Shikamaru took the pizza and stuffed it in the trash with all the empty ramen cups. \"You can tame a Tailed Beast, but you can't cook a frozen pizza.\"</div><div>Naruto curled his fists. \"You were part of this as well!\"</div><div>\"Which is why the apartment didn't burn down.\" Shikamaru walked back to his room. \"Whatever. I'm heading out.\" He shut the door, pulled out his phone, and called the most recent number.&nbsp;</div><div><i>Bzzt.</i>&nbsp;The other side picked up. \"Hey.\"</div><div>\"Look, Temari, I know this is a little sudden, but... maybe, uh, we could like... grab something to eat. For dinner...\"</div><div>\"You mean a date.\"</div><div>Shikamaru was a little flustered. \"Well, uh, I- yeah. A date.\"</div><div><i>For what happens next, see the ending of&nbsp;<b>Naruto Shippuden</b>.</i></div></div></div>",
                 "reading": "<ul><li><a href=\"https://www.crunchyroll.com/series/GYQ4MW246/naruto-shippuden\" target=\"_blank\" rel=\"noopener noreferrer\">Watch Naruto Shippuden</a></li><li><a href=\"https://www.youtube.com/watch?v=VijSxQ27-mw\" target=\"_blank\" rel=\"noopener noreferrer\">Naruto Shippuden - Opening 10</a></li><li><a href=\"https://www.youtube.com/watch?v=Owt6LiM40nk\" target=\"_blank\" rel=\"noopener noreferrer\">Shikamaru vs. Temari</a></li></ul>",
                 "requirements": [
@@ -34725,6 +35003,7 @@ campaignTrail_temp.multiple_endings = true;
                 ]
             },
             {
+                "id": "e23",
                 "html": "<div data-scenario-ui-ending-content style=\"display:flow-root\"><h3>You're not supposed to see this.</h3><div style=\"margin:12px 0;line-height:1.5;overflow-wrap:anywhere\">You found a bug! Woah!</div></div>",
                 "requirements": []
             }
@@ -34745,6 +35024,7 @@ campaignTrail_temp.multiple_endings = true;
             if(!results.some(x=>x.id===player&&Number.isFinite(x.ev)))results.unshift({id:player,ev:Number(quickstats?.[0])})
             const ending=match(items,results.filter(x=>Number.isFinite(x.ev)),player,e.trailValues||[])
             e.scenarioUiEndingReading=ending?.reading??""
+            e.scenarioUiCheckAchievements?.("ending",ending?.id,results.find(row=>row.id===player)?.ev)
             return ending?.html?.trim()||"No matching ending. Check the electoral vote and variable requirements."
         })(
             campaignTrail_temp,
