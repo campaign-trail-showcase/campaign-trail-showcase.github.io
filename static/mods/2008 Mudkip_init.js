@@ -477,6 +477,75 @@ campaignTrail_temp.global_parameter_json = [
     }
 ];
 
+document.getElementById("scenario-ui-achievement-art")?.remove();
+
+// Showcase achievements
+campaignTrail_temp.achievements = {
+    "Yorknew City": {
+        "image": "https://i.imgur.com/7gv53RJ.png",
+        "description": "Unlock Secret Ending 1"
+    },
+    "No More Ramen": {
+        "image": "https://i.imgur.com/oQRPXJu.jpeg",
+        "description": "Unlock Secret Ending 2"
+    }
+};
+
+// Keeps the artwork square and aligns the text within each tile.
+{
+    const achievementStyles = document.createElement("style");
+    achievementStyles.id = "scenario-ui-achievement-art";
+    achievementStyles.textContent = `
+        .achBox:has(
+            .achImage[alt="Yorknew City"]:is(
+                [src="https://i.imgur.com/7gv53RJ.png"],
+                [data-src="https://i.imgur.com/7gv53RJ.png"]
+            ),
+            .achImage[alt="No More Ramen"]:is(
+                [src="https://i.imgur.com/oQRPXJu.jpeg"],
+                [data-src="https://i.imgur.com/oQRPXJu.jpeg"]
+            )
+        ) {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr);
+            grid-template-rows: minmax(0, 1fr) auto minmax(0, 1fr);
+            gap: 6px;
+            width: 150px;
+            min-width: 0;
+            justify-items: center;
+
+            & > .achImageHolder {
+                box-sizing: border-box;
+                width: 80%;
+                height: auto;
+                aspect-ratio: 1;
+                margin: 0;
+                overflow: hidden;
+            }
+
+            & > .achImageHolder > .achImage {
+                display: block;
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            & > :is(.achTitle, .achText) {
+                box-sizing: border-box;
+                width: 100%;
+                height: auto;
+                max-height: none;
+                margin: 0;
+                align-content: start;
+                overflow: auto;
+            }
+        }
+    `;
+    document.head.append(achievementStyles);
+}
+
+document.getElementById("scenario-ui-campaign-tracker")?.scenarioUiDispose?.();
+
 // Scenario presentation
 
 (function installOpeningPartyPicker(labels){
@@ -503,6 +572,17 @@ campaignTrail_temp.global_parameter_json = [
 );
 
 campaignTrail_temp.credits="Mud D. Kip and his undisclosed private editor";
+
+// Showcase scenario card colors
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#136294",
+    "header_text_color": "#de8021",
+    "description_text_color": "#de8021",
+    "description_background_color": "#136294",
+    "main_color": "#3b90bc",
+    "secondary_color": "#fafafa",
+    "ui_text_color": "#273348"
+};
 
 document.getElementById("scenario-ui-appearance")?.remove();
 
