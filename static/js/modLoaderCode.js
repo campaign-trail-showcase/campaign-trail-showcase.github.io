@@ -2523,6 +2523,11 @@ async function loadEntries() {
     if (!modListResponse.ok) throw new Error(`HTTP error! status: ${modListResponse.status}`);
 
     originalModsData = await modListResponse.json();
+    originalModsData.forEach(entry => {
+      if (entry.value) {
+        namesOfModsFromValue[entry.value] = entry.text || entry.value;
+      }
+    });
 
     filterEntries();
   } catch (error) {
@@ -2540,6 +2545,9 @@ function filterEntries() {
 
   // filter the lightweight objects array
   const filteredData = originalModsData.filter(entry => {
+    if (entry.visibility === "off") {
+      return false;
+    }
     if (selectedTags.length === 0) {
       return true;
     }
