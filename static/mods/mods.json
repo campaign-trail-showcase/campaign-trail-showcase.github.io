@@ -3523,8 +3523,7 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "StrawberryMaster",
-      "Bigglesuede"
+      "StrawberryMaster"
     ]
   },
   {
@@ -3706,10 +3705,7 @@
     "mode": "",
     "tags": "Althist",
     "awards": "",
-    "awardimageurls": "",
-    "creators": [
-      "Bigglesuede"
-    ]    
+    "awardimageurls": ""  
   },
   {
     "value": "2000Lion",
@@ -3867,14 +3863,5 @@
     "tags": "Funny",
     "awards": "",
     "awardimageurls": ""
-  },  
-  {
-    "value": "2026MI",
-    "text": "2026 Michigan Senate",
-    "mode": "new",
-    "tags": "Historical State",
-    "awards": "",
-    "awardimageurls": "",
-    "creators": [ "Bigglesuede" ]
   }
 ]
