@@ -586,11 +586,16 @@ campaignTrail_temp.credits="Mud D. Kip and his undisclosed private editor";
 // Showcase scenario card colors
 campaignTrail_temp.modBoxTheme = {
     "header_color": "#136294",
-    "header_text_color": "#de8021",
-    "description_text_color": "#de8021",
+    "header_text_color": "#fdb872",
+    "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
     "description_background_color": "#136294",
+    "description_text_color": "#ffc994",
     "main_color": "#3b90bc",
     "secondary_color": "#fafafa",
+    "secondary_hover_color": "#ac6b78",
+    "scrollbar_color": "#9d5160 #e5d1d5",
+    "scrollbar_width": "auto",
+    "image_border": "4px solid #111827",
     "ui_text_color": "#273348"
 };
 
