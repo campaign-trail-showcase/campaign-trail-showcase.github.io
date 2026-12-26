@@ -3527,7 +3527,8 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "StrawberryMaster"
+      "StrawberryMaster",
+      "Bigglesuede"
     ]
   },
   {
@@ -3709,7 +3710,10 @@
     "mode": "",
     "tags": "Althist",
     "awards": "",
-    "awardimageurls": ""
+    "awardimageurls": "",
+    "creators": [
+      "Bigglesuede"
+    ]    
   },
   {
     "value": "2000Lion",
@@ -3874,6 +3878,7 @@
     "mode": "new",
     "tags": "Historical State",
     "awards": "",
-    "awardimageurls": ""
+    "awardimageurls": "",
+    "creators": [ "Bigglesuede" ]
   }
 ]
