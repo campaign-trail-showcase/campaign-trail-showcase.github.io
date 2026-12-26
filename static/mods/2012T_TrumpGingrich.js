@@ -10,28 +10,28 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 131,
         "fields": {
-            "description": "<i>(November 2nd, 2010)</i> Now this is quite historic. One of the biggest midterm waves in American history has crested against the Obama administration. Coming off the backlash towards the Affordable Care Act, the Wall Street bailout, and the poor economic recovery after the Great Recession, the Republican Party - more specifically the Tea Party, picked up 63 House seats, 6 Senate seats, and many Governor’s offices across the country. This momentum could be powerful in putting the Republicans back in the White House in 2012."
+            "description": "<i>(November 2nd, 2010)</i> Now this is quite historic. One of the biggest midterm waves in American history has crested against the Obama administration. Coming off the backlash towards the Affordable Care Act, the Wall Street bailout, and the poor economic recovery after the Great Recession, the Republican Party - more specifically, the Tea Party - picked up 63 House seats, 6 Senate seats, and many Governors’ offices across the country. This momentum could be powerful in putting the Republicans back in the White House in 2012."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22,
         "fields": {
-            "description": "<i>(May 16th, 2011)</i> Fresh off the strong midterm wave, early 2012 polls have been released. You are down double digits over Obama in most polls, except one from Newsweek in February showing you down only two points. There has been chatter about a Trump candidacy for many years, but some say this year might be it. So Donald, do you intend to seek the Republican nomination for President of the United States in 2012?"
+            "description": "<i>(May 16th, 2011)</i> Fresh off the strong midterm wave, early 2012 polls have been released. You are down double digits to Obama in most polls, except one from Newsweek in February showing you down only two points. There has been chatter about a Trump candidacy for many years, but some say this year might be it. So, Donald, do you intend to seek the Republican nomination for President of the United States in 2012?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 42,
         "fields": {
-            "description": "<i>(June 27th, 2011)</i> You have officially thrown your hat into the 2012 presidential race, which has been highly speculated for several months unbeknownst to the pundits. However, if elected, you would be the first President ever to have no government or military experience, thus labeling you as a true outsider. You are blasted for not being presidential and not fit for the job, but you will need to be proven wrong."
+            "description": "<i>(June 27th, 2011)</i> You have officially thrown your hat into the 2012 presidential race, which has been highly speculated about for several months unbeknownst to the pundits. However, if elected, you would be the first President ever to have no government or military experience, thus labeling you as a true outsider. You are blasted for not being presidential and not fit for the job, but you will need to be proven wrong."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 25,
         "fields": {
-            "description": "<i>(September 7th, 2011)</i> At the fourth Republican Presidential Debate at the Ronald Reagan library in Simi Valley, you get jabbed by Rick Santorum claiming that you should not be trusted as a Republican because you have supported liberals. You have funded the Clintons, Jimmy Carter, and John Kerry over the years, and now you are running as a conservative Republican? How have you made the changes, and how will you convince these disaffected Republicans to join your side?"
+            "description": "<i>(September 7th, 2011)</i> At the fourth Republican Presidential Debate at the Ronald Reagan Library in Simi Valley, you get jabbed by Rick Santorum, claiming that you should not be trusted as a Republican because you have supported liberals. You have funded the Clintons, Jimmy Carter, and John Kerry over the years, and now you are running as a conservative Republican? How have you made the changes, and how will you convince these disaffected Republicans to join your side?"
         }
     },
     {
@@ -66,7 +66,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 109,
         "fields": {
-            "description": "Potentially as a result of you egging him on to do it, President Obama has finally released his birth certificate to the public. As much as you don’t want to admit it, it shows that Obama was born in Honolulu, Hawaii. You have been very outspoken on this issue, but mainstream Americans see you as a conspiracy theorist. How do you feel about the released document?"
+            "description": "Potentially as a result of your egging him on to do it, President Obama has finally released his birth certificate to the public. As much as you don’t want to admit it, it shows that Obama was born in Honolulu, Hawaii. You have been very outspoken on this issue, but mainstream Americans see you as a conspiracy theorist. How do you feel about the released document?"
         }
     },
     {
@@ -94,28 +94,28 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 117,
         "fields": {
-            "description": "The Republican Party is being led by two pretty tough, bombastic personas both from the same megaregion. You and your base don’t care, but some wish you found other avenues to broaden your appeal and persona, even though Chris Christie is probably the most natural running-mate for you. How will you address these concerns?"
+            "description": "The Republican Party is being led by two pretty tough, bombastic personas, both from the same megaregion. You and your base don’t care, but some wish you had found other avenues to broaden your appeal and persona, even though Chris Christie is probably the most natural running mate for you. How will you address these concerns?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 54,
         "fields": {
-            "description": "One of the biggest wedge issues in any political campaign is the issue over a woman’s right to choose. This is a big talking point for Supreme Court appointments, as five justices can overturn Roe v. Wade. Your position has seen some skepticism by Republicans, and you will need to find your footing with your base."
+            "description": "One of the biggest wedge issues in any political campaign is the issue over a woman’s right to choose. This is a big talking point for Supreme Court appointments, as five justices can overturn Roe v. Wade. Your position has seen some skepticism from Republicans, and you will need to find your footing with your base."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 67,
         "fields": {
-            "description": "Gay marriage is another social issue that has become a wedge issue in recent years. There are increasing calls for the legalization of same-sex couples to wed, and even Obama and Biden recently made the pivot themselves. Your position has been questionable for a while, and you will need to find a stance to use in the 2012 campaign."
+            "description": "Gay marriage is another social issue that has become a wedge issue in recent years. There are increasing calls for the legalization of same-sex marriage, and even Obama and Biden recently made the pivot themselves. Your position has been questionable for a while, and you will need to find a stance to use in the 2012 campaign."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 101,
         "fields": {
-            "description": "The National Rifle Association is one of the most important endorsements in any Republican primary, and while you didn’t receive it, there is still a chance in the general election. Many Republicans and libertarians are proud of their Second Amendment rights to bear arms. Will you infringe on this right as President?"
+            "description": "The National Rifle Association is one of the most important endorsements in any Republican primary, and while you didn’t receive it, there is still a chance in the general election. Many Republicans and libertarians are proud of their Second Amendment right to bear arms. Will you infringe on this right as President?"
         }
     },
     {
@@ -129,7 +129,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 6,
         "fields": {
-            "description": "Since so many Republicans have grown skeptical of your campaign, many of them are rallying behind the third-party Libertarian campaign of former New Mexico Governor Gary Johnson. Normally in politics, it is not a good idea to attack third-party candidates, however you can certainly reach out to Johnson voters to earn their trust."
+            "description": "Since so many Republicans have grown skeptical of your campaign, many of them are rallying behind the third-party Libertarian campaign of former New Mexico Governor Gary Johnson. Normally in politics, it is not a good idea to attack third-party candidates; however, you can certainly reach out to Johnson voters to earn their trust."
         }
     },
     {
@@ -157,14 +157,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 24,
         "fields": {
-            "description": "Judging by your rhetoric and unorthodox positions, some voters are concerned if you’re gonna touch the so-called third rail. The third rail of cutting or even abolishing Social Security and Medicare to reduce government waste. What should the next steps be in regards to these critical welfare programs?"
+            "description": "Judging by your rhetoric and unorthodox positions, some voters are concerned about whether you’re gonna touch the so-called third rail — the third rail of cutting or even abolishing Social Security and Medicare to reduce government waste. What should the next steps be in regard to these critical welfare programs?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 105,
         "fields": {
-            "description": "The Bush Tax Cuts are set to expire at the end of the year, but most people want to move on from the Bush administration. However, people are still struggling to recover from the recession and most want to see the tax cuts intact for the time being. Will you let the tax cuts expire or will you pledge to extend them?"
+            "description": "The Bush Tax Cuts are set to expire at the end of the year, but most people want to move on from the Bush administration. However, people are still struggling to recover from the recession, and most want to see the tax cuts intact for the time being. Will you let the tax cuts expire, or will you pledge to extend them?"
         }
     },
     {
@@ -178,14 +178,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1314,
         "fields": {
-            "description": "<i>(September 21st, 2012)</i> Senator McCain has largely remained silent during the presidential campaign, but sources have indicated he’s ready to make an endorsement. He is friendly towards the President, but concerned about your candidacy - especially considering your rhetoric and how you mocked his POW status in Vietnam. Will you seek this critical endorsement?"
+            "description": "<i>(September 21st, 2012)</i> Senator McCain has largely remained silent during the presidential campaign, but sources have indicated he’s ready to make an endorsement. He is friendly towards the President but concerned about your candidacy - especially considering your rhetoric and how you mocked his POW status in Vietnam. Will you seek this critical endorsement?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1315,
         "fields": {
-            "description": "<i>(October 3rd, 2012)</i> It is time, and the University of Denver is ready, for the first of three presidential debates between yourself and President Obama. As per tradition, both candidates will attend and debate on policies and have opportunities to attack one another for political points. Voters will be listening to both of you speak, and will gain insight on your platforms and ideas. Will you attend the series of debates?"
+            "description": "<i>(October 3rd, 2012)</i> It is time, and the University of Denver is ready, for the first of three presidential debates between you and President Obama. As per tradition, both candidates will attend and debate on policies and have opportunities to attack one another for political points. Voters will be listening to both of you speak and will gain insight into your platforms and ideas. Will you attend the series of debates?"
         }
     },
     {
@@ -199,21 +199,21 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1317,
         "fields": {
-            "description": "<i>(October 11th, 2012)</i> At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Chris Christie up against Vice President Joe Biden. Will your running-mate attend?"
+            "description": "<i>(October 11th, 2012)</i> At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Chris Christie up against Vice President Joe Biden. Will your running mate attend?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1318,
         "fields": {
-            "description": "<i>(October 21st, 2012)</i> The Washington Post just dropped what might be the October Surprise of the year. In 2005, you and TV host Billy Bush had a lewd conversation about women on the way to filming an episode of Access Hollywood. In the conversation, you bragged about sexually assaulting women and said you could “grab ‘em by the pussy” because of your fame. What is your response to the American people?"
+            "description": "<i>(October 21st, 2012)</i> The Washington Post just dropped what might be the October Surprise of the year. In 2005, you and TV host Billy Bush had a lewd conversation about women on the way to filming an episode of Access Hollywood. In the conversation, you bragged about sexually assaulting women and said you could “grab ’em by the pussy” because of your fame. What is your response to the American people?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1319,
         "fields": {
-            "description": "<i>(October 29th, 2012)</i> The election is only a week away. Hurricane Sandy has slammed into New York and New Jersey. Over a hundred are dead and over a million are without power, as beachside communities are ravaged by storms that are normally seen much further south. President Obama is headed to the region to visit. Will you join him?"
+            "description": "<i>(October 29th, 2012)</i> The election is only a week away. Hurricane Sandy has slammed into New York and New Jersey. Over a hundred are dead, and over a million are without power, as beachside communities are ravaged by storms that are normally seen much further south. President Obama is headed to the region to visit. Will you join him?"
         }
     },
     {
@@ -227,49 +227,49 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20000,
         "fields": {
-            "description": "As expected, you decided not to run for President. However, there is a strong field out there, and many potential candidates are eager for your endorsement. Looking at the polls which doesn’t really matter, former Massachusetts Governor and CEO of Bain Capital Mitt Romney is the frontrunner. Newt Gingrich, Ron Paul, and even Sarah Palin are floating runs themselves. Who would be your ideal Republican candidate in 2012?"
+            "description": "As expected, you decided not to run for President. However, there is a strong field out there, and many potential candidates are eager for your endorsement. Looking at the polls, which don’t really matter, former Massachusetts Governor and CEO of Bain Capital Mitt Romney is the frontrunner. Newt Gingrich, Ron Paul, and even Sarah Palin are floating runs themselves. Who would be your ideal Republican candidate in 2012?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20001,
         "fields": {
-            "description": "(August 27th, 2012) The crooked establishment. They rigged it. The pundits are saying “you lost”. You watch in despair as the roll-call at Amalie Arena in Tampa hands Mormon Mitt the Republican nomination. They call you a joke, they call you unserious, they call you extreme, they say you can’t win, they all knew this would happen. But this can’t be happening…"
+            "description": "(August 27th, 2012) The crooked establishment. They rigged it. The pundits are saying “you lost.” You watch in despair as the roll call at Amalie Arena in Tampa hands Mormon Mitt the Republican nomination. They call you a joke, they call you unserious, they call you extreme, they say you can’t win, they all knew this would happen. But this can’t be happening…"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20002,
         "fields": {
-            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Mike Pence up against Vice President Joe Biden. Will your running-mate attend?"
+            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Mike Pence up against Vice President Joe Biden. Will your running mate attend?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20003,
         "fields": {
-            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Sarah Palin up against Vice President Joe Biden. Will your running-mate attend?"
+            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Sarah Palin up against Vice President Joe Biden. Will your running mate attend?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20004,
         "fields": {
-            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Newt Gingrich up against Vice President Joe Biden. Will your running-mate attend?"
+            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Newt Gingrich up against Vice President Joe Biden. Will your running mate attend?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20005,
         "fields": {
-            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Rand Paul up against Vice President Joe Biden. Will your running-mate attend?"
+            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Rand Paul up against Vice President Joe Biden. Will your running mate attend?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20006,
         "fields": {
-            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Marco Rubio up against Vice President Joe Biden. Will your running-mate attend?"
+            "description": "(October 11th, 2012) At Centre College in Danville, Kentucky, the underappreciated cousin of the presidential debates is happening. The Vice Presidential debate will put Marco Rubio up against Vice President Joe Biden. Will your running mate attend?"
         }
     },
     {
@@ -283,14 +283,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20008,
         "fields": {
-            "description": "That woman. The woman who the media blames for McCain’s loss four years ago. You’re really picking the former Alaska Governor again? Sure she played a big role in the 2010 midterms and is still an instrumental Republican figure. But what led you to this decision?"
+            "description": "That woman. The woman whom the media blames for McCain’s loss four years ago. You’re really picking the former Alaska Governor again? Sure, she played a big role in the 2010 midterms and is still an instrumental Republican figure. But what led you to this decision?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20009,
         "fields": {
-            "description": "He tried to take on Bill Clinton, and now he is taking on Barack Obama as your running-mate. Newt Gingrich, the leader of the Contract with America, took a break from politics before running in the 2012 primaries, and now you’ve selected him to join your ticket. What led you to this decision?"
+            "description": "He tried to take on Bill Clinton, and now he is taking on Barack Obama as your running mate. Newt Gingrich, the leader of the Contract with America, took a break from politics before running in the 2012 primaries, and now you’ve selected him to join your ticket. What led you to this decision?"
         }
     },
     {
@@ -304,35 +304,35 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20011,
         "fields": {
-            "description": "They love to say Hispanics hate you. Yet you have selected a Cuban culture warrior recently elected Senator in your second home state. Some sense a change in heart, while others sense an olive branch to the Latino voting bloc. What led you to your decision to pick Marco Rubio as your running-mate?"
+            "description": "They love to say Hispanics hate you. Yet you have selected a Cuban culture warrior recently elected Senator in your second home state. Some sense a change of heart, while others sense an olive branch to the Latino voting bloc. What led you to your decision to pick Marco Rubio as your running mate?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20012,
         "fields": {
-            "description": "As someone who has recently become a conservative Republican, many evangelical Christians are lukewarm of your candidacy, despite voting for you just to defeat Obama. Your VP pick can fire up this demographic though, due to his Christian faith and social conservatism. How will you make your case to these voters?"
+            "description": "As someone who has recently become a conservative Republican, many evangelical Christians are lukewarm on your candidacy, despite voting for you just to defeat Obama. Your VP pick can fire up this demographic, though, due to his Christian faith and social conservatism. How will you make your case to these voters?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20013,
         "fields": {
-            "description": "As tough as a woman she truly is, you are getting a lot of flak for choosing the same candidate that ran with McCain in 2008. Sarah energizes the base for sure, but some Republicans are nervous about a similar outcome to the 2008 election, and you are even called a hypocrite for rewarding “winners” but choosing a “loser” as your running-mate."
+            "description": "As tough a woman as she truly is, you are getting a lot of flak for choosing the same candidate who ran with McCain in 2008. Sarah energizes the base for sure, but some Republicans are nervous about a similar outcome to the 2008 election, and you are even called a hypocrite for rewarding “winners” but choosing a “loser” as your running mate."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20014,
         "fields": {
-            "description": "Just in. Skeletons were found in the closet of Newt’s. While it has been known for years, Newt Gingrich’s extramarital affair with his now wife and former House staffer Callista in 1993 have resurfaced. While Newt addressed this issue last year and apologized, feminist groups are pushing this affair hard during the campaign season. How will your campaign address this?"
+            "description": "Just in. Skeletons were found in Newt’s closet. While it has been known for years, Newt Gingrich’s extramarital affair with his now-wife and former House staffer Callista in 1993 has resurfaced. While Newt addressed this issue last year and apologized, feminist groups are pushing this affair hard during the campaign season. How will your campaign address this?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20015,
         "fields": {
-            "description": "As the son of an influential figure in libertarian politics, Rand Paul has sent a message to libertarians and Tea Partiers eager for change. His father, Ron Paul, endorsed you over the summer and Rand has asked if he can be on The Campaign Trail with your campaign. Is that okay with you?"
+            "description": "As the son of an influential figure in libertarian politics, Rand Paul has sent a message to libertarians and Tea Partiers eager for change. His father, Ron Paul, endorsed you over the summer, and Rand has asked if he can be on The Campaign Trail with your campaign. Is that okay with you?"
         }
     },
     {
@@ -360,14 +360,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20019,
         "fields": {
-            "description": "A lot has changed between the last time Newt led a red wave and now, but the mood of the country remains the same. The sentiment against the Democratic Party. There are many parallels between the Contract with America and the Tea Party movement. What main points will you emphasize to shore up Tea Party support?"
+            "description": "A lot has changed between the last time Newt led a red wave and now, but the mood of the country remains the same: the sentiment against the Democratic Party. There are many parallels between the Contract with America and the Tea Party movement. What main points will you emphasize to shore up Tea Party support?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20020,
         "fields": {
-            "description": "Two fervently anti-establishment candidates are definitely sparking concerns from the establishment itself, and establishment Republicans will make up a sizable chunk of your voting bloc. How will you ensure to them you will stay committed to their cause?"
+            "description": "Two fervently anti-establishment candidates are definitely sparking concerns from the establishment itself, and establishment Republicans will make up a sizable chunk of your voting bloc. How will you assure them you will stay committed to their cause?"
         }
     },
     {
@@ -504,7 +504,7 @@ campaignTrail_temp.answers_json = [
         "pk": 95,
         "fields": {
             "question": 24,
-            "description": "Social Security is going to be insolvent before we know it, okay? We’re gonna have to increase the retirement age and maybe a few other tweaks, but that’s it. But I love Social Security. It does beautiful, beautiful things for our elders. I love the elders."
+            "description": "Social Security is going to be insolvent before we know it, okay? We’re gonna have to increase the retirement age and maybe make a few other tweaks, but that’s it. But I love Social Security. It does beautiful, beautiful things for our elders. I love the elders."
         }
     },
     {
@@ -528,7 +528,7 @@ campaignTrail_temp.answers_json = [
         "pk": 99,
         "fields": {
             "question": 25,
-            "description": "I told it to Rick’s face. I was never a liberal, I don’t know what the hell he’s talking about. I would never donate to Crooked Bill and Hillary Clinton ever. He is a total, complete liar. I have rallied against this President from the very beginning."
+            "description": "I told it to Rick’s face. I was never a liberal. I don’t know what the hell he’s talking about. I would never donate to Crooked Bill and Hillary Clinton ever. He is a total, complete liar. I have rallied against this President from the very beginning."
         }
     },
     {
@@ -544,7 +544,7 @@ campaignTrail_temp.answers_json = [
         "pk": 102,
         "fields": {
             "question": 26,
-            "description": "Our country is in an absolute mess right now, and it is quite sad. Healthcare is a disaster. Our foreign policy is a disaster. Our trade policy is a disaster. Our border is a disaster. The Democrat Party led by Crooked Barack and Joe are all to blame for it."
+            "description": "Our country is in an absolute mess right now, and it is quite sad. Healthcare is a disaster. Our foreign policy is a disaster. Our trade policy is a disaster. Our border is a disaster. The Democrat Party, led by Crooked Barack and Joe, is to blame for it."
         }
     },
     {
@@ -560,7 +560,7 @@ campaignTrail_temp.answers_json = [
         "pk": 104,
         "fields": {
             "question": 26,
-            "description": "The Democrats love to pin the blames on George Bush for their economic failures, but they have made the situation worse. We are still losing jobs, people are struggling, and they are doing nothing. It is time to Make America Great Again."
+            "description": "The Democrats love to pin the blame on George Bush for their economic failures, but they have made the situation worse. We are still losing jobs, people are struggling, and they are doing nothing. It is time to Make America Great Again."
         }
     },
     {
@@ -592,7 +592,7 @@ campaignTrail_temp.answers_json = [
         "pk": 149,
         "fields": {
             "question": 38,
-            "description": "Obamacare is a total disaster. We are seeing companies go out of business, and we are booming the deficit with this plan. We have many great people in this country who are suffering under Obamacare. On Day One, we will repeal and replace Obamacare into something beautiful."
+            "description": "Obamacare is a total disaster. We are seeing companies go out of business, and we are booming the deficit with this plan. We have many great people in this country who are suffering under Obamacare. On Day One, we will repeal and replace Obamacare with something beautiful."
         }
     },
     {
@@ -624,7 +624,7 @@ campaignTrail_temp.answers_json = [
         "pk": 165,
         "fields": {
             "question": 42,
-            "description": "I am a very, very successful businessman okay? I know how to manage an economy, and I will manage it far better than Obama ever could. I am going to drain the swamp as your president, believe me."
+            "description": "I am a very, very successful businessman, okay? I know how to manage an economy, and I will manage it far better than Obama ever could. I am going to drain the swamp as your president, believe me."
         }
     },
     {
@@ -672,7 +672,7 @@ campaignTrail_temp.answers_json = [
         "pk": 206,
         "fields": {
             "question": 54,
-            "description": "I have been pro-choice for my entire life, but I’ve really grown up to see how much of a tragedy abortion really is. I hate to say it, but I have to oppose it. We do need to have exceptions though, I love exceptions."
+            "description": "I have been pro-choice for my entire life, but I’ve really grown up to see how much of a tragedy abortion really is. I hate to say it, but I have to oppose it. We do need to have exceptions, though. I love exceptions."
         }
     },
     {
@@ -704,7 +704,7 @@ campaignTrail_temp.answers_json = [
         "pk": 268,
         "fields": {
             "question": 75,
-            "description": "Well I support the law, but I’m gonna leave this up to the beautiful people of Arizona, especially the Hispanics. The legislature can vote on it, but I don’t think it’d be good to intervene."
+            "description": "Well, I support the law, but I’m gonna leave this up to the beautiful people of Arizona, especially the Hispanics. The legislature can vote on it, but I don’t think it’d be good to intervene."
         }
     },
     {
@@ -712,7 +712,7 @@ campaignTrail_temp.answers_json = [
         "pk": 269,
         "fields": {
             "question": 75,
-            "description": "Well we need to keep a very close eye on these people coming in. When Mexico sends its people, they’re not sending their best. But some, I assume, are good people. I love the Hispanics - believe me, and I don’t want really bad things to happen to them. But they need to come in legally."
+            "description": "Well, we need to keep a very close eye on these people coming in. When Mexico sends its people, they’re not sending their best. But some, I assume, are good people. I love the Hispanics - believe me, and I don’t want really bad things to happen to them. But they need to come in legally."
         }
     },
     {
@@ -752,7 +752,7 @@ campaignTrail_temp.answers_json = [
         "pk": 289,
         "fields": {
             "question": 81,
-            "description": "We need to build a wall, and it must be built quickly. Just take a look at what is happening. All of these people coming in, bringing a lot of problems and taking high-earning jobs from our people. The Democrats are for open borders, we are for secure borders."
+            "description": "We need to build a wall, and it must be built quickly. Just take a look at what is happening. All of these people coming in, bringing a lot of problems and taking high-earning jobs from our people. The Democrats are for open borders; we are for secure borders."
         }
     },
     {
@@ -760,7 +760,7 @@ campaignTrail_temp.answers_json = [
         "pk": 290,
         "fields": {
             "question": 81,
-            "description": "You know me, I’m a builder. The greatest builder. This will be my signature project of my presidency. We will begin on Day One, using the best technology. We will have sensors above and below ground, aerial towers, and manpower to supplement it. It will be the most beautiful piece of architecture ever built in the United States, believe me. And Mexico will work with us here, I really believe that."
+            "description": "You know me, I’m a builder. The greatest builder. This will be the signature project of my presidency. We will begin on Day One, using the best technology. We will have sensors above and below ground, aerial towers, and manpower to supplement it. It will be the most beautiful piece of architecture ever built in the United States, believe me. And Mexico will work with us here, I really believe that."
         }
     },
     {
@@ -776,7 +776,7 @@ campaignTrail_temp.answers_json = [
         "pk": 293,
         "fields": {
             "question": 82,
-            "description": "The North American Free Trade Agreement is the single worst trade deal ever approved in the United States, and if I win, we will renegotiate this deal or break it if we have to. We need to bring jobs and industry back to America and keep it where they belong."
+            "description": "The North American Free Trade Agreement is the single worst trade deal ever approved in the United States, and if I win, we will renegotiate this deal or break it if we have to. We need to bring jobs and industry back to America and keep them where they belong."
         }
     },
     {
@@ -912,7 +912,7 @@ campaignTrail_temp.answers_json = [
         "pk": 397,
         "fields": {
             "question": 114,
-            "description": "We gotta campaign in the South, we really do. South Carolina has always been important. Florida, my beautiful Florida is up early too. I’m sure people in both states love me dearly, I truly believe that. And we’re going to win both states big league."
+            "description": "We gotta campaign in the South, we really do. South Carolina has always been important. Florida, my beautiful Florida, is up early too. I’m sure people in both states love me dearly, I truly believe that. And we’re going to win both states big league."
         }
     },
     {
@@ -928,7 +928,7 @@ campaignTrail_temp.answers_json = [
         "pk": 405,
         "fields": {
             "question": 117,
-            "description": "Believe me when I say, Chris and I are telling it like it is. Barack Obama has absolutely no business being President for four more years, and if we gotta go a little tough, that’s what we have to do okay? No need to worry."
+            "description": "Believe me when I say, Chris and I are telling it like it is. Barack Obama has absolutely no business being President for four more years, and if we gotta go a little tough, that’s what we have to do, okay? No need to worry."
         }
     },
     {
@@ -944,7 +944,7 @@ campaignTrail_temp.answers_json = [
         "pk": 730,
         "fields": {
             "question": 131,
-            "description": "The crooked Obama administration has gotten what they had coming for them. Obamacare is a disaster, the economy is a disaster, and what is happening at our Southern border is a disaster. America needs strong people who know how to do it right."
+            "description": "The crooked Obama administration has gotten what they had coming to them. Obamacare is a disaster, the economy is a disaster, and what is happening at our Southern border is a disaster. America needs strong people who know how to do it right."
         }
     },
     {
@@ -960,7 +960,7 @@ campaignTrail_temp.answers_json = [
         "pk": 732,
         "fields": {
             "question": 131,
-            "description": "Well I don’t think I have any say on that. I mean, wave elections happen all the time. Newt destroyed Wild Bill, only for him to get re-elected two years later. But I will say, these Tea Party people are pretty incredible."
+            "description": "Well, I don’t think I have any say in that. I mean, wave elections happen all the time. Newt destroyed Wild Bill, only for him to get re-elected two years later. But I will say, these Tea Party people are pretty incredible."
         }
     },
     {
@@ -992,7 +992,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1324,
         "fields": {
             "question": 1317,
-            "description": "Obviously yes. Let’s hit him hard on his gaffes and Obama’s failures."
+            "description": "Obviously, yes. Let’s hit him hard on his gaffes and Obama’s failures."
         }
     },
     {
@@ -1008,7 +1008,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1326,
         "fields": {
             "question": 1319,
-            "description": "I have to suspend the campaign, I mean, my city has been ravaged. I can take a short break with my running-mate and help these beautiful people out. I don’t want to get the bad media coverage. I have to show up."
+            "description": "I have to suspend the campaign, I mean, my city has been ravaged. I can take a short break with my running mate and help these beautiful people out. I don’t want to get the bad media coverage. I have to show up."
         }
     },
     {
@@ -1024,7 +1024,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1385,
         "fields": {
             "question": 1314,
-            "description": "Well I think we need to reach out to him. There is no clearer choice, the Democrats are destroying this country at our very eyes. If you oppose everything this President is doing, I am your candidate and I will fix it."
+            "description": "Well, I think we need to reach out to him. There is no clearer choice, the Democrats are destroying this country before our very eyes. If you oppose everything this President is doing, I am your candidate and I will fix it."
         }
     },
     {
@@ -1072,7 +1072,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1409,
         "fields": {
             "question": 1316,
-            "description": "Well I think there may be some big problems with our election integrity run by the Democrats and the establishment. But as long as the election is conducted fairly, I will accept no matter what."
+            "description": "Well, I think there may be some big problems with our election integrity run by the Democrats and the establishment. But as long as the election is conducted fairly, I will accept it no matter what."
         }
     },
     {
@@ -1096,7 +1096,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1424,
         "fields": {
             "question": 1319,
-            "description": "Well that’s good news for our campaign, if Barack is cancelling political events. People want me around in other areas, and we can’t waste time on this critical campaign."
+            "description": "Well, that’s good news for our campaign, if Barack is cancelling political events. People want me around in other areas, and we can’t waste time on this critical campaign."
         }
     },
     {
@@ -1120,7 +1120,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1435,
         "fields": {
             "question": 1320,
-            "description": "They say I’ll never win Wisconsin. I’ll never win Iowa. I’ll never win Michigan. The polls are crooked, people love me there. Believe me. People are losing their jobs, and I will promise to these incredible people that their jobs will remain in the USA."
+            "description": "They say I’ll never win Wisconsin. I’ll never win Iowa. I’ll never win Michigan. The polls are crooked, people love me there. Believe me. People are losing their jobs, and I will promise these incredible people that their jobs will remain in the USA."
         }
     },
     {
@@ -1136,7 +1136,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1565,
         "fields": {
             "question": 54,
-            "description": "Well I’m a new kind of Republican, okay? I have been in favor of women making their own choices for my entire life, and I’m gonna keep it that way. I will be the most pro-woman President in the history of our country, believe me."
+            "description": "Well, I’m a new kind of Republican, okay? I have been in favor of women making their own choices for my entire life, and I’m gonna keep it that way. I will be the most pro-woman President in the history of our country, believe me."
         }
     },
     {
@@ -1144,7 +1144,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1702,
         "fields": {
             "question": 1317,
-            "description": "Obviously yes. We’re gonna beat that gaffe-making fool bigly."
+            "description": "Obviously, yes. We’re gonna beat that gaffe-making fool bigly."
         }
     },
     {
@@ -1152,7 +1152,7 @@ campaignTrail_temp.answers_json = [
         "pk": 1703,
         "fields": {
             "question": 1317,
-            "description": "Obviously yes. He was never a great debater, and I really think we can take advantage."
+            "description": "Obviously, yes. He was never a great debater, and I really think we can take advantage."
         }
     },
     {
@@ -1168,7 +1168,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21000,
         "fields": {
             "question": 20000,
-            "description": "I gotta go where the money is, okay? It is my honor, real honor, and privilege to endorse Mitt Romney. Mitt is tough. He is smart. He is sharp. He is not going to allow bad things to continue to happen to this country that we all love. So Gov. Romney, go out and get em. You can do it."
+            "description": "I gotta go where the money is, okay? It is my honor, real honor, and privilege to endorse Mitt Romney. Mitt is tough. He is smart. He is sharp. He is not going to allow bad things to continue to happen to this country that we all love. So, Gov. Romney, go out and get ’em. You can do it."
         }
     },
     {
@@ -1176,7 +1176,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21001,
         "fields": {
             "question": 20000,
-            "description": "The media loves to blame her for the captured war hero’s loss in 2008, but Sarah is tough as nails. Her work in 2010 was beautiful, and she is a true voice for Americans who have been left behind. Go get ‘em, Sarah."
+            "description": "The media loves to blame her for the captured war hero’s loss in 2008, but Sarah is tough as nails. Her work in 2010 was beautiful, and she is a true voice for Americans who have been left behind. Go get ’em, Sarah."
         }
     },
     {
@@ -1200,7 +1200,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21004,
         "fields": {
             "question": 20002,
-            "description": "Obviously yes. Let’s hit him hard on his gaffes and Obama’s failures."
+            "description": "Obviously, yes. Let’s hit him hard on his gaffes and Obama’s failures."
         }
     },
     {
@@ -1208,7 +1208,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21005,
         "fields": {
             "question": 20002,
-            "description": "Obviously yes. We’re gonna beat that gaffe-making fool bigly."
+            "description": "Obviously, yes. We’re gonna beat that gaffe-making fool bigly."
         }
     },
     {
@@ -1216,7 +1216,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21006,
         "fields": {
             "question": 20002,
-            "description": "Obviously yes. He was never a great debater, and I really think we can take advantage."
+            "description": "Obviously, yes. He was never a great debater, and I really think we can take advantage."
         }
     },
     {
@@ -1232,7 +1232,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21008,
         "fields": {
             "question": 20003,
-            "description": "Obviously yes. Let’s hit him hard on his gaffes and Obama’s failures."
+            "description": "Obviously, yes. Let’s hit him hard on his gaffes and Obama’s failures."
         }
     },
     {
@@ -1240,7 +1240,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21009,
         "fields": {
             "question": 20003,
-            "description": "Obviously yes. We’re gonna beat that gaffe-making fool bigly."
+            "description": "Obviously, yes. We’re gonna beat that gaffe-making fool bigly."
         }
     },
     {
@@ -1248,7 +1248,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21010,
         "fields": {
             "question": 20003,
-            "description": "Obviously yes. He was never a great debater, and I really think we can take advantage."
+            "description": "Obviously, yes. He was never a great debater, and I really think we can take advantage."
         }
     },
     {
@@ -1264,7 +1264,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21012,
         "fields": {
             "question": 20004,
-            "description": "Obviously yes. Let’s hit him hard on his gaffes and Obama’s failures."
+            "description": "Obviously, yes. Let’s hit him hard on his gaffes and Obama’s failures."
         }
     },
     {
@@ -1272,7 +1272,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21013,
         "fields": {
             "question": 20004,
-            "description": "Obviously yes. We’re gonna beat that gaffe-making fool bigly."
+            "description": "Obviously, yes. We’re gonna beat that gaffe-making fool bigly."
         }
     },
     {
@@ -1280,7 +1280,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21014,
         "fields": {
             "question": 20004,
-            "description": "Obviously yes. He was never a great debater, and I really think we can take advantage."
+            "description": "Obviously, yes. He was never a great debater, and I really think we can take advantage."
         }
     },
     {
@@ -1296,7 +1296,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21016,
         "fields": {
             "question": 20005,
-            "description": "Obviously yes. Let’s hit him hard on his gaffes and Obama’s failures."
+            "description": "Obviously, yes. Let’s hit him hard on his gaffes and Obama’s failures."
         }
     },
     {
@@ -1304,7 +1304,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21017,
         "fields": {
             "question": 20005,
-            "description": "Obviously yes. We’re gonna beat that gaffe-making fool bigly."
+            "description": "Obviously, yes. We’re gonna beat that gaffe-making fool bigly."
         }
     },
     {
@@ -1312,7 +1312,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21018,
         "fields": {
             "question": 20005,
-            "description": "Obviously yes. He was never a great debater, and I really think we can take advantage."
+            "description": "Obviously, yes. He was never a great debater, and I really think we can take advantage."
         }
     },
     {
@@ -1328,7 +1328,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21020,
         "fields": {
             "question": 20006,
-            "description": "Obviously yes. Let’s hit him hard on his gaffes and Obama’s failures."
+            "description": "Obviously, yes. Let’s hit him hard on his gaffes and Obama’s failures."
         }
     },
     {
@@ -1336,7 +1336,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21021,
         "fields": {
             "question": 20006,
-            "description": "Obviously yes. We’re gonna beat that gaffe-making fool bigly."
+            "description": "Obviously, yes. We’re gonna beat that gaffe-making fool bigly."
         }
     },
     {
@@ -1344,7 +1344,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21022,
         "fields": {
             "question": 20006,
-            "description": "Obviously yes. He was never a great debater, and I really think we can take advantage."
+            "description": "Obviously, yes. He was never a great debater, and I really think we can take advantage."
         }
     },
     {
@@ -1392,7 +1392,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21028,
         "fields": {
             "question": 20009,
-            "description": "Newt is a great, great guy and a really great fighter. He fought against the Philanderer in chief during the 90s, and now he’s ready to fight against Barack Hussein Obama. We just had a big wave like he led two years ago, and we are about to have another one. Believe me."
+            "description": "Newt is a great, great guy and a really great fighter. He fought against the Philanderer in chief during the ’90s, and now he’s ready to fight against Barack Hussein Obama. We just had a big wave like he led two years ago, and we are about to have another one. Believe me."
         }
     },
     {
@@ -1424,7 +1424,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21032,
         "fields": {
             "question": 20011,
-            "description": "I am not anti-Hispanic, believe me. I love the Hispanics. Great people. Florida loves Little Marco, after winning a LANDSLIDE in 2010, and he has seen first hand the disasters in our foreign policy. He will be a great partner in Making America Strong and Safe Again."
+            "description": "I am not anti-Hispanic, believe me. I love the Hispanics. Great people. Florida loves Little Marco, after winning a LANDSLIDE in 2010, and he has seen firsthand the disasters in our foreign policy. He will be a great partner in Making America Strong and Safe Again."
         }
     },
     {
@@ -1480,7 +1480,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21039,
         "fields": {
             "question": 20014,
-            "description": "Well Newt apologized for this last year, and I don’t know, he might have to again. He is a totally different person and in a very, very happy marriage. Just like me and Melania. He has to shut this down quickly."
+            "description": "Well, Newt apologized for this last year, and I don’t know, he might have to again. He is a totally different person and in a very, very happy marriage. Just like me and Melania. He has to shut this down quickly."
         }
     },
     {
@@ -1504,7 +1504,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21042,
         "fields": {
             "question": 20015,
-            "description": "Oh absolutely. Ron Paul is one great guy and is an important voice for so many people left behind by this crooked system. We gotta do some campaigning with the workers of his native Pennsylvania and Ohio. They are gonna love him."
+            "description": "Oh, absolutely. Ron Paul is one great guy and is an important voice for so many people left behind by this crooked system. We gotta do some campaigning with the workers of his native Pennsylvania and Ohio. They are gonna love him."
         }
     },
     {
@@ -1512,7 +1512,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21043,
         "fields": {
             "question": 20015,
-            "description": "Anybody who opposes the political establishment, and anyone who is loyal to me can support me and campaign with me. I would love to have some big names at our great rallies that deliver great crowds. Bring it on, Big Ron and Little Rand."
+            "description": "Anybody who opposes the political establishment, and anyone who is loyal to me, can support me and campaign with me. I would love to have some big names at our great rallies that deliver great crowds. Bring it on, Big Ron and Little Rand."
         }
     },
     {
@@ -1536,7 +1536,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21046,
         "fields": {
             "question": 20016,
-            "description": "Well if you’re not here legally, you’re going to be deported. But I will not touch the Cubans because they all vote for me, okay? I am polling incredibly with Cuban-Americans, probably thanks to Marco. But we gotta have some pathway to citizenship for those who are here, legally."
+            "description": "Well, if you’re not here legally, you’re going to be deported. But I will not touch the Cubans because they all vote for me, okay? I am polling incredibly with Cuban-Americans, probably thanks to Marco. But we gotta have some pathway to citizenship for those who are here, legally."
         }
     },
     {
@@ -1592,7 +1592,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21053,
         "fields": {
             "question": 20018,
-            "description": "It is plain simple. It is time to REPEAL Obamacare. The Democrats make it seem like it’s giving people healthcare, but it is costing them more and more. We will repeal and replace Obamacare with the greatest health care plan known to man. Believe me."
+            "description": "It is plain and simple. It is time to REPEAL Obamacare. The Democrats make it seem like it’s giving people healthcare, but it is costing them more and more. We will repeal and replace Obamacare with the greatest health care plan known to man. Believe me."
         }
     },
     {
@@ -1600,7 +1600,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21054,
         "fields": {
             "question": 20019,
-            "description": "It is plain simple. It is time to REPEAL Obamacare. The Democrats make it seem like it’s giving people healthcare, but it is costing them more and more. We will repeal and replace Obamacare with the greatest health care plan known to man. Believe me."
+            "description": "It is plain and simple. It is time to REPEAL Obamacare. The Democrats make it seem like it’s giving people healthcare, but it is costing them more and more. We will repeal and replace Obamacare with the greatest health care plan known to man. Believe me."
         }
     },
     {
@@ -1608,7 +1608,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21055,
         "fields": {
             "question": 20019,
-            "description": "The Democrats love to take your money and spend it on corruption, forever wars, and running people’s lives. People have clearly had enough like they did in the 90s. It is time to take back our country and Make America Great Again."
+            "description": "The Democrats love to take your money and spend it on corruption, forever wars, and running people’s lives. People have clearly had enough like they did in the ’90s. It is time to take back our country and Make America Great Again."
         }
     },
     {
@@ -1648,7 +1648,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21060,
         "fields": {
             "question": 20021,
-            "description": "They’re telling me that Latinos have a belief in God, right? Well I am the greatest Christian, more so than our President. I will stand up for Christian values as your President, I have no other choice. We’ll protect the babies, the marriages, you name it."
+            "description": "They’re telling me that Latinos have a belief in God, right? Well, I am the greatest Christian, more so than our President. I will stand up for Christian values as your President, I have no other choice. We’ll protect the babies, the marriages, you name it."
         }
     },
     {
@@ -1656,7 +1656,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21061,
         "fields": {
             "question": 20021,
-            "description": "Don’t worry about it Little Marco, I’m gonna talk to the Cubans about what Obama is doing with his socialist Obamacare. You came here from a Communist dictator, and Obama is bringing that here. The Democrats are taxing you to death, socializing your medicine, and everybody is sick and tired of it. Am I right?"
+            "description": "Don’t worry about it, Little Marco. I’m gonna talk to the Cubans about what Obama is doing with his socialist Obamacare. You came here from a Communist dictator, and Obama is bringing that here. The Democrats are taxing you to death, socializing your medicine, and everybody is sick and tired of it. Am I right?"
         }
     },
     {
@@ -1664,7 +1664,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21062,
         "fields": {
             "question": 20021,
-            "description": "Well they have to agree that you gotta come into our country legally, am I right? The Hispanic community is absolutely beautiful, I really mean that. But only if they play by the rules."
+            "description": "Well, they have to agree that you gotta come into our country legally, am I right? The Hispanic community is absolutely beautiful, I really mean that. But only if they play by the rules."
         }
     },
     {
@@ -15619,7 +15619,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 98,
             "candidate": 17,
-            "answer_feedback": "People are surely sick and tired out there. The news coverage remains, but Republicans just seem motivated to defeat Barack Obama. Not all Republicans that won last year were crazy conservatives anyways."
+            "answer_feedback": "People are surely sick and tired out there. The news coverage remains, but Republicans just seem motivated to defeat Barack Obama. Not all Republicans who won last year were crazy conservatives anyways."
         }
     },
     {
@@ -15646,7 +15646,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 166,
             "candidate": 17,
-            "answer_feedback": "While this may not appeal too much in a Republican primary with Republican voters, people across the entire political spectrum are getting checked out and left behind. Turning out these voters could be crucial in a presidential election, and it’s your job to convince them to register as a Republican and vote for you in the primaries."
+            "answer_feedback": "While this may not appeal too much in a Republican primary with Republican voters, people across the entire political spectrum are getting checked out and left behind. Turning out these voters could be crucial in a presidential election, and it’s your job to convince them to register as Republicans and vote for you in the primaries."
         }
     },
     {
@@ -15736,7 +15736,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1322,
             "candidate": 17,
-            "answer_feedback": "Well actually, the opposite happened. The President hit you hard like he did at the Correspondent’s Dinner over his fake birth certificate. You interrupted him more times than Kooky Candy could count, and that shows in the post-debate analysis. You lost."
+            "answer_feedback": "Well, actually, the opposite happened. The President hit you hard like he did at the Correspondents’ Dinner over his fake birth certificate. You interrupted him more times than Kooky Candy could count, and that shows in the post-debate analysis. You lost."
         }
     },
     {
@@ -15745,7 +15745,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1398,
             "candidate": 17,
-            "answer_feedback": "Well he definitely was caught off-guard, but the debates nonetheless were tied. Both of you had your breakout moments, but they didn't impact the race too heavily."
+            "answer_feedback": "Well, he definitely was caught off guard, but the debates nonetheless were tied. Both of you had your breakout moments, but they didn't impact the race too heavily."
         }
     },
     {
@@ -15754,7 +15754,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1399,
             "candidate": 17,
-            "answer_feedback": "Well that worked out tremendously. Your base and even the pundits are declaring the debates a Trump victory. The President was just tired tonight, and didn’t have a lot in him while you just hammered him at every opportunity. Expect a rise in support."
+            "answer_feedback": "Well, that worked out tremendously. Your base and even the pundits are declaring the debates a Trump victory. The President was just tired tonight, and didn’t have a lot in him while you just hammered him at every opportunity. Expect a rise in support."
         }
     },
     {
@@ -15817,7 +15817,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1417,
             "candidate": 17,
-            "answer_feedback": "You were caught on tape saying that, Donald. Accusations have come out from women of sexual assault. Sure Bill was a womanizer, but this is quite a scandal. You’re gonna really feel the impact now."
+            "answer_feedback": "You were caught on tape saying that, Donald. Accusations have come out from women of sexual assault. Sure, Bill was a womanizer, but this is quite a scandal. You’re gonna really feel the impact now."
         }
     },
     {
@@ -15835,7 +15835,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1424,
             "candidate": 17,
-            "answer_feedback": "When you return to New York for a night at Trump Tower, people line up on Fifth Avenue holding up signs saying “F**K YOU TRUMP”, and Republican politicians mock you for not visiting your own hometown after a hurricane."
+            "answer_feedback": "When you return to New York for a night at Trump Tower, people line up on Fifth Avenue holding up signs saying “F**K YOU, TRUMP,” and Republican politicians mock you for not visiting your own hometown after a hurricane."
         }
     },
     {
@@ -15862,7 +15862,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1434,
             "candidate": 17,
-            "answer_feedback": "North Carolina and Virginia haven’t gone blue in decades before Obama, and Obama is eyeing Georgia next. When you campaign there, that will not happen. However, these states need to get shored up before you expand into the Midwest."
+            "answer_feedback": "North Carolina and Virginia hadn’t gone blue in decades before Obama, and Obama is eyeing Georgia next. When you campaign there, that will not happen. However, these states need to get shored up before you expand into the Midwest."
         }
     },
     {
@@ -15889,7 +15889,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 397,
             "candidate": 17,
-            "answer_feedback": "Well you sure did, and Newt Gingrich has dropped out to endorse your campaign. Encouraging in that sense, and you continue the momentum into Georgia and Tennessee scoring victories."
+            "answer_feedback": "Well, you sure did, and Newt Gingrich has dropped out to endorse your campaign. Encouraging in that sense, and you continue the momentum into Georgia and Tennessee scoring victories."
         }
     },
     {
@@ -15970,7 +15970,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1508,
             "candidate": 17,
-            "answer_feedback": "There you go again, Donald. Maybe repeating these claims will make more and more people believe it after all."
+            "answer_feedback": "There you go again, Donald. Maybe repeating these claims will make more and more people believe them after all."
         }
     },
     {
@@ -16033,7 +16033,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 169,
             "candidate": 17,
-            "answer_feedback": "Chris Christie seemed like the natural running-mate for you for a plethora of reasons. The bombastic persona, the friendship you two have, the electability, and the doubling down on Northeast Republicanism. It’s perfect."
+            "answer_feedback": "Chris Christie seemed like the natural running mate for you for a plethora of reasons. The bombastic persona, the friendship you two have, the electability, and the doubling down on Northeast Republicanism. It’s perfect."
         }
     },
     {
@@ -16051,7 +16051,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 405,
             "candidate": 17,
-            "answer_feedback": "Overall, most Republicans just want to see Obama defeated and don’t really care about the personas of the two of you. As long as you present the right messaging, it’s a no harm, no foul situation."
+            "answer_feedback": "Overall, most Republicans just want to see Obama defeated and don’t really care about the personas of the two of you. As long as you present the right messaging, it’s a no-harm, no-foul situation."
         }
     },
     {
@@ -16087,7 +16087,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 1565,
             "candidate": 17,
-            "answer_feedback": "Abortion is simply an issue that you cannot diverge from the mainstream Republican. Evangelical groups should have known better than to back this unpredictable outsider."
+            "answer_feedback": "Abortion is simply an issue on which you cannot diverge from the mainstream Republican. Evangelical groups should have known better than to back this unpredictable outsider."
         }
     },
     {
@@ -16204,7 +16204,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 103,
             "candidate": 17,
-            "answer_feedback": "This is a huge change of heart coming from you, but is honestly welcoming to the pundits."
+            "answer_feedback": "This is a huge change of heart coming from you, but is honestly welcome to the pundits."
         }
     },
     {
@@ -16231,7 +16231,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 130,
             "candidate": 17,
-            "answer_feedback": "As expected, using NAFTA and immigration as the dog-whistles. The workers are listening, but do the average Americans care?"
+            "answer_feedback": "As expected, using NAFTA and immigration as the dog-whistles. The workers are listening, but do average Americans care?"
         }
     },
     {
@@ -16276,7 +16276,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 94,
             "candidate": 17,
-            "answer_feedback": "I’m sorry Donald, but you just can’t expect to say something like this and think you can win the election. The most fringy libertarians are the only people that would support such a proposal."
+            "answer_feedback": "I’m sorry, Donald, but you just can’t expect to say something like this and think you can win the election. The most fringy libertarians are the only people that would support such a proposal."
         }
     },
     {
@@ -16312,7 +16312,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 286,
             "candidate": 17,
-            "answer_feedback": "You hold a rally at Madison Square Garden with a crowd about the size of an average Knicks game. It goes rather well, but most don’t make much out of it since apparently Obama is going to win in New York bigly. Only if the Knicks were more relevant."
+            "answer_feedback": "You hold a rally at Madison Square Garden with a crowd about the size of an average Knicks game. It goes rather well, but most don’t make much out of it since apparently Obama is going to win in New York bigly. If only the Knicks were more relevant."
         }
     },
     {
@@ -16456,7 +16456,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21009,
             "candidate": 17,
-            "answer_feedback": "Biden and Palin were fairly even in the debates per the pundits, and they both had some breakout moments. Biden didn’t make any gaffes, but was able to trade attacks with Pence. Don’t expect anything to come out of it."
+            "answer_feedback": "Biden and Palin were fairly even in the debates per the pundits, and they both had some breakout moments. Biden didn’t make any gaffes, but was able to trade attacks with Palin. Don’t expect anything to come out of it."
         }
     },
     {
@@ -16636,7 +16636,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21029,
             "candidate": 17,
-            "answer_feedback": "You sure love your loyalty, Donald. If you want to have someone loyal to you but also loyal to the establishment, Newt Gingrich is your guy. People surely won’t remember how he operated in the 90s, because that was a generation ago."
+            "answer_feedback": "You sure love your loyalty, Donald. If you want to have someone loyal to you but also loyal to the establishment, Newt Gingrich is your guy. People surely won’t remember how he operated in the ’90s, because that was a generation ago."
         }
     },
     {
@@ -16708,7 +16708,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21037,
             "candidate": 17,
-            "answer_feedback": "I get you are running as a new kind of Republican, but insulting John McCain like that is a step too far. The flak you already have is being multiplied as this comment is being pushed on Obama ad waves and Republican inner-circles. Not good."
+            "answer_feedback": "I get you are running as a new kind of Republican, but insulting John McCain like that is a step too far. The flak you already have is being multiplied as this comment is being pushed on Obama ad waves and Republican inner circles. Not good."
         }
     },
     {
@@ -16861,7 +16861,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21054,
             "candidate": 17,
-            "answer_feedback": "Newt had the same task of seeking to defeat healthcare, yet was successful in the 90s. The current Republican Party wasn’t as successful, but there’s still a chance, and with that optimism and rallying cry, it might happen."
+            "answer_feedback": "Newt had the same task of seeking to defeat healthcare, yet was successful in the ’90s. The current Republican Party wasn’t as successful, but there’s still a chance, and with that optimism and rallying cry, it might happen."
         }
     },
     {
@@ -16924,7 +16924,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21061,
             "candidate": 17,
-            "answer_feedback": "The socialist attacks are part of why Cubans vote Republican in the first place. That on top of Rubio as your running-mate should definitely make a difference in the Cuban vote, but maybe not as much with other Hispanic groups."
+            "answer_feedback": "The socialist attacks are part of why Cubans vote Republican in the first place. That on top of Rubio as your running mate should definitely make a difference in the Cuban vote, but maybe not as much with other Hispanic groups."
         }
     },
     {
@@ -16933,7 +16933,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21062,
             "candidate": 17,
-            "answer_feedback": "Most Latinos that vote do play by the rules and have come in through the legal process, but this rhetoric is still quite inflammatory for Latinos, including your own running-mate. Just be careful, that’s all."
+            "answer_feedback": "Most Latinos that vote do play by the rules and have come in through the legal process, but this rhetoric is still quite inflammatory for Latinos, including your own running mate. Just be careful, that’s all."
         }
     }, 
     {
