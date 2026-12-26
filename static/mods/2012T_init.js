@@ -462,17 +462,18 @@ function applyTheme(theme) {
       .person_description_window, .election_description_window, .description_window_small { background-color: #f8f8f8 !important; color: #000000; }
       .campaign_trail_start_emphasis { background-color: ${theme.coloring_title} !important; color: #ffffff; }
       #state_info h3, #state_result h3, #overall_result h3 { background-color: ${theme.coloring_title} !important; color: #ffffff; }
-      .overlay_window h3, .inner_window_question h3 { background-color: ${theme.coloring_window} !important; color: #000000; }
+      .overlay_window h3, .inner_window_question h3 { background-color: ${theme.coloring_window} !important; color: #fff; }
       #overall_result_container, #state_result_container, #menu_container { background-color: #e5f7ff !important; color: #000000; }
       #campaign_sign {
         border-color: #c9c9c9;
         border-width: .01em;
         margin: 0 auto;
         background-position: center;
-        width: 100%;
-        height: 104px;
-        margin-left: -0.033em;
-        margin-right: -0.033em;
+      }
+      #candidate_pic {
+        height: 12.6em;
+        width: 10.4em;
+        object-fit: cover;
       }
       .inner_window_sign_display {
         margin: 0;
@@ -602,6 +603,11 @@ style.innerHTML = `
     scrollbar-width: none;
     border-bottom: 1px solid black;
 }        
+
+.person_image img {
+    object-fit: cover;
+    object-position: top;
+}
 `;
 
 document.head.appendChild(style);
