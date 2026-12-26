@@ -202,7 +202,7 @@ function mapCache(skip = false) {
   }
 
   const rr = A(2);
-  window.rFuncRes = rFunc(rr, 0);
+  window.rFuncRes = rFunc(rr, 0, consumeLatestFor(rr));
 
   const $mapContainer = $('#map_container');
   if ($mapContainer.length > 0 && $mapContainer.data('plugin-usmap')) {
@@ -897,7 +897,7 @@ const shining_menu = (polling) => {
   game_window.appendChild(inner_window_question);
 
   $('#shining_back').click(() => {
-    questionHTML(polling);
+    questionHTML();
   });
 
   $('#add_ad_spending').click(() => {
@@ -924,8 +924,6 @@ const shining_menu = (polling) => {
     }
 
     e.shining_data.balance -= adSpendingAmount * inflation_factor;
-
-    update_projection();
 
     $('#ad_spending_slider').val(0);
     $('#ad_spending_amount').val(0);
@@ -1340,7 +1338,7 @@ function questionHTML() {
     .on('click', (evt) => {
       evt.preventDefault();
       evt.stopImmediatePropagation();
-      openMap(A(2));
+      openMap();
     });
 
   if (Number(e.game_type_id) === RESERVED_GAME_TYPES.STSS) {
@@ -1348,7 +1346,8 @@ function questionHTML() {
       .off('click')
       .on('click', (evt) => {
         evt.preventDefault();
-        shining_menu(A(2));
+        evt.stopImmediatePropagation();
+        shining_menu();
       });
   }
 
@@ -1406,7 +1405,9 @@ function openMap(_e) {
     `.trim(),
     );
 
-    $('#map_container').usmap(rFunc(_e, 0));
+    const pollData = _e ?? A(2);
+    const latest = _e ? null : consumeLatestFor(pollData);
+    $('#map_container').usmap(rFunc(pollData, 0, latest));
   }
 }
 
@@ -1756,12 +1757,21 @@ function nextQuestion() {
     shining_cal(temp_polls);
   }
 
-  const t = A(2);
+  let currentPolls = null;
+  let currentLatest = null;
+  const getPolls = () => {
+    if (currentPolls === null) {
+      currentPolls = A(2);
+      currentLatest = consumeLatestFor(currentPolls);
+    }
+    return currentPolls;
+  };
 
   if (e.cyoa) {
+    const polls = getPolls();
     if (e.collect_results) {
-      const a = A(2);
-      e.current_results = [getLatestRes(a)[0], a];
+      currentLatest ??= getLatestRes(polls);
+      e.current_results = [currentLatest[0], polls];
     }
     cyoAdventure(e.questions_json[e.question_number]);
   }
@@ -1837,10 +1847,10 @@ function nextQuestion() {
         <p class="visit_text">
           <font size="2">Use this map to click on the next state you wish to visit. Choose wisely and focus your efforts where they will have the most impact.</font>
         </p>`);
-      const visitMap = rFunc(t, 1);
+      const visitMap = rFunc(getPolls(), 1, currentLatest);
       $('#map_container').usmap(visitMap);
-    } else questionHTML(t);
-  } else questionHTML(t);
+    } else questionHTML();
+  } else questionHTML();
   if ($('#importfile')[0].value != '') {
     importgame(e.dagakotowaru);
   }
@@ -2147,7 +2157,7 @@ function renderOptions(electionId, candId, runId) {
     })
     .map((ty) =>
       ((e.shining && ty.id === RESERVED_GAME_TYPES.STSS) || ty.id !== RESERVED_GAME_TYPES.STSS) &&
-      ty.active
+        ty.active
         ? `<option value="${ty.id}">${e.default_game_type === ty.id ? `Default (${ty.name})` : ty.name}</option>`
         : '',
     )
@@ -2252,15 +2262,15 @@ function renderOptions(electionId, candId, runId) {
     const tempFuncO = (e) => {
       if (e.collect_results) {
         const a = A(2);
-        e.current_results = [getLatestRes(a)[0], a];
+        const latest = consumeLatestFor(a) ?? getLatestRes(a);
+        e.current_results = [latest[0], a];
       }
       questionHTML();
     };
 
     if (!modded) {
       $('#game_window').load(aaa, () => {
-        const e = A(2);
-        questionHTML(e);
+        questionHTML();
       });
     } else if ($('#modSelect')[0].value !== 'other' || e.hotload || loadingFromModButton) {
       try {
@@ -2373,6 +2383,17 @@ function importgame(code) {
   e.final_state_results = campaigntrail.state_results;
   e.difficulty_level_multiplier = campaigntrail.difficulty_multiplier;
   electionNight();
+}
+
+let lastAResult = null;
+
+function consumeLatestFor(polls) {
+  if (lastAResult && lastAResult.polls === polls) {
+    const { latest } = lastAResult;
+    lastAResult = null;
+    return latest;
+  }
+  return null;
 }
 
 function getLatestRes(t) {
@@ -2583,7 +2604,7 @@ function setStatePollText(state, t) {
   `.trim();
 }
 
-function rFunc(t, i) {
+function rFunc(t, i, precomputedLatest = null) {
   // some flows store e.current_results as [getLatestRes(a)[0], a]. if passed here directly,
   // t[0] will not have a `result` field, causing errors, so we need to detect and fix that
   if (
@@ -2717,7 +2738,7 @@ function rFunc(t, i) {
   }
 
   // cache expensive aggregate once per map render
-  const latestRes = getLatestRes(t);
+  const latestRes = precomputedLatest ?? getLatestRes(t);
   const latestCandidates = latestRes[0];
   const evArray = latestCandidates.map((c) => c.evvs || 0);
   const cachedVV = latestCandidates
@@ -3029,7 +3050,7 @@ function overallResultsHtml() {
 
   const diff_mult_string =
     Number((starting_mult - encrypted).toFixed(2)) !==
-    Number(campaignTrail_temp.difficulty_level_multiplier.toFixed(2))
+      Number(campaignTrail_temp.difficulty_level_multiplier.toFixed(2))
       ? `${campaignTrail_temp.difficulty_level_multiplier.toFixed(1)}; <em>Cheated difficulty</em>`
       : campaignTrail_temp.difficulty_level_multiplier.toFixed(1);
 
@@ -3945,6 +3966,7 @@ function applyBoosts(ctx) {
  * @returns {StateResult[]} Array of results for each state
  */
 function A(t, matchup = e.matchup ?? getUniqueCands()) {
+  lastAResult = null;
   const gp = PROPS.PARAMS;
   const variance = gp.global_variance;
   const candidateIssueWeight = gp.candidate_issue_weight;
@@ -4254,6 +4276,7 @@ function A(t, matchup = e.matchup ?? getUniqueCands()) {
   if (t === 1) {
     try {
       const latest = getLatestRes(calcStatePolls);
+      lastAResult = { polls: calcStatePolls, latest };
       window.res = latest;
       [window.nn2] = window.res;
       window.nn3 = window.nn2.map((c) => c.evvs || 0);
@@ -4282,6 +4305,7 @@ function A(t, matchup = e.matchup ?? getUniqueCands()) {
 
     try {
       const latest = getLatestRes(out);
+      lastAResult = { polls: out, latest };
       window.res = latest;
       [window.nn2] = window.res;
       window.nn3 = window.nn2.map((c) => c.evvs || 0);
@@ -4392,10 +4416,10 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     '#running_mate_id_back': (event) => candSel(event),
     '#opponent_selection_id_back': (event) => vpSelect(event),
-    '#view_electoral_map': () => openMap(A(2)),
-    '#shining_menu_button': () => shining_menu(A(2)),
+    '#view_electoral_map': () => openMap(),
+    '#shining_menu_button': () => shining_menu(),
     '#answer_select_button': (event) => onAnswerSelectButtonClicked(event),
-    '#resume_questions_button': () => questionHTML(A(2)),
+    '#resume_questions_button': () => questionHTML(),
     '#AdvisorButton': (event) => {
       event.preventDefault();
 

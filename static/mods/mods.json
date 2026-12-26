@@ -3241,7 +3241,7 @@
   {
     "value": "2020 - A Billionaire A Revolutionary",
     "text": "A Billionaire, A Revolutionary",
-    "mode": "new",
+    "mode": "",
     "tags": "Althist",
     "awards": "",
     "awardimageurls": "",
@@ -3841,6 +3841,22 @@
     "text": "2024 Odessa Mayoral Election",
     "mode": "new",
     "tags": "State Historical",
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "2024 Fetterman",
+    "text": "Project Tiktok Rizz Party",
+    "mode": "new",
+    "tags": "Althist",
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "1816 - A War No More",
+    "text": "1816 - A War No More",
+    "mode": "new",
+    "tags": "Althist",
     "awards": "",
     "awardimageurls": ""
   },
