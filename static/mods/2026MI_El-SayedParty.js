@@ -182,7 +182,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 170020,
         "fields": {
-            "description": "Flashback: a couple of days after the primary, Haley Stevens did actually promptly endorse you. But the ice is cracking... she demands you denounce an ad that criticizes U.S. aid to Israel for high grocery prices, and ALSO an apology for rhetoric she deems offensive.' Ya 'ilahi... How do you approach this?"
+            "description": "Flashback: a couple of days after the primary, Haley Stevens did actually promptly endorse you. But the ice is cracking... she demands you denounce an ad that criticizes U.S. aid to Israel for high grocery prices, and ALSO an apology for rhetoric she deems offensive. Ya 'ilahi... How do you approach this?"
         }
     },
     {
@@ -238,7 +238,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15989,
         "fields": {
             "question": 15978,
-            "description": "C'mon dawg, I'm not going to spend the last week on a primary. The real fight is in the fall, so I am putting my time and money into general-election voters. Primary voters know me, and I trust them to see the bigger picture."
+            "description": "C'mon, dawg, I'm not going to spend the last week on a primary. The real fight is in the fall, so I am putting my time and money into general-election voters. Primary voters know me, and I trust them to see the bigger picture."
         }
     },
     {
@@ -294,7 +294,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16010,
         "fields": {
             "question": 16005,
-            "description": "The primary is over and I'm not going to relitigate it. I'm going to spend my time with independents and people who voted for Donald Trump back in 2024, because that's who decides this election. I'm confident our party will probably come along."
+            "description": "The primary is over, and I'm not going to relitigate it. I'm going to spend my time with independents and people who voted for Donald Trump back in 2024, because that's who decides this election. I'm confident our party will probably come along."
         }
     },
     {
@@ -342,7 +342,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16025,
         "fields": {
             "question": 16022,
-            "description": "I'll cut taxes for working families so people keep more of what they earn. We can pay for it by making the biggest corporations pay their fair share. Families shouldn't have to choose between groceries or the electric bill, c'mon now."
+            "description": "I'll cut taxes for working families so people keep more of what they earn. We can pay for it by making the biggest corporations pay their fair share. Families shouldn't have to choose between groceries and the electric bill, c'mon now."
         }
     },
     {
@@ -502,7 +502,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16070,
         "fields": {
             "question": 16067,
-            "description": "Health care is a right, period. I'll fight for Medicare for All and I won't water it down. Half-measures haven't worked for anyone, and I'm not going to pretend they will."
+            "description": "Health care is a right, period. I'll fight for Medicare for All, and I won't water it down. Half-measures haven't worked for anyone, and I'm not going to pretend they will."
         }
     },
     {
@@ -622,7 +622,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16104,
         "fields": {
             "question": 16103,
-            "description": "I believe U.S. military aid shouldn't go to governments that violate human rights, common sense, yeah? And I've said we should end military aid to Israel. Though... I also want Jewish and Arab Michiganders to know I'll protect them from hate. I won't hide my views, but I'll always listen."
+            "description": "I believe U.S. military aid shouldn't go to governments that violate human rights — common sense, yeah? And I've said we should end military aid to Israel. Though... I also want Jewish and Arab Michiganders to know I'll protect them from hate. I won't hide my views, but I'll always listen."
         }
     },
     {
@@ -718,7 +718,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16131,
         "fields": {
             "question": 16130,
-            "description": "Wellll, it's clear Michigan voters made their position, and I'll defend that freedom against any national ban. No politician should stand between a woman and her doctor, really."
+            "description": "Wellll, it's clear Michigan voters made their position clear, and I'll defend that freedom against any national ban. No politician should stand between a woman and her doctor, really."
         }
     },
     {
@@ -814,7 +814,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16158,
         "fields": {
             "question": 16157,
-            "description": "You know I'm showing up! Michiganders deserve to hear from candidates that actually wanna answer some questions, and I'll use the time to talk about costs and health care. If my opponent doesn't want to be there, that's his choice."
+            "description": "You know I'm showing up! Michiganders deserve to hear from candidates who actually wanna answer some questions, and I'll use the time to talk about costs and health care. If my opponent doesn't want to be there, that's his choice."
         }
     },
     {
@@ -870,7 +870,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16174,
         "fields": {
             "question": 16173,
-            "description": "To everyone who voted for Haley Stevens: c'mon, we want the same things, lower costs and a check on Donald Trump. I'll fight for you, and I'm asking for your vote. Let's work together to build a Michigan that works for everyone."
+            "description": "To everyone who voted for Haley Stevens: c'mon, we want the same things: lower costs and a check on Donald Trump. I'll fight for you, and I'm asking for your vote. Let's work together to build a Michigan that works for everyone."
         }
     },
     {
@@ -26096,7 +26096,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15993,
             "candidate": 8000,
-            "answer_feedback": "Alright! The whole Detroit Health Department stuff gives voters some experience to judge you on, especially given the fact that you actually HELPED families. Crazy, right? "
+            "answer_feedback": "Alright! The whole Detroit Health Department stuff gives voters some experience to judge you on, especially given the fact that you actually HELPED families. Crazy, right?"
         }
     },
     {
@@ -26114,7 +26114,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15998,
             "candidate": 8000,
-            "answer_feedback": "In times like this, it'll surely fire up the base but might alienate crossover voters, people who're lookin' for someone to reach across the aisle.  It might be crazy, but some people still have love for the Donald..."
+            "answer_feedback": "In times like this, it'll surely fire up the base but might alienate crossover voters, people who're lookin' for someone to reach across the aisle. It might be crazy, but some people still have love for the Donald..."
         }
     },
     {
@@ -26132,7 +26132,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16006,
             "candidate": 8000,
-            "answer_feedback": "This will definitely soothe the base where it matters most, Detroit and Oakland. These primaries were kinda rowdy, so it's important to repair this broken coalition.."
+            "answer_feedback": "This will definitely soothe the base where it matters most: Detroit and Oakland. These primaries were kinda rowdy, so it's important to repair this broken coalition..."
         }
     },
     {
@@ -26159,7 +26159,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16012,
             "candidate": 8000,
-            "answer_feedback": "I dunno, akhi..I'd be careful with this typa confidence. You think they'll just all get along without you putting in the work? Sorry Stevens supporters and other voters who weren't fully behind you in the primary may still need some convincing that there's a place for them in your campaign. It certainly won't happen on its own."
+            "answer_feedback": "I dunno, akhi... I'd be careful with this typa confidence. You think they'll just all get along without you putting in the work? Sore Stevens supporters and other voters who weren't fully behind you in the primary may still need some convincing that there's a place for them in your campaign. It certainly won't happen on its own."
         }
     },
     {
@@ -26186,7 +26186,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16020,
             "candidate": 8000,
-            "answer_feedback": "Their names will, obviously, attract lots of attention, but some might not be so enthusiastic about seeing national figures all over the campaign trail. The publicity is useful, but isn't necessarily translating into enthusiasm."
+            "answer_feedback": "Their names will, obviously, attract lots of attention, but some might not be so enthusiastic about seeing national figures all over the campaign trail. The publicity is useful but isn't necessarily translating into enthusiasm."
         }
     },
     {
@@ -26213,7 +26213,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16027,
             "candidate": 8000,
-            "answer_feedback": "Yep, Medicare for All! You had to tie it to this issue. But okay, it makes sense: $1,000 for an ambulance ride is... unique. The mother stares you for a little bit, but nods."
+            "answer_feedback": "Yep, Medicare for All! You had to tie it to this issue. But okay, it makes sense: $1,000 for an ambulance ride is... unique. The mother stares at you for a little bit, but nods."
         }
     },
     {
@@ -26231,7 +26231,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16032,
             "candidate": 8000,
-            "answer_feedback": "A strong consumer-protection message that will definitely open up ears in working communities. Insurance really shouldn't be crazy..like, $248 per month shouldn't be the norm!"
+            "answer_feedback": "A strong consumer-protection message that will definitely open up ears in working communities. Insurance really shouldn't be crazy... like, $248 per month shouldn't be the norm!"
         }
     },
     {
@@ -26240,7 +26240,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16034,
             "candidate": 8000,
-            "answer_feedback": "This market framing will give ol' Suburbia a more moderate, practical way to connect with your campaign. Just make sure you get that consumer-protection message along; workers need to know if you'll stand up to companies when the market ISN'T in their favor.."
+            "answer_feedback": "This market framing will give ol' Suburbia a more moderate, practical way to connect with your campaign. Just make sure you get that consumer-protection message along; workers need to know if you'll stand up to companies when the market ISN'T in their favor..."
         }
     },
     {
@@ -26249,7 +26249,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16036,
             "candidate": 8000,
-            "answer_feedback": "Yeah I get you're trying to show voters you know your place, but you should at least put some ideas on the table. Stronger consumer protection... federal oversight... don't just sit on the sidelines, akhi."
+            "answer_feedback": "Yeah, I get you're trying to show voters you know your place, but you should at least put some ideas on the table. Stronger consumer protection... federal oversight... don't just sit on the sidelines, akhi."
         }
     },
     {
@@ -26276,7 +26276,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16043,
             "candidate": 8000,
-            "answer_feedback": "China?? Nobody said anything about Beijing akhi..but I guess it could appeal across party lines with people who still want domestic industries protected. Though... this sudden shift may look like a distraction."
+            "answer_feedback": "China?? Nobody said anything about Beijing, akhi... but I guess it could appeal across party lines with people who still want domestic industries protected. Though... this sudden shift may look like a distraction."
         }
     },
     {
@@ -26285,7 +26285,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16045,
             "candidate": 8000,
-            "answer_feedback": "Nahh... dunno about this. You supporting tariffs like this? The very policies causing concern among voters? It could muddy your concern with Rogers too..If you want to take the open mind approach, be more specific."
+            "answer_feedback": "Nahh... dunno about this. You supporting tariffs like this? The very policies causing concern among voters? It could muddy your concern with Rogers too... If you want to take the open mind approach, be more specific."
         }
     },
     {
@@ -26294,7 +26294,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16047,
             "candidate": 8000,
-            "answer_feedback": "Ahhh, connecting tariffs to everyday prices, perfect. Bringing up Big Rogers' support of Trump too? Wowee! Make sure you talk about what'd you do though."
+            "answer_feedback": "Ahhh, connecting tariffs to everyday prices, perfect. Bringing up Big Rogers' support of Trump too? Wowee! Make sure you talk about what you'd do, though."
         }
     },
     {
@@ -26312,7 +26312,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16052,
             "candidate": 8000,
-            "answer_feedback": "Yeahh, pretty strong words for the company, and the guys at the gate appreciate that too. They'd still like to know if there's any hope of getting their jobs back though.."
+            "answer_feedback": "Yeahh, pretty strong words for the company, and the guys at the gate appreciate that too. They'd still like to know if there's any hope of getting their jobs back, though..."
         }
     },
     {
@@ -26321,7 +26321,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16054,
             "candidate": 8000,
-            "answer_feedback": "Yeahh, you're being painfully honest with these workers. And offering retraining and other jobs risks sounding like you're just telling them to move on! They wanna know if you'll fight for their jobs today, not promise opportunities down the road! They sigh and turn away... damn.."
+            "answer_feedback": "Yeahh, you're being painfully honest with these workers. And offering retraining and other jobs risks sounding like you're just telling them to move on! They wanna know if you'll fight for their jobs today, not promise opportunities down the road! They sigh and turn away... damn..."
         }
     },
     {
@@ -26330,7 +26330,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16055,
             "candidate": 8000,
-            "answer_feedback": "It's good you're not rushing to make solutions, but the answer is so cautious it risks getting lost in the noise in workers trying to look to someone to act! The people  need solutions now!"
+            "answer_feedback": "It's good you're not rushing to make solutions, but the answer is so cautious it risks getting lost in the noise for workers trying to look to someone to act! The people need solutions now!"
         }
     },
     {
@@ -26339,7 +26339,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16059,
             "candidate": 8000,
-            "answer_feedback": "This gives workers an actual picture of what an EV transition could actually mean beyond just changing the cars. Connecting industrial growth and labor protections, this is pretty concrete akhi!"
+            "answer_feedback": "This gives workers an actual picture of what an EV transition could actually mean beyond just changing the cars. Connecting industrial growth and labor protections, this is pretty concrete, akhi!"
         }
     },
     {
@@ -26348,7 +26348,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16061,
             "candidate": 8000,
-            "answer_feedback": "This appeals to some workers that are worried about being forced through a transition before the industry is ready, but slowing down mandates could annoy the greens! You could be a little clearer that you're not abandoning the EV investment.."
+            "answer_feedback": "This appeals to some workers who are worried about being forced through a transition before the industry is ready, but slowing down mandates could annoy the greens! You could be a little clearer that you're not abandoning the EV investment..."
         }
     },
     {
@@ -26366,7 +26366,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16065,
             "candidate": 8000,
-            "answer_feedback": "A good pro-worker message that actually uses the concept of tariffs? They could work, I guess! And yeahh.. nobody wants China all in here, so it could create room for bipartisanship."
+            "answer_feedback": "A good pro-worker message that actually uses the concept of tariffs? They could work, I guess! And yeahh... nobody wants China all in here, so it could create room for bipartisanship."
         }
     },
     {
@@ -26393,7 +26393,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16072,
             "candidate": 8000,
-            "answer_feedback": "Some of the more moderate Democrats are happy to hear this. The people who've been coming to your events since 2018 to hear you talk about universal healthcare are a little perplexed... where's our Medicare for All, papa? The nurse hesitantly nods.."
+            "answer_feedback": "Some of the more moderate Democrats are happy to hear this. The people who've been coming to your events since 2018 to hear you talk about universal healthcare are a little perplexed... where's our Medicare for All, papa? The nurse hesitantly nods..."
         }
     },
     {
@@ -26402,7 +26402,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16074,
             "candidate": 8000,
-            "answer_feedback": "Solid way to attack Rogers' own option. Would the people pick a limited prescription-drug program or an ultimate healthcare reform? Really, what even is a TrumpRx? The nurse nods, you seem you have gotten her approval."
+            "answer_feedback": "Solid way to attack Rogers' own option. Would the people pick a limited prescription-drug program or an ultimate healthcare reform? Really, what even is a TrumpRx? The nurse nods; you seem to have gotten her approval."
         }
     },
     {
@@ -26429,7 +26429,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16081,
             "candidate": 8000,
-            "answer_feedback": "A partisan answer that doesn't earn much goodwill. This could take attention away from the actual people and hospitals affected. You're better off just offering your own solutions than attacking.."
+            "answer_feedback": "A partisan answer that doesn't earn much goodwill. This could take attention away from the actual people and hospitals affected. You're better off just offering your own solutions than attacking..."
         }
     },
     {
@@ -26456,7 +26456,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16088,
             "candidate": 8000,
-            "answer_feedback": "Son?? Whatever happened to 'Money out of politics'?!?! There's others to do this, more door-knocking, more emails, why resort to this? You've changed, akhi..you really have.."
+            "answer_feedback": "Son?? Whatever happened to 'Money out of politics'?!?! There's others to do this, more door-knocking, more emails, why resort to this? You've changed, akhi... you really have..."
         }
     },
     {
@@ -26465,7 +26465,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16090,
             "candidate": 8000,
-            "answer_feedback": "Ah..okay, the Mamdani Method! Pretty efficient, but you still cede the airwaves... I like the Minecraft and TikToks, though!"
+            "answer_feedback": "Ah... okay, the Mamdani Method! Pretty efficient, but you still cede the airwaves... I like the Minecraft and TikToks, though!"
         }
     },
     {
@@ -26483,7 +26483,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16095,
             "candidate": 8000,
-            "answer_feedback": "Great shift to the pocketbooks, redirecting the conversation from your faith toward healthcare, affordability, the stuff people ACTUALLY should care about is a pro gamer move. Make it clear that attacks like this should be UNACCEPTABLE though."
+            "answer_feedback": "Great shift to the pocketbooks. Redirecting the conversation from your faith toward healthcare, affordability, the stuff people ACTUALLY should care about is a pro gamer move. Make it clear that attacks like this should be UNACCEPTABLE, though."
         }
     },
     {
@@ -26519,7 +26519,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16104,
             "candidate": 8000,
-            "answer_feedback": "You give a clear position on military aid to Israel, also recognizing that Jewish and Arab Michiganders deserve safety and respect. Let's hope Netanyahu doesn't get you for this..the server admins anger easy.."
+            "answer_feedback": "You give a clear position on military aid to Israel, also recognizing that Jewish and Arab Michiganders deserve safety and respect. Let's hope Netanyahu doesn't get you for this... the server admins anger easy..."
         }
     },
     {
@@ -26528,7 +26528,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16106,
             "candidate": 8000,
-            "answer_feedback": "Yeah, I see how it is... a careful approach is definitely for the best; most people walk this route anyway.  Just stay on the tightrope!"
+            "answer_feedback": "Yeah, I see how it is... a careful approach is definitely for the best; most people walk this route anyway. Just stay on the tightrope!"
         }
     },
     {
@@ -26537,7 +26537,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16108,
             "candidate": 8000,
-            "answer_feedback": "With an issue like this, maybe it'd actually be better to just stay on message, but you might be leaving something here to be discussed. Saying it's not why most folks are in the room can make em feel brushed aside..."
+            "answer_feedback": "With an issue like this, maybe it'd actually be better to just stay on message, but you might be leaving something here to be discussed. Saying it's not why most folks are in the room can make 'em feel brushed aside..."
         }
     },
     {
@@ -26555,7 +26555,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16113,
             "candidate": 8000,
-            "answer_feedback": "Wow! Super response! It's a pretty good exchange for you. Rogers wants to talk about the threat from Iran, but he's the one stuck defending a war while gas back home is approaching five dollars. He's left speechless.  You might be the only one 'winning' this election! Get it? ..."
+            "answer_feedback": "Wow! Super response! It's a pretty good exchange for you. Rogers wants to talk about the threat from Iran, but he's the one stuck defending a war while gas back home is approaching five dollars. He's left speechless. You might be the only one 'winning' this election! Get it? ..."
         }
     },
     {
@@ -26600,7 +26600,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16124,
             "candidate": 8000,
-            "answer_feedback": "Viewers are pretty divided: some appreciating your rejection of what they see as a short political fix, but others are disappointed that you're dismissing something that could offer immediate relief at the pump. Rogers quickly jumps in, accusing you of putting road budgets ahead of families struggling with rising costs. Maybe you needed a little more reassurance for drivers."
+            "answer_feedback": "Viewers are pretty divided: some appreciate your rejection of what they see as a short political fix, but others are disappointed that you're dismissing something that could offer immediate relief at the pump. Rogers quickly jumps in, accusing you of putting road budgets ahead of families struggling with rising costs. Maybe you needed a little more reassurance for drivers."
         }
     },
     {
@@ -26609,7 +26609,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16126,
             "candidate": 8000,
-            "answer_feedback": "A way to press household costs without cutting into road funding... neat.  Rogers challenges you to explain who would qualify for the rebate and how it would be funded, arguing that families need more than another promise from Washington. I guess the idea is clear; the implementation needs to be just as clear too."
+            "answer_feedback": "A way to press household costs without cutting into road funding... neat. Rogers challenges you to explain who would qualify for the rebate and how it would be funded, arguing that families need more than another promise from Washington. I guess the idea is clear; the implementation needs to be just as clear too."
         }
     },
     {
@@ -26636,7 +26636,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16133,
             "candidate": 8000,
-            "answer_feedback": "Aww..the hall responds with vary warm applause, some cooing at your soft words. Though, some reproductive-rights advocates would've appreciated a stronger emphasis on protecting access."
+            "answer_feedback": "Aww... the hall responds with very warm applause, some cooing at your soft words. Though, some reproductive-rights advocates would've appreciated a stronger emphasis on protecting access."
         }
     },
     {
@@ -26789,7 +26789,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16171,
             "candidate": 8000,
-            "answer_feedback": "Rogers attempts to get the last word, insisting that voters deserve answers rather than dismissal. Most actually are curious about why you didn't address it, invested in what you're hiding. I feel like a lot of people are searching on Google 'El-Sayed Muslim Brotherhood.' right now..."
+            "answer_feedback": "Rogers attempts to get the last word, insisting that voters deserve answers rather than dismissal. Most actually are curious about why you didn't address it, invested in what you're hiding. I feel like a lot of people are searching on Google 'El-Sayed Muslim Brotherhood' right now..."
         }
     },
     {
@@ -26798,7 +26798,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16174,
             "candidate": 8000,
-            "answer_feedback": "You make the direct appeal to Stevens's supporters, emphasizing your shared priorities. That's a clear invitation for them to join the campaign! Rogers challenges you to explain what separates your agenda from his, however, and the reference to Trump may not be enough for voters who want to hear more about policy. Give em' a reason to stay..."
+            "answer_feedback": "You make the direct appeal to Stevens' supporters, emphasizing your shared priorities. That's a clear invitation for them to join the campaign! Rogers challenges you to explain what separates your agenda from his, however, and the reference to Trump may not be enough for voters who want to hear more about policy. Give 'em a reason to stay..."
         }
     },
     {
@@ -26816,7 +26816,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16178,
             "candidate": 8000,
-            "answer_feedback": "You decline to take Rogers's invitation to revisit the primary and return to costs and healthcare. That keeps your message consistent, but it doesn't do much to reassure Stevens supporters who are still deciding whether they belong in your coalition. You don't have to answer every provocation, but a little more acknowledgment of their concerns could help..."
+            "answer_feedback": "You decline to take Rogers' invitation to revisit the primary and return to costs and healthcare. That keeps your message consistent, but it doesn't do much to reassure Stevens supporters who are still deciding whether they belong in your coalition. You don't have to answer every provocation, but a little more acknowledgment of their concerns could help..."
         }
     },
     {
@@ -26834,7 +26834,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16183,
             "candidate": 8000,
-            "answer_feedback": "You turn the wheel to drive home the golden goal, Medicare for All! It draws support from the working viewers, some still wonder how the heck you're gonna fund it!"
+            "answer_feedback": "You turn the wheel to drive home the golden goal, Medicare for All! It draws support from the working viewers; some still wonder how the heck you're gonna fund it!"
         }
     },
     {
@@ -26852,7 +26852,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16187,
             "candidate": 8000,
-            "answer_feedback": "An end with criticizing Rogers' record, offering voters a different direction. I'm sure the contrast is clear akhi, a final appeal usually benefits from giving voters something positive to charge with, not just someone to vote against. Positivity!"
+            "answer_feedback": "An end with criticizing Rogers' record, offering voters a different direction. I'm sure the contrast is clear, akhi; a final appeal usually benefits from giving voters something positive to charge with, not just someone to vote against. Positivity!"
         }
     },
     {
@@ -26870,7 +26870,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16192,
             "candidate": 8000,
-            "answer_feedback": "Your strongest soldiers appreciate the extra support, and turnout looks healthy in your strongholds. Northern Michigan, on the other hand, is untouched; it couldn't hurt just giving voters a reason to consider you. Will it matter on Tuesday though? Maybe not."
+            "answer_feedback": "Your strongest soldiers appreciate the extra support, and turnout looks healthy in your strongholds. Northern Michigan, on the other hand, is untouched; it couldn't hurt just giving voters a reason to consider you. Will it matter on Tuesday, though? Maybe not."
         }
     },
     {
@@ -26942,7 +26942,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16215,
             "candidate": 8000,
-            "answer_feedback": "It's a decent closing, but it may underuse the momentum you have. Give them something to think about when waiting in line—a little more urgency."
+            "answer_feedback": "It's a decent closing, but it may underuse the momentum you have. Give them something to think about when waiting in line — a little more urgency."
         }
     },
     {
@@ -26969,7 +26969,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16207,
             "candidate": 8000,
-            "answer_feedback": "Your campaign makes one last push in Macomb and Oakland, hoping to win over those who are still on the fence. Troy is filled to the brim with ads and mail! We'll see on Tuesday how that turns out.."
+            "answer_feedback": "Your campaign makes one last push in Macomb and Oakland, hoping to win over those who are still on the fence. Troy is filled to the brim with ads and mail! We'll see on Tuesday how that turns out..."
         }
     },
     {
@@ -27014,7 +27014,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 108003,
             "candidate": 8000,
-            "answer_feedback": "Erm... the township already tried saying no to the data center. The folks here were kinda hoping to get some help from Washington on that one.."
+            "answer_feedback": "Erm... the township already tried saying no to the data center. The folks here were kinda hoping to get some help from Washington on that one..."
         }
     },
     {
