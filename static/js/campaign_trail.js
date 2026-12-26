@@ -3056,7 +3056,9 @@ function overallResultsHtml() {
 
   const difficulty_string = `<div id='difficulty_mult'><br><b>Difficulty Multiplier:</b> ${diff_mult_string}</div><br>`;
 
-  const ignoreEVs = isDirectElection();
+  const ignoreEVs =
+  Number(e.game_type_id) === RESERVED_GAME_TYPES.POP ||
+  e.final_overall_results.every((f) => !f.electoral_votes);
 
   const r = e.final_overall_results
     .filter(Boolean)
@@ -3207,7 +3209,9 @@ function finalMapScreenHtml() {
   const candsArray = getSortedCands();
   const election = PROPS.ELECTIONS.get(String(e.election_id));
   const totalPopularVotes = e.final_overall_results.reduce((sum, f) => sum + f.popular_votes, 0);
-  const ignoreEVs = isDirectElection();
+  const ignoreEVs =
+  Number(e.game_type_id) === RESERVED_GAME_TYPES.POP ||
+  e.final_overall_results.every((f) => !f.electoral_votes);
   const candResultText = candsArray
     .map((f) => {
       const s = e.final_overall_results.find((g) => g.candidate === f.candidate);
