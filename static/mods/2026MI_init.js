@@ -5,7 +5,7 @@ campaignTrail_temp.election_json = [
         "fields": {
             "year": 2026,
             "display_year": "2026 MI Senate: A Pleasant Peninsula",
-            "summary": "<p>It's time for the 2026 Midterm Elections! Republicans have a 53-43 majority in the Senate, but it could all fall down with this predicted 'blue wave.' Where better to begin than Michigan?</p><ul><li>We fly to Detroit, where we have the former Health Director of Detroit, Abdul El-Sayed, for the Democrats running to catch a dream of Medicare-For-All.</li><li>For the Republicans, we have former congressman Mike Rogers. He has a lot to do, trying to become a Republican senator in Michigan since Spencer Abraham in 1994.</li></ul><p>The polls are open, votes are coming in, let's head in...</p>",
+            "summary": "<p>It's time for the 2026 Midterm Elections! Republicans have a 53-45 majority in the Senate, but it could all fall down with this predicted 'blue wave.' Where better to begin than Michigan?</p><ul><li>We fly to Detroit, where we have the former Health Director of Detroit, Abdul El-Sayed, for the Democrats, running to catch a dream of Medicare for All.</li><li>For the Republicans, we have former congressman Mike Rogers. He has a lot to do, trying to become the first Republican senator in Michigan since Spencer Abraham in 1994.</li></ul><p>The polls are open, votes are coming in — let's head in...</p>",
             "image_url": "https://file.garden/aNtjn2887DiA_8HP/rhehehh2a.jpg",
             "winning_electoral_vote_number": 42,
             "advisor_url": "https://wdet.org/wp-content/uploads/2026/04/AP26098040025936-1024x683.jpg",
@@ -29,6 +29,16 @@ campaignTrail_temp.temp_election_list = [
 RecReading = true;
  
 campaignTrail_temp.credits = "AkoBako91 with assistance from Bigglesuede";
+
+// necessary so that the right election files are loaded -SM
+setInterval(() => {
+    const electionSelect = document.getElementById("election_id");
+    if (electionSelect) {
+        if (electionSelect.value === "47") {
+            campaignTrail_temp.code2_id = "2026MI";
+        }
+    }
+}, 100);
  
 campaignTrail_temp.global_parameter_json = [
     {
@@ -66,7 +76,7 @@ campaignTrail_temp.candidate_json = [
             "party": "Democratic Party",
             "state": "Oakland",
             "priority": 1,
-            "description": "<p>Dr. Abdul El-Sayed is a physician, epidemiologist, and public health official, so you know he's passionate about his healthcare! Graduating with a bachelor's from the University of Michigan and a masters &amp; doctorate from Oxford, he's like the cousin your parents compare you to. He was the health director of Detroit, working in public health, and then resigned to run for Governor of Michigan. Though he fell short in the primaries, he wasn't done!</p><p>A Democrat from the progressive wing of the party, he's found quite a following amongst younger voters. Though some within his own party aren't so convinced that his politics will sell in a state like Michigan.</p><p>Now, in 2026, he runs for U.S. Senate to achieve the goal of being the first Muslim U.S. Senator, to bring Medicare for All!</p>",
+            "description": "<p>Dr. Abdul El-Sayed is a physician, epidemiologist, and public health official, so you know he's passionate about his healthcare! Graduating with a bachelor's from the University of Michigan and a master's &amp; doctorate from Oxford, he's like the cousin your parents compare you to. He was the health director of Detroit, working in public health, and then resigned to run for Governor of Michigan. Though he fell short in the primaries, he wasn't done!</p><p>A Democrat from the progressive wing of the party, he's found quite a following amongst younger voters, though some within his own party aren't so convinced that his politics will sell in a state like Michigan.</p><p>Now, in 2026, he runs for U.S. Senate to achieve the goal of being the first Muslim U.S. Senator — to bring Medicare for All!</p>",
             "color_hex": "#6d6ddf",
             "secondary_color_hex": null,
             "is_active": 1,
@@ -89,7 +99,7 @@ campaignTrail_temp.candidate_json = [
             "party": "Republican Party",
             "state": "Livingston",
             "priority": 1,
-            "description": "<p>Former army officer, former FBI agent, he's a military man! After he was done with his service, his attention went to politics. He went into the Michigan State Senate and even then became a U.S. representative for Michigan. During his time in Congress, Rogers was chair of the House Intelligence Committee, which fits his former FBI resume. He needed to reach the very top, though!</p><p>In 2024, he ran for Senate just like now but lost to Democratic nominee Elissa Slotkin. But he wasn't done!!! Now, he runs again and seems to stand unopposed in the primaries, ready to finish what he started two years ago. Let's go, Rogers.(WILLBEPLAYABLE)</p>",
+            "description": "<p>Former Army officer, former FBI agent, he's a military man! After he was done with his service, his attention went to politics. He went into the Michigan State Senate and then even became a U.S. representative for Michigan. During his time in Congress, Rogers was chair of the House Intelligence Committee, which fits his former FBI resume. He needed to reach the very top, though!</p><p>In 2024, he ran for Senate just like now but lost to Democratic nominee Elissa Slotkin. But he wasn't done!!! Now, he runs again and seems to stand unopposed in the primaries, ready to finish what he started two years ago. Let's go, Rogers. (WILLBEPLAYABLE)</p>",
             "color_hex": "#cc6161",
             "secondary_color_hex": null,
             "is_active": 1,
