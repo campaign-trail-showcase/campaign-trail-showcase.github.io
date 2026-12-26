@@ -9,6 +9,16 @@ campaignTrail_temp.temp_election_list = [
     }
 ];
 
+// necessary so that the right election files are loaded -SM
+setInterval(() => {
+    const electionSelect = document.getElementById("election_id");
+    if (electionSelect) {
+        if (electionSelect.value === "9") {
+            campaignTrail_temp.code2_id = "2008 Mudkip";
+        }
+    }
+}, 100);
+
 campaignTrail_temp.election_json = [
     {
         "model": "campaign_trail.election",
