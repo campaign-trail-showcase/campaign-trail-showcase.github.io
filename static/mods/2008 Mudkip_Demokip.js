@@ -34018,14 +34018,8 @@ campaignTrail_temp.multiple_endings = true;
                 }
             }
         }
-        function refreshFeedback(id,feedback){
-            let recorded=false
+        function refreshFeedback(){
             for(const f of e.answer_feedback_json){
-                if(!recorded&&Number(f.fields.answer)===id){
-                    f.fields.answer_feedback=feedback
-                    recorded=true
-                    continue
-                }
                 const result=current(rules[f.fields.answer])
                 if(result)f.fields.answer_feedback=result.feedback
             }
@@ -34052,7 +34046,7 @@ campaignTrail_temp.multiple_endings = true;
                 if(election?.fields)election.fields.has_visits=Number(response.campaignVisits==="on")
             }
             setPhoto?.(response.advisorPhoto)
-            refreshFeedback(id,r.feedback)
+            refreshFeedback()
             if(r.next===-1)e.question_number=e.questions_json.length-1
             else if(r.next){
                 const next=e.questions_json.findIndex(q=>q.pk===r.next)
