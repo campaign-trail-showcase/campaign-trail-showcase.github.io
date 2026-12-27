@@ -199,7 +199,6 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "ItsAstronomical",
       "Verbluffen",
       "astrohunch_o"
     ]
@@ -295,7 +294,6 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "ItsAstronomical",
       "Verbluffen",
       "astrohunch_o"
     ]
@@ -819,6 +817,7 @@
   {
     "value": "2000ROC",
     "text": "ROC 2000",
+    "aliases": ["2000 Taiwan", "2000 Republic of China"],
     "mode": "",
     "tags": "International",
     "awards": "",
@@ -865,6 +864,7 @@
   {
     "value": "2004 - W",
     "text": "𝚆.",
+    "aliases": ["W."],
     "mode": "",
     "tags": "Althist DBA_2024",
     "awards": "#1 2024 DBA for Best CYOA Implementation, #1 2024 DBA for Best Gameplay, #2 2024 DBA for Most Fun Candidate to Play, #2 2024 Gus Hall Award for Best Soundtrack, #1 DBA for Best Writing, #2 2024 Bache Award for Most Immersive Mod, #2 2024 DBA for Technical Innovation, #1 2024 DBA for Best Alternate History Mod, #2 2024 DBA for Best Endings, #1 2024 DBA for Mod of the Year",
@@ -882,6 +882,7 @@
   {
     "value": "2003CA",
     "text": "2003CA",
+    "aliases": ["2003 California Gubernatorial Recall"],
     "mode": "",
     "tags": "State",
     "awards": "",
@@ -1161,7 +1162,6 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "ItsAstronomical",
       "Tex",
       "astrohunch_o"
     ]
@@ -1216,7 +1216,6 @@
     "awardimageurls": "",
     "creators": [
       "CTA",
-      "ItsAstronomical",
       "astrohunch_o",
       "StockdaleForTCT"
     ]
@@ -1418,6 +1417,7 @@
   {
     "value": "2024ROC",
     "text": "ROC 2024",
+    "aliases": ["2024 Taiwan", "2024 Republic of China"],
     "mode": "",
     "tags": "International",
     "awards": "",
@@ -1437,6 +1437,7 @@
   {
     "value": "1996 - Mouths of the South",
     "text": "Mouths of the South",
+    "aliases": ["MOTS"],
     "mode": "",
     "tags": "DBA_2024 Althist",
     "awards": "#3 2024 DBA for Most Fun Candidate to Play",
@@ -1480,8 +1481,9 @@
   {
     "value": "2024a",
     "text": "2024 United Kingdom",
+    "aliases": ["2024 UK"],
     "mode": "",
-    "tags": "Historical International",
+    "tags": "Althist International",
     "awards": "",
     "awardimageurls": "",
     "creators": [
@@ -1886,7 +1888,6 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "ItsAstronomical",
       "astrohunch_o",
       "StockdaleForTCT"
     ]
@@ -2332,7 +2333,8 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "ItsAstronomical"
+      "ItsAstronomical",
+      "StockdaleForTCT"
     ]
   },
   {
@@ -2376,6 +2378,7 @@
   {
     "value": "1936 - March On Washington",
     "text": "1936: March on Washington",
+    "aliases": ["1936 MOW"],
     "mode": "",
     "tags": "Althist DBA_2025",
     "awards": "#2 2025 DBA for Best Alternate History Mod",
@@ -2407,6 +2410,7 @@
   {
     "value": "2024",
     "text": "The 2024 Presidential Election",
+    "aliases": ["Divided States of America", "DSA"],
     "mode": "",
     "tags": "Historical DBA_2025",
     "awards": "#1 2025 DBA for Modder of the Year (ItAstronomical), #2 2025 DBA for Coder of the Year (ItsAstronomical), #3 2025 DBA for Writer of the Year (ItsAstronomical), #2 2025 DBA for Best Lowtech Mod (Classic Mode), #3 2025 DBA for Most Challenging Mod, #3 2025 DBA for Best Endings, #2 2025 DBA for Best Historical Mod",
@@ -2419,6 +2423,7 @@
   {
     "value": "1969-1972",
     "text": "Things That Never Were",
+    "aliases": ["TTNW"],
     "mode": "new",
     "tags": "Althist DBA_2025",
     "awards": "#2 2025 DBA Writer of the Year (QuoProQuid), #3 2025 DBA Coder of the Year (Mangolith), #1 2025 DBA for Most Fun Candidate to Play (Rogers Morton), #1 2025 Bache Award for Most Immersive Mod, #2 2025 DBA for Technical Innovation, #1 2025 DBA for Best CYOA Implementation, #1 2025 DBA for Best Gameplay, #1 2025 DBA for Best Writing, #1 2025 DBA for Mod of the Year",
@@ -2438,6 +2443,7 @@
   {
     "value": "1968 - All The Way",
     "text": "All The Way",
+    "aliases": ["ATW"],
     "mode": "",
     "tags": "Althist DBA_2025",
     "awards": "#1 2025 DBA for Writer of the Year (Thatchmaster), #3 2025 DBA for Modder of the Year (Thatchmaster), #2 2025 DBA for Most Fun Candidate to Play (Lyndon Johnson), #2 2025 DBA for Best CYOA Implementation, #3 2025 DBA for Best Gameplay, #1 2025 DBA for Best Endings, #1 2025 Gus Hall Award for Best Soundtrack, #1 2025 DBA for Best Visual Theme, #2 2025 DBA for Mod of the Year",
@@ -2465,7 +2471,6 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "ItsAstronomical",
       "astrohunch_o"
     ]
   },
@@ -2933,6 +2938,7 @@
   {
     "value": "1976_GoodForMe",
     "text": "1976: Good For Me",
+    "aliases": ["GFM"],
     "mode": "",
     "tags": "Althist DBA_2025",
     "awards": "#2 2025 DBA for Best Debut Mod",
@@ -3043,6 +3049,7 @@
   {
     "value": "2000 ROC Redux",
     "text": "ROC 2000 Redux",
+    "aliases": ["2000 Taiwan", "2000 Republic of China"],
     "mode": "",
     "tags": "International DBA_2025",
     "awards": "#3 2025 DBA for Technical Innovation, #3 2025 DBA for Best Visual Theme, #2 2025 DBA for Best International Mod",
@@ -3237,6 +3244,7 @@
   {
     "value": "2020 - A Billionaire A Revolutionary",
     "text": "A Billionaire, A Revolutionary",
+    "aliases": ["ABAR"],
     "mode": "new",
     "tags": "Althist",
     "awards": "",
@@ -3253,7 +3261,6 @@
     "awards": "",
     "awardimageurls": "",
     "creators": [
-      "ItsAstronomical",
       "astrohunch_o",
       "StockdaleForTCT",
       "TedThing"
@@ -3496,6 +3503,7 @@
   {
     "value": "ROC 2020",
     "text": "ROC 2020",
+    "aliases": ["2020 Taiwan", "2020 Republic of China"],
     "mode": "",
     "tags": "International",
     "awards": "",
@@ -3842,11 +3850,13 @@
   },
   {
     "value": "2024 Fetterman",
-    "text": "Project Tiktok Rizz Party",
+    "text": "2024 Fetterman",
+    "aliases": ["Project TikTok Rizz Party"],
     "mode": "new",
     "tags": "Althist",
     "awards": "",
-    "awardimageurls": ""
+    "awardimageurls": "",
+    "creators": [ "ItsAstronomical", "StockdaleForTCT"]
   },
   {
     "value": "1816 - A War No More",

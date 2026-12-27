@@ -124,6 +124,23 @@ e.numberFormat = 'en-US';
 
 e.winDescriptor = 'to win';
 
+// Additional Configuration Options
+e.visit_increase = 0.005; // Allows you to change the strength of your visits
+e.visits_frequency = 2; // Determines how often visits appear
+e.seatName = "Electoral Votes"; // Allows you to change "Electoral Votes" to better fit a mod's premise (Seats, Delegates, etc.)
+
+function getSeatName(fallback) { // this is to prevent certain strings from being formatted weirdly 
+  if (e.seatName == null) return fallback;
+  return String(e.seatName).replace(/[&<>"']/g, (character) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  })[character]);
+}
+
+
 e.code2Loaded = false;
 e.oldColors = false;
 
@@ -185,6 +202,10 @@ function openTab(evt, tabName) {
 
 const AdvisorFeedbackArr = [1, 0];
 
+function isVisitQuestion(questionNumber) {
+  return questionNumber % e.visits_frequency === 0;
+}
+
 function mapCache(skip = false) {
   // preloads poll map
   if (!skip) {
@@ -193,7 +214,7 @@ function mapCache(skip = false) {
     }
     const election = PROPS.ELECTIONS.get(String(e.election_id));
     if (
-      ((e.question_number - 1) % 2 !== 0 && election.has_visits) ||
+      (isVisitQuestion(e.question_number) && election.has_visits) ||
       e.question_number === Number(PROPS.PARAMS.question_count) ||
       (e.primary_code && e.primary_code.some((f) => f.breakQ === e.question_number))
     ) {
@@ -213,6 +234,7 @@ function mapCache(skip = false) {
       '<div id="map_container"></div>            <div id="menu_container">                <div id="overall_result_container">                    <div id="overall_result">                        <h3>ESTIMATED SUPPORT</h3>                        <p>Click on a state to view more info.</p>                    </div>                </div>                <div id="state_result_container">                    <div id="state_info">                        <h3>STATE SUMMARY</h3>                        <p>Click/hover on a state to view more info.</p>                        <p>Precise results will be available on election night.</p>                    </div>                </div>            </div>',
     );
     $('#map_container').usmap(window.rFuncRes);
+    window.MapLayers.setupMap();
   }
 
   if ($('#main_content_area')[0]) {
@@ -457,6 +479,12 @@ let starting_mult = 0;
 const encrypted = Math.round(Math.random() * 100);
 const t = '';
 let nnn = '';
+let estimateView = 'state';
+let refreshLayerEstimates = null;
+
+document.addEventListener('maplayerchange', () => {
+  if (refreshLayerEstimates) refreshLayerEstimates();
+});
 
 function switchPV() {
   // switchingEst, rrr, _, pvswitcher
@@ -464,9 +492,11 @@ function switchPV() {
   if (window.swE.innerHTML === rrr) {
     window.swE.innerHTML = slrr;
     window.pvswitcher.innerText = 'PV Estimate';
+    estimateView = 'state';
   } else {
     window.swE.innerHTML = rrr;
     window.pvswitcher.innerText = 'Switch to State Estimate';
+    estimateView = 'pv';
   }
   const evEst = document.getElementById('ev_est');
   if (evEst) evEst.style.display = '';
@@ -477,6 +507,7 @@ function evest() {
   if (evEst) evEst.style.display = 'none';
   window.swE = document.getElementById('switchingEst');
   window.swE.innerHTML = nnn;
+  estimateView = 'seats';
 }
 
 function copyObj(mainObject) {
@@ -1107,7 +1138,10 @@ const shining_cal = (polling) => {
   );
 
   // opponent visit logic
-  if ((e.question_number + 1) % 2 === 0 && PROPS.ELECTIONS.get(String(e.election_id)).has_visits) {
+  if (
+    isVisitQuestion(e.question_number + 1) &&
+    PROPS.ELECTIONS.get(String(e.election_id)).has_visits
+  ) {
     const active_opps = e.opponents_list.filter(
       (f) => PROPS.CANDIDATES.get(String(f)).is_active === 1,
     );
@@ -1408,6 +1442,7 @@ function openMap(_e) {
     const pollData = _e ?? A(2);
     const latest = _e ? null : consumeLatestFor(pollData);
     $('#map_container').usmap(rFunc(pollData, 0, latest));
+    window.MapLayers.setupMap();
   }
 }
 
@@ -1484,6 +1519,7 @@ function updateUsMapStyles(config) {
   if (!plugin) {
     if ($map.length) {
       $map.usmap(config);
+      window.MapLayers.setupMap();
     }
     return;
   }
@@ -1614,7 +1650,7 @@ function electionNight(type = 'general', timestep = 10, states = []) {
       <div id="menu_container">
         <div id="overall_result_container">
           <div id="overall_result">
-            <h3>${isGeneral ? 'ELECTORAL VOTES' : 'DELEGATES'}</h3>
+            <h3>${getSeatName(isGeneral ? 'ELECTORAL VOTES' : 'DELEGATES')}</h3>
             <ul>${i}</ul>
             <p>
               0% complete
@@ -1679,6 +1715,7 @@ function electionNight(type = 'general', timestep = 10, states = []) {
     }
   };
   $('#map_container').usmap(lTemp);
+  window.MapLayers.setupMap(0);
   $('#final_result_button').click(finalResListener);
 
   e.final_overall_results = e.final_state_results[0].result.map((f) => ({
@@ -1727,6 +1764,7 @@ function electionNight(type = 'general', timestep = 10, states = []) {
         updateUsMapStyles(p);
 
         $('#overall_result > ul').html(candList);
+        window.MapLayers.updateMapSummary(time);
         $('#overall_result > p').html(`${h}% complete ${evsToWin}`);
 
         if (isGeneral && prevMax < winningEV && currentMax >= winningEV) {
@@ -1742,6 +1780,7 @@ function electionNight(type = 'general', timestep = 10, states = []) {
         } else if (time >= 480 || calledStates >= activeStates.length) {
           h = 100;
           $('#overall_result > ul').html(candList);
+          window.MapLayers.updateMapSummary(time);
           $('#overall_result > p').html(`${h}% complete ${evsToWin}`);
         } else window.results_timeout = setTimeout(() => loop(time + step, step), 2e3);
       })(0, timestep);
@@ -1821,7 +1860,7 @@ function nextQuestion() {
       handleFinalResults(500);
       m();
     }
-  } else if (e.question_number % 2 === 0) {
+  } else if (isVisitQuestion(e.question_number)) {
     const election = PROPS.ELECTIONS.get(String(e.election_id));
     if (election.has_visits) {
       $('#game_window').html(`
@@ -1849,6 +1888,7 @@ function nextQuestion() {
         </p>`);
       const visitMap = rFunc(getPolls(), 1, currentLatest);
       $('#map_container').usmap(visitMap);
+      window.MapLayers.setupMap();
     } else questionHTML();
   } else questionHTML();
   if ($('#importfile')[0].value != '') {
@@ -2396,7 +2436,7 @@ function consumeLatestFor(polls) {
   return null;
 }
 
-function getLatestRes(t) {
+function getLatestRes(t, layerSeats = null) {
   // a map of all state data, keyed by state PK
   const stateDataMap = new Map(e.states_json.map((s) => [s.pk, s.fields]));
 
@@ -2404,6 +2444,14 @@ function getLatestRes(t) {
   const activeCandidates = e.candidate_json.filter((candidate) =>
     (e.matchup ?? getUniqueCands()).includes(candidate.pk),
   );
+  if (layerSeats !== null) {
+    const included = new Set(activeCandidates.map((candidate) => String(candidate.pk)));
+    for (const id of Object.keys(layerSeats)) {
+      if (included.has(id)) continue;
+      const candidate = e.candidate_json.find((item) => String(item.pk) === id);
+      activeCandidates.push(candidate || { pk: Number(id), fields: { last_name: `Candidate ${id}` } });
+    }
+  }
 
   const candidateTotals = new Map();
   activeCandidates.forEach((cand) => {
@@ -2452,17 +2500,20 @@ function getLatestRes(t) {
 
   const finalCandidates = activeCandidates.map((candidate) => {
     const totals = candidateTotals.get(candidate.pk) || { popvs: 0, evvs: 0 };
-    candidate.popvs = totals.popvs;
-    candidate.evvs = totals.evvs + (e.extraEVs[candidate.pk] ?? 0);
-    candidate.pvp = total_v > 0 ? totals.popvs / total_v : 0;
-    return candidate;
+    const result = layerSeats === null ? candidate : { ...candidate };
+    result.popvs = totals.popvs;
+    result.evvs = totals.evvs + ((layerSeats === null ? e.extraEVs : layerSeats)[candidate.pk] ?? 0);
+    result.pvp = total_v > 0 ? totals.popvs / total_v : 0;
+    return result;
   });
 
   // sort the final list by popular vote percentage, descending
   const sortedCandidates = finalCandidates.sort((a, b) => b.pvp - a.pvp);
 
-  window.nn2 = sortedCandidates;
-  window.nn3 = sortedCandidates.map((c) => c.evvs || 0);
+  if (layerSeats === null) {
+    window.nn2 = sortedCandidates;
+    window.nn3 = sortedCandidates.map((c) => c.evvs || 0);
+  }
 
   return [sortedCandidates, answerEffects];
 }
@@ -2505,15 +2556,21 @@ function setStatePollText(state, t) {
 
   const _ = formattedResults.join('');
   slrr = _;
+  estimateView = 'state';
 
   const ignoreEVs = isDirectElection();
+  const seatEstimate = e.seatName == null
+    ? (!doPrimaryMode && !e.primary ? 'Electoral Vote Estimate' : 'Current Delegate Count')
+    : (!doPrimaryMode && !e.primary
+      ? `${getSeatName('')} Estimate`
+      : `Current ${getSeatName('')} Count`);
 
   // $("#overall_result").html(c);
   document.getElementById('overall_result').innerHTML = `
     <h3>${(!doPrimaryMode && !e.primary) || (e.primary && !doPrimaryMode) ? 'ESTIMATED SUPPORT' : 'PRIMARY/CAUCUS RESULT'}</h3>
     <ul id='switchingEst'>${_}</ul>
     <button id='pvswitcher' onclick='switchPV()'>PV Estimate</button>
-    ${!ignoreEVs ? `<button onclick='evest()' id='ev_est'>${!doPrimaryMode && !e.primary ? 'Electoral Vote Estimate' : 'Current Delegate Count'}</button>` : ''}
+    ${!ignoreEVs ? `<button onclick='evest()' id='ev_est'>${seatEstimate}</button>` : ''}
   `;
   let u = '';
   const globalParam = PROPS.PARAMS;
@@ -2599,7 +2656,7 @@ function setStatePollText(state, t) {
     <h3>STATE SUMMARY</h3>
     <p>${state.fields.name}</p>
     <ul>${u}</ul>
-    ${!state.fields.electoral_votes || isDirectElection() ? '' : `<p>${e.primary ? 'Delegates:' : 'Electoral Votes:'} ${formatNumbers(state.fields.electoral_votes)}</p>`}
+    ${!state.fields.electoral_votes || isDirectElection() ? '' : `<p>${getSeatName(e.primary ? 'Delegates' : 'Electoral Votes')}: ${formatNumbers(state.fields.electoral_votes)}</p>`}
     <p>${e.primary ? onQText : `Popular Votes: ${formatNumbers(state.fields.popular_votes)}`}</p>
   `.trim();
 }
@@ -2755,6 +2812,48 @@ function rFunc(t, i, precomputedLatest = null) {
   }, '');
 
   let lastHoveredStateName = null;
+  const layerEstimates = new Map();
+
+  function updateEstimateText() {
+    const layer = window.MapLayers.filterMapResults(t);
+    if (!layer) {
+      rrr = cachedVV;
+      nnn = cachedNNN;
+      return;
+    }
+
+    if (!layerEstimates.has(layer.id)) {
+      const primaryStates = e.primary_states
+        ? new Map(JSON.parse(e.primary_states).map((state) => [state.state, state.result]))
+        : new Map();
+      const results = layer.results.map((state) => primaryStates.has(state.state)
+        ? { ...state, result: primaryStates.get(state.state) }
+        : state);
+      const candidates = getLatestRes(results, layer.existingSeats)[0];
+      layerEstimates.set(layer.id, {
+        pv: candidates.map((candidate) =>
+          candidate.popvs === 0 && candidate.evvs === 0
+            ? ''
+            : `<b>${candidate.fields.last_name}</b> - ${(candidate.pvp * 100).toFixed(1)}%<br>`,
+        ).join(''),
+        seats: candidates.filter((candidate) => candidate.evvs > 0).map((candidate) =>
+          `<b>${candidate.fields.last_name}</b> - ${candidate.evvs}<br>`,
+        ).join(''),
+      });
+    }
+    const estimates = layerEstimates.get(layer.id);
+    rrr = estimates.pv;
+    nnn = estimates.seats;
+  }
+
+  refreshLayerEstimates = () => {
+    lastHoveredStateName = null;
+    const estimate = document.getElementById('switchingEst');
+    if (!estimate) return;
+    updateEstimateText();
+    if (estimateView === 'pv') estimate.innerHTML = rrr;
+    else if (estimateView === 'seats') estimate.innerHTML = nnn;
+  };
 
   // hover/click handler
   const hoverHandler = (_evt, data) => {
@@ -2763,8 +2862,7 @@ function rFunc(t, i, precomputedLatest = null) {
 
     window.nn2 = latestCandidates;
     window.nn3 = evArray;
-    rrr = cachedVV;
-    nnn = cachedNNN;
+    updateEstimateText();
     window.evestt = 0;
 
     const stObj = abbrToState.get(data.name);
@@ -2902,7 +3000,7 @@ function mapResultColor(time) {
           `;
         })
         .join('');
-      const evField = e.primary ? 'Delegates:' : 'Electoral Votes:';
+      const evField = `${getSeatName(e.primary ? 'Delegates' : 'Electoral Votes')}:`;
       const stateHasEVs = stateObj.fields.electoral_votes > 0;
       const returnStr = `
         <h3>STATE RESULTS</h3>
@@ -3109,7 +3207,7 @@ function overallResultsHtml() {
             <br>
             <tr>
               <th>Candidate</th>
-              ${ignoreEVs ? '' : `<th>${e.primary ? 'Delegates' : 'Electoral Votes'}</th>`}
+              ${ignoreEVs ? '' : `<th>${getSeatName(e.primary ? 'Delegates' : 'Electoral Votes')}</th>`}
               <th>Popular Votes</th>
               <th>Popular Vote %</th>
             </tr>
@@ -3129,6 +3227,7 @@ function overallResultsHtml() {
   `.trim();
 
   $('#game_window').html(u);
+  window.MapLayers.renderResults('#overall_vote_statistics > table.final_results_table');
   const $prev = $('#difficulty_mult');
 
   /* vvvv = setInterval(() => {
@@ -3235,7 +3334,7 @@ function finalMapScreenHtml() {
       <div id="menu_container">
         <div id="overall_result_container">
           <div id="overall_result">
-            <h3>${e.primary ? 'DELEGATES' : 'ELECTORAL VOTES'}</h3>
+            <h3>${getSeatName(e.primary ? 'DELEGATES' : 'ELECTORAL VOTES')}</h3>
             <ul>${candResultText}</ul>
             ${ignoreEVs ? '' : `<p>${formatNumbers(election.winning_electoral_vote_number)} ${e.winDescriptor}</p>`}
           </div>
@@ -3259,6 +3358,7 @@ function finalMapScreenHtml() {
   `.trim();
   $('#game_window').html(resHtml);
   $('#map_container').usmap(coloredResults);
+  window.MapLayers.setupMap(Infinity);
 }
 
 const k = (e) => e.map((f) => `<option value="${f.state}">${f.name}</option>`).join('');
@@ -3365,7 +3465,7 @@ function stateResultsHtml() {
               <p>View states by:
                 <select id="sort_tab">
                   <option value="1">Alphabetical</option>
-                  <option value="2">Most Electoral Votes</option>
+                  <option value="2">Most ${getSeatName('Electoral Votes')}</option>
                   <option value="3">Closest States</option>
                   ${m}
                   ${g}
@@ -3410,6 +3510,7 @@ function stateResultsHtml() {
       optionsHtml = o[candIdx]?.values ? k(o[candIdx].values) : '';
     }
     $stateTab.html(optionsHtml);
+    window.MapLayers.filterStateResults();
     const selected = $stateTab.val();
     const n = selected ? T(selected) : '<p>No state selected.</p>';
     $('#state_result_data_summary').html(n);
@@ -3419,6 +3520,7 @@ function stateResultsHtml() {
     const e = val ? T(val) : '<p>No state selected.</p>';
     $('#state_result_data_summary').html(e);
   });
+  window.MapLayers.setupStateResults();
 }
 
 function overallDetailsHtml() {
@@ -3539,7 +3641,7 @@ function overallDetailsHtml() {
             <tbody>
               <tr>
                 <th>Candidate</th>
-                ${noElectoralVotes ? '' : `<th>Electoral Votes</th>`}
+                ${noElectoralVotes ? '' : `<th>${getSeatName('Electoral Votes')}</th>`}
                 <th>Popular Votes</th>
                 <th>Popular Vote %</th>
               </tr>
@@ -3554,7 +3656,7 @@ function overallDetailsHtml() {
             <tbody>
               <tr>
                 <th>Candidate</th>
-                ${allHistResZero ? '' : `<th>Electoral Votes</th>`}
+                ${allHistResZero ? '' : `<th>${getSeatName('Electoral Votes')}</th>`}
                 <th>Popular Votes</th>
                 <th>Popular Vote %</th>
               </tr>
@@ -3582,6 +3684,7 @@ function overallDetailsHtml() {
       </div>
     </div>
   `.trim();
+  window.MapLayers.renderResults('#overall_details_container #overall_election_details table');
 }
 
 function furtherReadingHtml() {
@@ -3706,7 +3809,7 @@ function T(t) {
             <th>Candidate</th>
             <th>Popular Votes</th>
             <th>Popular Vote %</th>
-            ${noElectoralVotes ? '' : `<th>Electoral Votes</th>`}
+            ${noElectoralVotes ? '' : `<th>${getSeatName('Electoral Votes')}</th>`}
           </tr>
           ${rows}
         </table>
@@ -3954,7 +4057,7 @@ function applyBoosts(ctx) {
         }
         const visits = visitCountByState.get(state) || 0;
         if (visits > 0) {
-          boost += visits * 0.005 * Math.max(0.1, mult.state_multiplier) * shiningVisitMult;
+          boost += visits * e.visit_increase * Math.max(0.1, mult.state_multiplier) * shiningVisitMult;
         }
       }
 
@@ -4464,6 +4567,7 @@ document.addEventListener('DOMContentLoaded', () => {
           }
         }
         $('#map_container').usmap(mapOptions);
+        window.MapLayers.setupMap();
       }
     },
     '#overall_results_button': () => overallResultsHtml(),

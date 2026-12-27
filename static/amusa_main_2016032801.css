@@ -1174,7 +1174,7 @@ input.game_answers {
 	float: left;
 	margin-top: 1em;
 	margin-left: 1em;
-	background-color: #BFE6FF
+	/* background-color: #BFE6FF */
 }
 
 #menu_container_poll {
@@ -1183,13 +1183,13 @@ input.game_answers {
 	float: left;
 	margin-top: 1em;
 	margin-left: 1em;
-	background-color: #BFE6FF
+	/* background-color: #BFE6FF */
 }
 
 #overall_result_container {
 	height: 50%;
 	width: 100%;
-	background-color: #BFE6FF
+	/* background-color: #BFE6FF */
 }
 
 #overall_result {
@@ -1226,7 +1226,7 @@ input.game_answers {
 #state_result_container {
 	height: 50%;
 	width: 100%;
-	background-color: #BFE6FF
+	/* background-color: #BFE6FF */
 }
 
 #state_result {

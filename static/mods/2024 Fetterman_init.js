@@ -11,9 +11,9 @@ campaignTrail_temp.election_json = [
             "advisor_url": "https://itsastronomical.com/assets/fetty/fettermanfeedback.png",
             "recommended_reading": "<h1>Fetterman 2024</h1><p><a href=https://play.hbomax.com/movie/b22d075e-d037-4c61-9b03-2e406f293b0e>Superman (2025)</a> - HBO Max</p>",
             "has_visits": 1,
-            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg",
-            "site_description": "<p><b>PROJECT TIKTOK RIZZ PARTY</b></p><h5>A mod by ItsAstronomical</h5><p>This software is best played on a Personal Computer.</p><p>We hope you have fun.</p>",
-            "site_image": "https://itsastronomical.com/assets/fetty/labubuintro.png"
+            /* "site_description": "<p><b>PROJECT TIKTOK RIZZ PARTY</b></p><h5>A mod by ItsAstronomical</h5><p>This software is best played on a Personal Computer.</p><p>We hope you have fun.</p>",
+            "site_image": "https://itsastronomical.com/assets/fetty/labubuintro.png", */
+            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg"
 
         }
     }
@@ -325,8 +325,8 @@ campaignTrail_temp.achievements = {
 
 campaignTrail_temp.modBoxTheme = {
      "header_color": "#000000",
-     "header_image_url": "https://itsastronomical.com/assets/fetty/labububox.png",
-     /*"header_image_url": "https://itsastronomical.com/assets/fetty/fettermanbox.png",*/
+     /*"header_image_url": "https://itsastronomical.com/assets/fetty/labububox.png",*/
+     "header_image_url": "https://itsastronomical.com/assets/fetty/fettermanbox.png",
      "header_text_color": "#ffffff",
      "description_text_color": "#ffffff",
      "description_background_color": "#141414",
@@ -768,19 +768,19 @@ HistHexcolour=["#007f24","#0055d4","#233142","#b42b3f"];
   
   const prevButton = document.createElement("img");
   prevButton.id = "prevButton";
-  prevButton.src = "https://i.imgur.com/imIqTEA.png";
+  prevButton.src = "https://itsastronomical.com/assets/2024/imgur/imIqTEA.png";
   prevButton.alt = "Previous";
   controls.appendChild(prevButton);
   
   const playPauseButton = document.createElement("img");
   playPauseButton.id = "playPauseButton";
-  playPauseButton.src = "https://i.imgur.com/oQbfTxw.png"; // Set the default play image
+  playPauseButton.src = "https://itsastronomical.com/assets/2024/imgur/oQbfTxw.png"; // Set the default play image
   playPauseButton.alt = "Play/Pause";
   controls.appendChild(playPauseButton);
   
   const nextButton = document.createElement("img");
   nextButton.id = "nextButton";
-  nextButton.src = "https://i.imgur.com/7TtaN04.png";
+  nextButton.src = "https://itsastronomical.com/assets/2024/imgur/7TtaN04.png";
   nextButton.alt = "Next";
   controls.appendChild(nextButton);
   
@@ -790,10 +790,10 @@ HistHexcolour=["#007f24","#0055d4","#233142","#b42b3f"];
     const audio = document.getElementById("audio");
     if (audio.paused) {
       audio.play();
-      playPauseButton.src = "https://i.imgur.com/oQbfTxw.png"; // Set the pause image
+      playPauseButton.src = "https://itsastronomical.com/assets/2024/imgur/oQbfTxw.png"; // Set the pause image
     } else {
       audio.pause();
-      playPauseButton.src = "https://i.imgur.com/ttdoyfG.png"; // Set the play image
+      playPauseButton.src = "https://itsastronomical.com/assets/2024/imgur/ttdoyfG.png"; // Set the play image
     }
   });
   
@@ -831,7 +831,7 @@ HistHexcolour=["#007f24","#0055d4","#233142","#b42b3f"];
     volumeContainer.id = "volume-container";
   
   const volumeLabel = document.createElement("img");
-  volumeLabel.src = "https://i.imgur.com/0BJYsXt.png";
+  volumeLabel.src = "https://itsastronomical.com/assets/2024/imgur/0BJYsXt.png";
   volumeLabel.alt = "Volume";
   volumeContainer.appendChild(volumeLabel);
   

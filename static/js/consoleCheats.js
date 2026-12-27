@@ -434,7 +434,7 @@ const useConsoleCheats = () => {
           }
           const vCount = visitCounts.get(statePk);
           if (vCount) {
-            effectiveStateMul += (0.005 * Math.max(0.1, baseMult * globalMults[r])) * vCount;
+            effectiveStateMul += (e.visit_increase * Math.max(0.1, baseMult * globalMults[r])) * vCount;
           }
         }
 

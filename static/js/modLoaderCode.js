@@ -1351,6 +1351,7 @@ function createModView(mod, imageUrl = "", description = "Loading summary...") {
   namesOfModsFromValue[mod.value] = mod.innerText ?? mod.value;
   modView._tagsArray = mod.dataset?.tags ? mod.dataset.tags.split(" ") : [];
   modView._creatorsArray = getModCreators(mod.dataset);
+  modView._aliasesArray = mod._aliasesArray || [];
 
   modView._elements = {
     title: modView.querySelector(".mod-title"),
@@ -1962,6 +1963,7 @@ function getVisibleMods() {
 
   const creatorFilter = document.getElementById("creator-filter-select");
   const activeCreators = creatorFilter?.value ? new Set([creatorFilter.value]) : new Set();
+  const searchTerms = nameFilter.trim().split(/\s+/).filter(Boolean);
 
   const visibleMods = [];
   for (let i = 0; i < modList.length; i++) {
@@ -1980,11 +1982,12 @@ function getVisibleMods() {
     const matchesCreator =
       activeCreators.size === 0 ||
       modCreators.some((creator) => activeCreators.has(creator));
+    const matchesName = searchTerms.length === 0 ||
+      [modDisplayName, modName.toLowerCase(), ...modView._aliasesArray].some((name) =>
+        searchTerms.every((term) => name.includes(term)));
 
     if (
-      (nameFilter === "" ||
-        modDisplayName.includes(nameFilter) ||
-        modName.includes(nameFilter)) &&
+      matchesName &&
       matchesTag &&
       matchesCreator &&
       (!onlyFavorites || isFavorite(modName)) &&
@@ -2568,6 +2571,9 @@ function filterEntries() {
     opt.dataset.mode = data.mode;
     opt.dataset.tags = data.tags;
     opt.dataset.creators = JSON.stringify(Array.isArray(data.creators) ? data.creators : []);
+    opt._aliasesArray = Array.isArray(data.aliases)
+      ? data.aliases.filter((alias) => typeof alias === "string").map((alias) => alias.toLowerCase())
+      : [];
     opt.dataset.awards = data.awards;
     opt.dataset.awardimageurls = data.awardimageurls;
     fragment.appendChild(opt);
