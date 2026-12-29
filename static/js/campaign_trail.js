@@ -127,7 +127,7 @@ e.winDescriptor = 'to win';
 // Additional Configuration Options
 e.visit_increase = 0.005; // Allows you to change the strength of your visits
 e.visits_frequency = 2; // Determines how often visits appear
-e.seatName = "Electoral Votes"; // Allows you to change "Electoral Votes" to better fit a mod's premise (Seats, Delegates, etc.)
+e.seatName != "ELECTORAL VOTES"; // Allows you to change "Electoral Votes" to better fit a mod's premise (Seats, Delegates, etc.)
 
 function getSeatName(fallback) { // this is to prevent certain strings from being formatted weirdly 
   if (e.seatName == null) return fallback;
