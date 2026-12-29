@@ -182,7 +182,7 @@ jet_data = {
     "descriptionWindowColor": "#87c982",
     "descriptionWindowTextColor": "#ffffff",
     "startButtonColor": "#8dd39f",
-    "bannerImageUrl": "https://media.discordapp.net/attachments/1054255630677966889/1586785785930326016/1227.png?ex=6b3290ec&is=6b313f6c&hm=6eef116e3488b1adfc043d9f1c7aa52a691111c93e802683c68c65ba57c3cd12&format=webp&quality=lossless&width=512&height=300",
+    "bannerImageUrl": "https://www.image2url.com/r2/default/images/1798582284925-5d6cfcc7-c7a8-4539-8911-064f2dd1c6bf.png",
     "backgroundImageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsV2zQHq7y4b0cv0--paLUpd46NItevv_2Us0_-hWswQ&s=10",
     "gameTitle": "THE CAMPAIGN TRAIL",
     "customQuote": "“Too much FANTASY loses REALITY, too much HOPE may seem somehow EMPTY.” - Akira Toriyama",
@@ -256,7 +256,7 @@ const theme = nct_stuff.themes[nct_stuff.selectedTheme];
 theme.coloring_title     = "#ff7b00";
 theme.coloring_window    = "#86e67f";
 theme.coloring_container = "#76e774";
-theme.header_image = "https://media.discordapp.net/attachments/1054255630677966889/1586785785930326016/1227.png?ex=6b3290ec&is=6b313f6c&hm=6eef116e3488b1adfc043d9f1c7aa52a691111c93e802683c68c65ba57c3cd12&format=webp&quality=lossless&width=512&height=300";
+theme.header_image = "https://www.image2url.com/r2/default/images/1798582284925-5d6cfcc7-c7a8-4539-8911-064f2dd1c6bf.png";
 theme.body_background = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsV2zQHq7y4b0cv0--paLUpd46NItevv_2Us0_-hWswQ&s=10";
 
 applyTheme(theme);
