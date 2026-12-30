@@ -3,183 +3,184 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 1042,
         "fields": {
-            "description": "You and Claire sit in the White House, now empty, all yours. You knew it was always meant to be but you never expected this. Your plans were completely successful, the coup was orchestrated and the gun went off without a hitch. You now stood the strongest man in American, in the world. What else could you be? You were the best of the best. Well that was exaggerating of course. You didn't really think I was talking about myself right? No, I've learned to never overestimate my chances. I may be president but that doesn't mean anything if I ain't willing to do what it takes to keep it. There is only one path forward. The one the people want to hear..."
+            "description": "You and Claire sit in the White House, now empty, all yours. You knew it was always meant to be, but you never expected this. Your plans were completely successful, the coup was orchestrated, and the gun went off without a hitch. You now stood as the strongest man in America, in the world. What else could you be? You were the best of the best. Well, that was exaggerating, of course. You didn't really think I was talking about myself, right? No, I've learned to never overestimate my chances. I may be president, but that doesn't mean anything if I ain't willing to do what it takes to keep it. There is only one path forward. The one the people want to hear..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1044,
         "fields": {
-            "description": "The Oval office, a national monument. All mine. Well that's not exactly true. We are going to need to fight like hell to keep it under our control and with polls having us down by nearly 20% but on average 18%, it's clear that this election is ours to lose. We still haven't chosen a Vice President, also known as the pain in the ass that I'll have to deal with for the next two years. We have multiple choices but to be completely honest I am not interested in 99% of the politicians in Washington. "
+            "description": "The Oval Office, a national monument. All mine. Well, that's not exactly true. We are going to need to fight like hell to keep it under our control, and with polls having us down by nearly 20%, but on average 18%, it's clear that this election is ours to lose. We still haven't chosen a Vice President, also known as the pain in the ass that I'll have to deal with for the next two years. We have multiple choices, but to be completely honest, I am not interested in 99% of the politicians in Washington."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1043,
         "fields": {
-            "description": "Ever since you learned of Tusk and Walker's dealings with Zander Feng you knew that there would be nothing but trouble. Now trouble has reared it's ugly face. Back home in Gaffney the main philosophy is fighting fire with fire, here however that philosophy can only lead to destruction. Many options present themselves but it is still too early to tell what will be the best option. The Chinese navy has been circling the Taiwan sea and the American one has been, unsuccessfully, trying to scare them off. I am running out of options..."
+            "description": "Ever since you learned of Tusk and Walker's dealings with Zander Feng, you knew that there would be nothing but trouble. Now trouble has reared its ugly face. Back home in Gaffney, the main philosophy is fighting fire with fire; here, however, that philosophy can only lead to destruction. Many options present themselves, but it is still too early to tell what will be the best option. The Chinese navy has been circling the Taiwan Sea, and the American one has been, unsuccessfully, trying to scare them off. I am running out of options..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20866,
         "fields": {
-            "description": "Well now's the time for the big question. Only one other president has had to deal with this sort of dilemma, that being Gerald Ford, a poor soul that was given an awful situation without the guts to deal with it. Pardoning Walker and Tusk, what a decision to make. The pragmatic choice will be to let them burn given that I'm trying to distance myself from them but maybe the more responsible choice will be to pardon them and earn their silence."
+            "description": "Well, now's the time for the big question. Only one other president has had to deal with this sort of dilemma, that being Gerald Ford, a poor soul that was given an awful situation without the guts to deal with it. Pardoning Walker and Tusk, what a decision to make. The pragmatic choice will be to let them burn, given that I'm trying to distance myself from them, but maybe the more responsible choice will be to pardon them and earn their silence."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20842,
         "fields": {
-            "description": "One of the things that people like to say are inevitable are taxes, death and the incumbent losing the midterms. Unless you are the president after 9/11, it's clear that midterms are no fun for the party in power. That's been my main hatred with democracy, it's a tyranny of idiocy, sometimes it helps us other times it does. The people never know what they want but they know how to complain. We have seen exactly that. The midterm goal for the party was to hamper losses, hold swing races and not go bold. I like that strategy and I pushed for it. Hopefully it's paid off..."
+            "description": "One of the things that people like to say are inevitable are taxes, death, and the incumbent losing the midterms. Unless you are the president after 9/11, it's clear that midterms are no fun for the party in power. That's been my main hatred with democracy: it's a tyranny of idiocy; sometimes it helps us, other times it doesn't. The people never know what they want, but they know how to complain. We have seen exactly that. The midterm goal for the party was to hamper losses, hold swing races, and not go bold. I like that strategy, and I pushed for it. Hopefully it's paid off..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1046,
         "fields": {
-            "description": "With the Midterms now behind us it's time to get back on track. America isn't going to be happy if it grinds to a halt and congress being red won't change that. I can right an election but I can't do so if we've done nothing to deserve a vote. I've already come up with a new program, an initiative if you will, that will help America get back to the dream it has long lost. An interview with Stephen Colbert to reveal the plan shall be in order."
+            "description": "With the midterms now behind us, it's time to get back on track. America isn't going to be happy if it grinds to a halt, and Congress being red won't change that. I can rig an election, but I can't do so if we've done nothing to deserve a vote. I've already come up with a new program, an initiative if you will, that will help America get back to the dream it has long lost. An interview with Stephen Colbert to reveal the plan shall be in order."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1051,
         "fields": {
-            "description": "America works has had a less than graceful start but it doesn't mean that we give up does it? I've never been one to give up and since you are now under my wing you won't either. America Works will be the program I want it to be whether we have to twist a few arms or not. That's where the ace up my sleeve is. Mayor of the District of Colombia, Barney Hull, is in my good graces due to the whole Russo fiasco. We will call on his help and given that he's a democrat, it wont be difficult to get it."
+            "description": "America Works has had a less than graceful start, but it doesn't mean that we give up, does it? I've never been one to give up, and since you are now under my wing, you won't either. America Works will be the program I want it to be whether we have to twist a few arms or not. That's where the ace up my sleeve is. Mayor of the District of Columbia, Barney Hull, is in my good graces due to the whole Russo fiasco. We will call on his help, and given that he's a Democrat, it won't be difficult to get it."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1052,
         "fields": {
-            "description": "The Chinese have finally come to their senses. With their delegation arriving to Washington the terms of Feng's return have been finalized and we will get a massive win. China has been the biggest thorn in America's side for decades but they decided to strike right when Walker was weakest. I'm grateful for that because now I'm the one who's negotiating and now I can rip them off for the return of Feng."
+            "description": "The Chinese have finally come to their senses. With their delegation arriving in Washington, the terms of Feng's return have been finalized, and we will get a massive win. China has been the biggest thorn in America's side for decades, but they decided to strike right when Walker was weakest. I'm grateful for that, because now I'm the one who's negotiating, and now I can rip them off for the return of Feng."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1077,
         "fields": {
-            "description": "Congress has never been useful after a midterm election, that's clear to everyone but this one seems even less cooperative than normally, luckily for me, I already planned for this. FEMA funds have already been pushed towards AmWorks, Barney is one phone call away from finally making D.C fully employed. All that's left is to determine whether I actually want to risk angering Republicans even further by doing something this radical. "
+            "description": "Congress has never been useful after a midterm election; that's clear to everyone, but this one seems even less cooperative than normal. Luckily for me, I already planned for this. FEMA funds have already been pushed towards AmWorks; Barney is one phone call away from finally making D.C. fully employed. All that's left is to determine whether I actually want to risk angering Republicans even further by doing something this radical."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1059,
         "fields": {
-            "description": "Today was supposed to be a calm day but as always the world had another surprise. Hurricane Faith has officially happened. We didn't expect this did we? Luckily for us I didn't use FEMA funding for AmWorks. All we need to do is decide how we react to this devastating situation. I could go boots on the ground but, let's be honest, the dirty work has never been exactly my strong suit, however Dunbar, she's running against me officially now but we all knew she was, would have a field day if we don't show up at the scene. I couldn't care less what I have to do, I just need to do something."
+            "description": "Today was supposed to be a calm day, but as always, the world had another surprise. Hurricane Faith has officially happened. We didn't expect this, did we? Luckily for us, I didn't use FEMA funding for AmWorks. All we need to do is decide how we react to this devastating situation. I could go boots on the ground, but let's be honest, the dirty work has never been exactly my strong suit; however, Dunbar—she's running against me officially now, but we all knew she was—would have a field day if we don't show up at the scene. I couldn't care less what I have to do, I just need to do something."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1057,
         "fields": {
-            "description": "Doug has been in the hospital for a few months but he has been hard at work it seems. He came to my office today and told me that a man named Lucas Goodwin has been investigating me and the circumstances around Zoe Barne's death. Doug is worried that even an allegation will hurt us horrifically but I know that all the evidence he might even think of getting is circumstantial at best. I made sure that it couldn't be traced to me in any way. In this case I could be more cautious but I don't think it's necessary."
+            "description": "Doug has been in the hospital for a few months, but he has been hard at work, it seems. He came to my office today and told me that a man named Lucas Goodwin has been investigating me and the circumstances around Zoe Barnes's death. Doug is worried that even an allegation will hurt us horrifically, but I know that all the evidence he might even think of getting is circumstantial at best. I made sure that it couldn't be traced to me in any way. In this case, I could be more cautious, but I don't think it's necessary."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1068,
         "fields": {
-            "description": "The time has finally arrived. If you've been paying attention you shouldn't be surprised that I am running for a second term. I promised that I wouldn't but the people can live with one more lie from politicians. For a long time Dunbar was running practically unopposed until I convinced Jackie to run against her. Dunbar was running up margins of nearly 50% above Jackie but now with my entrance in the race things have shaken up. The polls are not favorable to us but who cares about polls, elections can be rigged all we need to do is convince at least a few people during the primaries. All that's left is to determine is what I'll say in my announcement speech in Iowa"
+            "description": "The time has finally arrived. If you've been paying attention, you shouldn't be surprised that I am running for a second term. I promised that I wouldn't, but the people can live with one more lie from politicians. For a long time, Dunbar was running practically unopposed until I convinced Jackie to run against her. Dunbar was running up margins of nearly 50% above Jackie, but now with my entrance in the race, things have shaken up. The polls are not favorable to us, but who cares about polls? Elections can be rigged. All we need to do is convince at least a few people during the primaries. All that's left is to determine what I'll say in my announcement speech in Iowa."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1055,
         "fields": {
-            "description": "Well, no rest for the wicked is there? The Jordan Valley has been a thorn in every world leader's ass ever since decolonization. The region has been marred by instability and I honestly lack the care to focus on it. Russia seemingly does care which means we can't ignore it any longer. The Valley has been a hotbed of conflict for decades and it seems like with ICO now in the region too, tensions are even higher. An attack by an IED killed eight Russian soldiers holding out on Route 90 in the valley. Petrov is quite understandably pissed however his refusal to allow U.N investigators is surprising to say the least. We need to make him let us help him. Claire has been very insistent that she believes it was a false flag attack and has requested us to push for a black ops mission in the Valley"
+            "description": "Well, no rest for the wicked, is there? The Jordan Valley has been a thorn in every world leader's ass ever since decolonization. The region has been marred by instability, and I honestly lack the care to focus on it. Russia seemingly does care, which means we can't ignore it any longer. The Valley has been a hotbed of conflict for decades, and it seems like with ICO now in the region too, tensions are even higher. An attack by an IED killed eight Russian soldiers holding out on Route 90 in the valley. Petrov is quite understandably pissed; however, his refusal to allow U.N. investigators is surprising, to say the least. We need to make him let us help him. Claire has been very insistent that she believes it was a false flag attack and has requested us to push for a black ops mission in the Valley."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21350,
         "fields": {
-            "description": "For the last few months Heather Dunbar has been running practically unopposed, our plan to have Jackie run against her failed and Dunbar was able to attack my administration on basically everything. With my announcement I'm finally able to attack her back, the primaries will be brutal if she doesn't let up and with the situation in the Jordan Valley it will only get even worse. "
+            "description": "For the last few months, Heather Dunbar has been running practically unopposed; our plan to have Jackie run against her failed, and Dunbar was able to attack my administration on basically everything. With my announcement, I'm finally able to attack her back. The primaries will be brutal if she doesn't let up, and with the situation in the Jordan Valley, it will only get even worse."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1053,
         "fields": {
-            "description": "Ever since the situation in the Middle East escalated, I've been trying, almost embarrassingly so, to get Victor Petrov to agree to start negotiations about the Jordan Valley and with Israel instituting a No-Fly zone it has gotten even less likely. We already have a ton of problems in the world and this can't be another big one. My hope now is that Petrov understands my ideology and decides we can work together to have a shared victory. If not I have other avenues to go down, obviously, but I'd rather have the easy path. With him deciding to go to the Jordan Valley we have a neutral area to negotiate. . It's almost certain that nothing will come of these negotiations but it will most likely lay the groundwork for future negotiations. When we met he had a few simple demands, missile withdrawals from Poland and the removal of the peacekeeping mission from the Jordan Valley but then he made a crazy demand, removing Claire as U.N ambassador. "
+            "description": "Ever since the situation in the Middle East escalated, I've been trying, almost embarrassingly so, to get Victor Petrov to agree to start negotiations about the Jordan Valley, and with Israel instituting a No-Fly zone, it has gotten even less likely. We already have a ton of problems in the world, and this can't be another big one. My hope now is that Petrov understands my ideology and decides we can work together to have a shared victory. If not, I have other avenues to go down, obviously, but I'd rather have the easy path. With him deciding to go to the Jordan Valley, we have a neutral area to negotiate. It's almost certain that nothing will come of these negotiations, but it will most likely lay the groundwork for future negotiations. When we met, he had a few simple demands: missile withdrawals from Poland and the removal of the peacekeeping mission from the Jordan Valley—but then he made a crazy demand: removing Claire as U.N. ambassador."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21352,
         "fields": {
-            "description": "It's time for the first primary debate, Heather Dunbar and Jackie are here and with expectations sky high we will need to make this debate a good one. Jackie is in my pockets which is a big deal. We have told her to attack Dunbar on her sexism against Claire, non existent sexism but no one cares about that. Debates are shows and the most entertaining candidates usually win. This time might be different however, Americans are tired of politics being interesting, especially from us Democrats so maybe being a calmer steading force"
+            "description": "It's time for the first primary debate. Heather Dunbar and Jackie are here, and with expectations sky-high, we will need to make this debate a good one. Jackie is in my pockets, which is a big deal. We have told her to attack Dunbar on her sexism against Claire—non-existent sexism, but no one cares about that. Debates are shows, and the most entertaining candidates usually win. This time might be different, however; Americans are tired of politics being interesting, especially from us Democrats, so maybe being a calmer, steadying force."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21353,
         "fields": {
-            "description": "With the debate behind us Jackie has announced that she will drop out of the race, citing that she has no way to win the nomination, our biggest concern now is that she has been pulling away from us for quite a bit of time. If she decides to endorse Dunbar it could become a huge issue for us. Dunbar has been trying to court her to her side ever since we made her the offer"
+            "description": "With the debate behind us, Jackie has announced that she will drop out of the race, citing that she has no way to win the nomination. Our biggest concern now is that she has been pulling away from us for quite a bit of time. If she decides to endorse Dunbar, it could become a huge issue for us. Dunbar has been trying to court her to her side ever since we made her the offer."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21354,
         "fields": {
-            "description": "We've been working hard for the last months trying to claw our way back from the near impossible odds we faced back when we announced our reelection. With Iowa and New Hampshire we will find out just how far back or out ahead we are. Our only hope now is that we win either one of them , if we do it will reinvigorate this campaign unlike anything else. The results were very close in Iowa but we managed to snag a win by around 2%, New Hampshire on the other hand was a catastrophe, we lost by nearly 12% which, while not a great sign, wasn't completely terrible. Winning Iowa was a huge morale boost. All that's left is giving the victory speech..."
+            "description": "We've been working hard for the last months trying to claw our way back from the near impossible odds we faced back when we announced our reelection. With Iowa and New Hampshire, we will find out just how far back or out ahead we are. Our only hope now is that we win either one of them; if we do, it will reinvigorate this campaign unlike anything else. The results were very close in Iowa, but we managed to snag a win by around 2%. New Hampshire, on the other hand, was a catastrophe; we lost by nearly 12%, which, while not a great sign, wasn't completely terrible. Winning Iowa was a huge morale boost. All that's left is giving the victory speech..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21351,
         "fields": {
-            "description": "Damn it all to hell. Overnight someone planted a photo of my father with the leader of the local KKK. This is a transparent attack on me for political purposes without looking at the story behind it or at the man behind the photo. My father did this to save our family farm. He regretted it his entire life but no one cares about the fact it was for a good reason. They only care about the fact that he met with the fucking Klan. Yesterday I went to a black church and spoke about racial unity and today I look like a complete hypocrite. I'm on track to lose my home state in the goddamn primaries. This scandal can literally ruin any chance we have to win."
+            "description": "Damn it all to hell. Overnight, someone planted a photo of my father with the leader of the local KKK. This is a transparent attack on me for political purposes without looking at the story behind it or at the man behind the photo. My father did this to save our family farm. He regretted it his entire life, but no one cares about the fact it was for a good reason. They only care about the fact that he met with the fucking Klan. Yesterday I went to a black church and spoke about racial unity, and today I look like a complete hypocrite. I'm on track to lose my home state in the goddamn primaries. This scandal can literally ruin any chance we have to win."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21348,
         "fields": {
-            "description": "We have finally arrived at the South Carolina primaries. It's been a long way since the Iowa and New Hampshire primaries but we've made it all the way here. The first numbers look good for us , polls show us up nearly 22% compared to Dunbar's numbers. Quite a turnaround from when that retched Klan poster showed up. Dunbar concedes very early on, giving a speech about how she's lost the state but not the nomination and that she'll fight like hell for the nomination at the convention. Now it's time for our victory speech and the people can't wait to hear what we'll have to say."
+            "description": "We have finally arrived at the South Carolina primaries. It's been a long way since the Iowa and New Hampshire primaries, but we've made it all the way here. The first numbers look good for us; polls show us up nearly 22% compared to Dunbar's numbers. Quite a turnaround from when that wretched Klan poster showed up. Dunbar concedes very early on, giving a speech about how she's lost the state, but not the nomination, and that she'll fight like hell for the nomination at the convention. Now it's time for our victory speech, and the people can't wait to hear what we'll have to say."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21355,
         "fields": {
-            "description": "Today I'm giving a speech in Hammond University, a  small one in D.C while waiting for the results in South Carolina. The students were heavily divided on whether they would support me or Dunbar but it seems that I managed to beat Dunbar to the race of seeing these young men and women. Outside the hall we heard their chants \"Blunderwood\". A for the creativity but D for the accuracy, that's what I told the students inside. I want to see how this whole story will go."
+            "description": "Today I'm giving a speech in Hammond University, a small one in D.C. while waiting for the results in South Carolina. The students were heavily divided on whether they would support me or Dunbar, but it seems that I managed to beat Dunbar to the race of seeing these young men and women. Outside the hall we heard their chants: \"Blunderwood.\" A for the creativity, but D for the accuracy—that's what I told the students inside. I want to see how this whole story will go."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21552,
         "fields": {
-            "description": "Mr. Vice President, President Underwood was shot a few hours ago, you've already taken the oath of office but there are a few things left to do. Underwood was busy organizing a false coup against Russia to scare them into not seizing all the oligarchs assets. He was considering sending Milkin, a Russian oligarch who fled after Victor Petrov, the Russian President, started a purge of oligarchs and seizin their assets. Underwood wanted to send Milkin to Estonia with Russia partisans to scare Petrov into agreeing to stop seizing assets. It's up to you to determine whether we go through with the plan or not."
+            "description": "Mr. Vice President, President Underwood was shot a few hours ago. You've already taken the oath of office, but there are a few things left to do. Underwood was busy organizing a false coup against Russia to scare them into not seizing all the oligarchs' assets. He was considering sending Milkin, a Russian oligarch who fled after Victor Petrov, the Russian President, started a purge of oligarchs and seizing their assets. Underwood wanted to send Milkin to Estonia with Russian partisans to scare Petrov into agreeing to stop seizing assets. It's up to you to determine whether we go through with the plan or not."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1060,
         "fields": {
-            "description": "General Brockhart and General Braegher have been very hawkish on ICO since the beginning of their whole ordeal however they never had any justification to demand attacks against them. Now they've gotten their dream scenario. Another ICO attack on friendly soil has triggered question on potentially trigger article 5 of NATO. Obviously I won't go this far but we will retaliate. All that's left is for me to determine how far we want to go. Brockhart is hoping for a more aggressive approach meanwhile Braegher is more lenient."
+            "description": "General Brockhart and General Braegher have been very hawkish on ICO since the beginning of their whole ordeal; however, they never had any justification to demand attacks against them. Now they've gotten their dream scenario. Another ICO attack on friendly soil has triggered questions about potentially triggering Article 5 of NATO. Obviously I won't go this far, but we will retaliate. All that's left is for me to determine how far we want to go. Brockhart is hoping for a more aggressive approach; meanwhile, Braegher is more lenient."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1069,
         "fields": {
-            "description": "The Primaries are over, the Democratic National convention is in full swing and today is the day that the Candidate is decided. We've done everything we physically could've. We have brought America to It's knees and it isn't even close. We get renominated by acclamation, Dunbar has conceded defeat and we are going all the way to November."
+            "description": "The primaries are over, the Democratic National Convention is in full swing, and today is the day that the candidate is decided. We've done everything we physically could've. We have brought America to its knees, and it isn't even close. We get renominated by acclamation. Dunbar has conceded defeat, and we are going all the way to November."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1063,
         "fields": {
-            "description": "With my renomination secured it's time to make the final choice. The vice presidency is one of the most important offices in the entire nation. I promised Claire that I would make her my vice president but Cathy Durant has been our cover. It all comes down to me however, I have the power to choose who gets nominated, for now I've kept pushing for Cathy Durant which has made it more difficult to get Claire nominated but not impossible. There is a path where we could get Cathy nominated and Claire comes later but that would anger Claire to no end. Hell there could be a compromise candidate"
+            "description": "With my renomination secured, it's time to make the final choice. The vice presidency is one of the most important offices in the entire nation. I promised Claire that I would make her my vice president, but Cathy Durant has been our cover. It all comes down to me, however. I have the power to choose who gets nominated. For now, I've kept pushing for Cathy Durant, which has made it more difficult to get Claire nominated, but not impossible. There is a path where we could get Cathy nominated and Claire comes later, but that would anger Claire to no end. Hell, there could be a compromise candidate."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 1066,
+        "priority": -7,
         "fields": {
             "priority": -7,
-            "description": "With the national convention now behind us, It's time to determine how we'll actually run this campaign. We can try to focus on my conservative routes to try and pick off some southern states away from the Republicans. This strategy might work but with how one sided this race seems to be It'll be difficult to win any non-Democratic state. If we don't do that we could just focus on winning our \"Safe\" states back from Republicans. We have some free time to make this decision since Republicans are still fractured."
+            "description": "With the national convention now behind us, it's time to determine how we'll actually run this campaign. We can try to focus on my conservative roots to try and pick off some southern states away from the Republicans. This strategy might work, but with how one-sided this race seems to be, it'll be difficult to win any non-Democratic state. If we don't do that, we could just focus on winning our \"Safe\" states back from Republicans. We have some free time to make this decision, since Republicans are still fractured."
         }
     },
     {
@@ -187,7 +188,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1067,
         "fields": {
             "priority": -6,
-            "description": "Brockhart, that fucking traitor, he is never satisfied is he? He's officially been announced as the vice presidential nominee of William Conway, he hasn't even been officially nominated yet he's acting as if he's the nominee. They've said that we have been weak with foreign policy, especially regarding ICO. Brockhart is extremely popular so this isn't something we can easily ignore. We need to make a response as soon as possible."
+            "description": "Brockhart, that fucking traitor, he is never satisfied, is he? He's officially been announced as the vice presidential nominee of William Conway. He hasn't even been officially nominated, yet he's acting as if he's the nominee. They've said that we have been weak with foreign policy, especially regarding ICO. Brockhart is extremely popular, so this isn't something we can easily ignore. We need to make a response as soon as possible."
         }
     },
     {
@@ -195,7 +196,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1071,
         "fields": {
             "priority": -5,
-            "description": "The Republican National convention has finally come. It seems that they have chosen their candidate, as expected William Conway has easily won the nomination. Hector Mendoza dropped out early in the race due to his corruption scandal and Haas didn't stand much of chance anyway. Conway's victory is difficult for us due to the fact that Conway is charismatic and a popular blue state Republican. His speech was very well received by his base and now we need to answer to it."
+            "description": "The Republican National Convention has finally come. It seems that they have chosen their candidate; as expected, William Conway has easily won the nomination. Hector Mendoza dropped out early in the race due to his corruption scandal, and Haas didn't stand much of a chance anyway. Conway's victory is difficult for us due to the fact that Conway is charismatic and a popular blue state Republican. His speech was very well received by his base, and now we need to answer to it."
         }
     },
     {
@@ -203,7 +204,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1072,
         "fields": {
             "priority": -4,
-            "description": "As expected, William Conway has won the Republican nomination, he is clearly dominating the polls and all of the country is expecting a landslide victory against me. Conway isn't invincible however, he has been the presumptive nominee for months now and thus has exposed him to many scandals. Most obviously being Pollyhop, a browser and a loaded gun pointed straight at my head. Pollyhop helps him because it lets him know exactly what the people are thinking. We don't have that kind of advantage though we have many others. This isn't the only way we could attack him, we just need to choose one."
+            "description": "As expected, William Conway has won the Republican nomination; he is clearly dominating the polls, and all of the country is expecting a landslide victory against me. Conway isn't invincible, however; he has been the presumptive nominee for months now, and thus has exposed him to many scandals, most obviously Pollyhop, a browser and a loaded gun pointed straight at my head. Pollyhop helps him because it lets him know exactly what the people are thinking. We don't have that kind of advantage, though we have many others. This isn't the only way we could attack him; we just need to choose one."
         }
     },
     {
@@ -211,7 +212,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1074,
         "fields": {
             "priority": -3,
-            "description": "The election is officially in full swing, as people like to say. I've never been fond of wasting time visiting states and talking to the masses but there isn't much of a way for us to escape it. With our numbers behind the Republican's almost everywhere we have many places we could choose to visit or we could decide to take the opportunity to make some friends in the party., Bob Birch has been unsupportive for most of my term and only recently has started opening up to supporting my policies and initiatives. It's our time to determine which we will do."
+            "description": "The election is officially in full swing, as people like to say. I've never been fond of wasting time visiting states and talking to the masses, but there isn't much of a way for us to escape it. With our numbers behind the Republicans almost everywhere, we have many places we could choose to visit, or we could decide to take the opportunity to make some friends in the party. Bob Birch has been unsupportive for most of my term and only recently has started opening up to supporting my policies and initiatives. It's our time to determine which we will do."
         }
     },
     {
@@ -219,7 +220,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1073,
         "fields": {
             "priority": -3,
-            "description": "Presidential debates are a staple of American politics. Two candidates fighting to convince uneducated people that they aren't worse than the other guy. I've gotten quite good at that recently. I've been forced to if I want to win this election. This time we decided to make it interesting, this time instead of having both a Vice Presidential and Presidential debate, we will merge them both into the first whole ticket debate. Me and Claire can very easily win the debate but we need to find the angle with which we will attack Conway and Brockhart."
+            "description": "Presidential debates are a staple of American politics: two candidates fighting to convince uneducated people that they aren't worse than the other guy. I've gotten quite good at that recently. I've been forced to if I want to win this election. This time we decided to make it interesting; this time, instead of having both a Vice Presidential and Presidential debate, we will merge them both into the first whole-ticket debate. Claire and I can very easily win the debate, but we need to find the angle with which we will attack Conway and Brockhart."
         }
     },
     {
@@ -227,7 +228,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1075,
         "fields": {
             "priority": -2,
-            "description": "Terrifying news came today. I was brought into the situation room when Cathy and the FBI agents showed a ransom video posted by ICO operatives. They tell me that they live in the United States and recorded the video somewhere close to the Tennessee area. The Millers were kidnapped by the operatives and, due to camera footage, we know their last known sighting, thus the guess of Tennessee. They made one last demand, a weird one at that, they want William Conway to be the negotiator stating that they will \"only speak to Conway\"."
+            "description": "Terrifying news came today. I was brought into the Situation Room when Cathy and the FBI agents showed a ransom video posted by ICO operatives. They tell me that they live in the United States and recorded the video somewhere close to the Tennessee area. The Millers were kidnapped by the operatives and, due to camera footage, we know their last known sighting, thus the guess of Tennessee. They made one last demand, a weird one at that: they want William Conway to be the negotiator, stating that they will \"only speak to Conway.\""
         }
     },
     {
@@ -235,21 +236,21 @@ campaignTrail_temp.questions_json = [
         "pk": 1076,
         "fields": {
             "priority": -1,
-            "description": "The campaign is practically over. Neither me nor Conway are campaigning and not only that but we are working together. These terrorists, Joshua Masterson and Zachary Hawthorne, have demanded Conway and so here he is. They demanded the release of Yusuf al Ahmadi, one of the two leaders of ICO, they also demand reparations towards ICO for all the pain and suffering America has caused to Muslims. We will not give them an inch, Conway knows that, we know that and if they don't know that they are idiots."
+            "description": "The campaign is practically over. Neither Conway nor I am campaigning, and not only that, but we are working together. These terrorists, Joshua Masterson and Zachary Hawthorne, have demanded Conway, and so here he is. They demanded the release of Yusuf al Ahmadi, one of the two leaders of ICO; they also demanded reparations towards ICO for all the pain and suffering America has caused to Muslims. We will not give them an inch. Conway knows that, we know that, and if they don't know that, they are idiots."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20836,
         "fields": {
-            "description": "Negotiations are over, America is at war and it's terrified. Our people say this could slash turnout in half should this continue. LeAnn and Doug tell me that we need to supercharge Democratic turnout should we want any chance of victory. Doug recommends that we visit the Midwest to try and get states rather than votes. LeAnn says we need to get turnout higher. Pools still have us down on the votes and this very well might be our last opportunity to gain voters. What do you suggest we do?"
+            "description": "Negotiations are over, America is at war, and it's terrified. Our people say this could slash turnout in half should this continue. LeAnn and Doug tell me that we need to supercharge Democratic turnout should we want any chance of victory. Doug recommends that we visit the Midwest to try and get states rather than votes. LeAnn says we need to get turnout higher. Polls still have us down on the votes, and this very well might be our last opportunity to gain voters. What do you suggest we do?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 20837,
         "fields": {
-            "description": "This what it's all been building to. It's election night and turnout is even lower than expected. Our fight for fear has worked too well. To the point that no one is out voting, in Pennsylvania turnout is down 30% compared to what our projections put it at. We hoped that we wouldn't have to use the nuclear option but with how bad the current count is going we might need to. Claire hasn't done anything to tell me whether she wants me to or not so I'm shooting blind. My gut tells me to do so, the numbers aren't there for us but I want to be confident. What should I do?"
+            "description": "This is what it's all been building to. It's election night, and turnout is even lower than expected. Our fight for fear has worked too well—to the point that no one is out voting; in Pennsylvania, turnout is down 30% compared to what our projections put it at. We hoped that we wouldn't have to use the nuclear option, but with how bad the current count is going, we might need to. Claire hasn't done anything to tell me whether she wants me to or not, so I'm shooting blind. My gut tells me to do so; the numbers aren't there for us, but I want to be confident. What should I do?"
         }
     },
     {
@@ -263,7 +264,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20843,
         "fields": {
-            "description": "One of the things that people like to say are inevitable are taxes, death and the incumbent losing the midterms. Unless you are the president after 9/11, it's clear that midterms are no fun for the party in power. That's been my main hatred with democracy, it's a tyranny of idiocy, sometimes it helps us other times it does. The people never know what they want but they know how to complain. We have seen exactly that. The midterm goal for the party was to hamper losses, hold swing races and not go bold. I like that strategy and I pushed for it. Hopefully it's paid off..."
+            "description": "One of the things that people like to say are inevitable are taxes, death, and the incumbent losing the midterms. Unless you are the president after 9/11, it's clear that midterms are no fun for the party in power. That's been my main hatred with democracy: it's a tyranny of idiocy; sometimes it helps us, other times it doesn't. The people never know what they want, but they know how to complain. We have seen exactly that. The midterm goal for the party was to hamper losses, hold swing races, and not go bold. I like that strategy, and I pushed for it. Hopefully it's paid off..."
         }
     },
     {
@@ -277,21 +278,21 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20845,
         "fields": {
-            "description": "With the Chinese now out of any negotiations it's easy to say that we are going to have a lot of fun parading Feng around like a sock puppet but the truth might not be so. The Chinese can do nothing to try and get him back and with him in America that causes them problems. He's chosen to try and meet with me for go knows what reason. We'll see what he has decided to try now to offer a continuation of his scheme but this time to come back to democrats. It's an interesting offer but he's not known to be the most loyal friends."
+            "description": "With the Chinese now out of any negotiations, it's easy to say that we are going to have a lot of fun parading Feng around like a sock puppet, but the truth might not be so. The Chinese can do nothing to try and get him back, and with him in America, that causes them problems. He's chosen to try and meet with me for God knows what reason. We'll see what he has decided to try now to offer a continuation of his scheme, but this time to come back to Democrats. It's an interesting offer, but he's not known to be the most loyal friend."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21411,
         "fields": {
-            "description": "Ever since the situation in the Middle East escalated, I've been trying, almost embarrassingly so, to get Victor Petrov to agree to start negotiations about the Jordan Valley and with Israel instituting a No-Fly zone it has gotten even less likely. My hope now is that Petrov understands my ideology and decides we can work together to have a shared victory. If not I have other avenues to go down, obviously, but I'd rather have the easy path. With him deciding to go to the Jordan Valley we have a neutral area to negotiate. When we met he had a few simple demands, missile withdrawals from Poland and the removal of the peacekeeping mission from the Jordan Valley but it didn't seem like he was being truly serious. We could try to negotiate but it doesn't seem viable"
+            "description": "Ever since the situation in the Middle East escalated, I've been trying, almost embarrassingly so, to get Victor Petrov to agree to start negotiations about the Jordan Valley, and with Israel instituting a No-Fly zone, it has gotten even less likely. My hope now is that Petrov understands my ideology and decides we can work together to have a shared victory. If not, I have other avenues to go down, obviously, but I'd rather have the easy path. With him deciding to go to the Jordan Valley, we have a neutral area to negotiate. When we met, he had a few simple demands: missile withdrawals from Poland and the removal of the peacekeeping mission from the Jordan Valley—but it didn't seem like he was being truly serious. We could try to negotiate, but it doesn't seem viable."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21413,
         "fields": {
-            "description": "My decision to give Feng up was seen with surprise at home and abroad. No one believed me but now we've seen the impact of this decision. The Chinese, in a surprising act of kindness they've decided to help us with an infrastructure project. For now that seems like it'll be the bridge Walker tried to get done but he failed miserably, just like the rest of his presidency, we however have a chance at actually building the bridge or moving forward with another project that's unique to us."
+            "description": "My decision to give Feng up was seen with surprise at home and abroad. No one believed me, but now we've seen the impact of this decision. The Chinese, in a surprising act of kindness, they've decided to help us with an infrastructure project. For now, that seems like it'll be the bridge Walker tried to get done, but he failed miserably, just like the rest of his presidency; we, however, have a chance at actually building the bridge or moving forward with another project that's unique to us."
         }
     },
     {
@@ -305,7 +306,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20886,
         "fields": {
-            "description": "No one has ever said that politics moves fast. I'm not different. Congress has been dragging it's feet with AmWorks funding ever since I announced the program, now they've finally decided to vote on it. I've pulled in every favor possible, every piece of blackmail I could get my hands on. Bribery, blackmail and whatever other draconian measures I've been required to take. All that has resulted, somehow, in the narrow passage of funding for the program. Amworks  will officially receive federal funds to operate which is a huge step forward. All there is left to do is decide which voters we want to buy."
+            "description": "No one has ever said that politics moves fast. I'm not different. Congress has been dragging its feet with AmWorks funding ever since I announced the program; now they've finally decided to vote on it. I've pulled in every favor possible, every piece of blackmail I could get my hands on. Bribery, blackmail, and whatever other draconian measures I've been required to take. All that has resulted, somehow, in the narrow passage of funding for the program. AmWorks will officially receive federal funds to operate, which is a huge step forward. All there is left to do is decide which voters we want to buy."
         }
     },
     {
@@ -319,7 +320,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 21241,
         "fields": {
-            "description": "Today was supposed to be a calm day but as always the world had another surprise. Hurricane Faith has officially happened. We didn't expect this did we? And with my use of FEMA funds for AmWorks I'm stuck between a rock and congress. Henry Mitchell has been on my ass ever since he replaced Haas for the Senate leadership. He and Bob Birch have made what I could only describe as an unholy alliance to take me down. The Birch-Mitchell act has been pushed through congress and will gut the entire AmWorks program. They couldn't care less for those who need help like Freddy. They just care about destroying any hope of success I have but if signing this bill will give me more support then it might be a sacrifice worth making.."
+            "description": "Today was supposed to be a calm day, but as always, the world had another surprise. Hurricane Faith has officially happened. We didn't expect this, did we? And with my use of FEMA funds for AmWorks, I'm stuck between a rock and Congress. Henry Mitchell has been on my ass ever since he replaced Haas for the Senate leadership. He and Bob Birch have made what I could only describe as an unholy alliance to take me down. The Birch-Mitchell act has been pushed through Congress and will gut the entire AmWorks program. They couldn't care less for those who need help like Freddy. They just care about destroying any hope of success I have, but if signing this bill will give me more support, then it might be a sacrifice worth making."
         }
     },
     {
@@ -333,7 +334,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 21321,
         "fields": {
-            "description": "General Brockhart and General Braegher have been very hawkish on ICO since the beginning of their whole ordeal however they never had any justification to demand attacks against them. Now they've gotten their dream scenario. Another ICO attack on friendly soil has triggered question on potentially trigger article 5 of NATO. Obviously I won't go this far but we will retaliate. All that's left is for me to determine how far we want to go. Brockhart is hoping for a more aggressive approach meanwhile Braegher is more lenient."
+            "description": "General Brockhart and General Braegher have been very hawkish on ICO since the beginning of their whole ordeal; however, they never had any justification to demand attacks against them. Now they've gotten their dream scenario. Another ICO attack on friendly soil has triggered questions about potentially triggering Article 5 of NATO. Obviously I won't go this far, but we will retaliate. All that's left is for me to determine how far we want to go. Brockhart is hoping for a more aggressive approach; meanwhile, Braegher is more lenient."
         }
     },
     {
@@ -347,7 +348,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 21457,
         "fields": {
-            "description": "With the debate behind us Jackie has announced that she will drop out of the race, citing that she has no way to win the nomination, our biggest concern now is that she has been pulling away from us for quite a bit of time. If she decides to endorse Dunbar it could become a huge issue for us. Dunbar has been trying to court her to her side ever since we made her the offer"
+            "description": "With the debate behind us, Jackie has announced that she will drop out of the race, citing that she has no way to win the nomination. Our biggest concern now is that she has been pulling away from us for quite a bit of time. If she decides to endorse Dunbar, it could become a huge issue for us. Dunbar has been trying to court her to her side ever since we made her the offer."
         }
     },
     {
@@ -361,14 +362,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 21480,
         "fields": {
-            "description": "We've been working hard for the last months trying to claw our way back from the near impossible odds we faced back when we announced our reelection. With Iowa and New Hampshire we will find out just how far back or out ahead we are. Our only hope now is that we win either one of them , if we do it will reinvigorate this campaign unlike anything else. The results were very close in Iowa but we fell short by around 2%, New Hampshire was an even bigger catastrophe, we lost by nearly 20%. This makes sure that we remain behind the line. Dunbar is running ahead and we are stuck with nothing to our name."
+            "description": "We've been working hard for the last months trying to claw our way back from the near impossible odds we faced back when we announced our reelection. With Iowa and New Hampshire, we will find out just how far back or out ahead we are. Our only hope now is that we win either one of them; if we do, it will reinvigorate this campaign unlike anything else. The results were very close in Iowa, but we fell short by around 2%. New Hampshire was an even bigger catastrophe; we lost by nearly 20%. This makes sure that we remain behind the line. Dunbar is running ahead, and we are stuck with nothing to our name."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21481,
         "fields": {
-            "description": "We've been working hard for the last months trying to claw our way back from the near impossible odds we faced back when we announced our reelection. With Iowa and New Hampshire we will find out just how far back or out ahead we are. Our only hope now is that we win either one of them , if we do it will reinvigorate this campaign unlike anything else. The results weren't even close in Iowa, we won by nearly 10% and New Hampshire ended up being a major upset, going to our side by less than 2 points. Dunbar conceded quickly and clearly she wants the electric chair about now. He numbers plummet after the results and her speech doesn't help her gain any sympathy."
+            "description": "We've been working hard for the last months trying to claw our way back from the near impossible odds we faced back when we announced our reelection. With Iowa and New Hampshire, we will find out just how far back or out ahead we are. Our only hope now is that we win either one of them; if we do, it will reinvigorate this campaign unlike anything else. The results weren't even close in Iowa: we won by nearly 10%, and New Hampshire ended up being a major upset, going to our side by less than 2 points. Dunbar conceded quickly, and clearly she wants the electric chair about now. Her numbers plummet after the results, and her speech doesn't help her gain any sympathy."
         }
     },
     {
@@ -382,28 +383,28 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 21514,
         "fields": {
-            "description": "It seems that Doug's intel was right. Lucas Goodwin was actually trying to assassinate me. Meechum came to me to ask me to cancel my event at Hammond University due to security concerns. I was forced to agree but I didn't like the predicament. Meechum told me that, while the evidence isn't entirely stable it might be enough to convict him again on attempted assassination. It's up to me whether we try for a conviction or we could let him go. The choice is ours."
+            "description": "It seems that Doug's intel was right. Lucas Goodwin was actually trying to assassinate me. Meechum came to me to ask me to cancel my event at Hammond University due to security concerns. I was forced to agree, but I didn't like the predicament. Meechum told me that, while the evidence isn't entirely stable, it might be enough to convict him again on attempted assassination. It's up to me whether we try for a conviction or we could let him go. The choice is ours."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21553,
         "fields": {
-            "description": "Mr. Matthews, you already have experience in the Oval Office so I don't think that I need to explain this to you. President Underwood has been shot in the liver, it has nearly shattered but we can't say that to the people. You'll give a press conference trying to put your natural charm in play to calm the people down. What will you tell them?"
+            "description": "Mr. Matthews, you already have experience in the Oval Office, so I don't think that I need to explain this to you. President Underwood has been shot in the liver; it has nearly shattered, but we can't say that to the people. You'll give a press conference trying to put your natural charm in play to calm the people down. What will you tell them?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21554,
         "fields": {
-            "description": "Mrs. Underwood. I'm certain that you wish to go see the president but your the acting President now. At least put out a statement to calm the people down. It can be as simple as just saying you are going to meet with the President or you could come to the White House and give a physical press conference. What is your choice Mrs. President?"
+            "description": "Mrs. Underwood, I'm certain that you wish to go see the president, but you're the acting President now. At least put out a statement to calm the people down. It can be as simple as just saying you are going to meet with the President, or you could come to the White House and give a physical press conference. What is your choice, Mrs. President?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22590,
         "fields": {
-            "description": "Election day is closing in. We are currently in Pennsylvania, you fell asleep so I assume you missed it. Long way from D.C now. Seth has been busy writing speeches that I'll never say but this time he's gotten lucky. Pennsylvania has become a quite competitive state and we'll have to try and bring it back to our fold. The crowd had gathered to be quite large. It was honestly a bit surprising. \"Tonight we will have a historic election. One that will force you all to make an important decision. Not only for your own lives but for the future of humanity itself. Do you want to vote for steady leadership and experienced leadership or would you rather vote for people who want to bring things back to how they were 40 years ago...\"\n"
+            "description": "Election day is closing in. We are currently in Pennsylvania; you fell asleep, so I assume you missed it. Long way from D.C. now. Seth has been busy writing speeches that I'll never say, but this time he's gotten lucky. Pennsylvania has become a quite competitive state, and we'll have to try and bring it back to our fold. The crowd had gathered to be quite large. It was honestly a bit surprising. \"Tonight we will have a historic election. One that will force you all to make an important decision. Not only for your own lives, but for the future of humanity itself. Do you want to vote for steady leadership and experienced leadership, or would you rather vote for people who want to bring things back to how they were 40 years ago...\"\n"
         }
     },
     {
@@ -417,35 +418,35 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 21540,
         "fields": {
-            "description": "What a fucking joke. We have finally arrived at the South Carolina primaries. It's been a long way since the Iowa and New Hampshire primaries but we've made it all the way here. The first numbers look awful. We are leading but barely so which might as well be a loss for us. Through the night the numbers get closer and closer. My home fucking state is shifting away from me. I didn't care however. I started drafting a victory speech, a close victory was still a victory but we could barely get started before Claire came into the room. We lost South Carolina..."
+            "description": "What a fucking joke. We have finally arrived at the South Carolina primaries. It's been a long way since the Iowa and New Hampshire primaries, but we've made it all the way here. The first numbers look awful. We are leading, but barely so, which might as well be a loss for us. Through the night, the numbers get closer and closer. My home fucking state is shifting away from me. I didn't care, however. I started drafting a victory speech; a close victory was still a victory, but we could barely get started before Claire came into the room. We lost South Carolina..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21545,
         "fields": {
-            "description": "We've officially dropped out of the race for President, at least in the democratic party. We could try to run as an Independent even though we have no chance to win we could prevent Dunbar from winning, at best we could deadlock the electoral college. Claire has been awfully quiet about our options and since she's quiet I'll have to trust your opinion. Do you think we should try to run as an independent or should we just accept defeat?"
+            "description": "We've officially dropped out of the race for President, at least in the Democratic Party. We could try to run as an Independent; even though we have no chance to win, we could prevent Dunbar from winning; at best, we could deadlock the Electoral College. Claire has been awfully quiet about our options, and since she's quiet, I'll have to trust your opinion. Do you think we should try to run as an independent, or should we just accept defeat?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21590,
         "fields": {
-            "description": "Dunbar is being stubborn, she wants to keep fighting well I'll make her fight. We have one last chance to attack her and completely destroy her at the helm. We have multiple avenues, especially since our recent victories we have even more to attack her on. Before, we only had a few small notches on our belt from my presidency but now we hold pocket aces. Dunbar used to poll more than 20% ahead of us and yet has been struggling if not losing to us. We can attack her on her inexperience, we can maybe strike at her losses against us or we could take it lighter on her."
+            "description": "Dunbar is being stubborn; she wants to keep fighting—well, I'll make her fight. We have one last chance to attack her and completely destroy her at the helm. We have multiple avenues, especially since our recent victories we have even more to attack her on. Before, we only had a few small notches on our belt from my presidency, but now we hold pocket aces. Dunbar used to poll more than 20% ahead of us, and yet has been struggling, if not losing, to us. We can attack her on her inexperience, we can maybe strike at her losses against us, or we could take it lighter on her."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21599,
         "fields": {
-            "description": "Quite shocking news coming today. Heather Dunbar has announced that she is dropping out of the race for president and has endorsed us fully. It seems that our countless wins have finally make her tumble. We knew this would happen wouldn't we? We knew she was pulling in above her weight and we made quite a show of the primaries and now it's time to focus on the general election. We just have to figure out what to say in our victory speech."
+            "description": "Quite shocking news coming today. Heather Dunbar has announced that she is dropping out of the race for president and has endorsed us fully. It seems that our countless wins have finally made her tumble. We knew this would happen, wouldn't we? We knew she was pulling in above her weight, and we made quite a show of the primaries, and now it's time to focus on the general election. We just have to figure out what to say in our victory speech."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21608,
         "fields": {
-            "description": "With our announcement that we will run as a third party it's time to decide how we will run our campaign. It's clear that we won't win but we need to at least establish a general strategy. A third party needs a goal whether it'd be 15%, getting funding or deadlocking the electoral college. We need to decide what path we will choose to take."
+            "description": "With our announcement that we will run as a third party, it's time to decide how we will run our campaign. It's clear that we won't win, but we need to at least establish a general strategy. A third party needs a goal, whether it be 15%, getting funding, or deadlocking the Electoral College. We need to decide what path we will choose to take."
         }
     },
     {
@@ -459,84 +460,84 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20805,
         "fields": {
-            "description": "You have officially beaten back Frank Underwood and his political machine. Your victory here is just the first step to victory but the Republicans have decided that we will unite given that Underwood is no longer the Candidate. They know that you will put up an even bigger fight than he ever could so they decided to united under Conway, their strongest candidate. Underwood for now has decided not to endorse you but he hasn't made any rash decisions yet."
+            "description": "You have officially beaten back Frank Underwood and his political machine. Your victory here is just the first step to victory, but the Republicans have decided that they will unite given that Underwood is no longer the candidate. They know that you will put up an even bigger fight than he ever could, so they decided to unite under Conway, their strongest candidate. Underwood, for now, has decided not to endorse you, but he hasn't made any rash decisions yet."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21642,
         "fields": {
-            "description": "Many people have wondered why you chose Jacqueline A. Sharp as your running mate. She has not done much to help your campaign and after her numerous attacks on you during the debate it seemed as if you'd want nothing to do with her. Plus two women on the same ticket might've been seen as unelectable. Why did you chose Sharp?"
+            "description": "Many people have wondered why you chose Jacqueline A. Sharp as your running mate. She has not done much to help your campaign, and after her numerous attacks on you during the debate, it seemed as if you'd want nothing to do with her. Plus, two women on the same ticket might've been seen as unelectable. Why did you choose Sharp?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21644,
         "fields": {
-            "description": "With the convention now over it's time to figure out what your campaign will focus on. We need to determine what we will do for our campaign. What issues we will focus on and where we will fight to win. What's your choice?"
+            "description": "With the convention now over, it's time to figure out what your campaign will focus on. We need to determine what we will do for our campaign. What issues we will focus on and where we will fight to win. What's your choice?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21645,
         "fields": {
-            "description": "Terrible news for us has come out today. General Brockhart has been announced as Conway's Vice President. Brockhart is very well respected and has an approval rating of nearly 70%. He isn't the most charismatic man however and we will easily be able to beat him in one on one interactions. What will you say at this news?"
+            "description": "Terrible news for us has come out today. General Brockhart has been announced as Conway's Vice President. Brockhart is very well respected and has an approval rating of nearly 70%. He isn't the most charismatic man, however, and we will easily be able to beat him in one-on-one interactions. What will you say at this news?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21646,
         "fields": {
-            "description": "William Conway hasn't been shy about the fact that he uses Pollyhop in his campaign. Pollyhop is a search engine that tracks user searches and Conway's campaign use it to tailor their speeches and agenda to the people. These are just rumors for now but almost everyone knows that there isn't much else it could be used for. What will you do with this information?"
+            "description": "William Conway hasn't been shy about the fact that he uses Pollyhop in his campaign. Pollyhop is a search engine that tracks user searches, and Conway's campaign uses it to tailor their speeches and agenda to the people. These are just rumors for now, but almost everyone knows that there isn't much else it could be used for. What will you do with this information?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21647,
         "fields": {
-            "description": "President Underwood has rejected to Endorse this campaign for now and doesn't seem to have any intention of doing so. Some people have wondered about him potentially running as an Independent but he will most likely not go anywhere if he does run. Usually Candidates want the incumbent President's support but in this case some people seem to think that it'll hurt you more than help you. Will you try to get his support?"
+            "description": "President Underwood has refused to endorse this campaign for now and doesn't seem to have any intention of doing so. Some people have wondered about him potentially running as an Independent, but he will most likely not go anywhere if he does run. Usually, candidates want the incumbent President's support, but in this case, some people seem to think that it'll hurt you more than help you. Will you try to get his support?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21648,
         "fields": {
-            "description": "Conway has been solid on his beliefs, he's a well established politicians and people know what he stands for. His tenure as governor of New York is evidence of what he would do if he was President and for now it seems like people want that to be how the White House operates. You on the other hand have barely existed in people's minds. They have no idea what you stand for, you are progressive and a Democrat, that's all they know. What will you push forward as the central idea of the campaign?"
+            "description": "Conway has been solid on his beliefs; he's a well-established politician, and people know what he stands for. His tenure as governor of New York is evidence of what he would do if he was President, and for now, it seems like people want that to be how the White House operates. You, on the other hand, have barely existed in people's minds. They have no idea what you stand for—you are progressive and a Democrat, that's all they know. What will you push forward as the central idea of the campaign?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21649,
         "fields": {
-            "description": "It's time for the Presidential debate. Conway is a charismatic candidate and, while we aren't uncharismatic, we can't compare to his natural charisma and his family focus. Plus with his military service being at the forefront of the campaign we are at a significant disadvantage. We will need to focus on something other than foreign policy. What will you say during the debate?"
+            "description": "It's time for the Presidential debate. Conway is a charismatic candidate, and while we aren't uncharismatic, we can't compare to his natural charisma and his family focus. Plus, with his military service being at the forefront of the campaign, we are at a significant disadvantage. We will need to focus on something other than foreign policy. What will you say during the debate?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21650,
         "fields": {
-            "description": "It's time to choose where we will visit. Our numbers have change quite a lot since the start of this campaign so there might be swing states we didn't consider before. We could stick to just solidifying our coalition or we could try expanding the map to win as many states as possible. Where will you choose to visit?"
+            "description": "It's time to choose where we will visit. Our numbers have changed quite a lot since the start of this campaign, so there might be swing states we didn't consider before. We could stick to just solidifying our coalition, or we could try expanding the map to win as many states as possible. Where will you choose to visit?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21651,
         "fields": {
-            "description": "Troubling news have come out, across the nation fear has gripped everyone when a video by ICO operatives in America came out. It was out of the blue, they demanded Conway be the one leading negotiations. He has announced that he is leaving the campaign trail and going to the White House for the negotiations. It's time for us to make an announcement regarding the situation."
+            "description": "Troubling news has come out; across the nation, fear has gripped everyone when a video by ICO operatives in America came out. It was out of the blue; they demanded Conway be the one leading negotiations. He has announced that he is leaving the campaign trail and going to the White House for the negotiations. It's time for us to make an announcement regarding the situation."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21652,
         "fields": {
-            "description": "Conway has restarted his campaign after Underwood seemingly threw him out of negotiations. He has been on a frenzy of visits and speeches and we will have to play catch up. His campaign has been losing steam through this campaign but we have only been gaining. Where will you choose to spend the last weeks of the campaign?"
+            "description": "Conway has restarted his campaign after Underwood seemingly threw him out of negotiations. He has been on a frenzy of visits and speeches, and we will have to play catch-up. His campaign has been losing steam through this campaign, but we have only been gaining. Where will you choose to spend the last weeks of the campaign?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 21787,
         "fields": {
-            "description": "It's election night. You have worked hard to get here and now it's time to make your final speech before the people go out to vote. We have many options but this time going from the heart might be the best option."
+            "description": "It's election night. You have worked hard to get here, and now it's time to make your final speech before the people go out to vote. We have many options, but this time, going from the heart might be the best option."
         }
     },
     {
@@ -557,7 +558,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 21794,
         "fields": {
-            "description": "With Frank Underwood having decided to play spoiler and running as a third party candidate you have to tread lightly. You are already polling far behind Conway and this isn't helping in the slightest. Third party campaigns never work but he's the incumbent president which could cause damage to your campaign and he might actually make gains. What will you say about his Independent party run if anything?"
+            "description": "With Frank Underwood having decided to play spoiler and running as a third-party candidate, you have to tread lightly. You are already polling far behind Conway, and this isn't helping in the slightest. Third-party campaigns never work, but he's the incumbent president, which could cause damage to your campaign, and he might actually make gains. What will you say about his Independent party run, if anything?"
         }
     },
     {
@@ -571,14 +572,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22048,
         "fields": {
-            "description": "With my renomination secured it's time to make the final choice. The vice presidency is one of the most important offices in the entire nation. This time obviously there isn't a question about renominating Claire for Vice President. For now we only have to choose what speech we will make with Claire to unite the party."
+            "description": "With my renomination secured, it's time to make the final choice. The vice presidency is one of the most important offices in the entire nation. This time, obviously, there isn't a question about renominating Claire for Vice President. For now, we only have to choose what speech we will make with Claire to unite the party."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22488,
         "fields": {
-            "description": "Dunbar has won the nomination and I'm sitting here with nothing. No White House to win, no party supporting me. The only President to lose renomination. Dunbar has been parading as a victory tour running around the nation and we've been waiting for nothing at all. What are we even supposed to do now that we've lost renomination. I gave my concession speech and the media has been howling at me trying to get anything from us. They finally ask with the words themselves. Who do you endorse for President of the United States?"
+            "description": "Dunbar has won the nomination, and I'm sitting here with nothing. No White House to win, no party supporting me. The only President to lose renomination. Dunbar has been parading as a victory tour running around the nation, and we've been waiting for nothing at all. What are we even supposed to do now that we've lost renomination? I gave my concession speech, and the media has been howling at me trying to get anything from us. They finally ask with the words themselves. Who do you endorse for President of the United States?"
         }
     },
     {
@@ -592,42 +593,42 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22060,
         "fields": {
-            "description": "Curtis Haas, the tea party's bullhorn, has won the Republican nomination for President. If I said I wasn't surprised I'd be lying. Haas had no appeal outside of his ultra-conservative views, should Buchanan still be relevant maybe they'd draw the comparison but given that he isn't Haas has spilled under the radar. His nomination brings us a good opportunity, he gets rid of a whole lot progress Republicans made in Blue states while solidifying Republican states. He gives a fiery speech about Conservatism and all that tea party bullshit we all have come to know well. It's our time to speak, and believe me, we aren't spilling the same lost words as he is."
+            "description": "Curtis Haas, the Tea Party's bullhorn, has won the Republican nomination for President. If I said I wasn't surprised, I'd be lying. Haas had no appeal outside of his ultra-conservative views; should Buchanan still be relevant, maybe they'd draw the comparison, but given that he isn't, Haas has slipped under the radar. His nomination brings us a good opportunity; he gets rid of a whole lot of progress Republicans made in Blue states while solidifying Republican states. He gives a fiery speech about Conservatism and all that Tea Party bullshit we all have come to know well. It's our time to speak, and believe me, we aren't spilling the same lost words as he is."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22061,
         "fields": {
-            "description": "With Haas being nominated the race has become far more competitive. Haas brings nothing in particular to the table other than securing Republican states. Haas has already gone off the deep end, speaking the regular tea party bullshit. Hass has always had a very short temper so him being a major party nominee is a blessing from god towards him. He has no appeal, no true solid beliefs, just the beliefs of those who fund him. Maybe if I had planned for him to actually win we'd be the ones funding him and we'd make him our subservient little subject, but I didn't think that far."
+            "description": "With Haas being nominated, the race has become far more competitive. Haas brings nothing in particular to the table other than securing Republican states. Haas has already gone off the deep end, speaking the regular Tea Party bullshit. Haas has always had a very short temper, so him being a major party nominee is a blessing from God towards him. He has no appeal, no true solid beliefs, just the beliefs of those who fund him. Maybe if I had planned for him to actually win, we'd be the ones funding him and we'd make him our subservient little subject, but I didn't think that far."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22062,
         "fields": {
-            "description": "Visits are a staple of American electoral campaigns. Haas has been running around like a madman trying to make up lost support in Democratic areas. We can make sure that he loses more with strategic visits. All that matters is that we make the decision"
+            "description": "Visits are a staple of American electoral campaigns. Haas has been running around like a madman trying to make up lost support in Democratic areas. We can make sure that he loses more with strategic visits. All that matters is that we make the decision."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22063,
         "fields": {
-            "description": "It's finally time for the Presidential debate, Curtis Haas has been running wild around the nation speaking against us by spewing tea party buzzwords ever since he became their nominee. Talking about taxation and how any size of government is too big and yet he is running to guide said government. He is a walking oxymoron and yet he still gets voters. Our biggest concern is that people will hear his message after the whole Walker fiasco but  even then Doug has told me his message is too radical to gain much support."
+            "description": "It's finally time for the Presidential debate. Curtis Haas has been running wild around the nation speaking against us by spewing Tea Party buzzwords ever since he became their nominee. Talking about taxation and how any size of government is too big, and yet he is running to guide said government. He is a walking oxymoron, and yet he still gets voters. Our biggest concern is that people will hear his message after the whole Walker fiasco, but even then, Doug has told me his message is too radical to gain much support."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22064,
         "fields": {
-            "description": "Terrifying news came today. I was brought into the situation room when Cathy and the FBI agents showed a ransom video posted by ICO operatives. They tell me that they live in the United States and recorded the video somewhere close to the Tennessee area. The Millers were kidnapped by the operatives and, due to camera footage, we know their last known sighting, thus the guess of Tennessee. They made one last demand, a weird one at that, they want William Conway to be the negotiator stating that they will \"only speak to Haas\"."
+            "description": "Terrifying news came today. I was brought into the Situation Room when Cathy and the FBI agents showed a ransom video posted by ICO operatives. They tell me that they live in the United States and recorded the video somewhere close to the Tennessee area. The Millers were kidnapped by the operatives and, due to camera footage, we know their last known sighting, thus the guess of Tennessee. They made one last demand, a weird one at that: they want Curtis Haas to be the negotiator, stating that they will \"only speak to Haas.\""
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22065,
         "fields": {
-            "description": "The campaign is practically over. Neither me nor Haas are campaigning and not only that but we are working together. These terrorists, Joshua Masterson and Zachary Hawthorne, have demanded Haas and so here he is. They demanded the release of Yusuf al Ahmadi, one of the two leaders of ICO, they also demand reparations towards ICO for all the pain and suffering America has caused to Muslims. We will not give them an inch, Haas agrees with me. That might be the only thing we agree on. We formulated a plan with the Joint Chiefs and the FBI to target the operatives in a raid while we have them on call."
+            "description": "The campaign is practically over. Neither Haas nor I am campaigning, and not only that, but we are working together. These terrorists, Joshua Masterson and Zachary Hawthorne, have demanded Haas, and so here he is. They demanded the release of Yusuf al Ahmadi, one of the two leaders of ICO; they also demanded reparations towards ICO for all the pain and suffering America has caused to Muslims. We will not give them an inch; Haas agrees with me. That might be the only thing we agree on. We formulated a plan with the Joint Chiefs and the FBI to target the operatives in a raid while we have them on call."
         }
     },
     {
@@ -641,7 +642,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22067,
         "fields": {
-            "description": "We were supposed to be campaigning today when the secret service told me that I was needed in the situation room. Cathy came to give me the full detail. It seemed that Blythe came through after all, he actually sent Milkin to Estonia as I originally planed. It seemed that not only has Milkin agreed to help us but the plan has gotten real. Petrov lost a lot of credibility when his vice-president \"disappeared\" but we all know he had him killed. His people started protesting and Milkin ended up agreeing to actually launch a coup d'état. It technically started a few days ago but today they took Moscow and Milkin has made a press conference to the world declaring that he has taken over the government. "
+            "description": "We were supposed to be campaigning today when the Secret Service told me that I was needed in the Situation Room. Cathy came to give me the full detail. It seemed that Blythe came through after all; he actually sent Milkin to Estonia as I originally planned. It seems that not only has Milkin agreed to help us, but the plan has gotten real. Petrov lost a lot of credibility when his vice-president \"disappeared,\" but we all know he had him killed. His people started protesting, and Milkin ended up agreeing to actually launch a coup d'état. It technically started a few days ago, but today they took Moscow, and Milkin has made a press conference to the world declaring that he has taken over the government."
         }
     },
     {
@@ -655,42 +656,42 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22348,
         "fields": {
-            "description": "Hector Mendoza has somehow won the nomination, color me impressed, given his multiple bribery scandals and his lack of Republican support it seems like it's not even they who chose him...oh come on you can't be too surprised, he's an awful candidate and I don't think I've been hiding the fact that I like power very well. With Mendoza as the nominee the South becomes swing since, due to Mendoza's surprisingly socially Liberal positions and with him, in general, being unsupported it will be an extremely easy fight to win. All we need to do is draft our speech."
+            "description": "Hector Mendoza has somehow won the nomination—color me impressed—given his multiple bribery scandals and his lack of Republican support, it seems like it's not even they who chose him... Oh, come on, you can't be too surprised; he's an awful candidate, and I don't think I've been hiding the fact that I like power very well. With Mendoza as the nominee, the South becomes swing since, due to Mendoza's surprisingly socially liberal positions and with him, in general, being unsupported, it will be an extremely easy fight to win. All we need to do is draft our speech."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22349,
         "fields": {
-            "description": "With my plan going perfectly, Mendoza has won the nomination but you already know that. We need to determine how we will attack him. Our campaign has surged in the polls, especially in the south however we've seemingly lost support in California, Arizona and New Mexico. He's weak so we can easily attack him."
+            "description": "With my plan going perfectly, Mendoza has won the nomination, but you already know that. We need to determine how we will attack him. Our campaign has surged in the polls, especially in the South; however, we've seemingly lost support in California, Arizona, and New Mexico. He's weak, so we can easily attack him."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22350,
         "fields": {
-            "description": "Mendoza and I are going to be debate today. He really won't be anything other than a speedbump if even that. Honestly I'm scared that I'm going to butcher him on live tv. I have killed before but the press would be too annoying to deal with for me to do so on live television. Mendoza's only hope is if he somehow manages to impress me and I underestimate him too much. Though that will never really happen."
+            "description": "Mendoza and I are going to debate today. He really won't be anything other than a speedbump, if even that. Honestly, I'm scared that I'm going to butcher him on live TV. I have killed before, but the press would be too annoying to deal with for me to do so on live television. Mendoza's only hope is if he somehow manages to impress me and I underestimate him too much. Though that will never really happen."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22351,
         "fields": {
-            "description": "It's time to end Mendoza's campaign. He has been accepting money away from his campaign without declaring it, almost everyone knew, it wasn't a well kept secret. Technically it came out during the primaries but we covered it up so that  he could win the nomination and we could use it against him in the campaign. Mendoza has been losing ground ever since he won the nomination and this could be the final nail in the Mendoza shaped coffin. All we need is to nail it down."
+            "description": "It's time to end Mendoza's campaign. He has been accepting money away from his campaign without declaring it; almost everyone knew, it wasn't a well-kept secret. Technically it came out during the primaries, but we covered it up so that he could win the nomination and we could use it against him in the campaign. Mendoza has been losing ground ever since he won the nomination, and this could be the final nail in the Mendoza-shaped coffin. All we need is to nail it down."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22352,
         "fields": {
-            "description": "The second presidential debate is here. Mendoza has been insistent that the first debate was a fluke. He demanded a rematch and he seems quite confident that he'll defeat us this time. I'm a bit surprised that a man such as him decided to declare a rematch. I'm proud that he's sticking to his guns and isn't relenting like most men would in his position. LeAnn and Doug are asking me to prepare, saying that there must be a reason why he wants to debate me."
+            "description": "The second presidential debate is here. Mendoza has been insistent that the first debate was a fluke. He demanded a rematch, and he seems quite confident that he'll defeat us this time. I'm a bit surprised that a man such as him decided to declare a rematch. I'm proud that he's sticking to his guns and isn't relenting like most men would in his position. LeAnn and Doug are asking me to prepare, saying that there must be a reason why he wants to debate me."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22353,
         "fields": {
-            "description": "Negotiations are over, America is at war and it's terrified. At least that's what the people know. Two ICO operatives kidnapped the Millers, an unimportant family, and gave quite the scare to the people. They sadly took the life of the husband, Jim Miller, decapitated him on video while chanting Islamic prayer. Nothing unites this country like the fear of an Islamic terrorist attack does it? Well sadly this one hurt too deep and people are scared to go voting. Thus we need to get them to show up. Doug recommends that we visit the Midwest to try and get states rather than votes. LeAnn says we need to get turnout higher. Pools still have us down on the votes and this very well might be our last opportunity to gain voters. What do you suggest we do?"
+            "description": "Negotiations are over, America is at war, and it's terrified. At least that's what the people know. Two ICO operatives kidnapped the Millers, an unimportant family, and gave quite the scare to the people. They sadly took the life of the husband, Jim Miller, decapitated him on video while chanting Islamic prayer. Nothing unites this country like the fear of an Islamic terrorist attack, does it? Well, sadly, this one hurt too deep, and people are scared to go voting. Thus, we need to get them to show up. Doug recommends that we visit the Midwest to try and get states rather than votes. LeAnn says we need to get turnout higher. Polls still have us down on the votes, and this very well might be our last opportunity to gain voters. What do you suggest we do?"
         }
     },
     {
@@ -704,7 +705,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22355,
         "fields": {
-            "description": "The situation room is tense, more tense than usual. China and Russia have been enemies for a while now, maybe enemies is a bit too far but they have had their disagreements, now that's all over. China and Russia have not only announced that they were forming an alliance but Taiwan, Ukraine and the Baltics have signaled the warning bells as missiles and airplanes have seemingly invaded their airspace. While Durant and the joint chiefs don't want to say it, World War 3 has started. It's up to me to announce it. With this our reelection chances are gone out the window."
+            "description": "The Situation Room is tense, more tense than usual. China and Russia have been enemies for a while now—maybe enemies is a bit too far, but they have had their disagreements; now that's all over. China and Russia have not only announced that they were forming an alliance, but Taiwan, Ukraine, and the Baltics have signaled the warning bells as missiles and airplanes have seemingly invaded their airspace. While Durant and the Joint Chiefs don't want to say it, World War 3 has started. It's up to me to announce it. With this, our reelection chances are gone out the window."
         }
     },
     {
@@ -718,14 +719,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22546,
         "fields": {
-            "description": "The campaign is practically over. Neither me nor Conway are campaigning and not only that but we are working together. These terrorists, Joshua Masterson and Zachary Hawthorne, have demanded Conway and so here he is. They demanded the release of Yusuf al Ahmadi, one of the two leaders of ICO, they also demand reparations towards ICO for all the pain and suffering America has caused to Muslims. We will not give them an inch, Conway knows that, we know that and if they don't know that they are idiots."
+            "description": "The campaign is practically over. Neither Conway nor I am campaigning, and not only that, but we are working together. These terrorists, Joshua Masterson and Zachary Hawthorne, have demanded Conway, and so here he is. They demanded the release of Yusuf al Ahmadi, one of the two leaders of ICO; they also demanded reparations towards ICO for all the pain and suffering America has caused to Muslims. We will not give them an inch. Conway knows that, we know that, and if they don't know that, they are idiots."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22597,
         "fields": {
-            "description": "Negotiations are over, ICO is done with. Their \"nation is destroyed and their last ditch attempt at a terror attack has failed miserably. Pundits say this will hurt Conway and Brockhart significantly given their near complete focus on foreign policy. With ICO completely annihilated we are free to spend the last weeks of the election visiting states and gaining as much support as possible. "
+            "description": "Negotiations are over, ICO is done with. Their \"nation\" is destroyed, and their last-ditch attempt at a terror attack has failed miserably. Pundits say this will hurt Conway and Brockhart significantly given their near complete focus on foreign policy. With ICO completely annihilated, we are free to spend the last weeks of the election visiting states and gaining as much support as possible."
         }
     },
     {
@@ -739,7 +740,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22617,
         "fields": {
-            "description": "Well wouldn't you know it. It seems that not pardoning Tusk and Walker has come back to bite me in the ass. They've agreed to a deal with the new Solicitor General after Dunbar resigned for her foolish attempt at a Presidential run and now they are testifying to my crimes. They've agreed to a near complete removal of their Prison sentences in exchange for information on my dealings. This is something that can sink us into the ground. There's nothing we can do now, I never planned that they would actually testify. No matter what, we just have to hope that they don't have enough information to satisfy the prosecution."
+            "description": "Well, wouldn't you know it. It seems that not pardoning Tusk and Walker has come back to bite me in the ass. They've agreed to a deal with the new Solicitor General after Dunbar resigned for her foolish attempt at a Presidential run, and now they are testifying to my crimes. They've agreed to a near complete removal of their prison sentences in exchange for information on my dealings. This is something that can sink us into the ground. There's nothing we can do now; I never planned that they would actually testify. No matter what, we just have to hope that they don't have enough information to satisfy the prosecution."
         }
     },
     {
@@ -753,7 +754,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22769,
         "fields": {
-            "description": "It's time to end Mendoza's campaign with my attacks on Mendoza on his funding it's become basically household knowledge that he was misusing funds. When it finally came out that he took undeclared payment for speeches no one was surprised. Technically this news came out during the primaries but we covered it up so that he could win the nomination and we could use it against him in the campaign. Mendoza has been losing ground ever since he won the nomination and this could be the final nail in the Mendoza shaped coffin. All we need is to nail it down."
+            "description": "It's time to end Mendoza's campaign. With my attacks on Mendoza on his funding, it's become basically household knowledge that he was misusing funds. When it finally came out that he took undeclared payment for speeches, no one was surprised. Technically this news came out during the primaries, but we covered it up so that he could win the nomination and we could use it against him in the campaign. Mendoza has been losing ground ever since he won the nomination, and this could be the final nail in the Mendoza-shaped coffin. All we need is to nail it down."
         }
     },
     {
@@ -767,56 +768,56 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 20880,
         "fields": {
-            "description": "The Republican National Convention is finally here. Expectedly Conway leads with delegates coming into the convention however he isn't at a majority yet. The first count seems to indicate that Conway would win by maybe the third round. However the convention quickly falls into pure chaos. Not only does Conway not get nominated, neither does Haas or even Mendoza. It's a sight to see, the Republicans were so confident that they've decided to rip eachother apart. They've been at it for hours now but they seemingly have finally found a compromise..."
+            "description": "The Republican National Convention is finally here. Expectedly, Conway leads with delegates coming into the convention; however, he isn't at a majority yet. The first count seems to indicate that Conway would win by maybe the third round. However, the convention quickly falls into pure chaos. Not only does Conway not get nominated, neither does Haas or even Mendoza. It's a sight to see: the Republicans were so confident that they've decided to rip each other apart. They've been at it for hours now, but they seemingly have finally found a compromise..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22786,
         "fields": {
-            "description": "Doug, what the fuck. We never thought the Republicans could actually flounder this badly. What the fuck are we going to do? \"Their numbers a falling Mr. President, we can relax, at least for now. His numbers are horrible, he's polling about as bad as we did at the start of your term.\" Jesus what are supposed to do about someone we don't know. He's come from nowhere. That, I suppose, could be a useful way to attack him."
+            "description": "Doug, what the fuck. We never thought the Republicans could actually flounder this badly. What the fuck are we going to do? \"Their numbers are falling, Mr. President; we can relax, at least for now. His numbers are horrible, he's polling about as bad as we did at the start of your term.\" Jesus, what are we supposed to do about someone we don't know? He's come from nowhere. That, I suppose, could be a useful way to attack him."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22787,
         "fields": {
-            "description": "The first debate has arrived and we are still completely lost. Usher hasn't done anything for us to know who he is. His policy plan still hasn't been released and his numbers are still in the gutter. We need to make sure that this debate doesn't fuck us over. Doug and LeAnn are finally in agreement on something, we know nothing about Usher so we need to assume that he's the best of the best. No risks will be taken here."
+            "description": "The first debate has arrived, and we are still completely lost. Usher hasn't done anything for us to know who he is. His policy plan still hasn't been released, and his numbers are still in the gutter. We need to make sure that this debate doesn't fuck us over. Doug and LeAnn are finally in agreement on something: we know nothing about Usher, so we need to assume that he's the best of the best. No risks will be taken here."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22788,
         "fields": {
-            "description": "Mark Usher is a mystery, he's released his policy plan and it's become very popular with the people. He has promised a moderate tax cut while managing to cut the deficit. His fiscal conservatism was balanced however by a quite Liberal social policy. His numbers have surged since the plan came out. He isn't threatening us yet but he's starting to become far more threatening than when he first got nominated. Our policies are already well known and people don't seem to want them as much as his. We still don't have anything we could attack him on. Both LeAnn and Doug have offered to find information on him."
+            "description": "Mark Usher is a mystery; he's released his policy plan, and it's become very popular with the people. He has promised a moderate tax cut while managing to cut the deficit. His fiscal conservatism was balanced, however, by a quite liberal social policy. His numbers have surged since the plan came out. He isn't threatening us yet, but he's starting to become far more threatening than when he first got nominated. Our policies are already well known, and people don't seem to want them as much as his. We still don't have anything we could attack him on. Both LeAnn and Doug have offered to find information on him."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22789,
         "fields": {
-            "description": "With every campaign there's the time to make visits. I've never been fond of making visits but this time they might prove useful. With Usher's low numbers Republican states have now become competitive and with a few good speeches they might come to our side."
+            "description": "With every campaign, there's the time to make visits. I've never been fond of making visits, but this time they might prove useful. With Usher's low numbers, Republican states have now become competitive, and with a few good speeches, they might come to our side."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22790,
         "fields": {
-            "description": "Mark Usher has decided that the best use of his time is attacking us. I'm not surprised but he has made quite a few and we can't attack him at all. He has attacked me on my multiple failures through our term. He has had free reign to attack us and reclaim the support of his republican peers. He has slowly been reclaiming the support of Republicans who lost faith in his campaign and it seems to have made him a true challenger. Our numbers keep falling as the campaign enters it's final stage. We only have to hope that whatever information we manage to find, but for now we just need to attack him."
+            "description": "Mark Usher has decided that the best use of his time is attacking us. I'm not surprised, but he has made quite a few, and we can't attack him at all. He has attacked me on my multiple failures through our term. He has had free rein to attack us and reclaim the support of his Republican peers. He has slowly been reclaiming the support of Republicans who lost faith in his campaign, and it seems to have made him a true challenger. Our numbers keep falling as the campaign enters its final stage. We only have to hope that whatever information we manage to find, but for now we just need to attack him."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22791,
         "fields": {
-            "description": "Well, Mark Usher seems to be the biggest comeback kid since Clinton. His numbers have kept growing ever since he was nominated and with the election nearing it's end he has managed to bring Republicans back from their near extinction. Tonight he held his biggest rally since the election started and he sent us a message. \"America isn't working, America needs Republicans.\" We'll show him. Doug, tell me you found something.."
+            "description": "Well, Mark Usher seems to be the biggest comeback kid since Clinton. His numbers have kept growing ever since he was nominated, and with the election nearing its end, he has managed to bring Republicans back from their near extinction. Tonight he held his biggest rally since the election started, and he sent us a message: \"America isn't working, America needs Republicans.\" We'll show him. Doug, tell me you found something..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22792,
         "fields": {
-            "description": "We have a final opportunity to visit states before election night. Mark usher has been busy visiting the Midwest, though we will have to see the success of that, and we are still preparing our last visits. Doug recommends trying to fight for territory in deep Republican states while LeAnn recommends us to stay in Democratic states to secure our victory, saying that large or small a victory is a victory."
+            "description": "We have a final opportunity to visit states before election night. Mark Usher has been busy visiting the Midwest, though we will have to see the success of that, and we are still preparing our last visits. Doug recommends trying to fight for territory in deep Republican states, while LeAnn recommends us to stay in Democratic states to secure our victory, saying that large or small, a victory is a victory."
         }
     },
     {
@@ -830,14 +831,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22794,
         "fields": {
-            "description": "Well, Mark Usher seems to be the biggest comeback kid since Clinton. His numbers have kept growing ever since he was nominated and with the election nearing it's end he has managed to bring Republicans back from their near extinction. Tonight he held his biggest rally since the election started and he sent us a message. \"America isn't working, America needs Republicans.\" We'll show him. Doug, tell me you found something.."
+            "description": "Well, Mark Usher seems to be the biggest comeback kid since Clinton. His numbers have kept growing ever since he was nominated, and with the election nearing its end, he has managed to bring Republicans back from their near extinction. Tonight he held his biggest rally since the election started, and he sent us a message: \"America isn't working, America needs Republicans.\" We'll show him. Doug, tell me you found something..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22859,
         "fields": {
-            "description": "Well, Mark Usher seems to be the biggest comeback kid since Clinton. His numbers have kept growing ever since he was nominated and with the election nearing it's end he has managed to bring Republicans back from their near extinction. Tonight he held his biggest rally since the election started and he sent us a message. \"America isn't working, America needs Republicans.\" We'll show him. LeAnn, tell me you found something.."
+            "description": "Well, Mark Usher seems to be the biggest comeback kid since Clinton. His numbers have kept growing ever since he was nominated, and with the election nearing its end, he has managed to bring Republicans back from their near extinction. Tonight he held his biggest rally since the election started, and he sent us a message: \"America isn't working, America needs Republicans.\" We'll show him. LeAnn, tell me you found something..."
         }
     },
     {
@@ -851,28 +852,28 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 21343,
         "fields": {
-            "description": "The news is completely unexpected, Conway was on a campaign rally, a deadly one. He was shot in the middle of his speech, the suspect hasn't been identified yet and his status remains unknown. I was rushed into the situation room due to rumors that it was an ICO organized attack, some sources even say that if we were campaigning today I would've been attacked too. General Brockhart has given a speech which has fueled rumors that Conway has died and Brockhart will replace him. All that's left is our reaction."
+            "description": "The news is completely unexpected. Conway was at a campaign rally, a deadly one. He was shot in the middle of his speech; the suspect hasn't been identified yet, and his status remains unknown. I was rushed into the Situation Room due to rumors that it was an ICO-organized attack; some sources even say that if we were campaigning today, I would've been attacked too. General Brockhart has given a speech which has fueled rumors that Conway has died and Brockhart will replace him. All that's left is our reaction."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22896,
         "fields": {
-            "description": "With Conway's shocking assassination, we have been left with a void. Ted Brockhart is even more popular than him and with sympathy votes on his side he'll be a formidable opponent. He's taken the helm of a campaign now without it's leader and somehow he's managed to stabilize it within a few days. His military background and strong character has made him an icon of American Patriotism and strength. He isn't charismatic but it doesn't matter for his campaign, all that matters is that Conway was murdered and that Brockhart has been forced into a position he never wanted. We need to speak about this at least in some way."
+            "description": "With Conway's shocking assassination, we have been left with a void. Ted Brockhart is even more popular than him, and with sympathy votes on his side, he'll be a formidable opponent. He's taken the helm of a campaign now without its leader, and somehow he's managed to stabilize it within a few days. His military background and strong character have made him an icon of American patriotism and strength. He isn't charismatic, but it doesn't matter for his campaign; all that matters is that Conway was murdered and that Brockhart has been forced into a position he never wanted. We need to speak about this, at least in some way."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22897,
         "fields": {
-            "description": "Both Brockhart and my campaigns are back in full force. The election is coming down to the wire with Brockhart's chances increasing every day. We are falling further and further behind and we need to find a way to make back our losses. Seth has given me multiple options for speeches which we could use to try and stop the bleeding."
+            "description": "Both Brockhart and my campaigns are back in full force. The election is coming down to the wire, with Brockhart's chances increasing every day. We are falling further and further behind, and we need to find a way to make back our losses. Seth has given me multiple options for speeches which we could use to try and stop the bleeding."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22898,
         "fields": {
-            "description": "We have one last chance to make visits before election night. We have a few options but we need to use this time wisely. We could not afford mistakes should we want to win this election. Doug says the Midwest is always a good place to visit, we could secure our votes there and at worst we spent time in important states. LeAnn and Seth have said the same but they said it isn't our only option. "
+            "description": "We have one last chance to make visits before election night. We have a few options, but we need to use this time wisely. We cannot afford mistakes should we want to win this election. Doug says the Midwest is always a good place to visit; we could secure our votes there, and at worst we spent time in important states. LeAnn and Seth have said the same, but they said it isn't our only option."
         }
     },
     {
@@ -893,14 +894,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22901,
         "fields": {
-            "description": "Jesus Christ what has happened to the world. Russia invading Europe, Taiwan being attacked and now Conway dead. I don't campaign anymore, it's all in the situation room. We needed to find something that could help us. Something that would save the entire world from annihilation. Petrov and I called a few hours ago and we both agreed that no nuclear weapons would be used, I don't believe him but damn it what choice do I have? Brockhart is running wild and we are stuck with our tail between our legs. The Joint Chiefs, or what's left of them, have offered me multiple plans of attack to try and deal with this situation. War Plan Blue, War Plan Red and War Plan Grey. All three offer advantages but we can't follow them all."
+            "description": "Jesus Christ, what has happened to the world. Russia invading Europe, Taiwan being attacked, and now Conway dead. I don't campaign anymore; it's all in the Situation Room. We needed to find something that could help us. Something that would save the entire world from annihilation. Petrov and I called a few hours ago, and we both agreed that no nuclear weapons would be used—I don't believe him, but damn it, what choice do I have? Brockhart is running wild, and we are stuck with our tail between our legs. The Joint Chiefs, or what's left of them, have offered me multiple plans of attack to try and deal with this situation: War Plan Blue, War Plan Red, and War Plan Grey. All three offer advantages, but we can't follow them all."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22994,
         "fields": {
-            "description": "It's time. The America people have been terrified for weeks to the point where it seems unlikely that the election will have a single vote. We need to speak to the people. We can't allow this war to push us away from victory. We will fight for however long it takes to win and save our popularity but the American people don't know how close we are to victory. We need to make a speech that will bring out their fighting spirit and energize them to agree this war."
+            "description": "It's time. The American people have been terrified for weeks to the point where it seems unlikely that the election will have a single vote. We need to speak to the people. We can't allow this war to push us away from victory. We will fight for however long it takes to win and save our popularity, but the American people don't know how close we are to victory. We need to make a speech that will bring out their fighting spirit and energize them to agree to this war."
         }
     },
     {
@@ -914,21 +915,21 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 22903,
         "fields": {
-            "description": "General Braegher came with the results of our Troop arrival. Our Russian strategy seems to have worked well at pushing them away from Warsaw and Vilnius but Riga and Tallinn have fallen. Ukraine is barely holding on across the Dnieper. Braegher doesn't look happy, not like he ever does but today is even worse. We need to make another choice now. Our troops are in Europe, what do we do with them?"
+            "description": "General Braegher came with the results of our troop arrival. Our Russian strategy seems to have worked well at pushing them away from Warsaw and Vilnius, but Riga and Tallinn have fallen. Ukraine is barely holding on across the Dnieper. Braegher doesn't look happy—not like he ever does, but today is even worse. We need to make another choice now. Our troops are in Europe; what do we do with them?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22904,
         "fields": {
-            "description": "General Braegher came with the results of our Troop arrival. Our Chinese defensive strategy seems to have worked well at pushing them back. The air support for Taiwan has helped them regroup and form a cohesive defensive line. We managed to hold back a Chinese landing and with our bombardment of the mainland Taiwan has a hope of Victory. But this is just the first part."
+            "description": "General Braegher came with the results of our troop arrival. Our Chinese defensive strategy seems to have worked well at pushing them back. The air support for Taiwan has helped them regroup and form a cohesive defensive line. We managed to hold back a Chinese landing, and with our bombardment of the mainland, Taiwan has a hope of victory. But this is just the first part."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 22983,
         "fields": {
-            "description": "General Braegher came with the results of our Troop arrival. Our splitting of the army has made the defense of both fronts harder but we've managed to hold off Russia by losing the Baltics and barely holding Kiev. In Taiwan, the Chinese Army manages to make a landing but we pushed them out. Our Bombardments ended due to significant Chinese Airforce resistance and we are barely holding on both fronts"
+            "description": "General Braegher came with the results of our troop arrival. Our splitting of the army has made the defense of both fronts harder, but we've managed to hold off Russia by losing the Baltics and barely holding Kiev. In Taiwan, the Chinese Army managed to make a landing, but we pushed them out. Our bombardments ended due to significant Chinese Air Force resistance, and we are barely holding on both fronts."
         }
     },
     {
@@ -942,14 +943,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 23001,
         "fields": {
-            "description": "The situation room has gotten even more tense since the war began. Braegher is the only man left. I asked him why and he told me it's because the men have gone to see their families. He looked at me with tears in his eyes. \"It's over Mr. President. Taipei and Paris are gone. They've gone dark.\" Petrov didn't keep his end of the deal with this war. It's rumors for now but soldiers have reported it to be true....all that's left is my decision. I can't call Claire. I can't call anyone. I'm all alone with you. It's time for the final conclusion. It's no longer up to me. Either we do this or they win and control everything. I can't let that happen."
+            "description": "The Situation Room has gotten even more tense since the war began. Braegher is the only man left. I asked him why, and he told me it's because the men have gone to see their families. He looked at me with tears in his eyes. \"It's over, Mr. President. Taipei and Paris are gone. They've gone dark.\" Petrov didn't keep his end of the deal with this war. It's rumors for now, but soldiers have reported it to be true... All that's left is my decision. I can't call Claire. I can't call anyone. I'm all alone with you. It's time for the final conclusion. It's no longer up to me. Either we do this, or they win and control everything. I can't let that happen."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 23008,
         "fields": {
-            "description": "General Braegher comes into the Situation room with tears in his eyes. Not sorrow but happiness. The offensives have been successful and Russia has agreed to talks. China not yet but he's certain they'll come soon. Petrov's voice comes over the phone. Tired and wary. \"Mr. President. I wish I could be calling you under different circumstances but It's clear that this was has gotten out of my control. I'm offering an end to hostilities. Normally I wouldn't do so but It's clear that either it's this or my people are all dead. And I can't allow that.\" I look at the document Braegher shows me, an armistice agreement."
+            "description": "General Braegher comes into the Situation Room with tears in his eyes. Not sorrow, but happiness. The offensives have been successful, and Russia has agreed to talks. China not yet, but he's certain they'll come soon. Petrov's voice comes over the phone, tired and wary. \"Mr. President. I wish I could be calling you under different circumstances, but it's clear that this war has gotten out of my control. I'm offering an end to hostilities. Normally I wouldn't do so, but it's clear that either it's this or my people are all dead. And I can't allow that.\" I look at the document Braegher shows me: an armistice agreement."
         }
     },
     {
@@ -963,7 +964,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 23012,
         "fields": {
-            "description": "I was sitting in the Executive Residence, a small couch in the middle of the room, I was reading random documents no one else would. Claire entered the room, wearing a jacket and a suit case in her hand. \"I'm tired Francis. Tired of you never listening to me. You say that we are a team but you always act like a lone player. I'm not going to take it anymore.\" I tried to reason with her but she was not going to listen to reason. There wasn't anything I could do."
+            "description": "I was sitting in the Executive Residence, a small couch in the middle of the room; I was reading random documents no one else would. Claire entered the room, wearing a jacket and a suitcase in her hand. \"I'm tired, Francis. Tired of you never listening to me. You say that we are a team, but you always act like a lone player. I'm not going to take it anymore.\" I tried to reason with her, but she was not going to listen to reason. There wasn't anything I could do."
         }
     }
 ];
@@ -974,7 +975,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5139,
         "fields": {
             "question": 1042,
-            "description": "I have been made President despite never being voted in. I have no reason to be here expect corruption and scandal. That ends tonight. That was Walker's administration. Mine will be one of truth and pragmatism, not corruption and lies."
+            "description": "I have been made President despite never being voted in. I have no reason to be here except corruption and scandal. That ends tonight. That was Walker's administration. Mine will be one of truth and pragmatism, not corruption and lies."
         }
     },
     {
@@ -982,7 +983,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5143,
         "fields": {
             "question": 1043,
-            "description": "We know what the Chinese want. They don't know what it is that we want. Our strength is their lack of knowledge. We should us that to highball them at first before droping our demands later, making them think that we have surrendered"
+            "description": "We know what the Chinese want. They don't know what it is that we want. Our strength is their lack of knowledge. We should use that to highball them at first before dropping our demands later, making them think that we have surrendered."
         }
     },
     {
@@ -990,7 +991,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5144,
         "fields": {
             "question": 1043,
-            "description": "Let's take a step back. Walker wanted the bridge done and I think we should fight to keep it in play. Feng is the ace up our sleeve. As long as the Chinese keep their ships armed we will keep him in America, under our protection."
+            "description": "Let's take a step back. Walker wanted the bridge done, and I think we should fight to keep it in play. Feng is the ace up our sleeve. As long as the Chinese keep their ships armed, we will keep him in America, under our protection."
         }
     },
     {
@@ -998,7 +999,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5145,
         "fields": {
             "question": 1043,
-            "description": "How about this, we are the United States of America, if they want Feng then they'll have to come get him and witness our wrath. Feng is ours the bridge will be built and we will leave the negotiations ourselves if the demands aren't met."
+            "description": "How about this: we are the United States of America. If they want Feng, then they'll have to come get him and witness our wrath. Feng is ours, the bridge will be built, and we will leave the negotiations ourselves if the demands aren't met."
         }
     },
     {
@@ -1006,7 +1007,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5146,
         "fields": {
             "question": 1043,
-            "description": "You know what. They can have Feng, I honestly don't care. We have so many other issues to deal with that a Chinese businessman should be the least of our concerns."
+            "description": "You know what? They can have Feng, I honestly don't care. We have so many other issues to deal with that a Chinese businessman should be the least of our concerns."
         }
     },
     {
@@ -1022,7 +1023,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5148,
         "fields": {
             "question": 1044,
-            "description": "Claire seems like a good choice. Yes, she hasn't held any political position before but she has been instrumental in my career and I believe that having someone who is in synch as much as her and I will be the perfect ticket to stabilize our broken nation"
+            "description": "Claire seems like a good choice. Yes, she hasn't held any political position before, but she has been instrumental in my career, and I believe that having someone who is in sync as much as she and I will be the perfect ticket to stabilize our broken nation."
         }
     },
     {
@@ -1030,7 +1031,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5149,
         "fields": {
             "question": 1044,
-            "description": "Jim Matthews, the governor of Pennsylvania and former Vice President. He gives us experience and I've held good relations with him since replacing him as Vice President. He could be useful"
+            "description": "Jim Matthews, the governor of Pennsylvania and former Vice President. He gives us experience, and I've held good relations with him since replacing him as Vice President. He could be useful."
         }
     },
     {
@@ -1038,7 +1039,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5155,
         "fields": {
             "question": 1046,
-            "description": "I like to call it Amworks, America Works. It's a jobs program and a fundamentally different look at how to solve the problem of unemployment."
+            "description": "I like to call it AmWorks, America Works. It's a jobs program and a fundamentally different look at how to solve the problem of unemployment."
         }
     },
     {
@@ -1046,7 +1047,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5156,
         "fields": {
             "question": 1046,
-            "description": "The program is called America Works, a jobs program that has the size and scope of the new deal. A deal for those in need and willing to work that will skip entitlements and give them the jobs they deserve."
+            "description": "The program is called America Works, a jobs program that has the size and scope of the New Deal. A deal for those in need and willing to work that will skip entitlements and give them the jobs they deserve."
         }
     },
     {
@@ -1054,7 +1055,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5157,
         "fields": {
             "question": 1046,
-            "description": "America Works is a revolutionary new program that will fight against entitlements and will bring jobs back to the nation, to the people. The American dream is dead but we will bring it back."
+            "description": "America Works is a revolutionary new program that will fight against entitlements and will bring jobs back to the nation, to the people. The American dream is dead, but we will bring it back."
         }
     },
     {
@@ -1062,7 +1063,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5170,
         "fields": {
             "question": 1051,
-            "description": "The funding isn't there for the project yet but should you declare a state of emergency maybe, just maybe, we will show congress and the people how successful America Works can be on a national scale. All that requires is some faith."
+            "description": "The funding isn't there for the project yet, but should you declare a state of emergency, maybe, just maybe, we will show Congress and the people how successful America Works can be on a national scale. All that requires is some faith."
         }
     },
     {
@@ -1070,7 +1071,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5171,
         "fields": {
             "question": 1051,
-            "description": "Barney we have to be honest with ourselves. This is a great opportunity to fight for what's right. What's right for the people. They hate me but if you, a popular mayor, show your support we will have at least some footing to declare a start. I'll get the funds, you go get me a line of people"
+            "description": "Barney, we have to be honest with ourselves. This is a great opportunity to fight for what's right. What's right for the people. They hate me, but if you, a popular mayor, show your support, we will have at least some footing to declare a start. I'll get the funds; you go get me a line of people."
         }
     },
     {
@@ -1078,7 +1079,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5172,
         "fields": {
             "question": 1051,
-            "description": "Listen to me Barney, our nation is standing on the precipice of a never before seen crisis, you are the one who can help start fixing it. You' be hailed as a hero Barney. Do you truly want to pass this opportunity up?"
+            "description": "Listen to me, Barney, our nation is standing on the precipice of a never-before-seen crisis; you are the one who can help start fixing it. You'll be hailed as a hero, Barney. Do you truly want to pass this opportunity up?"
         }
     },
     {
@@ -1086,7 +1087,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5173,
         "fields": {
             "question": 1052,
-            "description": "We will only agree to this if we agree to the bridge being built. Walker might've been a bad President but this idea deserves to see the light of day. The Chinese are not people we want to mess with."
+            "description": "We will only agree to this if we agree to the bridge being built. Walker might've been a bad President, but this idea deserves to see the light of day. The Chinese are not people we want to mess with."
         }
     },
     {
@@ -1094,7 +1095,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5174,
         "fields": {
             "question": 1052,
-            "description": "The Chinese clearly want this deal done. They are desperate which means they can be highballed. We will demand the bridge be built as well as a guarantee of non-aggression in the South China sea. If we have the Chinese desperate we should at least use it to get some concessions."
+            "description": "The Chinese clearly want this deal done. They are desperate, which means they can be highballed. We will demand the bridge be built as well as a guarantee of non-aggression in the South China Sea. If we have the Chinese desperate, we should at least use it to get some concessions."
         }
     },
     {
@@ -1102,7 +1103,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5175,
         "fields": {
             "question": 1052,
-            "description": "We need to play hardball, the bridge, non aggression guarantees, hell we could try for a Taiwan recognition. They either agree to peace or don't get their precious oligarch back."
+            "description": "We need to play hardball: the bridge, non-aggression guarantees—hell, we could try for a Taiwan recognition. They either agree to peace or don't get their precious oligarch back."
         }
     },
     {
@@ -1110,7 +1111,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5176,
         "fields": {
             "question": 1053,
-            "description": "Mr. President. this is a ridiculous proposal, she has done nothing that calls for this to be the decision you require for peace. I will not throw her under the bus, we will negotiate another solution for this issue, firing her is not on the table."
+            "description": "Mr. President, this is a ridiculous proposal. She has done nothing that calls for this to be the decision you require for peace. I will not throw her under the bus; we will negotiate another solution for this issue, firing her is not on the table."
         }
     },
     {
@@ -1118,7 +1119,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5177,
         "fields": {
             "question": 1053,
-            "description": "Mr. President. this is frankly a bizarre demand, I don't understand the logic beneath it. I won't do this unless you can give me a good reason for her to be fired."
+            "description": "Mr. President, this is frankly a bizarre demand. I don't understand the logic beneath it. I won't do this unless you can give me a good reason for her to be fired."
         }
     },
     {
@@ -1126,7 +1127,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5184,
         "fields": {
             "question": 1055,
-            "description": "Claire, I need you to be absolutely certain of this. A black ops mission being unsuccessful will be like a death blow to any possible negotiations. If you can assure me that they did I'll send in the corps."
+            "description": "Claire, I need you to be absolutely certain of this. A black ops mission being unsuccessful will be like a death blow to any possible negotiations. If you can assure me that they did, I'll send in the corps."
         }
     },
     {
@@ -1134,7 +1135,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5185,
         "fields": {
             "question": 1055,
-            "description": "Claire, you know that I value your opinion but this is too radical of a decision to make. We barely know anything and rushing into something like this is going to be a mistake. Let me figure out what happened first then I'll agree"
+            "description": "Claire, you know that I value your opinion, but this is too radical of a decision to make. We barely know anything, and rushing into something like this is going to be a mistake. Let me figure out what happened first, then I'll agree."
         }
     },
     {
@@ -1142,7 +1143,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5189,
         "fields": {
             "question": 1057,
-            "description": "Thank you Doug. I'll make sure to investigate this threat as soon as possible. I'm glad that you always have my back but you need to go back home, rest and once we find out if he's getting close I'll let you know."
+            "description": "Thank you, Doug. I'll make sure to investigate this threat as soon as possible. I'm glad that you always have my back, but you need to go back home, rest, and once we find out if he's getting close, I'll let you know."
         }
     },
     {
@@ -1150,7 +1151,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5190,
         "fields": {
             "question": 1057,
-            "description": "Doug, I'm happy you are helping me but this is unnecessary, this Goodwin won't find a single thing about Barnes. You need to take this time to heal, not to worry about me. "
+            "description": "Doug, I'm happy you are helping me, but this is unnecessary; this Goodwin won't find a single thing about Barnes. You need to take this time to heal, not to worry about me."
         }
     },
     {
@@ -1158,7 +1159,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5196,
         "fields": {
             "question": 1059,
-            "description": "I need to go to Florida or South Carolina. Hurricane Faith is a danger to some of the most vital parts of our nation. Actually, even better, let's get Dunbar and Sharpe to come with me, a show of unity will be the best thing we can do in this time."
+            "description": "I need to go to Florida or South Carolina. Hurricane Faith is a danger to some of the most vital parts of our nation. Actually, even better, let's get Dunbar and Sharp to come with me; a show of unity will be the best thing we can do in this time."
         }
     },
     {
@@ -1166,7 +1167,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5197,
         "fields": {
             "question": 1059,
-            "description": "We need to make sure that congress approves my emergency funding for Hurricane relief, with Mitchel far less agreeable than Mendoza it isn't necessarily a certainty. We will wait until the hurricane makes landfall to determine what to do."
+            "description": "We need to make sure that Congress approves my emergency funding for Hurricane relief; with Mitchell far less agreeable than Mendoza, it isn't necessarily a certainty. We will wait until the hurricane makes landfall to determine what to do."
         }
     },
     {
@@ -1174,7 +1175,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5200,
         "fields": {
             "question": 1060,
-            "description": "No, I will not cause an all out war General Brockhart. This is a ridiculous idea, I will not risk the safety of the entire nation for another forever war."
+            "description": "No, I will not cause an all-out war, General Brockhart. This is a ridiculous idea; I will not risk the safety of the entire nation for another forever war."
         }
     },
     {
@@ -1182,7 +1183,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5201,
         "fields": {
             "question": 1060,
-            "description": "We will take this fight right to ICO itself. Our fight is not here at home, we will take this fight right to them right back on their home soil. We will strike them, the air force first and then we will determine how well we can do depending on their success."
+            "description": "We will take this fight right to ICO itself. Our fight is not here at home; we will take this fight right to them, right back on their home soil. We will strike them, the Air Force first, and then we will determine how well we can do depending on their success."
         }
     },
     {
@@ -1190,7 +1191,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5212,
         "fields": {
             "question": 1063,
-            "description": "Claire has always been my closest ally, my friend and my wife and she will make a great Vice President. I don't care what it takes, I want her on the ballot right there next to me in November. We will twist however many arms we need to get her as my Vice President."
+            "description": "Claire has always been my closest ally, my friend, and my wife, and she will make a great Vice President. I don't care what it takes, I want her on the ballot right there next to me in November. We will twist however many arms we need to get her as my Vice President."
         }
     },
     {
@@ -1198,7 +1199,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5215,
         "fields": {
             "question": 1063,
-            "description": "Claire, everyone believes I want Cathy as my Vice President and we can't make a switch like this. It won't go well with anyone. We will nominate her now and we will remove her after the election is done"
+            "description": "Claire, everyone believes I want Cathy as my Vice President, and we can't make a switch like this. It won't go well with anyone. We will nominate her now, and we will remove her after the election is done."
         }
     },
     {
@@ -1214,7 +1215,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5227,
         "fields": {
             "question": 1067,
-            "description": "General Brockhart was a friend of mine. We worked together at multiple points during my presidency. All that work, all that cooperation between us and yet he's decided to throw it all away for a man who isn't even the nominee yet. "
+            "description": "General Brockhart was a friend of mine. We worked together at multiple points during my presidency. All that work, all that cooperation between us, and yet he's decided to throw it all away for a man who isn't even the nominee yet."
         }
     },
     {
@@ -1222,7 +1223,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5229,
         "fields": {
             "question": 1067,
-            "description": "General Brockhart has betrayed everything he stands for. Conway might be a war veteran and argues for a stronger response to ICO but he will only drag America into a needlessly long war that will do nothing to help America."
+            "description": "General Brockhart has betrayed everything he stands for. Conway might be a war veteran and argues for a stronger response to ICO, but he will only drag America into a needlessly long war that will do nothing to help America."
         }
     },
     {
@@ -1230,7 +1231,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5230,
         "fields": {
             "question": 1067,
-            "description": "General Brockhart is a good man, I think this decision is foolish and hope that he'll see the error in his ways but should he remain determined in his convictions then I won't hold it against him. I'm certain that he isn't the only one who believes that I've been too passive though I've done what I truly believe is best for America."
+            "description": "General Brockhart is a good man. I think this decision is foolish and hope that he'll see the error in his ways, but should he remain determined in his convictions, then I won't hold it against him. I'm certain that he isn't the only one who believes that I've been too passive, though I've done what I truly believe is best for America."
         }
     },
     {
@@ -1238,7 +1239,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5231,
         "fields": {
             "question": 1068,
-            "description": "The American dream is broken. and when we are robbed of our dreams we are left with nothing! Congress has fought against progress, against the people. A vote for Frank Underwood is a vote for America Works"
+            "description": "The American dream is broken. And when we are robbed of our dreams, we are left with nothing! Congress has fought against progress, against the people. A vote for Frank Underwood is a vote for America Works."
         }
     },
     {
@@ -1246,7 +1247,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5232,
         "fields": {
             "question": 1068,
-            "description": "You have all seen what the nation can look like under an Underwood administration. We have all seen what America Works can do. Why should we settle for less than we are worth. A vote for Frank Underwood is a vote for an America worth fighting for."
+            "description": "You have all seen what the nation can look like under an Underwood administration. We have all seen what America Works can do. Why should we settle for less than we are worth? A vote for Frank Underwood is a vote for an America worth fighting for."
         }
     },
     {
@@ -1254,7 +1255,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5233,
         "fields": {
             "question": 1068,
-            "description": "Tell me Iowa, how long has it been seen any candidate actually cared about you all? How long has it been since any presidential candidate has visited this state for something other than politics? I'm here because I care about you all, because this state will be one of the most important "
+            "description": "Tell me, Iowa, how long has it been since any candidate actually cared about you all? How long has it been since any presidential candidate has visited this state for something other than politics? I'm here because I care about you all, because this state will be one of the most important"
         }
     },
     {
@@ -1262,7 +1263,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5235,
         "fields": {
             "question": 1069,
-            "description": "My friends, my fellow Americans, for the last two years I have been your president. Have I been as effective as I wanted? No but I've fought for you all harder than anyone. I'm proud to have been chosen by you all to lead this party to the future. I cannot express it enough."
+            "description": "My friends, my fellow Americans, for the last two years I have been your president. Have I been as effective as I wanted? No, but I've fought for you all harder than anyone. I'm proud to have been chosen by you all to lead this party to the future. I cannot express it enough."
         }
     },
     {
@@ -1270,7 +1271,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5242,
         "fields": {
             "question": 1071,
-            "description": "I want to give my sincerest congratulations to Governor Conway and his staff, being nominated by a major party is no small feat. I hope that we will be able to have a respectful and calm campaign. The American people deserve so."
+            "description": "I want to give my sincerest congratulations to Governor Conway and his staff; being nominated by a major party is no small feat. I hope that we will be able to have a respectful and calm campaign. The American people deserve so."
         }
     },
     {
@@ -1278,7 +1279,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5243,
         "fields": {
             "question": 1071,
-            "description": "Governor Conway has won a major victory today. While I'll do everything in my power to keep him out of the White House that doesn't mean that we can't have a respectful campaign."
+            "description": "Governor Conway has won a major victory today. While I'll do everything in my power to keep him out of the White House, that doesn't mean that we can't have a respectful campaign."
         }
     },
     {
@@ -1286,7 +1287,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5244,
         "fields": {
             "question": 1071,
-            "description": "Governor Conway seems like a good candidate but he isn't. Republicans don't have their savior, we will win in November and there will never be a President Conway."
+            "description": "Governor Conway seems like a good candidate, but he isn't. Republicans don't have their savior; we will win in November, and there will never be a President Conway."
         }
     },
     {
@@ -1302,7 +1303,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5247,
         "fields": {
             "question": 1072,
-            "description": "Many people don't know this but Conway has been spying on all of you. Yes I know, it sounds ridiculous but it's true. Pollyhop, the browser, is being used to determine what people are searching so that his campaign can tailor the message closer to what you all look up. To me that sounds like government overreach"
+            "description": "Many people don't know this, but Conway has been spying on all of you. Yes, I know, it sounds ridiculous, but it's true. Pollyhop, the browser, is being used to determine what people are searching so that his campaign can tailor the message closer to what you all look up. To me, that sounds like government overreach."
         }
     },
     {
@@ -1310,7 +1311,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5248,
         "fields": {
             "question": 1072,
-            "description": "William Conway is a war veteran, he is a smart man and many of all have seen him as that. I am here to tell you all that he has fooled you. Yes he's a veteran and yes he's smart but he's a weak man. He hasn't fought for you all the way I have for the last two years. He's pretending to care about you, I actually do."
+            "description": "William Conway is a war veteran, he is a smart man, and many of you all have seen him as that. I am here to tell you all that he has fooled you. Yes, he's a veteran, and yes, he's smart, but he's a weak man. He hasn't fought for you all the way I have for the last two years. He's pretending to care about you; I actually do."
         }
     },
     {
@@ -1318,7 +1319,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5249,
         "fields": {
             "question": 1072,
-            "description": "William Conway is a strong candidate, there's nothing we can do about it. We can attack his plans for domestic policy, his beliefs aren't well established and that presents weakness."
+            "description": "William Conway is a strong candidate; there's nothing we can do about it. We can attack his plans for domestic policy; his beliefs aren't well established, and that presents weakness."
         }
     },
     {
@@ -1334,7 +1335,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5251,
         "fields": {
             "question": 1073,
-            "description": "We will attack Conway on his complete lack of domestic interest. Foreign policy is very important, we all know that, but having no plan on how to govern the country shows a lack of dedication for leadership. We've worked with an uncooperative congress, uncooperative foreign adversaries and yet we've still accomplished more than we could've expected."
+            "description": "We will attack Conway on his complete lack of domestic interest. Foreign policy is very important, we all know that, but having no plan on how to govern the country shows a lack of dedication for leadership. We've worked with an uncooperative Congress, uncooperative foreign adversaries, and yet we've still accomplished more than we could've expected."
         }
     },
     {
@@ -1342,7 +1343,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5252,
         "fields": {
             "question": 1073,
-            "description": "William Conway has been very harsh towards me and my administration because of our foreign policy. I say that he doesn't know what he's talking about. I've been a President that's been stuck fixing Walker's mistakes. Had it been Conway in power America wouldn't have achieved half of what we accomplished."
+            "description": "William Conway has been very harsh towards me and my administration because of our foreign policy. I say that he doesn't know what he's talking about. I've been a President that's been stuck fixing Walker's mistakes. Had it been Conway in power, America wouldn't have achieved half of what we accomplished."
         }
     },
     {
@@ -1350,7 +1351,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5253,
         "fields": {
             "question": 1074,
-            "description": "We will visit the south. Given that I'm from there they might be more receptive to hearing me speak. We can steal some of those states away from the Republicans. We should focus on states we can win easier but Alabama, Mississippi and South Carolina should get our attention too."
+            "description": "We will visit the South. Given that I'm from there, they might be more receptive to hearing me speak. We can steal some of those states away from the Republicans. We should focus on states we can win easier, but Alabama, Mississippi, and South Carolina should get our attention too."
         }
     },
     {
@@ -1358,7 +1359,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5254,
         "fields": {
             "question": 1074,
-            "description": "We will go to the Midwest, Republicans have been making those states more competitive since Clinton and with our low numbers they are going to be easy flips away from us. We need to secure their support."
+            "description": "We will go to the Midwest; Republicans have been making those states more competitive since Clinton, and with our low numbers, they are going to be easy flips away from us. We need to secure their support."
         }
     },
     {
@@ -1366,7 +1367,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5255,
         "fields": {
             "question": 1074,
-            "description": "We should get a meeting with Birch, Womack and the rest of the establishment. The establishment has never truly liked me ever since i was inaugurated but now is the time to make amends. "
+            "description": "We should get a meeting with Birch, Womack, and the rest of the establishment. The establishment has never truly liked me ever since I was inaugurated, but now is the time to make amends."
         }
     },
     {
@@ -1374,7 +1375,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5256,
         "fields": {
             "question": 1075,
-            "description": "This video was posted to the entire internet, we cannot hide this or the fact that they demanded Conway be their negotiator. We will invite Conway to the White House until this situation is resolved."
+            "description": "This video was posted to the entire internet; we cannot hide this or the fact that they demanded Conway be their negotiator. We will invite Conway to the White House until this situation is resolved."
         }
     },
     {
@@ -1382,7 +1383,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5258,
         "fields": {
             "question": 1076,
-            "description": "I think that we all know we will not negotiate with terrorists. You won't get a single one of the things you have asked for. We will not give a single one of these demands and we will not agree to another call unless they release all the hostages."
+            "description": "I think that we all know we will not negotiate with terrorists. You won't get a single one of the things you have asked for. We will not give a single one of these demands, and we will not agree to another call unless they release all the hostages."
         }
     },
     {
@@ -1390,7 +1391,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5259,
         "fields": {
             "question": 1076,
-            "description": "We will lie to them, I'm not certain that they'll follow on their agreements but I know for sure that we won't. They don't know whether we are serious or not and that's an advantage they can't make up for."
+            "description": "We will lie to them; I'm not certain that they'll follow through on their agreements, but I know for sure that we won't. They don't know whether we are serious or not, and that's an advantage they can't make up for."
         }
     },
     {
@@ -1398,7 +1399,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5260,
         "fields": {
             "question": 1076,
-            "description": "We will let Conway handle these negotiations. Should he fail it's a win for us and if he succeeds we can take the credit for it. It's a win win either way."
+            "description": "We will let Conway handle these negotiations. Should he fail, it's a win for us, and if he succeeds, we can take the credit for it. It's a win-win either way."
         }
     },
     {
@@ -1406,7 +1407,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5262,
         "fields": {
             "question": 1077,
-            "description": "Barney, the funds are ready. The second you announce that D.C homelessness is a state of emergency then we will redirect the FEMA funding your way. All I'm waiting on is your speech."
+            "description": "Barney, the funds are ready. The second you announce that D.C. homelessness is a state of emergency, then we will redirect the FEMA funding your way. All I'm waiting on is your speech."
         }
     },
     {
@@ -1414,7 +1415,7 @@ campaignTrail_temp.answers_json = [
         "pk": 5263,
         "fields": {
             "question": 1077,
-            "description": "Barney, we'll hold back for just a bit, the funds are still there, just give me a few weeks and I'll send you all the money you'll need."
+            "description": "Barney, we'll hold back for just a bit; the funds are still there, just give me a few weeks and I'll send you all the money you'll need."
         }
     },
     {
@@ -1422,7 +1423,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20806,
         "fields": {
             "question": 20805,
-            "description": "I'm so proud of this result. I can't even tell you all how proud I am. Tonight is the night that Democrats chose their future, they chose success over failures. Tonight is the first of many steps we will take to finally beat back the Republicans in November."
+            "description": "I'm so proud of this result. I can't even tell you all how proud I am. Tonight is the night that Democrats chose their future; they chose success over failures. Tonight is the first of many steps we will take to finally beat back the Republicans in November."
         }
     },
     {
@@ -1430,7 +1431,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20838,
         "fields": {
             "question": 20837,
-            "description": "Call Mitch Scanlon and Roger Olmstead. ICO has planned an attack on their polling stations, we need them to shut them down until further notice."
+            "description": "Call Mitch Scanlon and Roger Olmstead. ICO has planned an attack on their polling stations; we need them to shut them down until further notice."
         }
     },
     {
@@ -1438,7 +1439,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20846,
         "fields": {
             "question": 20842,
-            "description": "America gets to choose, tonight, whether they believe in the system, in my government, or whether they'll follow in the path of history, fighting for changes that, when they come, Americans will reject. I hope your choice tonight is the one I'd like but democracy never is about what the President likes is it?"
+            "description": "America gets to choose, tonight, whether they believe in the system, in my government, or whether they'll follow in the path of history, fighting for changes that, when they come, Americans will reject. I hope your choice tonight is the one I'd like, but democracy never is about what the President likes, is it?"
         }
     },
     {
@@ -1446,7 +1447,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20854,
         "fields": {
             "question": 20843,
-            "description": "America gets to choose, tonight, whether they believe in the system, in my government, or whether they'll follow in the path of history, fighting for changes that, when they come, Americans will reject. I hope your choice tonight is the one I'd like but democracy never is about what the President likes is it?"
+            "description": "America gets to choose, tonight, whether they believe in the system, in my government, or whether they'll follow in the path of history, fighting for changes that, when they come, Americans will reject. I hope your choice tonight is the one I'd like, but democracy never is about what the President likes, is it?"
         }
     },
     {
@@ -1454,7 +1455,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20859,
         "fields": {
             "question": 20845,
-            "description": "You know what Feng, I'm sure that we can come to an agreement with each other. If you keep sending money to the democrats I'm sure we will find some common ground and maybe you'll stand to benefit."
+            "description": "You know what, Feng, I'm sure that we can come to an agreement with each other. If you keep sending money to the Democrats, I'm sure we will find some common ground, and maybe you'll stand to benefit."
         }
     },
     {
@@ -1462,7 +1463,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20867,
         "fields": {
             "question": 20866,
-            "description": "My fellow Americans, we have lived through one of the most corrupt administrations in recent times. I was even a part of it. Tonight I'm tasked with the momentous decision of whether to pardon that corruption or to make sure that  message is sent. As much as this will hurt trust, I am Pardoning former President Walker and Businessman Raymond Tusk"
+            "description": "My fellow Americans, we have lived through one of the most corrupt administrations in recent times. I was even a part of it. Tonight I'm tasked with the momentous decision of whether to pardon that corruption or to make sure that a message is sent. As much as this will hurt trust, I am pardoning former President Walker and businessman Raymond Tusk."
         }
     },
     {
@@ -1470,7 +1471,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20868,
         "fields": {
             "question": 20866,
-            "description": "My fellow Americans, we have lived through one of the most corrupt administrations in recent times. I was even a part of it. Tonight I'm tasked with the momentous decision of whether to pardon that corruption or to make sure that  message is sent. I think the will of the people has been clear, a pardon is out of the question"
+            "description": "My fellow Americans, we have lived through one of the most corrupt administrations in recent times. I was even a part of it. Tonight I'm tasked with the momentous decision of whether to pardon that corruption or to make sure that a message is sent. I think the will of the people has been clear: a pardon is out of the question."
         }
     },
     {
@@ -1478,7 +1479,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20881,
         "fields": {
             "question": 20880,
-            "description": "They nominate...Mark Usher? Who the fuck is this?"
+            "description": "They nominate... Mark Usher? Who the fuck is this?"
         }
     },
     {
@@ -1486,7 +1487,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20887,
         "fields": {
             "question": 20886,
-            "description": "We will use these funds and focus them all across the my home, the south. It's been a region that has been heavily ignored by the federal government for decades, well not anymore."
+            "description": "We will use these funds and focus them all across my home, the South. It's been a region that has been heavily ignored by the federal government for decades; well, not anymore."
         }
     },
     {
@@ -1494,7 +1495,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20902,
         "fields": {
             "question": 20886,
-            "description": "These funds need to be used well. We can't use them in a place that doesn't deserve it. States like Nevada, California, Kentucky and Illinois have some of the highest unemployment in the nation. We should support them the most."
+            "description": "These funds need to be used well. We can't use them in a place that doesn't deserve it. States like Nevada, California, Kentucky, and Illinois have some of the highest unemployment in the nation. We should support them the most."
         }
     },
     {
@@ -1502,7 +1503,7 @@ campaignTrail_temp.answers_json = [
         "pk": 20914,
         "fields": {
             "question": 20886,
-            "description": "We should allocate these funds to states that have been historically ignored by the federal government. The Rockie states especially, Montana and the Dakotas might be our most likely flips but most of the states in that region could be useful for the future"
+            "description": "We should allocate these funds to states that have been historically ignored by the federal government. The Rocky Mountain states especially; Montana and the Dakotas might be our most likely flips, but most of the states in that region could be useful for the future."
         }
     },
     {
@@ -1510,7 +1511,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21214,
         "fields": {
             "question": 20845,
-            "description": "You are a liar and a fraud Feng. You were nothing but a tool to get the Chinese to invest in us and with you no longer being of need I might as well send you back. I'm keeping you here so I don't look like I'm bending the knee."
+            "description": "You are a liar and a fraud, Feng. You were nothing but a tool to get the Chinese to invest in us, and with you no longer being of need, I might as well send you back. I'm keeping you here so I don't look like I'm bending the knee."
         }
     },
     {
@@ -1518,7 +1519,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21242,
         "fields": {
             "question": 21241,
-            "description": "This bill is an atrocity. I have worked my ass off to get even a small amount of success. And a dissenting party is not going to help me. You are a traitor Birch and I would rather die than sign this into law."
+            "description": "This bill is an atrocity. I have worked my ass off to get even a small amount of success. And a dissenting party is not going to help me. You are a traitor, Birch, and I would rather die than sign this into law."
         }
     },
     {
@@ -1526,7 +1527,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21243,
         "fields": {
             "question": 21241,
-            "description": "Fine. This is a situation beyond my control. If both parties have agreed on this then there's nothing I can do. I'll sign this bill but it's not because I agree, you are muzzling a program that's shielding 40 thousand from losing their livelihood and that will be on your conscience not mine."
+            "description": "Fine. This is a situation beyond my control. If both parties have agreed on this, then there's nothing I can do. I'll sign this bill, but it's not because I agree; you are muzzling a program that's shielding 40 thousand from losing their livelihood, and that will be on your conscience, not mine."
         }
     },
     {
@@ -1534,7 +1535,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21322,
         "fields": {
             "question": 21321,
-            "description": "We will take this fight right to ICO itself. Our fight is not here at home, we will take this fight right to them right back on their home soil. We will strike them, the air force first and then we will determine how well we can do depending on their success."
+            "description": "We will take this fight right to ICO itself. Our fight is not here at home; we will take this fight right to them, right back on their home soil. We will strike them, the Air Force first, and then we will determine how well we can do depending on their success."
         }
     },
     {
@@ -1542,7 +1543,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21326,
         "fields": {
             "question": 21321,
-            "description": "No, I will not cause an all out war General Brockhart. This is a ridiculous idea, I will not risk the safety of the entire nation for another forever war."
+            "description": "No, I will not cause an all-out war, General Brockhart. This is a ridiculous idea; I will not risk the safety of the entire nation for another forever war."
         }
     },
     {
@@ -1550,7 +1551,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21344,
         "fields": {
             "question": 21343,
-            "description": "This is a horrible, horrible attack. Despite our clear differences I cannot express how angry I am at this needless attack against Conway. We support Brockhart, Conway and their families and we will suspend our campaign. I pray for Conway's quick recovery and hope that we will be able to move past this quickly."
+            "description": "This is a horrible, horrible attack. Despite our clear differences, I cannot express how angry I am at this needless attack against Conway. We support Brockhart, Conway, and their families, and we will suspend our campaign. I pray for Conway's quick recovery and hope that we will be able to move past this quickly."
         }
     },
     {
@@ -1558,7 +1559,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21356,
         "fields": {
             "question": 21350,
-            "description": "Mrs. Dunbar is running as a progressive while being party of a wealthy family. Her parents founded Dunbar Armored Cars and  yet she pretends that she's a fighter for the common people. She's no different than those who she preaches against. She says she doesn't get Super PAC money and yet gets all her money from the equivalent."
+            "description": "Mrs. Dunbar is running as a progressive while being part of a wealthy family. Her parents founded Dunbar Armored Cars, and yet she pretends that she's a fighter for the common people. She's no different than those who she preaches against. She says she doesn't get Super PAC money, and yet gets all her money from the equivalent."
         }
     },
     {
@@ -1566,7 +1567,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21358,
         "fields": {
             "question": 21350,
-            "description": "Heather Dunbar has had a long career in law but she now expects us to believe that she's ready to get into a business she has no experience in. How can we expect her to lead a nation when all she has done for the last year is try to dismantle every part of it?"
+            "description": "Heather Dunbar has had a long career in law, but she now expects us to believe that she's ready to get into a business she has no experience in. How can we expect her to lead a nation when all she has done for the last year is try to dismantle every part of it?"
         }
     },
     {
@@ -1574,7 +1575,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21363,
         "fields": {
             "question": 21350,
-            "description": "Dunbar is running for one of the most difficult jobs in the world. She talks about her experience but she doesn't talk about my experience in government. I have been a Representative, the majority whip of the House and I've been both President and Vice-President but she doesn't tell you about that because if she did you'd know just how inexperienced she is."
+            "description": "Dunbar is running for one of the most difficult jobs in the world. She talks about her experience, but she doesn't talk about my experience in government. I have been a Representative, the majority whip of the House, and I've been both President and Vice-President, but she doesn't tell you about that because if she did, you'd know just how inexperienced she is."
         }
     },
     {
@@ -1582,7 +1583,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21385,
         "fields": {
             "question": 21352,
-            "description": "I'll leave the attacks to Jackie, she and Dunbar can spar with eachother while I will keep defending my message of Vision and AmWorks. Looking Presidential will be the best thing we can do for our electability. "
+            "description": "I'll leave the attacks to Jackie; she and Dunbar can spar with each other while I will keep defending my message of vision and AmWorks. Looking Presidential will be the best thing we can do for our electability."
         }
     },
     {
@@ -1590,7 +1591,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21386,
         "fields": {
             "question": 21353,
-            "description": "Jackie, we have been clear about our intentions with your run. We both knew you'd never win and you'd eventually drop out now it's time to endorse us like we agreed"
+            "description": "Jackie, we have been clear about our intentions with your run. We both knew you'd never win and you'd eventually drop out; now it's time to endorse us like we agreed."
         }
     },
     {
@@ -1598,7 +1599,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21387,
         "fields": {
             "question": 21354,
-            "description": "We have gotten an extraordinary win here today. All we need to do is keeping fighting like we have for the last months, we are in the beginning stretch of this fight and all we need to do now is keep up the pressure on Dunbar and her machine will crumble."
+            "description": "We have gotten an extraordinary win here today. All we need to do is keep fighting like we have for the last months; we are in the beginning stretch of this fight, and all we need to do now is keep up the pressure on Dunbar and her machine will crumble."
         }
     },
     {
@@ -1606,7 +1607,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21388,
         "fields": {
             "question": 21351,
-            "description": "I want to speak to the people, tell them the true story, the one about the family farm. They need to hear it if we want any chance to win. He did it because of pure desperation, there wasn't any support for "
+            "description": "I want to speak to the people, tell them the true story, the one about the family farm. They need to hear it if we want any chance to win. He did it because of pure desperation; there wasn't any support for"
         }
     },
     {
@@ -1614,7 +1615,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21389,
         "fields": {
             "question": 21355,
-            "description": "I could've chosen not to come, given that I knew there'd be protestors, I could've chosen to ignore them but I'm their president too and whether they vote for me or not, I have to lead them as well. So it's important to hear them. To talk to them. To listen to their ideas. I am going to go out and embrace that crowd."
+            "description": "I could've chosen not to come, given that I knew there'd be protestors; I could've chosen to ignore them, but I'm their president too, and whether they vote for me or not, I have to lead them as well. So it's important to hear them. To talk to them. To listen to their ideas. I am going to go out and embrace that crowd."
         }
     },
     {
@@ -1622,7 +1623,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21390,
         "fields": {
             "question": 21348,
-            "description": "Tonight you all have spoken. America hears your voice and we will make sure that everyone in the nation hears you. The force of this movement will blow the Republicans back further and further until they are nothing by election day. You have spoken and the convention will be your time to shine."
+            "description": "Tonight you all have spoken. America hears your voice, and we will make sure that everyone in the nation hears you. The force of this movement will blow the Republicans back further and further until they are nothing by election day. You have spoken, and the convention will be your time to shine."
         }
     },
     {
@@ -1630,7 +1631,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21397,
         "fields": {
             "question": 21350,
-            "description": "Heather Dunbar might have experience when it comes to internal affairs but when it comes to real world issues she knows nothing. I've been here through decades of foreign threats. I'm the only one of us that will be able to lead America forward into a new age of foreign politics."
+            "description": "Heather Dunbar might have experience when it comes to internal affairs, but when it comes to real-world issues, she knows nothing. I've been here through decades of foreign threats. I'm the only one of us that will be able to lead America forward into a new age of foreign politics."
         }
     },
     {
@@ -1638,7 +1639,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21412,
         "fields": {
             "question": 21411,
-            "description": "Those terms are agreeable. Missile withdrawals can begin immediately, as for the peacekeeping mission, the U.N will want your troops to withdraw first. If you agree to that these terms will be met."
+            "description": "Those terms are agreeable. Missile withdrawals can begin immediately; as for the peacekeeping mission, the U.N. will want your troops to withdraw first. If you agree to that, these terms will be met."
         }
     },
     {
@@ -1646,7 +1647,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21414,
         "fields": {
             "question": 21413,
-            "description": "We need to focus on establish the Port Jefferson bridge. New York will be vital to the election should Conway win the nomination as expected. The Chinese were already willing to build it so we shouldn't have too many issues getting them to agree to it."
+            "description": "We need to focus on establishing the Port Jefferson Bridge. New York will be vital to the election should Conway win the nomination as expected. The Chinese were already willing to build it, so we shouldn't have too many issues getting them to agree to it."
         }
     },
     {
@@ -1654,7 +1655,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21418,
         "fields": {
             "question": 21413,
-            "description": "How about we focus on an infrastructure project in the Midwest? Michigan, Ohio or Illinois could give us a lot of leeway should we invest in them. Maybe investments in Detroit could sway Michigan to us"
+            "description": "How about we focus on an infrastructure project in the Midwest? Michigan, Ohio, or Illinois could give us a lot of leeway should we invest in them. Maybe investments in Detroit could sway Michigan to us."
         }
     },
     {
@@ -1662,7 +1663,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21425,
         "fields": {
             "question": 21413,
-            "description": "We should push for investments in Infrastructure in the plains. Utah, Wyoming and Colorado. Those regions are extremely weak for us and could swing hard towards us should we hit the right notes and show our interest in them."
+            "description": "We should push for investments in infrastructure in the plains: Utah, Wyoming, and Colorado. Those regions are extremely weak for us and could swing hard towards us should we hit the right notes and show our interest in them."
         }
     },
     {
@@ -1670,7 +1671,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21436,
         "fields": {
             "question": 21411,
-            "description": "How about this, we will withdraw our missiles from Poland and we will do a withdrawal from the Jordan Valley but the U.N can keep it's peacekeeping mission going. The people need our help and we can't let our petty squabbles lead to their deaths. This can be a victory for both of us"
+            "description": "How about this: we will withdraw our missiles from Poland, and we will do a withdrawal from the Jordan Valley, but the U.N. can keep its peacekeeping mission going. The people need our help, and we can't let our petty squabbles lead to their deaths. This can be a victory for both of us."
         }
     },
     {
@@ -1678,7 +1679,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21440,
         "fields": {
             "question": 21411,
-            "description": "Mr. Petrov, these terms are agreeable however we are worried by how we'll go about implementing them. You and your country don't have the best record when it comes to trustworthiness. If your army withdraws first from the Valley we will follow through on all the other promises."
+            "description": "Mr. Petrov, these terms are agreeable; however, we are worried by how we'll go about implementing them. You and your country don't have the best record when it comes to trustworthiness. If your army withdraws first from the Valley, we will follow through on all the other promises."
         }
     },
     {
@@ -1686,7 +1687,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21448,
         "fields": {
             "question": 21352,
-            "description": "I'll do my best to defend my vision for America but at the second Jackie attacks Dunbar on sending her children to private school we will attack her right back. She will leave embarrassed and we will leave the debate not only looking presidential but having taken advantage of an easy attack"
+            "description": "I'll do my best to defend my vision for America, but at the second Jackie attacks Dunbar on sending her children to private school, we will attack her right back. She will leave embarrassed, and we will leave the debate not only looking presidential, but having taken advantage of an easy attack."
         }
     },
     {
@@ -1694,7 +1695,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21452,
         "fields": {
             "question": 21352,
-            "description": "We need to come out swinging, Dunbar is so far ahead of us that this debate might be our only chance to climb back up. We need to team up with Jackie and fight against Dunbar. Her frontrunner status is only temporary if we both take the fight to her."
+            "description": "We need to come out swinging; Dunbar is so far ahead of us that this debate might be our only chance to climb back up. We need to team up with Jackie and fight against Dunbar. Her frontrunner status is only temporary if we both take the fight to her."
         }
     },
     {
@@ -1702,7 +1703,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21462,
         "fields": {
             "question": 21457,
-            "description": "Jackie, we have been clear about our intentions with your run. We both knew you'd never win and you'd eventually drop out now it's time to endorse us like we agreed"
+            "description": "Jackie, we have been clear about our intentions with your run. We both knew you'd never win and you'd eventually drop out; now it's time to endorse us like we agreed."
         }
     },
     {
@@ -1710,7 +1711,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21470,
         "fields": {
             "question": 21354,
-            "description": "This is a good start, no one can take this away from us. We can relish this, but we cannot let it blind us to the work left. Our loss in New Hampshire is a dangerous sign which we need to rectify. Be proud of what we accomplished today but don't let it blind you."
+            "description": "This is a good start; no one can take this away from us. We can relish this, but we cannot let it blind us to the work left. Our loss in New Hampshire is a dangerous sign which we need to rectify. Be proud of what we accomplished today, but don't let it blind you."
         }
     },
     {
@@ -1718,7 +1719,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21475,
         "fields": {
             "question": 21354,
-            "description": "We have won, my fellow Americans you have spoken and have shown that we aren't out yet. We need to keep fighting all the same so that the entire country hears your voices chanting Underwood. "
+            "description": "We have won, my fellow Americans; you have spoken and have shown that we aren't out yet. We need to keep fighting all the same so that the entire country hears your voices chanting Underwood."
         }
     },
     {
@@ -1726,7 +1727,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21482,
         "fields": {
             "question": 21480,
-            "description": "This is a terrible result, we will easily get discouraged but we can't let this stop us. Our momentum is slow for the moment but the ball is rolling and once it gets rolling we will win without any troubles. A rough start isn't always a rough road."
+            "description": "This is a terrible result; we will easily get discouraged, but we can't let this stop us. Our momentum is slow for the moment, but the ball is rolling, and once it gets rolling, we will win without any troubles. A rough start isn't always a rough road."
         }
     },
     {
@@ -1734,7 +1735,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21487,
         "fields": {
             "question": 21480,
-            "description": "What these results show us is that there is still work left to be done. You have all worked hard to get this state on our side and despite it stubbornly remaining Dunbar territory we can't let it distract us from the goal. We have states left to win. Candidates have lost New Hampshire and Iowa and still won. "
+            "description": "What these results show us is that there is still work left to be done. You have all worked hard to get this state on our side, and despite it stubbornly remaining Dunbar territory, we can't let it distract us from the goal. We have states left to win. Candidates have lost New Hampshire and Iowa and still won."
         }
     },
     {
@@ -1742,7 +1743,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21492,
         "fields": {
             "question": 21481,
-            "description": "My fellow Americans we have shown to Dunbar, and to the Republicans and to the entire nation that we will not be brought down. We won't be shackled down by polls and we won't be left for dead by our own party. America Works is what we want and America Works is what we'll get."
+            "description": "My fellow Americans, we have shown to Dunbar, and to the Republicans, and to the entire nation that we will not be brought down. We won't be shackled down by polls, and we won't be left for dead by our own party. America Works is what we want, and America Works is what we'll get."
         }
     },
     {
@@ -1750,7 +1751,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21494,
         "fields": {
             "question": 21481,
-            "description": "What you have shown today is that we'll never give up. Our policies are what this nation needs, and you all have spoken today. We will never let this feeling go. Our hopes are that we won't let this result cause us to become laid-back about this fight. "
+            "description": "What you have shown today is that we'll never give up. Our policies are what this nation needs, and you all have spoken today. We will never let this feeling go. Our hopes are that we won't let this result cause us to become laid-back about this fight."
         }
     },
     {
@@ -1758,7 +1759,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21502,
         "fields": {
             "question": 21351,
-            "description": "We shouldn't do too much. It'll look like desperation rather than innocence. I just hope that they'll understand, we will tell the press that my father was desperate and that this story is a massive twisting of reality."
+            "description": "We shouldn't do too much. It'll look like desperation rather than innocence. I just hope that they'll understand; we will tell the press that my father was desperate and that this story is a massive twisting of reality."
         }
     },
     {
@@ -1766,7 +1767,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21506,
         "fields": {
             "question": 21351,
-            "description": "We can't address this, anything we say will drop our numbers. At worst we'll have Claire give a statement but we can't do one ourselves."
+            "description": "We can't address this; anything we say will drop our numbers. At worst we'll have Claire give a statement, but we can't do one ourselves."
         }
     },
     {
@@ -1774,7 +1775,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21515,
         "fields": {
             "question": 21355,
-            "description": "Your fellow classmates are out there protesting me. Honestly I find it endearing. They are so desperate to try and oppose themselves to me that they are willing to try and crash an entire event. While normally I'd go out and greet them all to bring a diversity of ideas I'm frankly too tired of people opposing me so I'd rather sit here and talk to you all."
+            "description": "Your fellow classmates are out there protesting me. Honestly, I find it endearing. They are so desperate to try and oppose themselves to me that they are willing to try and crash an entire event. While normally I'd go out and greet them all to bring a diversity of ideas, I'm frankly too tired of people opposing me, so I'd rather sit here and talk to you all."
         }
     },
     {
@@ -1782,7 +1783,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21520,
         "fields": {
             "question": 21514,
-            "description": "If you can make sure that he won't walk and this won't blow up in our faces then yes, go for a conviction. I don't want any threats remaining. We have enough problems to deal with, Conway is ramping his campaign up and with Dunbar still a thorn in our side we have too many things at the same time."
+            "description": "If you can make sure that he won't walk and this won't blow up in our faces, then yes, go for a conviction. I don't want any threats remaining. We have enough problems to deal with; Conway is ramping his campaign up, and with Dunbar still a thorn in our side, we have too many things at the same time."
         }
     },
     {
@@ -1790,7 +1791,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21523,
         "fields": {
             "question": 21514,
-            "description": "Well Meechum, I don't think that aiming a bow straight at a ticking time bomb is the best idea. A skittish animal in danger is itself dangerous and we need it to calm down. Don't take him down yet, but keep the same level of surveillance on him."
+            "description": "Well, Meechum, I don't think that aiming a bow straight at a ticking time bomb is the best idea. A skittish animal in danger is itself dangerous, and we need it to calm down. Don't take him down yet, but keep the same level of surveillance on him."
         }
     },
     {
@@ -1798,7 +1799,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21526,
         "fields": {
             "question": 21514,
-            "description": "Thank you Meechum but he has failed once, It's clear that he isn't a professional. All we need to do is make sure that you vet the people coming to the events and we'll be safe and sound."
+            "description": "Thank you, Meechum, but he has failed once; it's clear that he isn't a professional. All we need to do is make sure that you vet the people coming to the events, and we'll be safe and sound."
         }
     },
     {
@@ -1806,7 +1807,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21535,
         "fields": {
             "question": 21348,
-            "description": "This victory will carry our candidacy over the line. I promise it to all of you. Dunbar might've had early victories but now we get to the point of her loss. The death of her campaign is inevitable and with your voices clear we will leave the convention not as loser but as the next President of the United States."
+            "description": "This victory will carry our candidacy over the line. I promise it to all of you. Dunbar might've had early victories, but now we get to the point of her loss. The death of her campaign is inevitable, and with your voices clear, we will leave the convention not as loser, but as the next President of the United States."
         }
     },
     {
@@ -1814,7 +1815,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21541,
         "fields": {
             "question": 21540,
-            "description": "I've never been one to admit defeat but...I think it's time to pull the plug. I'm announcing that I'm dropping out of the race for president, Dunbar has won the nomination. I'll stop my campaigning and accept defeat. For now we will remain on the ballots but we won't campaign."
+            "description": "I've never been one to admit defeat, but... I think it's time to pull the plug. I'm announcing that I'm dropping out of the race for president; Dunbar has won the nomination. I'll stop my campaigning and accept defeat. For now, we will remain on the ballots, but we won't campaign."
         }
     },
     {
@@ -1822,7 +1823,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21546,
         "fields": {
             "question": 21545,
-            "description": "I'm standing here, in front of you all, with big news. I've lost the nomination, I accept that but we will not give up. Our movement has fought this hard to get here and we won't leave them out to dry. I'm declaring that I will keep fighting until November with or without the Democrats."
+            "description": "I'm standing here, in front of you all, with big news. I've lost the nomination, I accept that, but we will not give up. Our movement has fought this hard to get here, and we won't leave them out to dry. I'm declaring that I will keep fighting until November with or without the Democrats."
         }
     },
     {
@@ -1830,7 +1831,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21550,
         "fields": {
             "question": 21545,
-            "description": "This idea is ridiculous. Our support might be enough to gain maybe 5% of the vote but we will only spoil the election towards the Republicans. There's no point in even running."
+            "description": "This idea is ridiculous. Our support might be enough to gain maybe 5% of the vote, but we will only spoil the election towards the Republicans. There's no point in even running."
         }
     },
     {
@@ -1838,7 +1839,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21555,
         "fields": {
             "question": 21552,
-            "description": "The President has already signed off on this. He knows this situation way more than I do and I believe his judgment was sound then so I'll follow through on what he wanted to do."
+            "description": "The President has already signed off on this. He knows this situation way more than I do, and I believe his judgment was sound then, so I'll follow through on what he wanted to do."
         }
     },
     {
@@ -1846,7 +1847,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21558,
         "fields": {
             "question": 21552,
-            "description": "Claire has given me a great idea, both of these options are terrible, we can't allow ourselves to be weak right now but provoking Russia this way is unreliable. We will send his plane to China, putting them against eachother will make us the lesser of two evils, thus securing us the bailout."
+            "description": "Claire has given me a great idea. Both of these options are terrible; we can't allow ourselves to be weak right now, but provoking Russia this way is unreliable. We will send his plane to China; putting them against each other will make us the lesser of two evils, thus securing us the bailout."
         }
     },
     {
@@ -1854,7 +1855,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21562,
         "fields": {
             "question": 21552,
-            "description": "We should leave this plane alone. Frank is a smart man but this is just untenable, the plan doesn't work and I can't let tension, hell  a potential war, with Russia happen during such a chaotic moment in our history."
+            "description": "We should leave this plane alone. Frank is a smart man, but this is just untenable; the plan doesn't work, and I can't let tension—hell, a potential war—with Russia happen during such a chaotic moment in our history."
         }
     },
     {
@@ -1862,7 +1863,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21565,
         "fields": {
             "question": 21553,
-            "description": "We can't lie to the people. They already know that the President is in a coma and they know that this won't be fended off easily for a man his age, god knows I know that. We will downplay the severity but we won't lie to the people."
+            "description": "We can't lie to the people. They already know that the President is in a coma, and they know that this won't be fended off easily for a man his age—God knows I know that. We will downplay the severity, but we won't lie to the people."
         }
     },
     {
@@ -1870,7 +1871,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21566,
         "fields": {
             "question": 21553,
-            "description": "We will tell the people the truth. They've been lied to over and over again and we cannot let this cause them to panic and lose even more trust in our institutions."
+            "description": "We will tell the people the truth. They've been lied to over and over again, and we cannot let this cause them to panic and lose even more trust in our institutions."
         }
     },
     {
@@ -1878,7 +1879,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21567,
         "fields": {
             "question": 21553,
-            "description": "The press conference needs to focus on turning attention away from the President and towards me. I'm a stable unifying force for now so if we decide to focus on our calming force we can potential cause people to completely forget about this situation"
+            "description": "The press conference needs to focus on turning attention away from the President and towards me. I'm a stable, unifying force for now, so if we decide to focus on our calming force, we can potentially cause people to completely forget about this situation."
         }
     },
     {
@@ -1886,7 +1887,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21574,
         "fields": {
             "question": 21554,
-            "description": "I need to go see Francis, put out a statement saying so. I don't care about anything else. Put out whatever you wish, I don't care."
+            "description": "I need to go see Francis; put out a statement saying so. I don't care about anything else. Put out whatever you wish, I don't care."
         }
     },
     {
@@ -1902,7 +1903,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21591,
         "fields": {
             "question": 21590,
-            "description": "Heather Dunbar stormed into this party claiming that she was the only true option to win and yet has struggled against us. We have beaten her back in multiple states she was supposed to handedly win. She isn't any better than us in terms of electability. "
+            "description": "Heather Dunbar stormed into this party claiming that she was the only true option to win, and yet has struggled against us. We have beaten her back in multiple states she was supposed to handedly win. She isn't any better than us in terms of electability."
         }
     },
     {
@@ -1910,7 +1911,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21595,
         "fields": {
             "question": 21590,
-            "description": "Heather Dunbar has never held an elected office, she might be a good lawyer but as a president she'll be anything but effective. Our only hope for an effective and strong presidency is voting for us."
+            "description": "Heather Dunbar has never held an elected office; she might be a good lawyer, but as a president she'll be anything but effective. Our only hope for an effective and strong presidency is voting for us."
         }
     },
     {
@@ -1918,7 +1919,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21600,
         "fields": {
             "question": 21599,
-            "description": "I would like to thank Mrs. Dunbar for her concession speech. We have had a hard fought fight with her for the last few months but now it's the time to unite together against the Republicans."
+            "description": "I would like to thank Mrs. Dunbar for her concession speech. We have had a hard-fought fight with her for the last few months, but now it's the time to unite together against the Republicans."
         }
     },
     {
@@ -1926,7 +1927,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21604,
         "fields": {
             "question": 21599,
-            "description": "Mrs. Dunbar has been graceful to concede the way she did but we can't linger on this for too long, while we are standing here handing eachother empty platitudes, the Republicans are eagerly waiting for the chance to strike. We need to immediately turn our focus on them."
+            "description": "Mrs. Dunbar has been graceful to concede the way she did, but we can't linger on this for too long; while we are standing here handing each other empty platitudes, the Republicans are eagerly waiting for the chance to strike. We need to immediately turn our focus on them."
         }
     },
     {
@@ -1934,7 +1935,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21609,
         "fields": {
             "question": 21608,
-            "description": "What we need to do is deadlock the electoral vote. It's clear that Dunbar will be starting far behind so we should focus on getting Republican votes. We will focus on campaigning in the South to get as many states away from Conway or whichever Republican ends up nominated"
+            "description": "What we need to do is deadlock the electoral vote. It's clear that Dunbar will be starting far behind, so we should focus on getting Republican votes. We will focus on campaigning in the South to get as many states away from Conway or whichever Republican ends up nominated."
         }
     },
     {
@@ -1942,7 +1943,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21627,
         "fields": {
             "question": 21608,
-            "description": "Our only goal with this election is to show that we are not going to be taken for granted. Our movement will not be taken for granted. We will do as well as we can and we will show just how much the people want AmWorks and our ideology."
+            "description": "Our only goal with this election is to show that we are not going to be taken for granted. Our movement will not be taken for granted. We will do as well as we can, and we will show just how much the people want AmWorks and our ideology."
         }
     },
     {
@@ -1950,7 +1951,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21636,
         "fields": {
             "question": 1069,
-            "description": "2 years ago I was thrust into the presidency within circumstances that have only came to pass once. Gerald Ford lived through the exact same thing as we did. He became President without ever being elected as either President or Vice President and he himself lived through a tough primary and just like nearly won, we will do one better. We will win."
+            "description": "2 years ago I was thrust into the presidency within circumstances that have only come to pass once. Gerald Ford lived through the exact same thing as we did. He became President without ever being elected as either President or Vice President, and he himself lived through a tough primary and, just like him, nearly won—we will do one better. We will win."
         }
     },
     {
@@ -1958,7 +1959,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21639,
         "fields": {
             "question": 1069,
-            "description": "This is a great victory for both the Party and the Nation. We will beat back the Republicans in November and we will lead this nation forward into a whole new era."
+            "description": "This is a great victory for both the Party and the Nation. We will beat back the Republicans in November, and we will lead this nation forward into a whole new era."
         }
     },
     {
@@ -1966,7 +1967,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21653,
         "fields": {
             "question": 21642,
-            "description": "Congresswoman Sharp has been a vocal fighter for Women's rights and has clearly shown herself to be strong on her feet, we need someone like her on this ticket. "
+            "description": "Congresswoman Sharp has been a vocal fighter for women's rights and has clearly shown herself to be strong on her feet; we need someone like her on this ticket."
         }
     },
     {
@@ -1974,7 +1975,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21656,
         "fields": {
             "question": 21642,
-            "description": "Jackie Sharp is more moderate than we are and we needed someone to balance our ticket. Jackie has always been a fighter for women just like i have been. Her moderate credentials and my fight against this administration's corruption will bring a ton of moderate swing voters to our side."
+            "description": "Jackie Sharp is more moderate than we are, and we needed someone to balance our ticket. Jackie has always been a fighter for women, just like I have been. Her moderate credentials and my fight against this administration's corruption will bring a ton of moderate swing voters to our side."
         }
     },
     {
@@ -1982,7 +1983,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21659,
         "fields": {
             "question": 21642,
-            "description": "This is a historic ticket, two women on the same ticket for a major party is a once in a lifetime opportunity. Our policies are popular with the people, we just need to focus on the fact we are the first ticket of this kind."
+            "description": "This is a historic ticket; two women on the same ticket for a major party is a once-in-a-lifetime opportunity. Our policies are popular with the people; we just need to focus on the fact we are the first ticket of this kind."
         }
     },
     {
@@ -1990,7 +1991,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21662,
         "fields": {
             "question": 21644,
-            "description": "Worker's issue are and always have been our priority. We are running as progressives and we will act as such. Michigan, Ohio and Pennsylvania are states we will fight like hell to win."
+            "description": "Workers' issues are and always have been our priority. We are running as progressives, and we will act as such. Michigan, Ohio, and Pennsylvania are states we will fight like hell to win."
         }
     },
     {
@@ -1998,7 +1999,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21668,
         "fields": {
             "question": 21644,
-            "description": "We have been losing ground ever since Underwood became President, even in our strongest regions. California, Illinois and especially New York. We will go there and speak to the people about how we fought against the corruption of the past two administrations and that they can trust us."
+            "description": "We have been losing ground ever since Underwood became President, even in our strongest regions: California, Illinois, and especially New York. We will go there and speak to the people about how we fought against the corruption of the past two administrations and that they can trust us."
         }
     },
     {
@@ -2006,7 +2007,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21674,
         "fields": {
             "question": 21644,
-            "description": "We should try to gain ground in regions that don't vote Democrat. I'm not saying Texas or Utah obviously but Georgia, Arizona, North Carolina, those states. They might be secretly receptive to our message."
+            "description": "We should try to gain ground in regions that don't vote Democrat. I'm not saying Texas or Utah, obviously, but Georgia, Arizona, North Carolina, those states. They might be secretly receptive to our message."
         }
     },
     {
@@ -2014,7 +2015,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21682,
         "fields": {
             "question": 21681,
-            "description": "Senator Austen is a respected member of the Democratic party and has little to no real enemies. He helps us in a swing state and balances not only the ideology of the ticket but also he calms fears of my lack of experience. "
+            "description": "Senator Austen is a respected member of the Democratic Party and has little to no real enemies. He helps us in a swing state and balances not only the ideology of the ticket, but also he calms fears of my lack of experience."
         }
     },
     {
@@ -2022,7 +2023,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21686,
         "fields": {
             "question": 21681,
-            "description": "Despite our ideological differences Senator Austen is a great man and I am proud of him being my Vice President. He will be of great use on the campaign trail. He might not be the most charismatic but his policies are popular in Republican ground."
+            "description": "Despite our ideological differences, Senator Austen is a great man, and I am proud of him being my Vice President. He will be of great use on the campaign trail. He might not be the most charismatic, but his policies are popular in Republican ground."
         }
     },
     {
@@ -2030,7 +2031,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21690,
         "fields": {
             "question": 21645,
-            "description": "General Brockhart is a war veteran, I have nothing but respect for his service. We shouldn't attack him, we need to focus on Conway, he's far weaker in approval ratings and ideology. Plus we should focus on the actual nominee rather than the Vice President."
+            "description": "General Brockhart is a war veteran; I have nothing but respect for his service. We shouldn't attack him—we need to focus on Conway; he's far weaker in approval ratings and ideology. Plus, we should focus on the actual nominee rather than the Vice President."
         }
     },
     {
@@ -2038,7 +2039,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21693,
         "fields": {
             "question": 21645,
-            "description": "Conway and Brockhart have both fought for our nation, they'll certainly use this against us so we have to be prepared. They are unbeatable on foreign policy but on internal policy they are vulnerable. We should attack them both on their lack of a plan for how to lead the nation internally."
+            "description": "Conway and Brockhart have both fought for our nation; they'll certainly use this against us, so we have to be prepared. They are unbeatable on foreign policy, but on internal policy, they are vulnerable. We should attack them both on their lack of a plan for how to lead the nation internally."
         }
     },
     {
@@ -2046,7 +2047,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21696,
         "fields": {
             "question": 21645,
-            "description": "Brockhart's nomination isn't Conway wanting to have a good Vice President, it's about politicizing National Security. ICO is a threat that Underwood didn't deal with and Brockhart's nomination was just a stunt to pressure him to change his stance on the issue but Underwood isn't here anymore."
+            "description": "Brockhart's nomination isn't Conway wanting to have a good Vice President; it's about politicizing national security. ICO is a threat that Underwood didn't deal with, and Brockhart's nomination was just a stunt to pressure him to change his stance on the issue—but Underwood isn't here anymore."
         }
     },
     {
@@ -2054,7 +2055,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21700,
         "fields": {
             "question": 21646,
-            "description": "We need to attack Conway on this, this is practically spying on the people. It's ironic that the small government candidate is spying on all of your internet activities. "
+            "description": "We need to attack Conway on this; this is practically spying on the people. It's ironic that the small-government candidate is spying on all of your internet activities."
         }
     },
     {
@@ -2062,7 +2063,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21704,
         "fields": {
             "question": 21646,
-            "description": "Pollyhop is practically spyware, if I was still Solicitor General I would start an investigation into it. Not only that but Conway is using this spyware to try and manipulate you all into thinking he actually knows you all."
+            "description": "Pollyhop is practically spyware; if I was still Solicitor General, I would start an investigation into it. Not only that, but Conway is using this spyware to try and manipulate you all into thinking he actually knows you all."
         }
     },
     {
@@ -2070,7 +2071,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21708,
         "fields": {
             "question": 21646,
-            "description": "These are unfounded rumors and theories, we need solid evidence before attack him. We could mention it here and there but going overboard will only backfire."
+            "description": "These are unfounded rumors and theories; we need solid evidence before attacking him. We could mention it here and there, but going overboard will only backfire."
         }
     },
     {
@@ -2078,7 +2079,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21711,
         "fields": {
             "question": 21647,
-            "description": "We don't need his support, he has less than a 30% approval rating, him endorsing us will only cause us problems. "
+            "description": "We don't need his support; he has less than a 30% approval rating—him endorsing us will only cause us problems."
         }
     },
     {
@@ -2086,7 +2087,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21714,
         "fields": {
             "question": 21647,
-            "description": "While we won't court his support, we wouldn't reject him if he endorses us. I hope he does but we will not take precious time out of this campaign to court his support."
+            "description": "While we won't court his support, we wouldn't reject him if he endorses us. I hope he does, but we will not take precious time out of this campaign to court his support."
         }
     },
     {
@@ -2094,7 +2095,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21717,
         "fields": {
             "question": 21647,
-            "description": "As much as we disagree with Underwood, he is the incumbent President and his support will go a long way. We will visit him in the White House to try and gain his support."
+            "description": "As much as we disagree with Underwood, he is the incumbent President, and his support will go a long way. We will visit him in the White House to try and gain his support."
         }
     },
     {
@@ -2102,7 +2103,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21720,
         "fields": {
             "question": 21648,
-            "description": "In my time as Solicitor General we prosecuted both Walker and Underwood, we fought hard against corruption in the government and the people are tired of it. Conway has Pollyhop  while we have the people. I'm are the only candidate who acts in favor of the American People."
+            "description": "In my time as Solicitor General, we prosecuted both Walker and Underwood; we fought hard against corruption in the government, and the people are tired of it. Conway has Pollyhop while we have the people. I'm the only candidate who acts in favor of the American People."
         }
     },
     {
@@ -2110,7 +2111,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21723,
         "fields": {
             "question": 21648,
-            "description": "We are running on policies that will benefit the people. We want restrictions on corporations, limiting executive pay and increasing the minimum wage. These are progressive policies and they are necessary to give Americans the best life they can get."
+            "description": "We are running on policies that will benefit the people. We want restrictions on corporations, limiting executive pay, and increasing the minimum wage. These are progressive policies, and they are necessary to give Americans the best life they can get."
         }
     },
     {
@@ -2118,7 +2119,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21727,
         "fields": {
             "question": 21648,
-            "description": "We should focus on the fact that I'm the first female candidate for President. It's a historic achievement and we will make sure that equality is achieved for everyone, no matter the gender or the race. That's our pitch."
+            "description": "We should focus on the fact that I'm the first female candidate for President. It's a historic achievement, and we will make sure that equality is achieved for everyone, no matter the gender or the race. That's our pitch."
         }
     },
     {
@@ -2126,7 +2127,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21730,
         "fields": {
             "question": 21649,
-            "description": "We should attack Conway on Pollyhop. Corruption has been closely linked with the Presidency for the last 4 years and Conway will only extend that time another 4. We can't let corruption become our entire politics."
+            "description": "We should attack Conway on Pollyhop. Corruption has been closely linked with the Presidency for the last 4 years, and Conway will only extend that time another 4. We can't let corruption become our entire politics."
         }
     },
     {
@@ -2134,7 +2135,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21733,
         "fields": {
             "question": 21649,
-            "description": "Conway is expecting an easy target. Democrats are weak right now, we all know that, this means he can easily be caught off guard. We will make attacks on his foreign and internal policy positions."
+            "description": "Conway is expecting an easy target. Democrats are weak right now, we all know that; this means he can easily be caught off guard. We will make attacks on his foreign and internal policy positions."
         }
     },
     {
@@ -2142,7 +2143,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21736,
         "fields": {
             "question": 21649,
-            "description": "We should attack him on his policies during his tenure as Governor. He is popular but he's a liberal Republican and why settle for a liberal Republican when you have a truly Liberal candidate. He has no plan on internal policy but we do."
+            "description": "We should attack him on his policies during his tenure as Governor. He is popular, but he's a liberal Republican—and why settle for a liberal Republican when you have a truly liberal candidate? He has no plan on internal policy, but we do."
         }
     },
     {
@@ -2150,7 +2151,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21739,
         "fields": {
             "question": 21650,
-            "description": "Florida, Georgia and North Carolina could be convinced to go to our side if we speak to their people. With Underwood gone our numbers have recovered and we can take the time to expand our coalition."
+            "description": "Florida, Georgia, and North Carolina could be convinced to go to our side if we speak to their people. With Underwood gone, our numbers have recovered, and we can take the time to expand our coalition."
         }
     },
     {
@@ -2158,7 +2159,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21744,
         "fields": {
             "question": 21650,
-            "description": "We should visit the Midwest, maybe we should put more focus on Iowa, it has been pulling away from us recently."
+            "description": "We should visit the Midwest; maybe we should put more focus on Iowa—it has been pulling away from us recently."
         }
     },
     {
@@ -2166,7 +2167,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21752,
         "fields": {
             "question": 21650,
-            "description": "We should visit Nevada and Arizona, maybe we should even make some stops in Texas, we won't win the state but we can try to establish a baseline for a future Texas flip."
+            "description": "We should visit Nevada and Arizona; maybe we should even make some stops in Texas—we won't win the state, but we can try to establish a baseline for a future Texas flip."
         }
     },
     {
@@ -2174,7 +2175,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21758,
         "fields": {
             "question": 21651,
-            "description": "We are in shock at this news, we are praying for the family and we will stand by Conway's side during all of these negotiations. We need unity now more than ever and we need to make sure that these terrorists get what they deserve."
+            "description": "We are in shock at this news; we are praying for the family, and we will stand by Conway's side during all of these negotiations. We need unity now more than ever, and we need to make sure that these terrorists get what they deserve."
         }
     },
     {
@@ -2182,7 +2183,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21761,
         "fields": {
             "question": 21651,
-            "description": "We are praying for the Miller's safe return and we will do whatever we are asked to should we be asked to help. We will keep our campaign activities going, same as Brockhart is still campaigning but we won't do any attacks of any kind against the Republican ticket."
+            "description": "We are praying for the Millers' safe return, and we will do whatever we are asked to should we be asked to help. We will keep our campaign activities going, same as Brockhart is still campaigning, but we won't do any attacks of any kind against the Republican ticket."
         }
     },
     {
@@ -2190,7 +2191,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21763,
         "fields": {
             "question": 21651,
-            "description": "This is truly an awful situation but we will not stop our campaigning. We will reduce the number of events but we will keep our campaign going."
+            "description": "This is truly an awful situation, but we will not stop our campaigning. We will reduce the number of events, but we will keep our campaign going."
         }
     },
     {
@@ -2198,7 +2199,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21766,
         "fields": {
             "question": 21652,
-            "description": "We will spend it in the Midwest. Consolidating safe electors is what we need to do. We don't need to try and play too fancy and trying to get a landslide, we should be content with a victory."
+            "description": "We will spend it in the Midwest. Consolidating safe electors is what we need to do. We don't need to try and play too fancy and try to get a landslide; we should be content with a victory."
         }
     },
     {
@@ -2206,7 +2207,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21774,
         "fields": {
             "question": 21652,
-            "description": "We will visit the west coast. Washington and Oregon have been pulling away recently and we need to bring them back into the fold. California too might need some time to secure our voters."
+            "description": "We will visit the West Coast. Washington and Oregon have been pulling away recently, and we need to bring them back into the fold. California too might need some time to secure our voters."
         }
     },
     {
@@ -2214,7 +2215,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21782,
         "fields": {
             "question": 21652,
-            "description": "We will spend time in states like Iowa, Ohio and Florida, swing states that we are behind in. We need to secure them otherwise we are as good as dead."
+            "description": "We will spend time in states like Iowa, Ohio, and Florida—swing states that we are behind in. We need to secure them, otherwise we are as good as dead."
         }
     },
     {
@@ -2222,7 +2223,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21788,
         "fields": {
             "question": 21787,
-            "description": "I know that we are all scared because of ICO. It's terrifying imagining that we could be the Millers but believe me. You are all safe, voting is safe and our democracy is safe. Go out to vote today, do your civil duty and ICO will know they can never put us down."
+            "description": "I know that we are all scared because of ICO. It's terrifying imagining that we could be the Millers, but believe me: you are all safe, voting is safe, and our democracy is safe. Go out to vote today, do your civic duty, and ICO will know they can never put us down."
         }
     },
     {
@@ -2230,7 +2231,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21791,
         "fields": {
             "question": 21787,
-            "description": "Tonight is the time to vote for change, Conway represents the same corruption that Walker and Underwood both represented. We need a true change and that comes from voting for me."
+            "description": "Tonight is the time to vote for change. Conway represents the same corruption that Walker and Underwood both represented. We need a true change, and that comes from voting for me."
         }
     },
     {
@@ -2238,7 +2239,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21795,
         "fields": {
             "question": 21794,
-            "description": "We will not give him an inch. He's running to play spoiler and us mentioning him in any capacity will only hurt us. We will ignore his campaign unless he somehow managed to get support."
+            "description": "We will not give him an inch. He's running to play spoiler, and us mentioning him in any capacity will only hurt us. We will ignore his campaign unless he somehow manages to get support."
         }
     },
     {
@@ -2246,7 +2247,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21800,
         "fields": {
             "question": 21794,
-            "description": "Frank Underwood is doing this because he doesn't accept what people truly want. You all told him you didn't want him and yet he's still running and is only hurting us. Third parties never work and in this election either Conway or I will become President."
+            "description": "Frank Underwood is doing this because he doesn't accept what people truly want. You all told him you didn't want him, and yet he's still running and is only hurting us. Third parties never work, and in this election, either Conway or I will become President."
         }
     },
     {
@@ -2254,7 +2255,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21804,
         "fields": {
             "question": 21794,
-            "description": "Frank Underwood is running entirely out of spite. He is the most corrupt President in American history and now he's throwing the election to the Republicans. We cannot allow him to do this, vote for us he doesn't care about you."
+            "description": "Frank Underwood is running entirely out of spite. He is the most corrupt President in American history, and now he's throwing the election to the Republicans. We cannot allow him to do this; vote for us—he doesn't care about you."
         }
     },
     {
@@ -2262,7 +2263,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21931,
         "fields": {
             "question": 1066,
-            "description": "We won't play fancy, our so called safe states have been pulling away from us. We cannot allow any room for error, the Republicans have been able to make those states a lot closer than they should ever be. We need to bring them back to the fold."
+            "description": "We won't play fancy; our so-called safe states have been pulling away from us. We cannot allow any room for error; the Republicans have been able to make those states a lot closer than they should ever be. We need to bring them back to the fold."
         }
     },
     {
@@ -2270,7 +2271,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21935,
         "fields": {
             "question": 1066,
-            "description": "We should focus on the plains states, we are polling well enough that I think we can spend the extra time we have to try and set up building blocks for Democrats in unfriendly states."
+            "description": "We should focus on the plains states; we are polling well enough that I think we can spend the extra time we have to try and set up building blocks for Democrats in unfriendly states."
         }
     },
     {
@@ -2278,7 +2279,7 @@ campaignTrail_temp.answers_json = [
         "pk": 21990,
         "fields": {
             "question": 1066,
-            "description": "We shouldn't focus on one region more than another. We should try to visit as many states as possible quickly to gain small scale support everywhere"
+            "description": "We shouldn't focus on one region more than another. We should try to visit as many states as possible quickly to gain small-scale support everywhere."
         }
     },
     {
@@ -2286,7 +2287,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22049,
         "fields": {
             "question": 22048,
-            "description": "We are lifelong partners, we have a 30 year long marriage and we have worked together on every campaign since I became a politician. Together we've fought through everything and now we will fight to the White House together."
+            "description": "We are lifelong partners; we have a 30-year-long marriage, and we have worked together on every campaign since I became a politician. Together we've fought through everything, and now we will fight to the White House together."
         }
     },
     {
@@ -2294,7 +2295,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22052,
         "fields": {
             "question": 22048,
-            "description": "Claire is the only person I've ever truly trusted. We are an unstoppable duo and we will never ever give up the fight, we will the White House in November and we will beat back Republicans down to where we were 2 years ago."
+            "description": "Claire is the only person I've ever truly trusted. We are an unstoppable duo, and we will never, ever give up the fight; we will win the White House in November, and we will beat back Republicans down to where we were 2 years ago."
         }
     },
     {
@@ -2302,7 +2303,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22055,
         "fields": {
             "question": 22048,
-            "description": "We will let this be Claire's moment, she has worked hard to become Vice President and she'll finally have the chance to speak for herself to a national audience."
+            "description": "We will let this be Claire's moment; she has worked hard to become Vice President, and she'll finally have the chance to speak for herself to a national audience."
         }
     },
     {
@@ -2310,7 +2311,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22068,
         "fields": {
             "question": 22060,
-            "description": "I wish to congratulate Senator Haas on his victory in the primaries and hopefully, despite his unyielding Conservatism, we'll have a respectful campaign.  This election is about the heart of America, it's been broken over and over during Walker and Republicans have tried to break it during my Presidency, I say no more."
+            "description": "I wish to congratulate Senator Haas on his victory in the primaries, and hopefully, despite his unyielding conservatism, we'll have a respectful campaign. This election is about the heart of America; it's been broken over and over during Walker's term, and Republicans have tried to break it during my Presidency. I say no more."
         }
     },
     {
@@ -2318,7 +2319,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22190,
         "fields": {
             "question": 22060,
-            "description": "Senator Haas has been chosen as the Republican party's nominee, I'm going to be honest. I'm glad that they chose him, Haas is weakening them in our states and isn't helping them in any way in the swing states. Haas is probably their weakest candidate apart from Mendoza and he never stood a chance."
+            "description": "Senator Haas has been chosen as the Republican Party's nominee; I'm going to be honest: I'm glad that they chose him. Haas is weakening them in our states and isn't helping them in any way in the swing states. Haas is probably their weakest candidate apart from Mendoza, and he never stood a chance."
         }
     },
     {
@@ -2326,7 +2327,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22268,
         "fields": {
             "question": 22060,
-            "description": "Senator Haas barely managed to win his nomination in Wyoming by selling himself out to the Tea Party. Why would you trust someone like him to be in power of the entire United States of America. Imagine how he'd react to any minor inconvenience if he had a nuclear arsenal. "
+            "description": "Senator Haas barely managed to win his nomination in Wyoming by selling himself out to the Tea Party. Why would you trust someone like him to be in power of the entire United States of America? Imagine how he'd react to any minor inconvenience if he had a nuclear arsenal."
         }
     },
     {
@@ -2334,7 +2335,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22356,
         "fields": {
             "question": 22348,
-            "description": "I wish to congratulate Hector Mendoza on winning his party's nomination. It is a great honor to be nominated and I will be glad to have a civil election with someone I've worked with before."
+            "description": "I wish to congratulate Hector Mendoza on winning his party's nomination. It is a great honor to be nominated, and I will be glad to have a civil election with someone I've worked with before."
         }
     },
     {
@@ -2342,7 +2343,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22376,
         "fields": {
             "question": 22348,
-            "description": "Hector Mendoza is quite a formidable opponent, he has far more experience than the other candidates and has a ton of connections withing the Republican establishment. I'm glad to have a candidate like him on the opposing side of this election and we will pray for a civil election."
+            "description": "Hector Mendoza is quite a formidable opponent; he has far more experience than the other candidates and has a ton of connections within the Republican establishment. I'm glad to have a candidate like him on the opposing side of this election, and we will pray for a civil election."
         }
     },
     {
@@ -2350,7 +2351,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22395,
         "fields": {
             "question": 22348,
-            "description": "Mendoza is an interesting opponent to be facing. I'll be honest, he interests me. Ever since I worked together with him to negotiate with Senator Haas, I've been interested in seeing his political journey. Even though I didn't expect him to actually win the nomination I won't act as if I won't respect him"
+            "description": "Mendoza is an interesting opponent to be facing. I'll be honest, he interests me. Ever since I worked together with him to negotiate with Senator Haas, I've been interested in seeing his political journey. Even though I didn't expect him to actually win the nomination, I won't act as if I won't respect him."
         }
     },
     {
@@ -2358,7 +2359,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22489,
         "fields": {
             "question": 22488,
-            "description": "I don't want to endorse anyone yet, It's too early for that and I don't even know whether the candidates want my endorsement. I do not support the Republicans however, We will not endorse William Conway or any other Republican candidate."
+            "description": "I don't want to endorse anyone yet; it's too early for that, and I don't even know whether the candidates want my endorsement. I do not support the Republicans, however; we will not endorse William Conway or any other Republican candidate."
         }
     },
     {
@@ -2366,7 +2367,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22492,
         "fields": {
             "question": 22488,
-            "description": "We will not endorse anyone yet, our support is to be earned and if neither candidate wants it I don't believe it's up to us to determine who will get it."
+            "description": "We will not endorse anyone yet; our support is to be earned, and if neither candidate wants it, I don't believe it's up to us to determine who will get it."
         }
     },
     {
@@ -2374,7 +2375,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22495,
         "fields": {
             "question": 22488,
-            "description": "I will not speak on this topic unless the candidates want me to, I will only endorse if both candidates want me to."
+            "description": "I will not speak on this topic unless the candidates want me to; I will only endorse if both candidates want me to."
         }
     },
     {
@@ -2382,7 +2383,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22522,
         "fields": {
             "question": 1074,
-            "description": "We should focus on bringing back states into the fold. Illinois, California and especially New York. We need to keep those states otherwise it's over for us."
+            "description": "We should focus on bringing back states into the fold: Illinois, California, and especially New York. We need to keep those states, otherwise it's over for us."
         }
     },
     {
@@ -2390,7 +2391,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22533,
         "fields": {
             "question": 22067,
-            "description": "Holy shit. He actually did it? I..I didn't think it was even possible. I need to give a press conference, announcing my support for him, Milkin's government will officially be recognized by the United States of America"
+            "description": "Holy shit. He actually did it? I... I didn't think it was even possible. I need to give a press conference, announcing my support for him; Milkin's government will officially be recognized by the United States of America."
         }
     },
     {
@@ -2398,7 +2399,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22538,
         "fields": {
             "question": 22355,
-            "description": "My fellow Americans, in 2001 our nation was pushed to the test, today we are faced with an even worse. Even more existential threat, Russia and China have launched unprompted, unexpected attacks on our allies. Estonia, Latvia and Lithuania have already pushed for article 5 to be invoked."
+            "description": "My fellow Americans, in 2001 our nation was pushed to the test; today we are faced with an even worse, even more existential threat: Russia and China have launched unprompted, unexpected attacks on our allies. Estonia, Latvia, and Lithuania have already pushed for Article 5 to be invoked."
         }
     },
     {
@@ -2406,7 +2407,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22547,
         "fields": {
             "question": 22546,
-            "description": "I think that we all know we will not negotiate with terrorists. You won't get a single one of the things you have asked for. We will not give a single one of these demands and we will not agree to another call unless they release all the hostages."
+            "description": "I think that we all know we will not negotiate with terrorists. You won't get a single one of the things you have asked for. We will not give a single one of these demands, and we will not agree to another call unless they release all the hostages."
         }
     },
     {
@@ -2414,7 +2415,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22550,
         "fields": {
             "question": 22546,
-            "description": "We will lie to them, I'm not certain that they'll follow on their agreements but I know for sure that we won't. They don't know whether we are serious or not and that's an advantage they can't make up for."
+            "description": "We will lie to them; I'm not certain that they'll follow through on their agreements, but I know for sure that we won't. They don't know whether we are serious or not, and that's an advantage they can't make up for."
         }
     },
     {
@@ -2430,7 +2431,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22562,
         "fields": {
             "question": 20836,
-            "description": "Doug is right. The Midwest is too important, Turnout is good but the popular vote doesn't matter. States do and if we lose the Midwest it's over for our chances"
+            "description": "Doug is right. The Midwest is too important. Turnout is good, but the popular vote doesn't matter. States do, and if we lose the Midwest, it's over for our chances."
         }
     },
     {
@@ -2438,7 +2439,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22567,
         "fields": {
             "question": 20836,
-            "description": "We will balance their ideas. Visiting Virginia, North Carolina and West Virginia, states near D.C so we can have the best of both worlds. We are close to D.C so we can make speeches and coordinate with the armed forces while also campaigning to see the people."
+            "description": "We will balance their ideas, visiting Virginia, North Carolina, and West Virginia—states near D.C. so we can have the best of both worlds. We are close to D.C. so we can make speeches and coordinate with the armed forces while also campaigning to see the people."
         }
     },
     {
@@ -2446,7 +2447,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22573,
         "fields": {
             "question": 20836,
-            "description": "In this case I do believe LeAnn is right, turnout is too important to ignore it. We will stay in D.C to work with the army so that the people feel safer when the election comes around."
+            "description": "In this case, I do believe LeAnn is right; turnout is too important to ignore it. We will stay in D.C. to work with the army so that the people feel safer when the election comes around."
         }
     },
     {
@@ -2454,7 +2455,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22579,
         "fields": {
             "question": 22546,
-            "description": "We will let Conway handle these negotiations. Should he fail it's a win for us and if he succeeds we can take the credit for it. It's a win win either way."
+            "description": "We will let Conway handle these negotiations. Should he fail, it's a win for us, and if he succeeds, we can take the credit for it. It's a win-win either way."
         }
     },
     {
@@ -2462,7 +2463,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22586,
         "fields": {
             "question": 22546,
-            "description": "Let's look at our options here. ICO is obliterated ever since our airstrikes on them. We will not give you an inch, especially since the organization you support is dead. It hasn't existed for a long time now. The only thing I can offer is a reduced sentence if you give up and release the Millers."
+            "description": "Let's look at our options here. ICO has been obliterated ever since our airstrikes on them. We will not give you an inch, especially since the organization you support is dead. It hasn't existed for a long time now. The only thing I can offer is a reduced sentence if you give up and release the Millers."
         }
     },
     {
@@ -2470,7 +2471,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22591,
         "fields": {
             "question": 22590,
-            "description": "Look there. Isn't that-"
+            "description": "Look there. Isn't that—"
         }
     },
     {
@@ -2478,7 +2479,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22599,
         "fields": {
             "question": 22597,
-            "description": "We will try to pull in the Carolinas on our side, both of them can swing hard towards us and with me being a resident of South Carolina we might have an easier time flipping it than others might've."
+            "description": "We will try to pull in the Carolinas on our side; both of them can swing hard towards us, and with me being a resident of South Carolina, we might have an easier time flipping it than others might've."
         }
     },
     {
@@ -2486,7 +2487,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22603,
         "fields": {
             "question": 22597,
-            "description": "We will spend this time in the Midwest, we are doing well but we shouldn't ignore them, they've been swinging towards Republicans for a while and this election could be the one where we lose them."
+            "description": "We will spend this time in the Midwest; we are doing well, but we shouldn't ignore them—they've been swinging towards Republicans for a while, and this election could be the one where we lose them."
         }
     },
     {
@@ -2494,7 +2495,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22608,
         "fields": {
             "question": 22597,
-            "description": "We will go West. Cascadia and the western Sunbelt are slipping away from us, we cannot allow that under any circumstance."
+            "description": "We will go West. Cascadia and the western Sunbelt are slipping away from us; we cannot allow that under any circumstance."
         }
     },
     {
@@ -2502,7 +2503,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22618,
         "fields": {
             "question": 22617,
-            "description": "\"President Underwood, while being my Vice-President, not only failed to properly communicate the deal China and Feng wanted but purposefully endangered it. He benefited from the money laundering the same as Tusk or I did\" That's bad but then they bring out a Journalist named Tom Hammerschmit..."
+            "description": "\"President Underwood, while being my Vice-President, not only failed to properly communicate the deal China and Feng wanted, but purposefully endangered it. He benefited from the money laundering the same as Tusk or I did.\" That's bad, but then they bring out a journalist named Tom Hammerschmidt..."
         }
     },
     {
@@ -2510,7 +2511,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22621,
         "fields": {
             "question": 22349,
-            "description": "We've made him the nominee so we can tear him down easier than the other candidates. He has been laundering money for years and he has hidden it from all of you for decades."
+            "description": "We've made him the nominee so we can tear him down easier than the other candidates. He has been laundering money for years, and he has hidden it from all of you for decades."
         }
     },
     {
@@ -2518,7 +2519,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22629,
         "fields": {
             "question": 22349,
-            "description": "He's weak, he is losing the south and can never make it up with the west. Even if he could we will take it down before it grows too damaging. We will visit the west and highlight our more progressive policies"
+            "description": "He's weak; he is losing the South and can never make it up with the West. Even if he could, we will take it down before it grows too damaging. We will visit the West and highlight our more progressive policies."
         }
     },
     {
@@ -2526,7 +2527,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22654,
         "fields": {
             "question": 22349,
-            "description": "Hector Mendoza's nomination has shifted the polls significantly. It seems to be causing a realignment within politics and we need to move with that realignment. We will fight for the south and we will highlight our moderate positions"
+            "description": "Hector Mendoza's nomination has shifted the polls significantly. It seems to be causing a realignment within politics, and we need to move with that realignment. We will fight for the South, and we will highlight our moderate positions."
         }
     },
     {
@@ -2534,7 +2535,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22719,
         "fields": {
             "question": 22350,
-            "description": "Hector Mendoza has been in politics on the state and Federal level for almost exactly as much time as I have, except unlike me he has been horrifically ineffective during those years. We will attack him on his complete lack of achievements and one of his only big ones came from negotiations with me."
+            "description": "Hector Mendoza has been in politics on the state and federal level for almost exactly as much time as I have, except unlike me, he has been horrifically ineffective during those years. We will attack him on his complete lack of achievements, and one of his only big ones came from negotiations with me."
         }
     },
     {
@@ -2542,7 +2543,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22722,
         "fields": {
             "question": 22350,
-            "description": "Mendoza is barely a candidate, we will stay on the defensive this debate. We won't attack him but we will not let him have a free debate win. Seth and LeAnn have made sure that we have a response for every single possible attack. "
+            "description": "Mendoza is barely a candidate; we will stay on the defensive this debate. We won't attack him, but we will not let him have a free debate win. Seth and LeAnn have made sure that we have a response for every single possible attack."
         }
     },
     {
@@ -2550,7 +2551,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22725,
         "fields": {
             "question": 22350,
-            "description": "We don't need to do anything really. Mendoza is uncharismatic, unsurprising and there is no way he'll surprise us. If anything there's no way we lose this debate."
+            "description": "We don't need to do anything, really. Mendoza is uncharismatic, unsurprising, and there is no way he'll surprise us. If anything, there's no way we lose this debate."
         }
     },
     {
@@ -2558,7 +2559,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22728,
         "fields": {
             "question": 22351,
-            "description": "Hector Mendoza has lied to all of you. He has stolen and done exactly the same things that forced Walker to resign. Why would we choose a candidate like that."
+            "description": "Hector Mendoza has lied to all of you. He has stolen and done exactly the same things that forced Walker to resign. Why would we choose a candidate like that?"
         }
     },
     {
@@ -2566,7 +2567,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22731,
         "fields": {
             "question": 22351,
-            "description": "We have just been given undeniable proof that a major party candidate has evaded his taxes and has lied straight to the nations face. We cannot allow this type of corruption to flourish in our nation. We unequivocally denounce his actions and call for him to not only return that money but to apologies to the people."
+            "description": "We have just been given undeniable proof that a major party candidate has evaded his taxes and has lied straight to the nation's face. We cannot allow this type of corruption to flourish in our nation. We unequivocally denounce his actions and call for him to not only return that money, but to apologize to the people."
         }
     },
     {
@@ -2574,7 +2575,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22735,
         "fields": {
             "question": 22351,
-            "description": "This is a scandal that would've put any normal person in jail. Why shouldn't we hold politicians to the same standard as the citizens who we represent. When our President did something of this caliber, we made him resign. Republican should do the same."
+            "description": "This is a scandal that would've put any normal person in jail. Why shouldn't we hold politicians to the same standard as the citizens who we represent? When our President did something of this caliber, we made him resign. Republicans should do the same."
         }
     },
     {
@@ -2582,7 +2583,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22739,
         "fields": {
             "question": 22352,
-            "description": "Fine, If he's so eager to debate me maybe he's prepare even more than last time. I don't think he'll win anyway but I don't think he'll shock us."
+            "description": "Fine. If he's so eager to debate me, maybe he's prepared even more than last time. I don't think he'll win anyway, but I don't think he'll shock us."
         }
     },
     {
@@ -2590,7 +2591,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22742,
         "fields": {
             "question": 22352,
-            "description": "We will just prepare the same amount as the first debate, he's not going to have changed this much in a few weeks. We'll win the debate then the election, easily."
+            "description": "We will just prepare the same amount as the first debate; he's not going to have changed this much in a few weeks. We'll win the debate, then the election, easily."
         }
     },
     {
@@ -2598,7 +2599,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22746,
         "fields": {
             "question": 22352,
-            "description": "We don't need this, Mendoza has never been charismatic or particularly smart. We don't need to prepare."
+            "description": "We don't need this. Mendoza has never been charismatic or particularly smart. We don't need to prepare."
         }
     },
     {
@@ -2606,7 +2607,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22750,
         "fields": {
             "question": 22353,
-            "description": "Doug is right. The Midwest is too important, Turnout is good but the popular vote doesn't matter. States do and if we lose the Midwest it's over for our chances"
+            "description": "Doug is right. The Midwest is too important. Turnout is good, but the popular vote doesn't matter. States do, and if we lose the Midwest, it's over for our chances."
         }
     },
     {
@@ -2614,7 +2615,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22751,
         "fields": {
             "question": 22353,
-            "description": "We will balance their ideas. Visiting Virginia, North Carolina and West Virginia, states near D.C so we can have the best of both worlds. We are close to D.C so we can make speeches and coordinate with the armed forces while also campaigning to see the people."
+            "description": "We will balance their ideas, visiting Virginia, North Carolina, and West Virginia—states near D.C. so we can have the best of both worlds. We are close to D.C. so we can make speeches and coordinate with the armed forces while also campaigning to see the people."
         }
     },
     {
@@ -2622,7 +2623,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22752,
         "fields": {
             "question": 22353,
-            "description": "In this case I do believe LeAnn is right, turnout is too important to ignore it. We will stay in D.C to work with the army so that the people feel safer when the election comes around."
+            "description": "In this case, I do believe LeAnn is right; turnout is too important to ignore it. We will stay in D.C. to work with the army so that the people feel safer when the election comes around."
         }
     },
     {
@@ -2630,7 +2631,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22770,
         "fields": {
             "question": 22350,
-            "description": "What many of you might've heard of is that Mendoza has misused campaign funds or that he took what can only be described as bribes. I'm not here to make claims but do we truly want a candidate that has these kinds of rumors as our President?"
+            "description": "What many of you might've heard of is that Mendoza has misused campaign funds or that he took what can only be described as bribes. I'm not here to make claims, but do we truly want a candidate that has these kinds of rumors as our President?"
         }
     },
     {
@@ -2638,7 +2639,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22773,
         "fields": {
             "question": 22769,
-            "description": "Hector Mendoza has lied to all of you. He has stolen and done exactly the same things that forced Walker to resign. Why would we choose a candidate like that."
+            "description": "Hector Mendoza has lied to all of you. He has stolen and done exactly the same things that forced Walker to resign. Why would we choose a candidate like that?"
         }
     },
     {
@@ -2646,7 +2647,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22774,
         "fields": {
             "question": 22769,
-            "description": "We have just been given undeniable proof that a major party candidate has evaded his taxes and has lied straight to the nations face. We cannot allow this type of corruption to flourish in our nation. We unequivocally denounce his actions and call for him to not only return that money but to apologies to the people."
+            "description": "We have just been given undeniable proof that a major party candidate has evaded his taxes and has lied straight to the nation's face. We cannot allow this type of corruption to flourish in our nation. We unequivocally denounce his actions and call for him to not only return that money, but to apologize to the people."
         }
     },
     {
@@ -2654,7 +2655,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22775,
         "fields": {
             "question": 22769,
-            "description": "This is a scandal that would've put any normal person in jail. Why shouldn't we hold politicians to the same standard as the citizens who we represent. When our President did something of this caliber, we made him resign. Republican should do the same."
+            "description": "This is a scandal that would've put any normal person in jail. Why shouldn't we hold politicians to the same standard as the citizens who we represent? When our President did something of this caliber, we made him resign. Republicans should do the same."
         }
     },
     {
@@ -2662,7 +2663,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22795,
         "fields": {
             "question": 22786,
-            "description": "We need to do whatever we can to make people lose trust in Mark Usher. He's a complete unknown and if we can use that to our benefit we could make large gains in Republican areas. We should take this opportunity to visit areas like the plains, Utah, Idaho and Wyoming."
+            "description": "We need to do whatever we can to make people lose trust in Mark Usher. He's a complete unknown, and if we can use that to our benefit, we could make large gains in Republican areas. We should take this opportunity to visit areas like the plains, Utah, Idaho, and Wyoming."
         }
     },
     {
@@ -2670,7 +2671,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22802,
         "fields": {
             "question": 22786,
-            "description": "Usher is a nobody. He's a compromise in a party that ripped itself apart in their hour of strength. If that's not a sign of how they'll govern when they are in power then I don't know what is. "
+            "description": "Usher is a nobody. He's a compromise in a party that ripped itself apart in their hour of strength. If that's not a sign of how they'll govern when they are in power, then I don't know what is."
         }
     },
     {
@@ -2678,7 +2679,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22806,
         "fields": {
             "question": 22786,
-            "description": "We shouldn't punch them while they are down. Our support is climbing so we should just focus on figuring out who Mark Usher even is."
+            "description": "We shouldn't punch them while they are down. Our support is climbing, so we should just focus on figuring out who Mark Usher even is."
         }
     },
     {
@@ -2686,7 +2687,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22809,
         "fields": {
             "question": 22786,
-            "description": "We will wait. Right now we have to set up  a strategy on how we will counter him during the debates. His numbers are low so we don't need to put pressure on them for now."
+            "description": "We will wait. Right now we have to set up a strategy on how we will counter him during the debates. His numbers are low, so we don't need to put pressure on them for now."
         }
     },
     {
@@ -2694,7 +2695,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22812,
         "fields": {
             "question": 22787,
-            "description": "Mark Usher was never chosen, he has never held political office, he still hasn't released a policy plan and the only reason we are facing him is because of a backroom deal that the actual candidates made. Why would you want an Unknown leading the free world?"
+            "description": "Mark Usher was never chosen, he has never held political office, he still hasn't released a policy plan, and the only reason we are facing him is because of a backroom deal that the actual candidates made. Why would you want an unknown leading the free world?"
         }
     },
     {
@@ -2702,7 +2703,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22816,
         "fields": {
             "question": 22787,
-            "description": "We need to look at the obvious here. Republicans had been parading the slam dunk that would be 2016, and quite honestly I believe that their hubris caught up to them. If Republicans can't function to choose a nominee, imagine how they will govern the entire nation."
+            "description": "We need to look at the obvious here. Republicans had been parading the slam dunk that would be 2016, and quite honestly, I believe that their hubris caught up to them. If Republicans can't function to choose a nominee, imagine how they will govern the entire nation."
         }
     },
     {
@@ -2710,7 +2711,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22819,
         "fields": {
             "question": 22787,
-            "description": "We will let Usher attack us. We have no avenue to attack him so us holding our ground and defending my policies is the best we could physically do."
+            "description": "We will let Usher attack us. We have no avenue to attack him, so us holding our ground and defending my policies is the best we could physically do."
         }
     },
     {
@@ -2718,7 +2719,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22823,
         "fields": {
             "question": 22788,
-            "description": "I trust you Doug, find whatever you can on Usher. We need to figure out how to attack him."
+            "description": "I trust you, Doug; find whatever you can on Usher. We need to figure out how to attack him."
         }
     },
     {
@@ -2726,7 +2727,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22826,
         "fields": {
             "question": 22788,
-            "description": "LeAnn, I don't trust you but this your moment to prove yourself to me. Find any blackmail or information that we can use against Mark Usher."
+            "description": "LeAnn, I don't trust you, but this is your moment to prove yourself to me. Find any blackmail or information that we can use against Mark Usher."
         }
     },
     {
@@ -2734,7 +2735,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22829,
         "fields": {
             "question": 22789,
-            "description": "Wyoming, Utah and Idaho are Republicans strongest states, we will try to whittle down their margins and should we get good information we might be able to beat Usher in those states."
+            "description": "Wyoming, Utah, and Idaho are the Republicans' strongest states; we will try to whittle down their margins, and should we get good information, we might be able to beat Usher in those states."
         }
     },
     {
@@ -2742,7 +2743,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22833,
         "fields": {
             "question": 22789,
-            "description": "Kentucky and Tennessee are the southern states where our support is weakest, we should visit them and finally push them over to our side"
+            "description": "Kentucky and Tennessee are the southern states where our support is weakest; we should visit them and finally push them over to our side."
         }
     },
     {
@@ -2750,7 +2751,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22836,
         "fields": {
             "question": 22789,
-            "description": "We will go to Alaska, I know that it sounds Insane but It's becoming a very strongly Republican state and they have almost no attention during elections."
+            "description": "We will go to Alaska. I know that it sounds insane, but it's becoming a very strongly Republican state, and they have almost no attention during elections."
         }
     },
     {
@@ -2758,7 +2759,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22841,
         "fields": {
             "question": 22790,
-            "description": "What Mark Usher doesn't tell you all is that yes I have failures, but I have far more achievements. And, even at that, Mark Usher has no achievements and he dares attack us on ours?"
+            "description": "What Mark Usher doesn't tell you all is that, yes, I have failures, but I have far more achievements. And even at that, Mark Usher has no achievements, and he dares attack us on ours?"
         }
     },
     {
@@ -2766,7 +2767,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22844,
         "fields": {
             "question": 22790,
-            "description": "What Mark Usher doesn't understand is that politics isn't black and white, when you are a politician you will always have popular and unpopular legislation. He'd know that if he was a politician."
+            "description": "What Mark Usher doesn't understand is that politics isn't black and white; when you are a politician, you will always have popular and unpopular legislation. He'd know that if he was a politician."
         }
     },
     {
@@ -2774,7 +2775,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22848,
         "fields": {
             "question": 22790,
-            "description": "Mark Usher has no idea what he is talking about. Not only is he not a politician, he was Conway's campaign chief and failed to get him nominated. If he couldn't get the frontrunner nominated imagine how he'd govern a nation."
+            "description": "Mark Usher has no idea what he is talking about. Not only is he not a politician, he was Conway's campaign chief and failed to get him nominated. If he couldn't get the frontrunner nominated, imagine how he'd govern a nation."
         }
     },
     {
@@ -2782,7 +2783,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22852,
         "fields": {
             "question": 22791,
-            "description": "No Sir. I'm sorry but I couldn't find anything on him. I pulled every favor I could but nothing came out."
+            "description": "No, sir. I'm sorry, but I couldn't find anything on him. I pulled every favor I could, but nothing came out."
         }
     },
     {
@@ -2790,7 +2791,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22855,
         "fields": {
             "question": 22794,
-            "description": "\"Yes Mr. President. Usher rigged the Republican primary. He made sure that no one would win so that he could present himself as a compromise.\""
+            "description": "\"Yes, Mr. President. Usher rigged the Republican primary. He made sure that no one would win so that he could present himself as a compromise.\""
         }
     },
     {
@@ -2798,7 +2799,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22860,
         "fields": {
             "question": 22859,
-            "description": "\"No Mr. President. He's completely clean.\""
+            "description": "\"No, Mr. President. He's completely clean.\""
         }
     },
     {
@@ -2806,7 +2807,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22865,
         "fields": {
             "question": 22792,
-            "description": "Doug is right. We should visit the three deep Red states in the plains and Alaska, we could maybe just be able to pick them off of the Republican's hands."
+            "description": "Doug is right. We should visit the three deep red states in the plains and Alaska; we could maybe just be able to pick them off of the Republicans' hands."
         }
     },
     {
@@ -2814,7 +2815,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22874,
         "fields": {
             "question": 22792,
-            "description": "LeAnn is right, we should spend time in the Midwest to counteract Usher's gains in the region. Major victories can't come without secure ones first."
+            "description": "LeAnn is right; we should spend time in the Midwest to counteract Usher's gains in the region. Major victories can't come without secure ones first."
         }
     },
     {
@@ -2822,7 +2823,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22879,
         "fields": {
             "question": 22792,
-            "description": "We should go to Neutral states, Ohio, North Carolina and Iowa. They will be the ones we need to win. "
+            "description": "We should go to neutral states: Ohio, North Carolina, and Iowa. They will be the ones we need to win."
         }
     },
     {
@@ -2830,7 +2831,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22906,
         "fields": {
             "question": 22896,
-            "description": "This election has been of tragedy and shocks. I don't believe that anyone in America is happy with how this election has played out. We hope that the rest of this election will be calm and that America won't have any more surprises."
+            "description": "This election has been one of tragedy and shocks. I don't believe that anyone in America is happy with how this election has played out. We hope that the rest of this election will be calm and that America won't have any more surprises."
         }
     },
     {
@@ -2846,7 +2847,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22914,
         "fields": {
             "question": 22896,
-            "description": "We will speak to the people. This is a tragedy but we will not allow fear to consume us. We are Americans and we will never let fear take over. While I didn't know Conway personally I'm certain that he'd share this sentiment."
+            "description": "We will speak to the people. This is a tragedy, but we will not allow fear to consume us. We are Americans, and we will never let fear take over. While I didn't know Conway personally, I'm certain that he'd share this sentiment."
         }
     },
     {
@@ -2854,7 +2855,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22918,
         "fields": {
             "question": 22897,
-            "description": "Brockhart's situation is tragic, there's no doubt about it, but should we make him president because of it? No. America has always made it's choice based on reason and convictions. Not emotions. Why should we change that now? "
+            "description": "Brockhart's situation is tragic, there's no doubt about it, but should we make him president because of it? No. America has always made its choice based on reason and convictions, not emotions. Why should we change that now?"
         }
     },
     {
@@ -2862,7 +2863,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22922,
         "fields": {
             "question": 22897,
-            "description": "The game we play is called politics, to be in this business you need certain qualities. You need to be a tough spirit and to know how to get what you want. Brockhart doesn't have these qualities. He's not a bad man but he isn't suited for politics."
+            "description": "The game we play is called politics; to be in this business, you need certain qualities. You need to be a tough spirit and to know how to get what you want. Brockhart doesn't have these qualities. He's not a bad man, but he isn't suited for politics."
         }
     },
     {
@@ -2870,7 +2871,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22925,
         "fields": {
             "question": 22897,
-            "description": "General Brockhart is just that, a general. He isn't a politician and in these days we need a politician in power. America is unstable and Brockhart cannot bring the stable leadership we need."
+            "description": "General Brockhart is just that: a general. He isn't a politician, and in these days, we need a politician in power. America is unstable, and Brockhart cannot bring the stable leadership we need."
         }
     },
     {
@@ -2878,7 +2879,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22928,
         "fields": {
             "question": 22898,
-            "description": "Doug is right, the Midwest is never a waste and we need to be resourceful, otherwise it's all over."
+            "description": "Doug is right; the Midwest is never a waste, and we need to be resourceful, otherwise it's all over."
         }
     },
     {
@@ -2886,7 +2887,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22935,
         "fields": {
             "question": 22898,
-            "description": "We will visit the sun belt. Arizona, New Mexico and Nevada will be our main visits but we could spend some time around the bordering states."
+            "description": "We will visit the Sun Belt. Arizona, New Mexico, and Nevada will be our main visits, but we could spend some time around the bordering states."
         }
     },
     {
@@ -2894,7 +2895,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22944,
         "fields": {
             "question": 22898,
-            "description": "We will visit the South, Georgia, North Carolina and Florida specifically. Those are the only states we'd be able to win and if we do we can consider the election as a victory for us."
+            "description": "We will visit the South—Georgia, North Carolina, and Florida specifically. Those are the only states we'd be able to win, and if we do, we can consider the election as a victory for us."
         }
     },
     {
@@ -2902,7 +2903,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22949,
         "fields": {
             "question": 22901,
-            "description": "War Plan Blue, the Russia offensive. We need to do that. Attack Russia and secure Europe, should we lose them the war is over. We will send our Troops to Poland, Ukraine and the Baltics or Romania should they fall before we arrive."
+            "description": "War Plan Blue, the Russia offensive. We need to do that. Attack Russia and secure Europe; should we lose them, the war is over. We will send our troops to Poland, Ukraine, and the Baltics—or Romania, should they fall before we arrive."
         }
     },
     {
@@ -2910,7 +2911,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22952,
         "fields": {
             "question": 22901,
-            "description": "War Plan Red, the Asian Front. Europe has it's capabilities, they can fight Russia while we deal with China and if we can deal with China before Europe deals with Russia then they'll be fighting on two fronts."
+            "description": "War Plan Red, the Asian Front. Europe has its capabilities; they can fight Russia while we deal with China, and if we can deal with China before Europe deals with Russia, then they'll be fighting on two fronts."
         }
     },
     {
@@ -2918,7 +2919,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22955,
         "fields": {
             "question": 22901,
-            "description": "War Plan Grey, we can't allow either Front to fall. Our army is the biggest in the world by far, we can split our forces to hold off the invasions on both sides"
+            "description": "War Plan Grey. We can't allow either front to fall. Our army is the biggest in the world by far; we can split our forces to hold off the invasions on both sides."
         }
     },
     {
@@ -2926,7 +2927,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22958,
         "fields": {
             "question": 22903,
-            "description": "We need to make a blitz. Russia's military is far weaker than ours and if we can make an early push to Moscow maybe we'll be able to finish this war quickly."
+            "description": "We need to make a blitz. Russia's military is far weaker than ours, and if we can make an early push to Moscow, maybe we'll be able to finish this war quickly."
         }
     },
     {
@@ -2934,7 +2935,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22961,
         "fields": {
             "question": 22903,
-            "description": "We need to make a front wide attack, pushing the Russians back everywhere could convince Petrov to sign peace accords early on. "
+            "description": "We need to make a front-wide attack; pushing the Russians back everywhere could convince Petrov to sign peace accords early on."
         }
     },
     {
@@ -2942,7 +2943,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22968,
         "fields": {
             "question": 22903,
-            "description": "We need to remain on the defensive for now. Our allies are still recovering from the Russian blitz attack. We need to coordinate with them and then we can make offensives"
+            "description": "We need to remain on the defensive for now. Our allies are still recovering from the Russian blitz attack. We need to coordinate with them, and then we can make offensives."
         }
     },
     {
@@ -2950,7 +2951,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22972,
         "fields": {
             "question": 22904,
-            "description": "We need to attempt a landing. We can't win this war if we are stuck on Taiwan and we might never get an opportunity to make a landing unless we force it now. "
+            "description": "We need to attempt a landing. We can't win this war if we are stuck on Taiwan, and we might never get an opportunity to make a landing unless we force it now."
         }
     },
     {
@@ -2958,7 +2959,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22976,
         "fields": {
             "question": 22904,
-            "description": "We should fight through Korea, The South is already in this war but if we push the North out we could take both Russia and China by surprise."
+            "description": "We should fight through Korea; the South is already in this war, but if we push the North out, we could take both Russia and China by surprise."
         }
     },
     {
@@ -2966,7 +2967,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22980,
         "fields": {
             "question": 22904,
-            "description": "We need to focus on defense, we will do whatever we can to keep Taiwan alive while preparing for an eventual invasion of the Chinese Mainland."
+            "description": "We need to focus on defense; we will do whatever we can to keep Taiwan alive while preparing for an eventual invasion of the Chinese Mainland."
         }
     },
     {
@@ -2974,7 +2975,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22984,
         "fields": {
             "question": 22983,
-            "description": "We need to rethink our options. Both fronts are failing and we can't let both fall. We will move some more soldiers and Airplanes to Europe to try and force Russia back."
+            "description": "We need to rethink our options. Both fronts are failing, and we can't let both fall. We will move some more soldiers and airplanes to Europe to try and force Russia back."
         }
     },
     {
@@ -2982,7 +2983,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22987,
         "fields": {
             "question": 22983,
-            "description": "We need to rethink our options. Both fronts are failing and we can't let both fall. We will move some more soldiers and Airplanes to Taiwan to try and defend the Island. Europe has multiple nations, Taiwan is practically alone."
+            "description": "We need to rethink our options. Both fronts are failing, and we can't let both fall. We will move some more soldiers and airplanes to Taiwan to try and defend the island. Europe has multiple nations; Taiwan is practically alone."
         }
     },
     {
@@ -2990,7 +2991,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22990,
         "fields": {
             "question": 22983,
-            "description": "We cannot allow these results to make us crumble in fear. Both fronts are holding. We need to keep the support for both, we are losing right now but if we survive this we will win."
+            "description": "We cannot allow these results to make us crumble in fear. Both fronts are holding. We need to keep the support for both; we are losing right now, but if we survive this, we will win."
         }
     },
     {
@@ -2998,7 +2999,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22995,
         "fields": {
             "question": 22994,
-            "description": "My fellow Americans, this war is one of our very survival. The free world is at stake and we will fight tooth and nail for our freedom. We need your faith in us. We can't allow our fear and worry to take over us."
+            "description": "My fellow Americans, this war is one of our very survival. The free world is at stake, and we will fight tooth and nail for our freedom. We need your faith in us. We can't allow our fear and worry to take over us."
         }
     },
     {
@@ -3006,7 +3007,7 @@ campaignTrail_temp.answers_json = [
         "pk": 22998,
         "fields": {
             "question": 22994,
-            "description": "My fellow Americans, I understand your fear. I understand why you all feel that the world is a dark dangerous place but I can assure you all that America is safe. No planes, no troops, nothing will ever reach us."
+            "description": "My fellow Americans, I understand your fear. I understand why you all feel that the world is a dark, dangerous place, but I can assure you all that America is safe. No planes, no troops, nothing will ever reach us."
         }
     },
     {
@@ -3030,7 +3031,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23013,
         "fields": {
             "question": 23012,
-            "description": "BREAKING NEWS: First Lady Leaves White House\""
+            "description": "BREAKING NEWS: First Lady Leaves White House"
         }
     },
     {
@@ -3038,7 +3039,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23016,
         "fields": {
             "question": 22061,
-            "description": "Curtis Haas is a corporate subject. He only follows the directions of his sponsors and luckily for him, those sponsors are powerful people. He doesn't care about you all. He doesn't care about what's best for you. Why would you vote for someone like that?"
+            "description": "Curtis Haas is a corporate subject. He only follows the directions of his sponsors, and luckily for him, those sponsors are powerful people. He doesn't care about you all. He doesn't care about what's best for you. Why would you vote for someone like that?"
         }
     },
     {
@@ -3046,7 +3047,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23019,
         "fields": {
             "question": 22061,
-            "description": "Curtis Haas almost lost Wyoming, as a Republican, he is so unpopular that even with a corporate bailout he barely survived a primary challenger. If he almost lost the most Republican states imagine how popular he will be as President."
+            "description": "Curtis Haas almost lost Wyoming, as a Republican; he is so unpopular that even with a corporate bailout, he barely survived a primary challenger. If he almost lost the most Republican state, imagine how popular he will be as President."
         }
     },
     {
@@ -3054,7 +3055,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23022,
         "fields": {
             "question": 22061,
-            "description": "Haas thinks that the nation is always going to ignore the fact that he's corrupt. He has gained his funding entirely from corporate interests, not because of popular support. We might not be exactly popular but at least we have some semblance of popular support"
+            "description": "Haas thinks that the nation is always going to ignore the fact that he's corrupt. He has gained his funding entirely from corporate interests, not because of popular support. We might not be exactly popular, but at least we have some semblance of popular support."
         }
     },
     {
@@ -3062,7 +3063,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23031,
         "fields": {
             "question": 22062,
-            "description": "The Midwestern states are too important to ignore and with Haas losing his support in Democratic states where Conway made gains in the polls it's clear that the Midwest will be vital to both Haas's chances of victory as well as ours."
+            "description": "The Midwestern states are too important to ignore, and with Haas losing his support in Democratic states where Conway made gains in the polls, it's clear that the Midwest will be vital to both Haas's chances of victory as well as ours."
         }
     },
     {
@@ -3070,7 +3071,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23032,
         "fields": {
             "question": 22062,
-            "description": "We could try to pull in a few Red states away from Haas. Florida, Georgia and North Carolina are states we have a chance to flip. We need to go on the offensive, Haas is weak and we will make sure the people know that."
+            "description": "We could try to pull in a few red states away from Haas. Florida, Georgia, and North Carolina are states we have a chance to flip. We need to go on the offensive; Haas is weak, and we will make sure the people know that."
         }
     },
     {
@@ -3078,7 +3079,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23033,
         "fields": {
             "question": 22062,
-            "description": "We should visit the Sunbelt, Colorado, Arizona and Nevada specifically. "
+            "description": "We should visit the Sun Belt—Colorado, Arizona, and Nevada specifically."
         }
     },
     {
@@ -3086,7 +3087,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23048,
         "fields": {
             "question": 22063,
-            "description": "Curtis Haas is completely lost when it comes to what people want. He believes in a Reagnanesque  policy of small government, we've seen what the effects of those policies are and we can't allow them to come again."
+            "description": "Curtis Haas is completely lost when it comes to what people want. He believes in a Reaganesque policy of small government; we've seen what the effects of those policies are, and we can't allow them to come again."
         }
     },
     {
@@ -3094,7 +3095,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23051,
         "fields": {
             "question": 22063,
-            "description": "Curtis Haas believes that small government is the solution to everything and believes that appealing to the people is a mistake and so his campaign has made no attempts to help himself save face. When someone doesn't care for getting you all to like him maybe you shouldn't."
+            "description": "Curtis Haas believes that small government is the solution to everything and believes that appealing to the people is a mistake, and so his campaign has made no attempts to help himself save face. When someone doesn't care for getting you all to like him, maybe you shouldn't."
         }
     },
     {
@@ -3102,7 +3103,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23054,
         "fields": {
             "question": 22063,
-            "description": "With Haas as the Republican nominee the party has become a farther right party than it's been since the 1980's. Yet he is claiming that he is running to unite the country together. The only way you can bring a country together is to govern by the way all of them want, not move your party towards a loud minority of people."
+            "description": "With Haas as the Republican nominee, the party has become a farther right party than it's been since the 1980s. Yet he is claiming that he is running to unite the country together. The only way you can bring a country together is to govern by the way all of them want, not move your party towards a loud minority of people."
         }
     },
     {
@@ -3110,7 +3111,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23057,
         "fields": {
             "question": 22064,
-            "description": "Well why the hell would we bring Haas? Whatever, he is called out by name and this video is all over the internet. There's nothing we can do about it. Call Haas and ask him to come to the White House."
+            "description": "Well, why the hell would we bring Haas? Whatever, he is called out by name, and this video is all over the internet. There's nothing we can do about it. Call Haas and ask him to come to the White House."
         }
     },
     {
@@ -3118,7 +3119,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23060,
         "fields": {
             "question": 22065,
-            "description": "We will not give you all a single thing before you release the hostages, without any proof of life we will not give either reparations nor a release of Ahmadi. That's final."
+            "description": "We will not give you all a single thing before you release the hostages; without any proof of life, we will not give either reparations nor a release of Ahmadi. That's final."
         }
     },
     {
@@ -3126,7 +3127,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23063,
         "fields": {
             "question": 22065,
-            "description": "Without you release all the hostages we will not even consider negotiations. Your best hope for survival is to follow our orders. You made a big mistake trying to threaten Americans inside America. "
+            "description": "Unless you release all the hostages, we will not even consider negotiations. Your best hope for survival is to follow our orders. You made a big mistake trying to threaten Americans inside America."
         }
     },
     {
@@ -3134,7 +3135,7 @@ campaignTrail_temp.answers_json = [
         "pk": 23066,
         "fields": {
             "question": 22065,
-            "description": "We will allow you a call with Ahmadi as long as you release the hostages. Without that you will get nothing else."
+            "description": "We will allow you a call with Ahmadi as long as you release the hostages. Without that, you will get nothing else."
         }
     }
 ];
@@ -20280,7 +20281,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5139,
             "candidate": 1201,
-            "answer_feedback": "No one cares. They don't listen but why would they? I am corrupt. I am a liar. I am no different than Walker...Well, at least I have a spine"
+            "answer_feedback": "No one cares. They don't listen, but why would they? I am corrupt. I am a liar. I am no different than Walker... Well, at least I have a spine."
         }
     },
     {
@@ -20289,7 +20290,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5143,
             "candidate": 1201,
-            "answer_feedback": "The demand are sent, the Chinese hate it and leave immediately, my calls don't go through either. Maybe i'll have to wait before finishing this fight."
+            "answer_feedback": "The demands are sent, the Chinese hate it and leave immediately, my calls don't go through either. Maybe I'll have to wait before finishing this fight."
         }
     },
     {
@@ -20298,7 +20299,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5144,
             "candidate": 1201,
-            "answer_feedback": "The Chinese are furious but remain in the negotiations. I'll agree to hand over Feng as long as the bridge is built and the Chinese navy withdraws from the region but that's for the official negotiations."
+            "answer_feedback": "The Chinese are furious, but remain in the negotiations. I'll agree to hand over Feng as long as the bridge is built and the Chinese navy withdraws from the region, but that's for the official negotiations."
         }
     },
     {
@@ -20307,7 +20308,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5145,
             "candidate": 1201,
-            "answer_feedback": "They announce that they won't be strong-armed, not surprising, I didn't care and hung up the phone. I knew that Feng was important to them and they would never pass up the chance to take him back to China. All I have to do is wait."
+            "answer_feedback": "They announce that they won't be strong-armed—not surprising; I didn't care and hung up the phone. I knew that Feng was important to them and they would never pass up the chance to take him back to China. All I have to do is wait."
         }
     },
     {
@@ -20316,7 +20317,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5146,
             "candidate": 1201,
-            "answer_feedback": "The Chinese are dumbfounded at the fact that I was so easily willing to give them Feng back but I made sure that they knew this wasn't for nothing. The people however, they are just as shocked as China is."
+            "answer_feedback": "The Chinese are dumbfounded at the fact that I was so easily willing to give them Feng back, but I made sure that they knew this wasn't for nothing. The people, however, they are just as shocked as China is."
         }
     },
     {
@@ -20325,7 +20326,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5147,
             "candidate": 1201,
-            "answer_feedback": "Blythe is skeptical, to say the least but this isn't unexpected. He's an easy puppet to control and his support within the party will be invaluable to keep the party unified until November. An added benefit is that he's popular with the congress which will make it easier to nominate him."
+            "answer_feedback": "Blythe is skeptical, to say the least, but this isn't unexpected. He's an easy puppet to control, and his support within the party will be invaluable to keep the party unified until November. An added benefit is that he's popular with Congress, which will make it easier to nominate him."
         }
     },
     {
@@ -20343,7 +20344,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5155,
             "candidate": 1201,
-            "answer_feedback": "The interview is a barrel of laughs, at my expense. These people don't know what's good for them do they? They'll see soon enough."
+            "answer_feedback": "The interview is a barrel of laughs, at my expense. These people don't know what's good for them, do they? They'll see soon enough."
         }
     },
     {
@@ -20352,7 +20353,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5156,
             "candidate": 1201,
-            "answer_feedback": "Colbert attacks the name then the actual plan. He's a weak man of weak morals, I easily stop all his attacks and deflect them away towards the Republicans and whoever else I could sneak in. The interview ends well, Amworks might actually see some real support after all."
+            "answer_feedback": "Colbert attacks the name, then the actual plan. He's a weak man of weak morals; I easily stop all his attacks and deflect them away towards the Republicans and whoever else I could sneak in. The interview ends well; AmWorks might actually see some real support after all."
         }
     },
     {
@@ -20361,7 +20362,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5157,
             "candidate": 1201,
-            "answer_feedback": "Calling the American dream dead is a solution I wouldn't normally resort to but in this case I'm willing to make an exception. The effect is immediate. People pay attention and even Colbert seems surprised at how direct I am but without being bold we'll never reach anything."
+            "answer_feedback": "Calling the American dream dead is a solution I wouldn't normally resort to, but in this case I'm willing to make an exception. The effect is immediate. People pay attention, and even Colbert seems surprised at how direct I am, but without being bold we'll never reach anything."
         }
     },
     {
@@ -20370,7 +20371,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5170,
             "candidate": 1201,
-            "answer_feedback": "Hull doesn't hesitate. He's caught right in my spell. The second I need him to act he'll give the speech and will be my vessel."
+            "answer_feedback": "Hull doesn't hesitate. He's caught right in my spell. The second I need him to act, he'll give the speech and will be my vessel."
         }
     },
     {
@@ -20379,7 +20380,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5171,
             "candidate": 1201,
-            "answer_feedback": "Hull agrees, he sees the logic in my plan but he seems more worried about winning reelection rather than getting my program up and running. It'll be interesting to see the results of this."
+            "answer_feedback": "Hull agrees; he sees the logic in my plan, but he seems more worried about winning reelection rather than getting my program up and running. It'll be interesting to see the results of this."
         }
     },
     {
@@ -20388,7 +20389,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5172,
             "candidate": 1201,
-            "answer_feedback": "He hesitates, I knew he would. He's a weak man but he's effective when it's needed. We agree to work together on AmWorks and I'll assist him in his reelection. That's always what it is, you need to convince them they'll have power and then they will finally support you."
+            "answer_feedback": "He hesitates; I knew he would. He's a weak man, but he's effective when it's needed. We agree to work together on AmWorks, and I'll assist him in his reelection. That's always what it is: you need to convince them they'll have power, and then they will finally support you."
         }
     },
     {
@@ -20397,7 +20398,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5173,
             "candidate": 1201,
-            "answer_feedback": "The Chinese delegation agrees and despite the fact that I could've asked for me I still feel happy with this, with the Chinese satisfied we have a lot of pressure taken off of me."
+            "answer_feedback": "The Chinese delegation agrees, and despite the fact that I could've asked for more, I still feel happy with this; with the Chinese satisfied, we have a lot of pressure taken off of me."
         }
     },
     {
@@ -20406,7 +20407,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5174,
             "candidate": 1201,
-            "answer_feedback": "The Chinese were angered at the demands but it quickly became clear that Feng was more important than some non-aggression guarantees"
+            "answer_feedback": "The Chinese were angered at the demands, but it quickly became clear that Feng was more important than some non-aggression guarantees."
         }
     },
     {
@@ -20415,7 +20416,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5175,
             "candidate": 1201,
-            "answer_feedback": "The Chinese are outraged and leave negotiations immediately. I honestly didn't expect it but at this point I have so many issues that the Chinese are but a minor inconvenience. "
+            "answer_feedback": "The Chinese are outraged and leave negotiations immediately. I honestly didn't expect it, but at this point I have so many issues that the Chinese are but a minor inconvenience."
         }
     },
     {
@@ -20424,7 +20425,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5176,
             "candidate": 1201,
-            "answer_feedback": "Petrov doesn't budge. He tells me that either she is fired or the peacekeeping mission is over and Russia will seize control of the valley. I call his bluff but he wasn't bluffing. Russia institutes it's own no-fly zone."
+            "answer_feedback": "Petrov doesn't budge. He tells me that either she is fired or the peacekeeping mission is over and Russia will seize control of the valley. I call his bluff, but he wasn't bluffing. Russia institutes its own no-fly zone."
         }
     },
     {
@@ -20433,7 +20434,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5177,
             "candidate": 1201,
-            "answer_feedback": "Petrov tells me that just the fact that I listened to her about Russia committing a false flag attack without any evidence was enough that her presence was making me think irrationally. While I rejected at first ultimately Claire resigned saying that it was the best choice."
+            "answer_feedback": "Petrov tells me that just the fact that I listened to her about Russia committing a false flag attack without any evidence was enough that her presence was making me think irrationally. While I rejected at first, ultimately Claire resigned, saying that it was the best choice."
         }
     },
     {
@@ -20442,7 +20443,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5184,
             "candidate": 1201,
-            "answer_feedback": "Claire assures me. I order the mission and they barely make it to the ground before they are shot at. Withing mere minutes the mission failed and we were forced to withdraw. Russia is angered but Israel is livid. "
+            "answer_feedback": "Claire assures me. I order the mission, and they barely make it to the ground before they are shot at. Within mere minutes the mission failed, and we were forced to withdraw. Russia is angered, but Israel is livid."
         }
     },
     {
@@ -20451,7 +20452,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5185,
             "candidate": 1201,
-            "answer_feedback": "Petrov is a smart man, he says it's our fault all of this started and that it's up to us to end it. His presidency has been an extremely anti-western one so blaming everything on us isn't exactly surprising."
+            "answer_feedback": "Petrov is a smart man; he says it's our fault all of this started and that it's up to us to end it. His presidency has been an extremely anti-western one, so blaming everything on us isn't exactly surprising."
         }
     },
     {
@@ -20469,7 +20470,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5196,
             "candidate": 1201,
-            "answer_feedback": "Dunbar and Sharpe suspended their campaigns earlier this week to show solidarity. Me making this offer locks them into agreeing otherwise they prove themselves wrong by politicizing a tragedy. We waited until the hurricane made landfall which it never did. A bullet dodged and another situation taken advantage of."
+            "answer_feedback": "Dunbar and Sharp suspended their campaigns earlier this week to show solidarity. Me making this offer locks them into agreeing, otherwise they prove themselves wrong by politicizing a tragedy. We waited until the hurricane made landfall, which it never did. A bullet dodged and another situation taken advantage of."
         }
     },
     {
@@ -20478,7 +20479,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5197,
             "candidate": 1201,
-            "answer_feedback": "Dunbar and Sharpe, having already suspended their campaigns have a field day with my seeming lack of reaction. They don't openly politicize it but they certainty don't stop reporters from criticizing me."
+            "answer_feedback": "Dunbar and Sharp, having already suspended their campaigns, have a field day with my seeming lack of reaction. They don't openly politicize it, but they certainly don't stop reporters from criticizing me."
         }
     },
     {
@@ -20487,7 +20488,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5200,
             "candidate": 1201,
-            "answer_feedback": "Brockhart isn't satisfied. He resigns his position on the chiefs of staff and Braegher is promoted. The airstrikes end up being ineffective.  The aid might help the countries but it's way too early to tell. This is just another loss and ICO takes this as an attack on them and declares war."
+            "answer_feedback": "Brockhart isn't satisfied. He resigns his position on the Chiefs of Staff, and Braegher is promoted. The airstrikes end up being ineffective. The aid might help the countries, but it's way too early to tell. This is just another loss, and ICO takes this as an attack on them and declares war."
         }
     },
     {
@@ -20496,7 +20497,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5201,
             "candidate": 1201,
-            "answer_feedback": "Brockhart is happy but the airstrikes prove to be extremely ineffective. He is angered by the result but proves weeks of speculation wrong and announces that he will remain on the chiefs of staff."
+            "answer_feedback": "Brockhart is happy, but the airstrikes prove to be extremely ineffective. He is angered by the result, but proves weeks of speculation wrong and announces that he will remain on the Chiefs of Staff."
         }
     },
     {
@@ -20505,7 +20506,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5227,
             "candidate": 1201,
-            "answer_feedback": "Brockhart's reasoning sticks with people. Foreign policy is a very important part of the campaign"
+            "answer_feedback": "Brockhart's reasoning sticks with people. Foreign policy is a very important part of the campaign."
         }
     },
     {
@@ -20514,7 +20515,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5229,
             "candidate": 1201,
-            "answer_feedback": "Brockhart says he feels insulted by our statement and that if anyone has committed betrayal it's me towards the people. With his high approval the people listen to him far more than me."
+            "answer_feedback": "Brockhart says he feels insulted by our statement and that if anyone has committed betrayal, it's me towards the people. With his high approval, the people listen to him far more than me."
         }
     },
     {
@@ -20523,7 +20524,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5230,
             "candidate": 1201,
-            "answer_feedback": "This was probably the best I could've done with the question. It attacks the decision in a respectful manner and brings attention to the fact that I've lead America with \"what I truly believed is best\" A lie that desperate people will believe because they have nothing left to cling on to."
+            "answer_feedback": "This was probably the best I could've done with the question. It attacks the decision in a respectful manner and brings attention to the fact that I've led America with \"what I truly believed is best.\" A lie that desperate people will believe because they have nothing left to cling on to."
         }
     },
     {
@@ -20532,7 +20533,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5242,
             "candidate": 1201,
-            "answer_feedback": "Conway shares the sentiment but we all know that politicians don't care about the people. All that we care about is power and when two men fight for power, it is anything but calm and respectful. For now though there's one last move left to make."
+            "answer_feedback": "Conway shares the sentiment, but we all know that politicians don't care about the people. All that we care about is power, and when two men fight for power, it is anything but calm and respectful. For now, though, there's one last move left to make."
         }
     },
     {
@@ -20541,7 +20542,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5243,
             "candidate": 1201,
-            "answer_feedback": "Conway agrees saying that, after all that has happened the last 4 years, the nation needs time to heal and an election is a good time to calm fears. Conway isn't the boy wonder people assume he is, we both know that, all it takes is for me to expose him. For now though there's one last move left to make."
+            "answer_feedback": "Conway agrees, saying that, after all that has happened the last 4 years, the nation needs time to heal and an election is a good time to calm fears. Conway isn't the boy wonder people assume he is; we both know that—all it takes is for me to expose him. For now, though, there's one last move left to make."
         }
     },
     {
@@ -20550,7 +20551,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5244,
             "candidate": 1201,
-            "answer_feedback": "The speech electrifies the crowd and makes sure that they know I will go to no end to make them win. Their voices are heard and they will have one last vote make."
+            "answer_feedback": "The speech electrifies the crowd and makes sure that they know I will go to no end to make them win. Their voices are heard, and they will have one last vote to make."
         }
     },
     {
@@ -20559,7 +20560,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5246,
             "candidate": 1201,
-            "answer_feedback": "Unfortunately for me he is. Conway is very well regarded in New York and has made the state significantly redder than it usually might be, on the national stage a Liberal Republican with party backing might be the worst enemy I could've faced, he's almost the polar opposite of me. "
+            "answer_feedback": "Unfortunately for me, he is. Conway is very well regarded in New York and has made the state significantly redder than it usually might be; on the national stage, a liberal Republican with party backing might be the worst enemy I could've faced—he's almost the polar opposite of me."
         }
     },
     {
@@ -20568,7 +20569,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5247,
             "candidate": 1201,
-            "answer_feedback": "Conway is angered at this claim and says that it's fully legal, it's flimsy but it does contain most of the damage he might've had. Conway's favorability seem to fall"
+            "answer_feedback": "Conway is angered at this claim and says that it's fully legal; it's flimsy, but it does contain most of the damage he might've had. Conway's favorability seems to fall."
         }
     },
     {
@@ -20577,7 +20578,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5248,
             "candidate": 1201,
-            "answer_feedback": "This statement only confuses people, while it doesn't help us this election is going to be about what people know and the less they do the better for us."
+            "answer_feedback": "This statement only confuses people; while it doesn't help us, this election is going to be about what people know, and the less they do, the better for us."
         }
     },
     {
@@ -20586,7 +20587,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5249,
             "candidate": 1201,
-            "answer_feedback": "I attack Conway on his small government Conservatism, saying that right now, we all the threats America faces, it takes a strong government to keep the people safe."
+            "answer_feedback": "I attack Conway on his small-government conservatism, saying that right now, with all the threats America faces, it takes a strong government to keep the people safe."
         }
     },
     {
@@ -20595,7 +20596,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5250,
             "candidate": 1201,
-            "answer_feedback": "Conway denies this and says that there is a big difference having friends who work on the intelligence committee and purposefully intervening and damaging foreign relations for personal gains. Claire holds her own and manages to fight back against some of Conway's attacks. The debate is mostly considered a tie."
+            "answer_feedback": "Conway denies this and says that there is a big difference between having friends who work on the intelligence committee and purposefully intervening and damaging foreign relations for personal gains. Claire holds her own and manages to fight back against some of Conway's attacks. The debate is mostly considered a tie."
         }
     },
     {
@@ -20604,7 +20605,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5251,
             "candidate": 1201,
-            "answer_feedback": "Conway says that his policy plan has been posted on his website and that foreign policy is the only thing people should be worried about when terrorists are running amuck . He's right but people care about their nation. It's not a surprise why \"It's the economy stupid\" became such a popular saying."
+            "answer_feedback": "Conway says that his policy plan has been posted on his website and that foreign policy is the only thing people should be worried about when terrorists are running amuck. He's right, but people care about their nation. It's not a surprise why \"It's the economy, stupid\" became such a popular saying."
         }
     },
     {
@@ -20613,7 +20614,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5252,
             "candidate": 1201,
-            "answer_feedback": "Conway says that as someone who has served and with a running mate that has been in the armed forces for decades they wouldn't act as recklessly with human lives. He concedes that maybe he'd achieve less but his achievements wouldn't cost as much as ours."
+            "answer_feedback": "Conway says that as someone who has served, and with a running mate that has been in the armed forces for decades, they wouldn't act as recklessly with human lives. He concedes that maybe he'd achieve less, but his achievements wouldn't cost as much as ours."
         }
     },
     {
@@ -20622,7 +20623,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5253,
             "candidate": 1201,
-            "answer_feedback": "The Southern crowds are larger than we could've expected, should we keep spending time here it might cause the Republicans to start focusing on keeping them. "
+            "answer_feedback": "The Southern crowds are larger than we could've expected; should we keep spending time here, it might cause the Republicans to start focusing on keeping them."
         }
     },
     {
@@ -20631,7 +20632,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5254,
             "candidate": 1201,
-            "answer_feedback": "Midwesterners have a strong spirt and are fiercely independent, they want to have someone fight for their beliefs and luckily for them, I'm here to do just that. Or at least convince them of it."
+            "answer_feedback": "Midwesterners have a strong spirit and are fiercely independent; they want to have someone fight for their beliefs, and luckily for them, I'm here to do just that. Or at least convince them of it."
         }
     },
     {
@@ -20640,7 +20641,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5255,
             "candidate": 1201,
-            "answer_feedback": "The meetings go well, Birch expresses regret for not having been as cooperative with me as he should've been and Womack makes his endorsement soon after our meeting. The democrats uniting is a nightmare for Republicans, their only source of support is being a unified party and now even that is gone."
+            "answer_feedback": "The meetings go well; Birch expresses regret for not having been as cooperative with me as he should've been, and Womack makes his endorsement soon after our meeting. The Democrats uniting is a nightmare for Republicans; their only source of support is being a unified party, and now even that is gone."
         }
     },
     {
@@ -20649,7 +20650,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5256,
             "candidate": 1201,
-            "answer_feedback": "Conway is forced to agree. He and his family arrive soon afterwards and we go to the first negotiation. We tried to get an inch from them but they didn't give us anything. Not even a proof of life."
+            "answer_feedback": "Conway is forced to agree. He and his family arrive soon afterwards, and we go to the first negotiation. We tried to get an inch from them, but they didn't give us anything. Not even a proof of life."
         }
     },
     {
@@ -20658,7 +20659,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5212,
             "candidate": 1201,
-            "answer_feedback": "With my nudging the delegates start going for Cathy but soon shift towards Claire. It starts with the Louisiana Senator who first voted for her for her a bit of prime time and expanded until she won a majority of delegates"
+            "answer_feedback": "With my nudging, the delegates start going for Cathy, but soon shift towards Claire. It starts with the Louisiana Senator who first voted for her for a bit of prime time and expanded until she won a majority of delegates."
         }
     },
     {
@@ -20667,7 +20668,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5215,
             "candidate": 1201,
-            "answer_feedback": "Claire is outraged, she doesn't understand the logic behind this decision but she decides it isn't worth fighting about. She gets colder with me...this might've been a mistake."
+            "answer_feedback": "Claire is outraged; she doesn't understand the logic behind this decision, but she decides it isn't worth fighting about. She gets colder with me... this might've been a mistake."
         }
     },
     {
@@ -20676,7 +20677,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5224,
             "candidate": 1201,
-            "answer_feedback": "The Southern citizens are surprised a Democrat is visiting their states without it being a statewide race. My message of America Works normally wouldn't work with them but given that I'm from the south and they are far more willing to listen to a politician that comes in person than one speaking on a television screen,"
+            "answer_feedback": "The Southern citizens are surprised a Democrat is visiting their states without it being a statewide race. My message of America Works normally wouldn't work with them, but given that I'm from the South, they are far more willing to listen to a politician that comes in person than one speaking on a television screen."
         }
     },
     {
@@ -20685,7 +20686,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5233,
             "candidate": 1201,
-            "answer_feedback": "This is an obvious lie, and unfortunately I think it was too obvious, the crowd claps but it was obvious that they weren't convinced, luckily for me Claire walked in and took me away, 8 Russians were killed in the Jordan Valley."
+            "answer_feedback": "This is an obvious lie, and unfortunately I think it was too obvious; the crowd claps, but it was obvious that they weren't convinced. Luckily for me, Claire walked in and took me away: 8 Russians were killed in the Jordan Valley."
         }
     },
     {
@@ -20694,7 +20695,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5235,
             "candidate": 1201,
-            "answer_feedback": "The people cheer, of course they do. You're the President for Christ's sake, and they will choose me again. And again. And again. America will choose the Underwoods until there's no one left to choose us."
+            "answer_feedback": "The people cheer; of course they do. You're the President, for Christ's sake, and they will choose me again. And again. And again. America will choose the Underwoods until there's no one left to choose us."
         }
     },
     {
@@ -20703,7 +20704,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5149,
             "candidate": 1201,
-            "answer_feedback": "Mathews is skeptical obviously, who wouldn't be, but he's willing to accept just for this term. His experience with Walker is sending him PTSD which I couldn't care less for. All we need is to appear to have experience and logical choices for who we nominate."
+            "answer_feedback": "Matthews is skeptical, obviously—who wouldn't be—but he's willing to accept just for this term. His experience with Walker is sending him PTSD, which I couldn't care less for. All we need is to appear to have experience and logical choices for who we nominate."
         }
     },
     {
@@ -20712,7 +20713,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20806,
             "candidate": 1201,
-            "answer_feedback": "The speech works well to energize the base. Republicans making a last minute unity pitch doesn't help them, if anything it makes people believe that they are scared of you."
+            "answer_feedback": "The speech works well to energize the base. Republicans making a last-minute unity pitch doesn't help them; if anything, it makes people believe that they are scared of you."
         }
     },
     {
@@ -20721,7 +20722,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20838,
             "candidate": 1201,
-            "answer_feedback": "Tennessee goes first and the news shocks the nation Ohio goes soon after. They claim fears of terrorist activities and claim that they will hold provisional elections at a later date."
+            "answer_feedback": "Tennessee goes first, and the news shocks the nation. Ohio goes soon after. They claim fears of terrorist activities and claim that they will hold provisional elections at a later date."
         }
     },
     {
@@ -20730,7 +20731,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20846,
             "candidate": 1201,
-            "answer_feedback": "The Midterms end exactly how they were expected to. Republicans win 76 seats in the House making their caucus 323 seats large. The Senate was no better, 8 seats were gained by Republicans and the results were so bad that the Green party won over 5%. Oregon was somehow held but by the slimmest of margins. Seems like Hass might make gains..."
+            "answer_feedback": "The midterms end exactly how they were expected to. Republicans win 76 seats in the House, making their caucus 323 seats large. The Senate was no better: 8 seats were gained by Republicans, and the results were so bad that the Green Party won over 5%. Oregon was somehow held, but by the slimmest of margins. Seems like Haas might make gains..."
         }
     },
     {
@@ -20739,7 +20740,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20854,
             "candidate": 1201,
-            "answer_feedback": "The Results are still bad but democrats seem to mostly hold on, the House has just 10 flips to Republican and the Senate has just 2, New Hampshire and Virginia. Hass is immediately forced to resign as Senate Majority leader due to this underwhelming results. Maybe we have a chance after all don't we?"
+            "answer_feedback": "The results are still bad, but Democrats seem to mostly hold on; the House has just 10 flips to Republican, and the Senate has just 2: New Hampshire and Virginia. Haas is immediately forced to resign as Senate Majority Leader due to this underwhelming result. Maybe we have a chance after all, don't we?"
         }
     },
     {
@@ -20748,7 +20749,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20867,
             "candidate": 1201,
-            "answer_feedback": "This will hurt but their silence is just too important not to try and win. If they even dare to speak all of this will be over before it even starts."
+            "answer_feedback": "This will hurt, but their silence is just too important not to try and win. If they even dare to speak, all of this will be over before it even starts."
         }
     },
     {
@@ -20757,7 +20758,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20868,
             "candidate": 1201,
-            "answer_feedback": "While silence is valuable its also easily to turn it against them. I'm not going to be their prisoner while they are in prison."
+            "answer_feedback": "While silence is valuable, it's also easy to turn it against them. I'm not going to be their prisoner while they are in prison."
         }
     },
     {
@@ -20766,7 +20767,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20881,
             "candidate": 1201,
-            "answer_feedback": "Doug calls me, asking me if there was a plan for this case. I don't even know who the hell this is how am I supposed to plan for something like this?"
+            "answer_feedback": "Doug calls me, asking me if there was a plan for this case. I don't even know who the hell this is; how am I supposed to plan for something like this?"
         }
     },
     {
@@ -20775,7 +20776,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20887,
             "candidate": 1201,
-            "answer_feedback": "Many Northerners are mad that I allocated those funds south of the District but if we want to make gains in unfriendly territory, I think the South is the way to go"
+            "answer_feedback": "Many Northerners are mad that I allocated those funds south of the District, but if we want to make gains in unfriendly territory, I think the South is the way to go."
         }
     },
     {
@@ -20784,7 +20785,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20902,
             "candidate": 1201,
-            "answer_feedback": "The lines are longer than anyone expected. The funding isn't nearly enough but I'm not the one people blame. They are looking at me like a savior which is exactly what I want. I am their savior and soon I'll be their emperor."
+            "answer_feedback": "The lines are longer than anyone expected. The funding isn't nearly enough, but I'm not the one people blame. They are looking at me like a savior, which is exactly what I want. I am their savior, and soon I'll be their emperor."
         }
     },
     {
@@ -20793,7 +20794,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20914,
             "candidate": 1201,
-            "answer_feedback": "While these states might not seem important to the Democrats now, I see the future. These funds will get them in our good graces and will indebt them to us. With a weak Republican we will easily win these states."
+            "answer_feedback": "While these states might not seem important to the Democrats now, I see the future. These funds will get them in our good graces and will indebt them to us. With a weak Republican, we will easily win these states."
         }
     },
     {
@@ -20802,7 +20803,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 20859,
             "candidate": 1201,
-            "answer_feedback": "With this deal I can safely ignore actually making the people like me enough to actually give us money. Feng isn't necessarily a loyal friend but it's clear that we won't have many if any at all."
+            "answer_feedback": "With this deal I can safely ignore actually making the people like me enough to actually give us money. Feng isn't necessarily a loyal friend, but it's clear that we won't have many, if any at all."
         }
     },
     {
@@ -20811,7 +20812,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5262,
             "candidate": 1201,
-            "answer_feedback": "Hull goes in front of the congress building and announces a state of emergency regarding the D.C Homelessness situation. Immediately I redirect the FEMA funds towards D.C as the lines grow longer day by day."
+            "answer_feedback": "Hull goes in front of the Congress building and announces a state of emergency regarding the D.C. homelessness situation. Immediately I redirect the FEMA funds towards D.C. as the lines grow longer day by day."
         }
     },
     {
@@ -20820,7 +20821,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5263,
             "candidate": 1201,
-            "answer_feedback": "Barney is angry but he doesn't matter. Maybe he'll lose reelection but I couldn't care less, this is my project and right now I need to keep congress happy."
+            "answer_feedback": "Barney is angry, but he doesn't matter. Maybe he'll lose reelection, but I couldn't care less; this is my project, and right now I need to keep Congress happy."
         }
     },
     {
@@ -20829,7 +20830,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21214,
             "candidate": 1201,
-            "answer_feedback": "He doesn't seem to care which is good for me. If he did I'd be forced to sent him back for nothing. The Chinese and the Republicans would have a field day with me."
+            "answer_feedback": "He doesn't seem to care, which is good for me. If he did, I'd be forced to send him back for nothing. The Chinese and the Republicans would have a field day with me."
         }
     },
     {
@@ -20838,7 +20839,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21242,
             "candidate": 1201,
-            "answer_feedback": "Mitchell is scared, it's obvious but he threatens to start impeachment proceedings. I know he has the votes and we can't afford to take the risk to see if the senate will hold back from removing me from office. In the end I sign the bill but this wasn't a victory for them either and the hurricane doesn't even make landfall, this was a horrific blunder. If I could've ripped up the bill I would've."
+            "answer_feedback": "Mitchell is scared, it's obvious, but he threatens to start impeachment proceedings. I know he has the votes, and we can't afford to take the risk to see if the Senate will hold back from removing me from office. In the end I sign the bill, but this wasn't a victory for them either, and the hurricane doesn't even make landfall—this was a horrific blunder. If I could've ripped up the bill, I would've."
         }
     },
     {
@@ -20847,7 +20848,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21243,
             "candidate": 1201,
-            "answer_feedback": "They don't budge, this bill is about hatred towards me, not necessarily a hatred of AmWorks, Republicans especially hate it but even some of their ranks have come around to the idea of AmWorks. "
+            "answer_feedback": "They don't budge; this bill is about hatred towards me, not necessarily a hatred of AmWorks. Republicans especially hate it, but even some of their ranks have come around to the idea of AmWorks."
         }
     },
     {
@@ -20856,7 +20857,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5190,
             "candidate": 1201,
-            "answer_feedback": "Doug nods and leaves. He's a bit too cautious this time. I hope I won't have to tell him his help is no longer needed. If he starts becoming way too cautious I might be forced to do it."
+            "answer_feedback": "Doug nods and leaves. He's a bit too cautious this time. I hope I won't have to tell him his help is no longer needed. If he starts becoming way too cautious, I might be forced to do it."
         }
     },
     {
@@ -20865,7 +20866,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21322,
             "candidate": 1201,
-            "answer_feedback": "Brockhart is ecstatic. He orders the strikes and they were an even bigger success than imagined. ICO is completely devastated, it's attack capabilities seemingly disappear in one night."
+            "answer_feedback": "Brockhart is ecstatic. He orders the strikes, and they were an even bigger success than imagined. ICO is completely devastated; its attack capabilities seemingly disappear in one night."
         }
     },
     {
@@ -20874,7 +20875,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21326,
             "candidate": 1201,
-            "answer_feedback": "Brockhart is livid, he resigns his post immediately and goes on the news to attack me. He screams and complains but no one knows the truth. ICO isn't that easy to defeat."
+            "answer_feedback": "Brockhart is livid; he resigns his post immediately and goes on the news to attack me. He screams and complains, but no one knows the truth. ICO isn't that easy to defeat."
         }
     },
     {
@@ -20883,7 +20884,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5231,
             "candidate": 1201,
-            "answer_feedback": "The crowd is electrified, they cheer and clap at every word like starving children cheer at getting food. In the middle of the speech however Claire walks in and hands me a note: \"Russians killed in Jordan Valley\"."
+            "answer_feedback": "The crowd is electrified; they cheer and clap at every word like starving children cheer at getting food. In the middle of the speech, however, Claire walks in and hands me a note: \"Russians killed in Jordan Valley.\""
         }
     },
     {
@@ -20892,7 +20893,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5232,
             "candidate": 1201,
-            "answer_feedback": "The crowd cheers, they've been waiting for someone to tell them the truth. America is waiting for the same treatment and they will get it as soon as they vote for me. Claire walks in and hands me a note: \"Russians killed in Jordan Valley\"."
+            "answer_feedback": "The crowd cheers; they've been waiting for someone to tell them the truth. America is waiting for the same treatment, and they will get it as soon as they vote for me. Claire walks in and hands me a note: \"Russians killed in Jordan Valley.\""
         }
     },
     {
@@ -20901,7 +20902,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21344,
             "candidate": 1201,
-            "answer_feedback": "A few hours later it's announced that Conway has passed away. Brockhart takes the reigns of the Republican campaign. Sympathy pours into their campaign and their numbers surge. It's an awful situation to be in."
+            "answer_feedback": "A few hours later it's announced that Conway has passed away. Brockhart takes the reins of the Republican campaign. Sympathy pours into their campaign, and their numbers surge. It's an awful situation to be in."
         }
     },
     {
@@ -20910,7 +20911,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21356,
             "candidate": 1201,
-            "answer_feedback": "This attack seems to hold. Our numbers don't seem to climb much but Dunbar's fall quite significantly. This might be the strategy we need to win, it's clear that people dislike me but if we make Dunbar even less popular we could actually win the primaries."
+            "answer_feedback": "This attack seems to hold. Our numbers don't seem to climb much, but Dunbar's fall quite significantly. This might be the strategy we need to win; it's clear that people dislike me, but if we make Dunbar even less popular, we could actually win the primaries."
         }
     },
     {
@@ -20919,7 +20920,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21358,
             "candidate": 1201,
-            "answer_feedback": "Dunbar responds by saying many lawyers get into politics and that she's far more trustworthy than I am which isn't wrong but it doesn't breathe confidence with her campaign either."
+            "answer_feedback": "Dunbar responds by saying many lawyers get into politics and that she's far more trustworthy than I am, which isn't wrong, but it doesn't breathe confidence with her campaign either."
         }
     },
     {
@@ -20928,7 +20929,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21363,
             "candidate": 1201,
-            "answer_feedback": "While flashing credentials usually might work, this time however it doesn't people hate me and me reminding them of it doesn't give me any favors."
+            "answer_feedback": "While flashing credentials usually might work, this time, however, it doesn't; people hate me, and me reminding them of it doesn't give me any favors."
         }
     },
     {
@@ -20937,7 +20938,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21397,
             "candidate": 1201,
-            "answer_feedback": "The crowd isn't as energized as other speeches might made them but they see the sincerity of the message.  My numbers actually seem to climb in Iowa."
+            "answer_feedback": "The crowd isn't as energized as other speeches might have made them, but they see the sincerity of the message. My numbers actually seem to climb in Iowa."
         }
     },
     {
@@ -20946,7 +20947,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21414,
             "candidate": 1201,
-            "answer_feedback": "The Chinese agree and the bridge finally gets a timetable to completion. New Yorkers are happy but this won't have any drastic consequences."
+            "answer_feedback": "The Chinese agree, and the bridge finally gets a timetable to completion. New Yorkers are happy, but this won't have any drastic consequences."
         }
     },
     {
@@ -20955,7 +20956,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21418,
             "candidate": 1201,
-            "answer_feedback": "The Chinese prefer concrete plans but were willing to give general investments towards housing and restoring old factories. The people are used to being lied to by politicians so action goes a long way."
+            "answer_feedback": "The Chinese prefer concrete plans, but were willing to give general investments towards housing and restoring old factories. The people are used to being lied to by politicians, so action goes a long way."
         }
     },
     {
@@ -20973,7 +20974,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21412,
             "candidate": 1201,
-            "answer_feedback": "Petrov doesn't seem convinced and says he'll think about it and we both leave. For the next few days no one knew what would happen but in the end he decided not to follow through on it and says that America would've never followed his lead. Idiotic move on his end, even Republicans are angered at him instead of at me."
+            "answer_feedback": "Petrov doesn't seem convinced and says he'll think about it, and we both leave. For the next few days no one knew what would happen, but in the end he decided not to follow through on it and says that America would've never followed his lead. Idiotic move on his end—even Republicans are angered at him instead of at me."
         }
     },
     {
@@ -20982,7 +20983,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21436,
             "candidate": 1201,
-            "answer_feedback": "Petrov ends up agreeing, he isn't exactly happy about it but he knows that if he rejects he'll be seen as even more unreasonable than he already is. Republicans are angered that we made a deal with Russia but the people are happy that another war was avoided."
+            "answer_feedback": "Petrov ends up agreeing; he isn't exactly happy about it, but he knows that if he rejects, he'll be seen as even more unreasonable than he already is. Republicans are angered that we made a deal with Russia, but the people are happy that another war was avoided."
         }
     },
     {
@@ -20991,7 +20992,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21440,
             "candidate": 1201,
-            "answer_feedback": "Petrov immediately says no and before I can even arrive back in the States he makes a press conference saying that we were unyielding and that we practically forced them to leave. This is obviously a lie but no one cared. Dunbar especially will be happy"
+            "answer_feedback": "Petrov immediately says no, and before I can even arrive back in the States, he makes a press conference saying that we were unyielding and that we practically forced them to leave. This is obviously a lie, but no one cared. Dunbar especially will be happy."
         }
     },
     {
@@ -21000,7 +21001,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21385,
             "candidate": 1201,
-            "answer_feedback": "The Debate is a mess, Dunbar and Jackie attack eachother on their records for Feminism and sending their children to private school. I stay on the sidelines, not reacting to attacks and just defending my record. Pundits say that I was most presidential and polls show that I was seen as the winner."
+            "answer_feedback": "The debate is a mess; Dunbar and Jackie attack each other on their records for feminism and sending their children to private school. I stay on the sidelines, not reacting to attacks and just defending my record. Pundits say that I was most presidential, and polls show that I was seen as the winner."
         }
     },
     {
@@ -21009,7 +21010,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21448,
             "candidate": 1201,
-            "answer_feedback": "The second I attacked her everyone saw the light fade from her eyes. It was over the second the words left my mouth. At the start of the debate Dunbar was attacking me but now she was fully attacking Jackie."
+            "answer_feedback": "The second I attacked her, everyone saw the light fade from her eyes. It was over the second the words left my mouth. At the start of the debate Dunbar was attacking me, but now she was fully attacking Jackie."
         }
     },
     {
@@ -21018,7 +21019,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21452,
             "candidate": 1201,
-            "answer_feedback": "Dunbar was on the defensive all night but she managed to hold her ground, post debate analysis says people found Dunbar to be the most presidential, saying that her holding her ground during the debate made people forget her lack of experience."
+            "answer_feedback": "Dunbar was on the defensive all night, but she managed to hold her ground; post-debate analysis says people found Dunbar to be the most presidential, saying that her holding her ground during the debate made people forget her lack of experience."
         }
     },
     {
@@ -21027,7 +21028,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21386,
             "candidate": 1201,
-            "answer_feedback": "As expected Jackie drops out but no one expected her to endorse Dunbar, her endorsement isn't yet to help or hurt us but Dunbar's favorability seem to falter due to Jackie being considered as an enemy of Dunbar"
+            "answer_feedback": "As expected, Jackie drops out, but no one expected her to endorse Dunbar; her endorsement isn't yet to help or hurt us, but Dunbar's favorability seems to falter due to Jackie being considered as an enemy of Dunbar."
         }
     },
     {
@@ -21045,7 +21046,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21387,
             "candidate": 1201,
-            "answer_feedback": "The cheers of our people are incredible. They can't wait to win South Carolina and then the nomination. Conceding to Dunbar a few days later, when the final count of New Hampshire came along, was not glamorous but it didn't extinguish the fire that Iowa had lit."
+            "answer_feedback": "The cheers of our people are incredible. They can't wait to win South Carolina and then the nomination. Conceding to Dunbar a few days later, when the final count of New Hampshire came along, was not glamorous, but it didn't extinguish the fire that Iowa had lit."
         }
     },
     {
@@ -21054,7 +21055,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21470,
             "candidate": 1201,
-            "answer_feedback": "A bit somber than usual but it' the truth. The people listen and clap at the end and while it might seem like I'm discouraging them, in reality we are hardening them."
+            "answer_feedback": "A bit somber than usual, but it's the truth. The people listen and clap at the end, and while it might seem like I'm discouraging them, in reality we are hardening them."
         }
     },
     {
@@ -21063,7 +21064,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21475,
             "candidate": 1201,
-            "answer_feedback": "The chant my name, and they will keep chanting until that's the only word left in their vocabulary."
+            "answer_feedback": "They chant my name, and they will keep chanting until that's the only word left in their vocabulary."
         }
     },
     {
@@ -21072,7 +21073,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21482,
             "candidate": 1201,
-            "answer_feedback": "The people know I'm bullshitting them but they still cheer and clap. I concede to Dunbar and she has her little victory lap but it won't last. It never does."
+            "answer_feedback": "The people know I'm bullshitting them, but they still cheer and clap. I concede to Dunbar, and she has her little victory lap, but it won't last. It never does."
         }
     },
     {
@@ -21081,7 +21082,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21487,
             "candidate": 1201,
-            "answer_feedback": "The crowds don't let up, they cheer and they yell my name out for the whole state to hear. With this result we have a stumble but the fall hasn't yet come and, with these people, it never will."
+            "answer_feedback": "The crowds don't let up; they cheer, and they yell my name out for the whole state to hear. With this result we have a stumble, but the fall hasn't yet come, and with these people, it never will."
         }
     },
     {
@@ -21090,7 +21091,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21492,
             "candidate": 1201,
-            "answer_feedback": "The crowds erupt, it wasn't even a challenge for us. South Carolina couldn't come fast enough. The crowds are energized, the polls are thrown on their head and we have unprecedented momentum. Quite a turnaround, from Gerald Ford to the winner of New Hampshire."
+            "answer_feedback": "The crowds erupt; it wasn't even a challenge for us. South Carolina couldn't come fast enough. The crowds are energized, the polls are thrown on their head, and we have unprecedented momentum. Quite a turnaround, from Gerald Ford to the winner of New Hampshire."
         }
     },
     {
@@ -21099,7 +21100,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21494,
             "candidate": 1201,
-            "answer_feedback": "The people couldn't wait, the energy in the room buzzed as if lightning was brewing. Except this wasn't dangerous for us. It was a strike that would wipe Dunbar's entire operation out."
+            "answer_feedback": "The people couldn't wait; the energy in the room buzzed as if lightning was brewing. Except this wasn't dangerous for us. It was a strike that would wipe Dunbar's entire operation out."
         }
     },
     {
@@ -21108,7 +21109,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21388,
             "candidate": 1201,
-            "answer_feedback": "I told the speech in front of the same people who listened to me yesterday. They were angry or terrified but as I spoke some calmed down, some even clapped. It might not be enough."
+            "answer_feedback": "I told the speech in front of the same people who listened to me yesterday. They were angry or terrified, but as I spoke, some calmed down, some even clapped. It might not be enough."
         }
     },
     {
@@ -21117,7 +21118,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21502,
             "candidate": 1201,
-            "answer_feedback": "This makes it seem like I'm trying to hide something rather than that I'm innocent. Our numbers in South Carolina plumet and we are left trying to pick up the pieces of this campaign."
+            "answer_feedback": "This makes it seem like I'm trying to hide something rather than that I'm innocent. Our numbers in South Carolina plummet, and we are left trying to pick up the pieces of this campaign."
         }
     },
     {
@@ -21126,7 +21127,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21506,
             "candidate": 1201,
-            "answer_feedback": "Our polls completely crumble. The state went from nearly +30 for us to being considered a toss-up to Dunbar leaning. Nationwide too our polls completely collapse. Racism allegations follow soon after with some people saying I wanted the confederate victory."
+            "answer_feedback": "Our polls completely crumble. The state went from nearly +30 for us to being considered a toss-up to Dunbar leaning. Nationwide too our polls completely collapse. Racism allegations follow soon after, with some people saying I wanted the Confederate victory."
         }
     },
     {
@@ -21135,7 +21136,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21389,
             "candidate": 1201,
-            "answer_feedback": "They keep chanting the same word over and over. Can't blame them given that I do the same but whatever. I talk to one of the students, she told me she wanted me to resign but I can't just do that can I? There's too much work too much-"
+            "answer_feedback": "They keep chanting the same word over and over. Can't blame them given that I do the same, but whatever. I talk to one of the students; she told me she wanted me to resign, but I can't just do that, can I? There's too much work, too much—"
         }
     },
     {
@@ -21144,7 +21145,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21515,
             "candidate": 1201,
-            "answer_feedback": "Every student had great questions to ask me. One asked how to deal with the divisions of their class and I gave a simple answer \"Politics is politics, we are members of the same party and even if we aren't it doesn't matter. Personal lives need to be separated from politics.\" Well, unless you're the President that is."
+            "answer_feedback": "Every student had great questions to ask me. One asked how to deal with the divisions of their class, and I gave a simple answer: \"Politics is politics; we are members of the same party, and even if we aren't, it doesn't matter. Personal lives need to be separated from politics.\" Well, unless you're the President, that is."
         }
     },
     {
@@ -21153,7 +21154,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21520,
             "candidate": 1201,
-            "answer_feedback": "Meechum nods and calls Doug. Soon the news flood with Goodwin's face. The would be assassin. Our polls rise slightly at the news that someone wanted to assassinate me but it doesn't seem like it would be enough."
+            "answer_feedback": "Meechum nods and calls Doug. Soon the news floods with Goodwin's face—the would-be assassin. Our polls rise slightly at the news that someone wanted to assassinate me, but it doesn't seem like it would be enough."
         }
     },
     {
@@ -21162,7 +21163,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21523,
             "candidate": 1201,
-            "answer_feedback": "Meechum says it's a bad idea but I calm him down. They know that Goodwin wants me dead so they should be able to guess where he'll go next and once we get solid evidence we could take him down."
+            "answer_feedback": "Meechum says it's a bad idea, but I calm him down. They know that Goodwin wants me dead, so they should be able to guess where he'll go next, and once we get solid evidence, we could take him down."
         }
     },
     {
@@ -21171,7 +21172,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21526,
             "candidate": 1201,
-            "answer_feedback": "Meechum tells me that this is an awful idea and he might be right but I'm tired of looking over my shoulder. Goodwin can't remain a nightmare haunting me for this campaign. One day you have to face the darkness and see that the monster hiding is just your clothes on the chair."
+            "answer_feedback": "Meechum tells me that this is an awful idea, and he might be right, but I'm tired of looking over my shoulder. Goodwin can't remain a nightmare haunting me for this campaign. One day you have to face the darkness and see that the monster hiding is just your clothes on the chair."
         }
     },
     {
@@ -21180,7 +21181,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21390,
             "candidate": 1201,
-            "answer_feedback": "The crowd is invigorated, they chant and clap and yell and all of South Carolina hears them.  Dunbar still has momentum but we won't let her win. We will do whatever it takes and it's clear that these people will too."
+            "answer_feedback": "The crowd is invigorated; they chant and clap and yell, and all of South Carolina hears them. Dunbar still has momentum, but we won't let her win. We will do whatever it takes, and it's clear that these people will too."
         }
     },
     {
@@ -21189,7 +21190,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21535,
             "candidate": 1201,
-            "answer_feedback": "It's never enough. They cheer so loud I feel like my eardrums will burst. We have worked to get here haven't we?"
+            "answer_feedback": "It's never enough. They cheer so loud I feel like my eardrums will burst. We have worked to get here, haven't we?"
         }
     },
     {
@@ -21198,7 +21199,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21541,
             "candidate": 1201,
-            "answer_feedback": "Dunbar gives a triumphant speech and thanks me for the gracious concession. Claire and I go back to the White House. It's been a long way to here. I'm angrier than I ever have been but there's still time to decide whether we truly want to accept this."
+            "answer_feedback": "Dunbar gives a triumphant speech and thanks me for the gracious concession. Claire and I go back to the White House. It's been a long way to here. I'm angrier than I ever have been, but there's still time to decide whether we truly want to accept this."
         }
     },
     {
@@ -21207,7 +21208,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21546,
             "candidate": 1201,
-            "answer_feedback": "Dunbar calls you a spoiler and a sore loser that doesn't accept the voice of the people. The Republicans share the sentiment while our third party run gets some support, mostly in the South and specifically South Carolina."
+            "answer_feedback": "Dunbar calls you a spoiler and a sore loser that doesn't accept the voice of the people. The Republicans share the sentiment, while our third-party run gets some support, mostly in the South and specifically South Carolina."
         }
     },
     {
@@ -21216,7 +21217,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21550,
             "candidate": 1201,
-            "answer_feedback": "Dunbar's campaign gains steam as it solidifies itself and the democratic base unites behind her run."
+            "answer_feedback": "Dunbar's campaign gains steam as it solidifies itself and the Democratic base unites behind her run."
         }
     },
     {
@@ -21225,7 +21226,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21555,
             "candidate": 1201,
-            "answer_feedback": "When the plane lands in Estonia the Russian Army stands on the border. Petrov calls and tells Blythe that he should pull the troops back lest there be harsher consequences. Blythe stands his ground and refuses. It'll take time to see what comes of this."
+            "answer_feedback": "When the plane lands in Estonia, the Russian Army stands on the border. Petrov calls and tells Blythe that he should pull the troops back lest there be harsher consequences. Blythe stands his ground and refuses. It'll take time to see what comes of this."
         }
     },
     {
@@ -21243,7 +21244,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21562,
             "candidate": 1201,
-            "answer_feedback": "The plane is brought back to America where Milkin is soon placed under political protection. Russia keeps it's purge going and it's economy falters but it still isn't enough to cause them to crash."
+            "answer_feedback": "The plane is brought back to America, where Milkin is soon placed under political protection. Russia keeps its purge going, and its economy falters, but it still isn't enough to cause them to crash."
         }
     },
     {
@@ -21252,7 +21253,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21565,
             "candidate": 1201,
-            "answer_feedback": "The press conference goes well, the reporters ask difficult questions but Matthew's level head managed to weave through the cracks of the reporters, the people seem calmer and the news start focusing on  the killer rather than the President."
+            "answer_feedback": "The press conference goes well; the reporters ask difficult questions, but Matthews's level head managed to weave through the cracks of the reporters; the people seem calmer, and the news starts focusing on the killer rather than the President."
         }
     },
     {
@@ -21261,7 +21262,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21566,
             "candidate": 1201,
-            "answer_feedback": "The press conference is seen as mostly successful but it doesn't calm fears down in any capacity, if anything it causes more worries than it does calm the people."
+            "answer_feedback": "The press conference is seen as mostly successful, but it doesn't calm fears down in any capacity; if anything, it causes more worries than it does calm the people."
         }
     },
     {
@@ -21270,7 +21271,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21567,
             "candidate": 1201,
-            "answer_feedback": "People take notice in the way you avoided their questions. We needed to calm them down but now they think that the President is actually dead and you are trying to hide the fact. Conspiracy theorists clam their grimy little hands on anything they can get."
+            "answer_feedback": "People take notice in the way you avoided their questions. We needed to calm them down, but now they think that the President is actually dead and you are trying to hide the fact. Conspiracy theorists clamp their grimy little hands on anything they can get."
         }
     },
     {
@@ -21279,7 +21280,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21574,
             "candidate": 1201,
-            "answer_feedback": "The statement gets a large amount of attention and even William Conway comes out and shares his deepest sympathies. This is a moment of pure Unity and the nation loves it. The people calm down and wait for Francis to come back."
+            "answer_feedback": "The statement gets a large amount of attention, and even William Conway comes out and shares his deepest sympathies. This is a moment of pure unity, and the nation loves it. The people calm down and wait for Francis to come back."
         }
     },
     {
@@ -21288,7 +21289,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21577,
             "candidate": 1201,
-            "answer_feedback": "Some people wonder why you haven't gone straight to your husband but most appreciate that you have taken the time to speak to the people."
+            "answer_feedback": "Some people wonder why you haven't gone straight to your husband, but most appreciate that you have taken the time to speak to the people."
         }
     },
     {
@@ -21297,7 +21298,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21591,
             "candidate": 1201,
-            "answer_feedback": "Dunbar's numbers keep falling, it quickly becomes clear that her campaign is over. She'll take this to the convention but we know her campaign is already over. "
+            "answer_feedback": "Dunbar's numbers keep falling; it quickly becomes clear that her campaign is over. She'll take this to the convention, but we know her campaign is already over."
         }
     },
     {
@@ -21306,7 +21307,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21595,
             "candidate": 1201,
-            "answer_feedback": "Dunbar's campaign practically collapses under it's own weight. It was punching below the belt and now that we are on even ground it's clear she was never any good."
+            "answer_feedback": "Dunbar's campaign practically collapses under its own weight. It was punching below the belt, and now that we are on even ground, it's clear she was never any good."
         }
     },
     {
@@ -21315,7 +21316,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21600,
             "candidate": 1201,
-            "answer_feedback": "Dunbar agrees to meet with me and give a few speeches but let's be honest neither one of us wants that but the press loves it. We all want to beat the Republicans so helping eachother will be of much help."
+            "answer_feedback": "Dunbar agrees to meet with me and give a few speeches, but let's be honest, neither one of us wants that—but the press loves it. We all want to beat the Republicans, so helping each other will be of much help."
         }
     },
     {
@@ -21324,7 +21325,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21604,
             "candidate": 1201,
-            "answer_feedback": "The Republicans are still fractured but they are uniting. We have the early lead for having secured our nomination before the Republicans chose their nominee and we will make sure to take advantage."
+            "answer_feedback": "The Republicans are still fractured, but they are uniting. We have the early lead for having secured our nomination before the Republicans chose their nominee, and we will make sure to take advantage."
         }
     },
     {
@@ -21333,7 +21334,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21609,
             "candidate": 1201,
-            "answer_feedback": "The south isn't exactly receptive to our message of AmWorks but they know that no other candidate is from their home turf which could help us greatly. "
+            "answer_feedback": "The South isn't exactly receptive to our message of AmWorks, but they know that no other candidate is from their home turf, which could help us greatly."
         }
     },
     {
@@ -21351,7 +21352,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21636,
             "candidate": 1201,
-            "answer_feedback": "The people cheer. They clap and they yell because they know I'm not lying. We will win in November and we will dominate America like no one ever has."
+            "answer_feedback": "The people cheer. They clap and they yell because they know I'm not lying. We will win in November, and we will dominate America like no one ever has."
         }
     },
     {
@@ -21360,7 +21361,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21639,
             "candidate": 1201,
-            "answer_feedback": "Attacking Republicans immediately isn't usually something I'd normally do but they are leading polls even today and that can't happen."
+            "answer_feedback": "Attacking Republicans immediately isn't usually something I'd normally do, but they are leading polls even today, and that can't happen."
         }
     },
     {
@@ -21369,7 +21370,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21653,
             "candidate": 1201,
-            "answer_feedback": "This helps with concerns about her but it doesn't address the fact that you two have pretty much exactly the same base and appeal and with your progressive track record it might be difficult to make many gains. "
+            "answer_feedback": "This helps with concerns about her, but it doesn't address the fact that you two have pretty much exactly the same base and appeal, and with your progressive track record it might be difficult to make many gains."
         }
     },
     {
@@ -21387,7 +21388,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21659,
             "candidate": 1201,
-            "answer_feedback": "This does nothing to save your base from fleeing and does even less to convince swing voters"
+            "answer_feedback": "This does nothing to save your base from fleeing and does even less to convince swing voters."
         }
     },
     {
@@ -21396,7 +21397,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21662,
             "candidate": 1201,
-            "answer_feedback": "The states are receptive to this message and Conway's brand of conservatism doesn't strike the same as it did when Underwood was presumably the nominee."
+            "answer_feedback": "The states are receptive to this message, and Conway's brand of conservatism doesn't strike the same as it did when Underwood was presumably the nominee."
         }
     },
     {
@@ -21405,7 +21406,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21668,
             "candidate": 1201,
-            "answer_feedback": "These states have been wanting to swing back but with Underwood at the top of the ticket it seemed almost impossible. Now they are finally finding their way back"
+            "answer_feedback": "These states have been wanting to swing back, but with Underwood at the top of the ticket it seemed almost impossible. Now they are finally finding their way back."
         }
     },
     {
@@ -21414,7 +21415,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21674,
             "candidate": 1201,
-            "answer_feedback": "While they might be, the Republican machine in those states is powerful. It'll be difficult to unseat them but this campaign is already very ambitious so this is just the next step."
+            "answer_feedback": "While they might be, the Republican machine in those states is powerful. It'll be difficult to unseat them, but this campaign is already very ambitious, so this is just the next step."
         }
     },
     {
@@ -21423,7 +21424,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21682,
             "candidate": 1201,
-            "answer_feedback": "A great response that helps your campaign greatly. Austen is a great choice for Vice President and helps greatly in Ohio, polls aren't certain but him as your running mate makes Ohio far less Republican"
+            "answer_feedback": "A great response that helps your campaign greatly. Austen is a great choice for Vice President and helps greatly in Ohio; polls aren't certain, but him as your running mate makes Ohio far less Republican."
         }
     },
     {
@@ -21432,7 +21433,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21686,
             "candidate": 1201,
-            "answer_feedback": "Austen helps the ticket feel balanced and with the boost he gives in Ohio this election will be less of a sore to win. Ohio is vital to both campaigns so should you lose it might as well kiss your election goodbye."
+            "answer_feedback": "Austen helps the ticket feel balanced, and with the boost he gives in Ohio, this election will be less of a sore to win. Ohio is vital to both campaigns, so should you lose, you might as well kiss your election goodbye."
         }
     },
     {
@@ -21441,7 +21442,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21690,
             "candidate": 1201,
-            "answer_feedback": "General Brockhart helps the Republican ticket greatly, his support goes beyond party lines. If Underwood was the nominee this might've been even more damaging for the Democrats."
+            "answer_feedback": "General Brockhart helps the Republican ticket greatly; his support goes beyond party lines. If Underwood was the nominee, this might've been even more damaging for the Democrats."
         }
     },
     {
@@ -21450,7 +21451,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21693,
             "candidate": 1201,
-            "answer_feedback": "Conway says that his plan is the average Republican's plan, keeping Government as small as possible and letting the states determine their own future. It isn't anything concrete and this attack works well to distract from Brockhart's nomination"
+            "answer_feedback": "Conway says that his plan is the average Republican's plan: keeping government as small as possible and letting the states determine their own future. It isn't anything concrete, and this attack works well to distract from Brockhart's nomination."
         }
     },
     {
@@ -21477,7 +21478,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21704,
             "candidate": 1201,
-            "answer_feedback": "Conway responds saying that this is his way of seeing what people think about since he can't see millions of people in real life. The attacks hurt him but he manages to save some face."
+            "answer_feedback": "Conway responds saying that this is his way of seeing what people think about since he can't see millions of people in real life. The attacks hurt him, but he manages to save some face."
         }
     },
     {
@@ -21486,7 +21487,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21708,
             "candidate": 1201,
-            "answer_feedback": "Your mentions of Pollyhop go mostly under the radar but they help in convincing people to doubt the browser. "
+            "answer_feedback": "Your mentions of Pollyhop go mostly under the radar, but they help in convincing people to doubt the browser."
         }
     },
     {
@@ -21495,7 +21496,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21711,
             "candidate": 1201,
-            "answer_feedback": "Underwood public refuses to endorse you which, while not a terrible thing, also causes his supporters to feel less interested in voting for you. "
+            "answer_feedback": "Underwood publicly refuses to endorse you, which, while not a terrible thing, also causes his supporters to feel less interested in voting for you."
         }
     },
     {
@@ -21504,7 +21505,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21714,
             "candidate": 1201,
-            "answer_feedback": "In the end Underwood endorses you but people know you weren't who he wanted to be the nominee. This does the best of both worlds, Underwood's supporters come to your side but moderates see you focusing on the campaign."
+            "answer_feedback": "In the end, Underwood endorses you, but people know you weren't who he wanted to be the nominee. This does the best of both worlds: Underwood's supporters come to your side, but moderates see you focusing on the campaign."
         }
     },
     {
@@ -21513,7 +21514,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21717,
             "candidate": 1201,
-            "answer_feedback": "Underwood agrees but the people see this and think you are the other side of the same Underwood shaped coin. Many express regret in believing that you'd be different."
+            "answer_feedback": "Underwood agrees, but the people see this and think you are the other side of the same Underwood-shaped coin. Many express regret in believing that you'd be different."
         }
     },
     {
@@ -21522,7 +21523,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21720,
             "candidate": 1201,
-            "answer_feedback": "This message resonates with an America tired of government lies and corruption. People start looking into your record more thoroughly and they like what they see."
+            "answer_feedback": "This message resonates with an America tired of government lies and corruption. People start looking into your record more thoroughly, and they like what they see."
         }
     },
     {
@@ -21531,7 +21532,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21723,
             "candidate": 1201,
-            "answer_feedback": "Moderate voters are turned away by the most progressive parts of your policies but the minimum wage increase is universally popular. This will be of moderate help for the campaign."
+            "answer_feedback": "Moderate voters are turned away by the most progressive parts of your policies, but the minimum wage increase is universally popular. This will be of moderate help for the campaign."
         }
     },
     {
@@ -21540,7 +21541,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21727,
             "candidate": 1201,
-            "answer_feedback": "The ticket is historical for many reasons and while this doesn't hurt you, it doesn't help much either. Most Democratic candidates already believe these things so people still don't know what you stand for."
+            "answer_feedback": "The ticket is historical for many reasons, and while this doesn't hurt you, it doesn't help much either. Most Democratic candidates already believe these things, so people still don't know what you stand for."
         }
     },
     {
@@ -21549,7 +21550,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21730,
             "candidate": 1201,
-            "answer_feedback": "The debate is mostly attacks against eachother, Conway tries to shift the topics toward foreign policy but it mostly fails. People think that neither of you are truly presidential and the debate is considered a tie."
+            "answer_feedback": "The debate is mostly attacks against each other; Conway tries to shift the topics toward foreign policy, but it mostly fails. People think that neither of you are truly presidential, and the debate is considered a tie."
         }
     },
     {
@@ -21558,7 +21559,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21733,
             "candidate": 1201,
-            "answer_feedback": "While your attacks on internal policy stick, the attacks on foreign policy fail miserably, Conway is seen as the clear winner of the debate."
+            "answer_feedback": "While your attacks on internal policy stick, the attacks on foreign policy fail miserably; Conway is seen as the clear winner of the debate."
         }
     },
     {
@@ -21567,7 +21568,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21736,
             "candidate": 1201,
-            "answer_feedback": "The debate goes well for you, Conway is thrown off his feet a few times though he manages to hold on. You are considered the victory of the debate."
+            "answer_feedback": "The debate goes well for you; Conway is thrown off his feet a few times, though he manages to hold on. You are considered the victor of the debate."
         }
     },
     {
@@ -21576,7 +21577,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21739,
             "candidate": 1201,
-            "answer_feedback": "Your visits in Florida and Georgia bring in massive crowds, the people want to see a Democrat win their states and they hope you'll finally be the one to do it."
+            "answer_feedback": "Your visits in Florida and Georgia bring in massive crowds; the people want to see a Democrat win their states, and they hope you'll finally be the one to do it."
         }
     },
     {
@@ -21585,7 +21586,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21744,
             "candidate": 1201,
-            "answer_feedback": "The visits work well and Iowa seems extremely receptive to your message. They want a progressive candidate in the White House but Frank lost their trust, we have a lot of work to do to win them back."
+            "answer_feedback": "The visits work well, and Iowa seems extremely receptive to your message. They want a progressive candidate in the White House, but Frank lost their trust; we have a lot of work to do to win them back."
         }
     },
     {
@@ -21594,7 +21595,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21752,
             "candidate": 1201,
-            "answer_feedback": "The stops in Nevada and Arizona are almost ignored as your visit to Texas makes waves. the rallies were bigger than expected which makes even more news."
+            "answer_feedback": "The stops in Nevada and Arizona are almost ignored as your visit to Texas makes waves. The rallies were bigger than expected, which makes even more news."
         }
     },
     {
@@ -21603,7 +21604,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21758,
             "candidate": 1201,
-            "answer_feedback": "Brockhart responds to your statement thank you for your support. The White House puts out a statement that Justice will be brought for the family. After a day of negotiations Caroline and Melissa Miller were released by the kidnappers. Jim however wasn't."
+            "answer_feedback": "Brockhart responds to your statement thanking you for your support. The White House puts out a statement that justice will be brought for the family. After a day of negotiations, Caroline and Melissa Miller were released by the kidnappers. Jim, however, wasn't."
         }
     },
     {
@@ -21612,7 +21613,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21761,
             "candidate": 1201,
-            "answer_feedback": "People aren't happy with your continued campaigning but they can't be too mad at you. The promise of no attacks does help you though."
+            "answer_feedback": "People aren't happy with your continued campaigning, but they can't be too mad at you. The promise of no attacks does help you, though."
         }
     },
     {
@@ -21621,7 +21622,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21763,
             "candidate": 1201,
-            "answer_feedback": "Brockhart calls this opportunism and says that it's unacceptable. The people agree with him, they think you are using this opportunity to get easy victories and that you are playing dirty."
+            "answer_feedback": "Brockhart calls this opportunism and says that it's unacceptable. The people agree with him; they think you are using this opportunity to get easy victories and that you are playing dirty."
         }
     },
     {
@@ -21630,7 +21631,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21766,
             "candidate": 1201,
-            "answer_feedback": "The campaign visits attract attention while Conway's campaign loses all it's steam. They are losing support and enthousiasm."
+            "answer_feedback": "The campaign visits attract attention while Conway's campaign loses all its steam. They are losing support and enthusiasm."
         }
     },
     {
@@ -21639,7 +21640,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21774,
             "candidate": 1201,
-            "answer_feedback": "These states are heavily Democratic so the rallies help a ton. They were never happy with Conway and with you spending time there  they are swinging hard towards you"
+            "answer_feedback": "These states are heavily Democratic, so the rallies help a ton. They were never happy with Conway, and with you spending time there, they are swinging hard towards you."
         }
     },
     {
@@ -21648,7 +21649,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21782,
             "candidate": 1201,
-            "answer_feedback": "Iowa and Ohio are extremely receptive to your message of Progressiveness, Florida isn't antagonistic but it isn't supportive either,"
+            "answer_feedback": "Iowa and Ohio are extremely receptive to your message of progressiveness; Florida isn't antagonistic, but it isn't supportive either."
         }
     },
     {
@@ -21657,7 +21658,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21788,
             "candidate": 1201,
-            "answer_feedback": "People are scared, turnout is low but this speech most likely helps you. It'll all have to be seen as the results come in. Good luck Mrs. Dunbar"
+            "answer_feedback": "People are scared, turnout is low, but this speech most likely helps you. It'll all have to be seen as the results come in. Good luck, Mrs. Dunbar."
         }
     },
     {
@@ -21666,7 +21667,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21791,
             "candidate": 1201,
-            "answer_feedback": "A combative final speech might've helped in a normal election but in this one people want unity and with ICO operatives on the loose the people want someone to calm them and this speech doesn't do that."
+            "answer_feedback": "A combative final speech might've helped in a normal election, but in this one people want unity, and with ICO operatives on the loose, the people want someone to calm them, and this speech doesn't do that."
         }
     },
     {
@@ -21675,7 +21676,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21795,
             "candidate": 1201,
-            "answer_feedback": "It's never a good idea to mention third parties and you clearly know that. Underwood doesn't seem to make any gains and your campaign establishes itself quickly"
+            "answer_feedback": "It's never a good idea to mention third parties, and you clearly know that. Underwood doesn't seem to make any gains, and your campaign establishes itself quickly."
         }
     },
     {
@@ -21684,7 +21685,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21800,
             "candidate": 1201,
-            "answer_feedback": "Mentioning his campaign isn't a great idea but this doesn't help him much either."
+            "answer_feedback": "Mentioning his campaign isn't a great idea, but this doesn't help him much either."
         }
     },
     {
@@ -21702,7 +21703,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21931,
             "candidate": 1201,
-            "answer_feedback": "These rallies bring new life into our campaign. The state visits help a ton but it burns through our time trying to get from one side of the country to the other."
+            "answer_feedback": "These rallies bring new life into our campaign. The state visits help a ton, but it burns through our time trying to get from one side of the country to the other."
         }
     },
     {
@@ -21711,7 +21712,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21935,
             "candidate": 1201,
-            "answer_feedback": "These people are ride or die Republican, we will never win them over but it doesn't mean that we can't build up small scale support which could establish a baseline for future gains in the region."
+            "answer_feedback": "These people are ride or die Republican; we will never win them over, but it doesn't mean that we can't build up small-scale support which could establish a baseline for future gains in the region."
         }
     },
     {
@@ -21720,7 +21721,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 21990,
             "candidate": 1201,
-            "answer_feedback": "This might not be as effective as a selective region visit but this could cut down our margins in most states so that we have an easier time to win more states."
+            "answer_feedback": "This might not be as effective as a selective region visit, but this could cut down our margins in most states so that we have an easier time to win more states."
         }
     },
     {
@@ -21729,7 +21730,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22049,
             "candidate": 1201,
-            "answer_feedback": "America loves a good love story and we are the second best in the nation behind the Conways. This Love story will take America by storm and by force. No one will ever cause us to leave the house we worked so hard for."
+            "answer_feedback": "America loves a good love story, and we are the second best in the nation behind the Conways. This love story will take America by storm and by force. No one will ever cause us to leave the house we worked so hard for."
         }
     },
     {
@@ -21738,7 +21739,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22052,
             "candidate": 1201,
-            "answer_feedback": "This speech makes people worry that we'll make this campaign extremely negative and that we will waste time trying to attack Republicans rather than focusing on winning. Whether they are right is to be seen but we will not lie about the fight."
+            "answer_feedback": "This speech makes people worry that we'll make this campaign extremely negative and that we will waste time trying to attack Republicans rather than focusing on winning. Whether they are right is to be seen, but we will not lie about the fight."
         }
     },
     {
@@ -21747,7 +21748,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22055,
             "candidate": 1201,
-            "answer_feedback": "Claire's speech was incredible. I loved it and it seemed the people did too. She is considered far more charismatic than me and her speech seems to reinforce that idea."
+            "answer_feedback": "Claire's speech was incredible. I loved it, and it seemed the people did too. She is considered far more charismatic than me, and her speech seems to reinforce that idea."
         }
     },
     {
@@ -21756,7 +21757,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22068,
             "candidate": 1201,
-            "answer_feedback": "The polls quickly show the change in support within the states. Red states get redder and Blue states get bluer while both of our speeches don't do much to help or hurt eachother."
+            "answer_feedback": "The polls quickly show the change in support within the states. Red states get redder and blue states get bluer, while both of our speeches don't do much to help or hurt each other."
         }
     },
     {
@@ -21765,7 +21766,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22190,
             "candidate": 1201,
-            "answer_feedback": "Haas attacks us right back, claiming that we were radicals for AmWorks and that we will bring America to destruction should we get another term. He sounds deranged but maybe he isn't wrong. The people will never know this and Haas will only seem like a lunatic."
+            "answer_feedback": "Haas attacks us right back, claiming that we were radicals for AmWorks and that we will bring America to destruction should we get another term. He sounds deranged, but maybe he isn't wrong. The people will never know this, and Haas will only seem like a lunatic."
         }
     },
     {
@@ -21774,7 +21775,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22268,
             "candidate": 1201,
-            "answer_feedback": "Some people believe that this goes too far but it doesn't help Haas by much. Your polls still grow due to his nomination and the election becomes slightly less one sided."
+            "answer_feedback": "Some people believe that this goes too far, but it doesn't help Haas by much. Your polls still grow due to his nomination, and the election becomes slightly less one-sided."
         }
     },
     {
@@ -21783,7 +21784,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22356,
             "candidate": 1201,
-            "answer_feedback": "I highlight the fact I've worked with him before to suck every single vote out of the Republican camp. Especially since Haas has completely rejected to vote for Mendoza and has declined to endorse anyone."
+            "answer_feedback": "I highlight the fact I've worked with him before to suck every single vote out of the Republican camp—especially since Haas has completely refused to vote for Mendoza and has declined to endorse anyone."
         }
     },
     {
@@ -21792,7 +21793,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22376,
             "candidate": 1201,
-            "answer_feedback": "Praying helps gain Christian votes, I don't pray for anyone but myself but they don't know that do they? You won't tell the bible belt right?"
+            "answer_feedback": "Praying helps gain Christian votes. I don't pray for anyone but myself, but they don't know that, do they? You won't tell the Bible Belt, right?"
         }
     },
     {
@@ -21801,7 +21802,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22395,
             "candidate": 1201,
-            "answer_feedback": "Mendoza appreciates the gesture and says that he'll do whatever it takes for a respectful campaign. We might've been able to take more votes away from him but Hass refusing to endorse him is more than enough."
+            "answer_feedback": "Mendoza appreciates the gesture and says that he'll do whatever it takes for a respectful campaign. We might've been able to take more votes away from him, but Haas refusing to endorse him is more than enough."
         }
     },
     {
@@ -21810,7 +21811,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22489,
             "candidate": 1201,
-            "answer_feedback": "This is the expected answer and that's exactly what I wanted, I don't care about spectacle anymore. Winning the nomination was our only goal and we failed miserably, there's no point in playing for prime time anymore."
+            "answer_feedback": "This is the expected answer, and that's exactly what I wanted; I don't care about spectacle anymore. Winning the nomination was our only goal, and we failed miserably—there's no point in playing for prime time anymore."
         }
     },
     {
@@ -21819,7 +21820,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22492,
             "candidate": 1201,
-            "answer_feedback": "While this isn't exactly unexpected it also seems to hurt Dunbar slightly. An incumbent not endorsing his party's candidate is not something that happens normally."
+            "answer_feedback": "While this isn't exactly unexpected, it also seems to hurt Dunbar slightly. An incumbent not endorsing his party's candidate is not something that happens normally."
         }
     },
     {
@@ -21828,7 +21829,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22495,
             "candidate": 1201,
-            "answer_feedback": "This answer makes people theorize that I will endorse the Republicans. The news are flooded with the rumors and Dunbar's numbers seem to fall significantly."
+            "answer_feedback": "This answer makes people theorize that I will endorse the Republicans. The news is flooded with the rumors, and Dunbar's numbers seem to fall significantly."
         }
     },
     {
@@ -21837,7 +21838,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22522,
             "candidate": 1201,
-            "answer_feedback": "Those states are extremely Liberal, it's clear that they don't want to vote Republican and all they need is the slight nudge towards our direction and they will."
+            "answer_feedback": "Those states are extremely liberal; it's clear that they don't want to vote Republican, and all they need is the slight nudge towards our direction, and they will."
         }
     },
     {
@@ -21846,7 +21847,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22533,
             "candidate": 1201,
-            "answer_feedback": "Russians and Americans both cheer, the international community is dumfounded at how this could've even happened but welcome the change. Ever since China left Russia out to dry they've been waiting for a government change. Hopefully Milkin will remember that we put him in this position."
+            "answer_feedback": "Russians and Americans both cheer; the international community is dumbfounded at how this could've even happened, but welcome the change. Ever since China left Russia out to dry, they've been waiting for a government change. Hopefully Milkin will remember that we put him in this position."
         }
     },
     {
@@ -21855,7 +21856,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22538,
             "candidate": 1201,
-            "answer_feedback": "Conway and Brockhart have a fucking field day. They go live to the nation to attack us and to urge calm, saying that this is an escalation of otherworldly proportions. They say that if it wasn't for me this would've never come to pass. Maybe they are right, maybe they are wrong but all that matters is that the people believe they are right."
+            "answer_feedback": "Conway and Brockhart have a fucking field day. They go live to the nation to attack us and to urge calm, saying that this is an escalation of otherworldly proportions. They say that if it wasn't for me, this would've never come to pass. Maybe they are right, maybe they are wrong, but all that matters is that the people believe they are right."
         }
     },
     {
@@ -21864,7 +21865,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22547,
             "candidate": 1201,
-            "answer_feedback": "After they released Susan and Caroline Miller they realize I'm not bluffing. Conway leaves and they soon release a video of the beheading Jim Miller. Praying in Arabic while the murder an American. They will never see the light of day again. I'll make sure of it"
+            "answer_feedback": "After they released Susan and Caroline Miller, they realize I'm not bluffing. Conway leaves, and they soon release a video of the beheading of Jim Miller, praying in Arabic while they murder an American. They will never see the light of day again. I'll make sure of it."
         }
     },
     {
@@ -21873,7 +21874,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5258,
             "candidate": 1201,
-            "answer_feedback": "After they released Susan and Caroline Miller they realize I'm not bluffing. Conway leaves and they soon release a video of the beheading Jim Miller. Praying in Arabic while the murder an American. They will never see the light of day again. I'll make sure of it"
+            "answer_feedback": "After they released Susan and Caroline Miller, they realize I'm not bluffing. Conway leaves, and they soon release a video of the beheading of Jim Miller, praying in Arabic while they murder an American. They will never see the light of day again. I'll make sure of it."
         }
     },
     {
@@ -21882,7 +21883,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5259,
             "candidate": 1201,
-            "answer_feedback": "They release Susan and Caroline Miller but tell us they'll hold onto Jim to make sure that we follow through on our promise. The FBI promised me a raid that will save him but they went to the wrong place. A video of Jim Miller being decapitated is released the next day. War is declared. They'll never see the light of day again."
+            "answer_feedback": "They release Susan and Caroline Miller, but tell us they'll hold onto Jim to make sure that we follow through on our promise. The FBI promised me a raid that will save him, but they went to the wrong place. A video of Jim Miller being decapitated is released the next day. War is declared. They'll never see the light of day again."
         }
     },
     {
@@ -21891,7 +21892,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 5260,
             "candidate": 1201,
-            "answer_feedback": "Conway takes charge of the negotiations and agrees to the conditions should they release the hostages. They say they will release the wife and child but will keep the husband to make sure we will follow through. I'm the only one who can choose to do so and I will never agree to this. Jim Miller is decapitated. America is at war with ICO"
+            "answer_feedback": "Conway takes charge of the negotiations and agrees to the conditions should they release the hostages. They say they will release the wife and child, but will keep the husband to make sure we will follow through. I'm the only one who can choose to do so, and I will never agree to this. Jim Miller is decapitated. America is at war with ICO."
         }
     },
     {
@@ -21900,7 +21901,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22562,
             "candidate": 1201,
-            "answer_feedback": "The crowds are gone, the people are at home and wait for news on the two terrorists \"on the run\". We already have them but why would we let them know?"
+            "answer_feedback": "The crowds are gone, the people are at home and wait for news on the two terrorists \"on the run.\" We already have them, but why would we let them know?"
         }
     },
     {
@@ -21909,7 +21910,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22567,
             "candidate": 1201,
-            "answer_feedback": "The speeches work at bringing people out to listen to us. The people are worried and they ask questions about the terrorists which I can't answer truthfully."
+            "answer_feedback": "The speeches work at bringing people out to listen to us. The people are worried, and they ask questions about the terrorists which I can't answer truthfully."
         }
     },
     {
@@ -21918,7 +21919,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22573,
             "candidate": 1201,
-            "answer_feedback": "The speech seems to work well, the projections LeAnn and Doug show me seem to show an increased turnout in Democratic areas and Democratic states."
+            "answer_feedback": "The speech seems to work well; the projections LeAnn and Doug show me seem to show an increased turnout in Democratic areas and Democratic states."
         }
     },
     {
@@ -21927,7 +21928,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22550,
             "candidate": 1201,
-            "answer_feedback": "They release Susan and Caroline Miller but tell us they'll hold onto Jim to make sure that we follow through on our promise. The FBI promised me a raid that will save him but they went to the wrong place. A video of Jim Miller being decapitated is released the next day. War is declared. They'll never see the light of day again."
+            "answer_feedback": "They release Susan and Caroline Miller, but tell us they'll hold onto Jim to make sure that we follow through on our promise. The FBI promised me a raid that will save him, but they went to the wrong place. A video of Jim Miller being decapitated is released the next day. War is declared. They'll never see the light of day again."
         }
     },
     {
@@ -21936,7 +21937,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22579,
             "candidate": 1201,
-            "answer_feedback": "Conway takes charge of the negotiations and agrees to the conditions should they release the hostages. They say they will release the wife and child but will keep the husband to make sure we will follow through. I'm the only one who can choose to do so and I will never agree to this. Jim Miller is decapitated. America is at war with ICO"
+            "answer_feedback": "Conway takes charge of the negotiations and agrees to the conditions should they release the hostages. They say they will release the wife and child, but will keep the husband to make sure we will follow through. I'm the only one who can choose to do so, and I will never agree to this. Jim Miller is decapitated. America is at war with ICO."
         }
     },
     {
@@ -21945,7 +21946,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22586,
             "candidate": 1201,
-            "answer_feedback": "They take time to answer. For a second it seems like they will reject it but in the end they seem to have come to their senses. They agree to release them and surrender to FBI and State forces. They aren't getting any leniency. No quarter for the enemy"
+            "answer_feedback": "They take time to answer. For a second it seems like they will reject it, but in the end they seem to have come to their senses. They agree to release them and surrender to FBI and state forces. They aren't getting any leniency. No quarter for the enemy."
         }
     },
     {
@@ -21963,7 +21964,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22599,
             "candidate": 1201,
-            "answer_feedback": "Without the threat of ICO or terrorists in America the crowds are far bigger than we anticipated, South Carolina Democrats are starting to be an extinct species so Democrats seeing of theirs campaigning here makes them show up in droves."
+            "answer_feedback": "Without the threat of ICO or terrorists in America, the crowds are far bigger than we anticipated; South Carolina Democrats are starting to be an extinct species, so Democrats seeing one of theirs campaigning here makes them show up in droves."
         }
     },
     {
@@ -21972,7 +21973,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22603,
             "candidate": 1201,
-            "answer_feedback": "We don't have the time to visit the entire Midwest but Wisconsin, Pennsylvania and Michigan are too important so we spend our time in them. The crowds are fine, the people are tired of politicians speaking to them with empty platitudes. I don't blame them\n."
+            "answer_feedback": "We don't have the time to visit the entire Midwest, but Wisconsin, Pennsylvania, and Michigan are too important, so we spend our time in them. The crowds are fine; the people are tired of politicians speaking to them with empty platitudes. I don't blame them."
         }
     },
     {
@@ -21981,7 +21982,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22608,
             "candidate": 1201,
-            "answer_feedback": "Cascadia hasn't been visited by a Presidential candidate for a long time so this is a special occasion for them. The crowds are bigger than our most optimistic projections but the Sunbelt visits are meager if not ineffective."
+            "answer_feedback": "Cascadia hasn't been visited by a Presidential candidate for a long time, so this is a special occasion for them. The crowds are bigger than our most optimistic projections, but the Sunbelt visits are meager, if not ineffective."
         }
     },
     {
@@ -21990,7 +21991,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22618,
             "candidate": 1201,
-            "answer_feedback": "\"While this will sound insane, I have proof, undeniable proof, that President Underwood either set up or himself murdered Joe Barnes, one of my journalists.\" Fuck."
+            "answer_feedback": "\"While this will sound insane, I have proof, undeniable proof, that President Underwood either set up or himself murdered Zoe Barnes, one of my journalists.\" Fuck."
         }
     },
     {
@@ -21999,7 +22000,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22621,
             "candidate": 1201,
-            "answer_feedback": "Mendoza says that it's a false accusation and people believe him more than they believe me, one day they'll learn the truth and they'll never doubt us again."
+            "answer_feedback": "Mendoza says that it's a false accusation, and people believe him more than they believe me; one day they'll learn the truth, and they'll never doubt us again."
         }
     },
     {
@@ -22008,7 +22009,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22629,
             "candidate": 1201,
-            "answer_feedback": "The visits in California prove to be very effective at negating Mendoza's gains. His losses in the South continue growing and some polls start having us ahead of him."
+            "answer_feedback": "The visits in California prove to be very effective at negating Mendoza's gains. His losses in the South continue growing, and some polls start having us ahead of him."
         }
     },
     {
@@ -22017,7 +22018,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22654,
             "candidate": 1201,
-            "answer_feedback": "The south already doesn't trust Mendoza but with our moderation they start truly believing us and start supporting my campaign."
+            "answer_feedback": "The South already doesn't trust Mendoza, but with our moderation they start truly believing us and start supporting my campaign."
         }
     },
     {
@@ -22026,7 +22027,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22719,
             "candidate": 1201,
-            "answer_feedback": "Mendoza already was losing support except now he was losing even more support. He couldn't find a single way to defend himself, like there were any. His numbers fall even farther than before."
+            "answer_feedback": "Mendoza already was losing support, except now he was losing even more support. He couldn't find a single way to defend himself—like there were any. His numbers fall even farther than before."
         }
     },
     {
@@ -22035,7 +22036,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22722,
             "candidate": 1201,
-            "answer_feedback": "Hector isn't a very surprising man, his attacks were exactly those who we prepared for and when he managed to make an attack that we didn't prepare for they were extremely easy to deflect."
+            "answer_feedback": "Hector isn't a very surprising man; his attacks were exactly those who we prepared for, and when he managed to make an attack that we didn't prepare for, they were extremely easy to deflect."
         }
     },
     {
@@ -22044,7 +22045,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22725,
             "candidate": 1201,
-            "answer_feedback": "Mendoza doesn't change much. He lands a few good hits but I don't think there's a possibility of us losing. We can easily take this election lightly."
+            "answer_feedback": "Mendoza doesn't change much. He lands a few good hits, but I don't think there's a possibility of us losing. We can easily take this election lightly."
         }
     },
     {
@@ -22053,7 +22054,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22728,
             "candidate": 1201,
-            "answer_feedback": "Mendoza loses even more support. The comparison to Walker is seen as a bit too much but no one cares about a petty insult compared to tax evasion. He denies the allegations and Republicans back him up, saying that it's not comparable to what Walker did"
+            "answer_feedback": "Mendoza loses even more support. The comparison to Walker is seen as a bit too much, but no one cares about a petty insult compared to tax evasion. He denies the allegations, and Republicans back him up, saying that it's not comparable to what Walker did."
         }
     },
     {
@@ -22062,7 +22063,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22731,
             "candidate": 1201,
-            "answer_feedback": "Mendoza denounces the allegations and Republicans decide to support him through the scandal though we all know they are only doing this to save face."
+            "answer_feedback": "Mendoza denounces the allegations, and Republicans decide to support him through the scandal, though we all know they are only doing this to save face."
         }
     },
     {
@@ -22080,7 +22081,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22739,
             "candidate": 1201,
-            "answer_feedback": "He does end up putting up quite the fight, getting a few good hits on me that, I have to admit, I had trouble defending but pundits still consider me the winner of the debate."
+            "answer_feedback": "He does end up putting up quite the fight, getting a few good hits on me that, I have to admit, I had trouble defending, but pundits still consider me the winner of the debate."
         }
     },
     {
@@ -22089,7 +22090,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22742,
             "candidate": 1201,
-            "answer_feedback": "He actually seemed to prepare well. He caught me off guard at many points which surprised me. Pundits were surprised too when it seemed that the debate was a tie"
+            "answer_feedback": "He actually seemed to prepare well. He caught me off guard at many points, which surprised me. Pundits were surprised too when it seemed that the debate was a tie."
         }
     },
     {
@@ -22098,7 +22099,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22746,
             "candidate": 1201,
-            "answer_feedback": "I think I underestimated his strength. I was caught off-guard and Mendoza actually managed to throw me off guard. Pundits shockingly announce that he won the debate. His numbers seem to climb quite well for a debate. "
+            "answer_feedback": "I think I underestimated his strength. I was caught off guard, and Mendoza actually managed to throw me off guard. Pundits shockingly announce that he won the debate. His numbers seem to climb quite well for a debate."
         }
     },
     {
@@ -22107,7 +22108,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22750,
             "candidate": 1201,
-            "answer_feedback": "The crowds are gone, the people are at home and wait for news on the two terrorists \"on the run\". We already have them but why would we let them know?"
+            "answer_feedback": "The crowds are gone, the people are at home and wait for news on the two terrorists \"on the run.\" We already have them, but why would we let them know?"
         }
     },
     {
@@ -22116,7 +22117,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22751,
             "candidate": 1201,
-            "answer_feedback": "The speeches work at bringing people out to listen to us. The people are worried and they ask questions about the terrorists which I can't answer truthfully."
+            "answer_feedback": "The speeches work at bringing people out to listen to us. The people are worried, and they ask questions about the terrorists which I can't answer truthfully."
         }
     },
     {
@@ -22125,7 +22126,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22752,
             "candidate": 1201,
-            "answer_feedback": "The speech seems to work well, the projections LeAnn and Doug show me seem to show an increased turnout in Democratic areas and Democratic states."
+            "answer_feedback": "The speech seems to work well; the projections LeAnn and Doug show me seem to show an increased turnout in Democratic areas and Democratic states."
         }
     },
     {
@@ -22134,7 +22135,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22770,
             "candidate": 1201,
-            "answer_feedback": "People say Mendoza made better arguments mostly because of my use of rumors. We both know that they are entirely true but we want to savor the fight Mendoza might put up right?"
+            "answer_feedback": "People say Mendoza made better arguments, mostly because of my use of rumors. We both know that they are entirely true, but we want to savor the fight Mendoza might put up, right?"
         }
     },
     {
@@ -22143,7 +22144,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22773,
             "candidate": 1201,
-            "answer_feedback": "Mendoza loses even more support. The comparison to Walker is seen as a bit too much but no one cares about a petty insult compared to tax evasion. He denies the allegations but Republicans are fed up with him. He lost them all their support just for him to have a scandal right afterwards."
+            "answer_feedback": "Mendoza loses even more support. The comparison to Walker is seen as a bit too much, but no one cares about a petty insult compared to tax evasion. He denies the allegations, but Republicans are fed up with him. He lost them all their support just for him to have a scandal right afterwards."
         }
     },
     {
@@ -22152,7 +22153,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22774,
             "candidate": 1201,
-            "answer_feedback": "Mendoza denounces the allegations, he says they are ridiculous and that he doesn't personally handle campaign finances. Republicans say they won't support him through his scandals and many drop their endorsements."
+            "answer_feedback": "Mendoza denounces the allegations; he says they are ridiculous and that he doesn't personally handle campaign finances. Republicans say they won't support him through his scandals, and many drop their endorsements."
         }
     },
     {
@@ -22161,7 +22162,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22775,
             "candidate": 1201,
-            "answer_feedback": "The callback to Walker works well enough to put the Republicans on the burner, forcing them to respond strongly or they will look like hypocrites. They decide to respond in force and many pull back their endorsements of Mendoza."
+            "answer_feedback": "The callback to Walker works well enough to put the Republicans on the burner, forcing them to respond strongly or they will look like hypocrites. They decide to respond in force, and many pull back their endorsements of Mendoza."
         }
     },
     {
@@ -22170,7 +22171,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22795,
             "candidate": 1201,
-            "answer_feedback": "The visits draw crowds of Republicans who are uncertain about who to vote for. Usher keeps losing numbers and with our visits we make gains in unfriendly territory"
+            "answer_feedback": "The visits draw crowds of Republicans who are uncertain about who to vote for. Usher keeps losing numbers, and with our visits we make gains in unfriendly territory."
         }
     },
     {
@@ -22179,7 +22180,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22802,
             "candidate": 1201,
-            "answer_feedback": "Usher's campaign is still stabilizing itself, they don't respond to the attack and our numbers keep climbing."
+            "answer_feedback": "Usher's campaign is still stabilizing itself; they don't respond to the attack, and our numbers keep climbing."
         }
     },
     {
@@ -22188,7 +22189,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22806,
             "candidate": 1201,
-            "answer_feedback": "Doug tells me he can't find anything  for now but needs more time. I trust him but we need this to be quick. He can easily make up his lost support. "
+            "answer_feedback": "Doug tells me he can't find anything for now, but needs more time. I trust him, but we need this to be quick. He can easily make up his lost support."
         }
     },
     {
@@ -22197,7 +22198,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22809,
             "candidate": 1201,
-            "answer_feedback": "The idea is right but now with both of us not acting makes people lose trust in both of us. We probably could've at least done something to help our situation."
+            "answer_feedback": "The idea is right, but now, with both of us not acting, it makes people lose trust in both of us. We probably could've at least done something to help our situation."
         }
     },
     {
@@ -22206,7 +22207,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22812,
             "candidate": 1201,
-            "answer_feedback": "Usher remains calm, he defends himself by saying that he represents a style of politics unfamiliar to the people, a style that might make them worried for now but should they get the chance to see it they will love it.\" A good performance, exactly what we didn't need."
+            "answer_feedback": "Usher remains calm; he defends himself by saying that he represents a style of politics unfamiliar to the people, a style that might make them worried for now, but should they get the chance to see it, they will love it. A good performance, exactly what we didn't need."
         }
     },
     {
@@ -22215,7 +22216,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22816,
             "candidate": 1201,
-            "answer_feedback": "Usher quickly fires back. \"We've seen how you function Mr. President. We don't need four more years.\" People consider me the slight victor but Usher manages to make a very good impression. We need to do better than this."
+            "answer_feedback": "Usher quickly fires back: \"We've seen how you function, Mr. President. We don't need four more years.\" People consider me the slight victor, but Usher manages to make a very good impression. We need to do better than this."
         }
     },
     {
@@ -22224,7 +22225,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22819,
             "candidate": 1201,
-            "answer_feedback": "Neither Usher or I attack the other. The debate ends up being one of the most civil in recent memory. Usher ends up talking about this policies which are surprisingly Liberal for a Republican."
+            "answer_feedback": "Neither Usher or I attack the other. The debate ends up being one of the most civil in recent memory. Usher ends up talking about his policies, which are surprisingly liberal for a Republican."
         }
     },
     {
@@ -22233,7 +22234,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22823,
             "candidate": 1201,
-            "answer_feedback": "Doug is my most loyal friend, he's never failed me and I trust that he'll never do so. If anyone will find the wrongdoings of Usher. It's him"
+            "answer_feedback": "Doug is my most loyal friend; he's never failed me, and I trust that he'll never do so. If anyone will find the wrongdoings of Usher, it's him."
         }
     },
     {
@@ -22242,7 +22243,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22826,
             "candidate": 1201,
-            "answer_feedback": "Doug is angry that I don't trust him with this but he'll get through it. I don't trust her but if she manages to find something then I wouldn't be able to complain."
+            "answer_feedback": "Doug is angry that I don't trust him with this, but he'll get through it. I don't trust her, but if she manages to find something, then I wouldn't be able to complain."
         }
     },
     {
@@ -22251,7 +22252,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22836,
             "candidate": 1201,
-            "answer_feedback": "The Alaskans are thrilled to see a candidate actually visit their state, they come out in waves to see me."
+            "answer_feedback": "The Alaskans are thrilled to see a candidate actually visit their state; they come out in waves to see me."
         }
     },
     {
@@ -22260,7 +22261,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22833,
             "candidate": 1201,
-            "answer_feedback": "The people aren't sure about us but they see me visiting and it makes them see that we are interested in their opinions and values."
+            "answer_feedback": "The people aren't sure about us, but they see me visiting, and it makes them see that we are interested in their opinions and values."
         }
     },
     {
@@ -22269,7 +22270,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22829,
             "candidate": 1201,
-            "answer_feedback": "The most Republican states in the Union and yet the Democrat is visiting them. We draw interest and media attention wherever we go."
+            "answer_feedback": "The most Republican states in the Union, and yet the Democrat is visiting them. We draw interest and media attention wherever we go."
         }
     },
     {
@@ -22278,7 +22279,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22841,
             "candidate": 1201,
-            "answer_feedback": "Usher responds by saying that bad accomplishments are worse than no accomplishments. The people seem to listen to him, they like him. There isn't much to like but if they do it means he's doing something right"
+            "answer_feedback": "Usher responds by saying that bad accomplishments are worse than no accomplishments. The people seem to listen to him; they like him. There isn't much to like, but if they do, it means he's doing something right."
         }
     },
     {
@@ -22287,7 +22288,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22844,
             "candidate": 1201,
-            "answer_feedback": "Attacking him as not being a politician is a risky choice but it does seem to limit the gains he'd make. With foreign policy being an important part of this election it does seem that people want someone experience in politics\n"
+            "answer_feedback": "Attacking him as not being a politician is a risky choice, but it does seem to limit the gains he'd make. With foreign policy being an important part of this election, it does seem that people want someone experienced in politics."
         }
     },
     {
@@ -22296,7 +22297,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22848,
             "candidate": 1201,
-            "answer_feedback": "This attack seems to work well. His number still grow but far less than expected."
+            "answer_feedback": "This attack seems to work well. His numbers still grow, but far less than expected."
         }
     },
     {
@@ -22305,7 +22306,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22852,
             "candidate": 1201,
-            "answer_feedback": "It's fine Doug. I'm disappointed but sometimes people just hide their vices well."
+            "answer_feedback": "It's fine, Doug. I'm disappointed, but sometimes people just hide their vices well."
         }
     },
     {
@@ -22314,7 +22315,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22855,
             "candidate": 1201,
-            "answer_feedback": "Well well. It seems that Mr. Usher didn't hide well enough. Only thing left is to release this and he is done for."
+            "answer_feedback": "Well, well. It seems that Mr. Usher didn't hide well enough. Only thing left is to release this, and he is done for."
         }
     },
     {
@@ -22332,7 +22333,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22865,
             "candidate": 1201,
-            "answer_feedback": "The visits garner national attention and people wait excitedly to see how the election will turnout. We wait too.."
+            "answer_feedback": "The visits garner national attention, and people wait excitedly to see how the election will turn out. We wait too..."
         }
     },
     {
@@ -22341,7 +22342,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22874,
             "candidate": 1201,
-            "answer_feedback": "Election day feels slower than expect, all that matters is if we did enough to win."
+            "answer_feedback": "Election day feels slower than expected; all that matters is if we did enough to win."
         }
     },
     {
@@ -22350,7 +22351,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22879,
             "candidate": 1201,
-            "answer_feedback": "The crowds gather to listen to me speak. Usher blew threw here a few days ago, they have already moved on."
+            "answer_feedback": "The crowds gather to listen to me speak. Usher blew through here a few days ago; they have already moved on."
         }
     },
     {
@@ -22359,7 +22360,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22906,
             "candidate": 1201,
-            "answer_feedback": "Brockhart shares the sentiment and we meet at Conway's wake. He gives a frankly beautiful speech about him and Conway. I'm not an emotional person and I don't care about Conway however this speech was very good. "
+            "answer_feedback": "Brockhart shares the sentiment, and we meet at Conway's wake. He gives a frankly beautiful speech about him and Conway. I'm not an emotional person, and I don't care about Conway; however, this speech was very good."
         }
     },
     {
@@ -22368,7 +22369,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22909,
             "candidate": 1201,
-            "answer_feedback": "The sympathy votes for Brockhart keep coming and with this situation we are clearly behind him. We will need a ton of luck if we want even a chance of winning."
+            "answer_feedback": "The sympathy votes for Brockhart keep coming, and with this situation we are clearly behind him. We will need a ton of luck if we want even a chance of winning."
         }
     },
     {
@@ -22377,7 +22378,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22914,
             "candidate": 1201,
-            "answer_feedback": "Brockhart agrees but people see this as a political speech and a political speech in these circumstances is not well seen."
+            "answer_feedback": "Brockhart agrees, but people see this as a political speech, and a political speech in these circumstances is not well seen."
         }
     },
     {
@@ -22386,7 +22387,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22918,
             "candidate": 1201,
-            "answer_feedback": "Brockhart says that he has been closely tied with Presidential politics for years and that his Military background will be useful to lead the nation forward, especially after the complete failure of our foreign policy. The people listen to him far more than they listen to me."
+            "answer_feedback": "Brockhart says that he has been closely tied with Presidential politics for years and that his military background will be useful to lead the nation forward, especially after the complete failure of our foreign policy. The people listen to him far more than they listen to me."
         }
     },
     {
@@ -22395,7 +22396,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22922,
             "candidate": 1201,
-            "answer_feedback": "Brockhart tries to fight back but people know it's true. They know that Brockhart wasn't even well suited for Vice-President let alone as a candidate for President."
+            "answer_feedback": "Brockhart tries to fight back, but people know it's true. They know that Brockhart wasn't even well suited for Vice-President, let alone as a candidate for President."
         }
     },
     {
@@ -22404,7 +22405,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22925,
             "candidate": 1201,
-            "answer_feedback": "Americans hear my words but will they listen? They agree with me but Brockhart isn't lying either. He's bringing experience on foreign policy but they know that he isn't experienced enough for the job"
+            "answer_feedback": "Americans hear my words, but will they listen? They agree with me, but Brockhart isn't lying either. He's bringing experience on foreign policy, but they know that he isn't experienced enough for the job."
         }
     },
     {
@@ -22413,7 +22414,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22928,
             "candidate": 1201,
-            "answer_feedback": "The final visits pass like a blur and we can do nothing but pray for a good result."
+            "answer_feedback": "The final visits pass like a blur, and we can do nothing but pray for a good result."
         }
     },
     {
@@ -22422,7 +22423,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22935,
             "candidate": 1201,
-            "answer_feedback": "The visits seem to work well and we manage to spend some time in Texas and California to gain some more votes even though Texas would never go to our side."
+            "answer_feedback": "The visits seem to work well, and we manage to spend some time in Texas and California to gain some more votes, even though Texas would never go to our side."
         }
     },
     {
@@ -22431,7 +22432,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22944,
             "candidate": 1201,
-            "answer_feedback": "The visits go well and since Brockhart barely campaigned we manage to have extremely successful rallies."
+            "answer_feedback": "The visits go well, and since Brockhart barely campaigned, we manage to have extremely successful rallies."
         }
     },
     {
@@ -22440,7 +22441,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22949,
             "candidate": 1201,
-            "answer_feedback": "The generals warned me that no matter what we would be on the defensive at first. It's brutal to see, an entire continent tearing itself apart and burning its own. The flames rise and the whole world sees them."
+            "answer_feedback": "The generals warned me that no matter what, we would be on the defensive at first. It's brutal to see: an entire continent tearing itself apart and burning its own. The flames rise, and the whole world sees them."
         }
     },
     {
@@ -22449,7 +22450,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22952,
             "candidate": 1201,
-            "answer_feedback": "The European nations feel the pressure. Every city lost drains their enthusiasm and removes the last vestiges of War Support. We bombard the Chinese coast and manage to keep Taiwan alive, even fighting off a Chinese landing."
+            "answer_feedback": "The European nations feel the pressure. Every city lost drains their enthusiasm and removes the last vestiges of war support. We bombard the Chinese coast and manage to keep Taiwan alive, even fighting off a Chinese landing."
         }
     },
     {
@@ -22458,7 +22459,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22955,
             "candidate": 1201,
-            "answer_feedback": "Brockhart attacks us saying that this is not strategy, this is indecision and exactly the indecision that caused him to resign. Even more pressure on us. That's fucking great"
+            "answer_feedback": "Brockhart attacks us, saying that this is not strategy, this is indecision, and exactly the indecision that caused him to resign. Even more pressure on us. That's fucking great."
         }
     },
     {
@@ -22467,7 +22468,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22958,
             "candidate": 1201,
-            "answer_feedback": "Ending the war before Christmas was once heard as a hopeful message, then it was seen as a warning never to believe that war is quick and painless. Now it's seen as a hopeful message again. History really repeats itself "
+            "answer_feedback": "Ending the war before Christmas was once heard as a hopeful message, then it was seen as a warning never to believe that war is quick and painless. Now it's seen as a hopeful message again. History really repeats itself."
         }
     },
     {
@@ -22476,7 +22477,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22961,
             "candidate": 1201,
-            "answer_feedback": "Braegher nods and makes the orders. I don't understand anything military but he follows through on what I tell him. We can only hope that this will help us deal a major blow to the Russians"
+            "answer_feedback": "Braegher nods and makes the orders. I don't understand anything military, but he follows through on what I tell him. We can only hope that this will help us deal a major blow to the Russians."
         }
     },
     {
@@ -22485,7 +22486,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22968,
             "candidate": 1201,
-            "answer_feedback": "Braegher agrees and I call the Prime Ministers of Germany, Italy and the United Kingdom as well as the Presidents of France and Poland to coordinate our efforts in the war."
+            "answer_feedback": "Braegher agrees, and I call the Prime Ministers of Germany, Italy, and the United Kingdom as well as the Presidents of France and Poland to coordinate our efforts in the war."
         }
     },
     {
@@ -22494,7 +22495,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22972,
             "candidate": 1201,
-            "answer_feedback": "Braegher expresses his concerns but goes through with my orders. While it isn't a great success, it's still a landing."
+            "answer_feedback": "Braegher expresses his concerns, but goes through with my orders. While it isn't a great success, it's still a landing."
         }
     },
     {
@@ -22503,7 +22504,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22976,
             "candidate": 1201,
-            "answer_feedback": "The attacks seem to go well at first, Pyongyang was within sight but just like in 1950, the Chinese ruined any and all offensives end up faltering."
+            "answer_feedback": "The attacks seem to go well at first; Pyongyang was within sight, but just like in 1950, the Chinese ruined any and all offensives, which ended up faltering."
         }
     },
     {
@@ -22512,7 +22513,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22980,
             "candidate": 1201,
-            "answer_feedback": "The defense goes well but the Chinese manage to mine the south China sea to the point that a naval invasion is nearly impossible. Their air force too remains powerful and manages to hold ours off from further bombardment."
+            "answer_feedback": "The defense goes well, but the Chinese manage to mine the South China Sea to the point that a naval invasion is nearly impossible. Their air force too remains powerful and manages to hold ours off from further bombardment."
         }
     },
     {
@@ -22521,7 +22522,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22984,
             "candidate": 1201,
-            "answer_feedback": "Braegher nods and follows through. Taiwan falls withing a few weeks but We push Russia back in Lithuania and Ukraine but we don't know whether it will be enough"
+            "answer_feedback": "Braegher nods and follows through. Taiwan falls within a few weeks, but we push Russia back in Lithuania and Ukraine—but we don't know whether it will be enough."
         }
     },
     {
@@ -22530,7 +22531,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22987,
             "candidate": 1201,
-            "answer_feedback": "Braegher nods and makes the Order. Kiev falls and Ukraine collapses soon afterwards. Taiwan lives and we fight off the Chinese in the air. Europe is falling and Asia is barely holding"
+            "answer_feedback": "Braegher nods and makes the order. Kiev falls, and Ukraine collapses soon afterwards. Taiwan lives, and we fight off the Chinese in the air. Europe is falling, and Asia is barely holding."
         }
     },
     {
@@ -22539,7 +22540,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22990,
             "candidate": 1201,
-            "answer_feedback": "Braegher doesn't believe so but I force him to follow the order. It seems like the fronts will collapse but the Russians and Chinese have far more losses than we do. Maybe they will lose steam soon."
+            "answer_feedback": "Braegher doesn't believe so, but I force him to follow the order. It seems like the fronts will collapse, but the Russians and Chinese have far more losses than we do. Maybe they will lose steam soon."
         }
     },
     {
@@ -22548,7 +22549,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22995,
             "candidate": 1201,
-            "answer_feedback": "The people are still terrified, understandably, but our speech should've at least calmed them slightly"
+            "answer_feedback": "The people are still terrified, understandably, but our speech should've at least calmed them slightly."
         }
     },
     {
@@ -22557,7 +22558,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 22998,
             "candidate": 1201,
-            "answer_feedback": "The people are still terrified, they are scared and they are waiting for a savior. No one will come, they'll either have to put their faith in me, or they'll be gone."
+            "answer_feedback": "The people are still terrified; they are scared, and they are waiting for a savior. No one will come; they'll either have to put their faith in me, or they'll be gone."
         }
     },
     {
@@ -22593,7 +22594,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23016,
             "candidate": 1201,
-            "answer_feedback": "Haas responds that it's fully legal, if it wasn't citizens united wouldn't have been accepted. He also says that we have donors but he doesn't attack us on them. He isn't wrong but people care more about corporate donors than party donors."
+            "answer_feedback": "Haas responds that it's fully legal; if it wasn't, Citizens United wouldn't have been accepted. He also says that we have donors, but he doesn't attack us on them. He isn't wrong, but people care more about corporate donors than party donors."
         }
     },
     {
@@ -22602,7 +22603,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23019,
             "candidate": 1201,
-            "answer_feedback": "Haas manages to figure out to attack us on Heather Dunbar trying to primary us, which is a good attack and I'm proud of him for figuring it out. However the difference is that my race was nationwide, his was statewide. The attack works well enough but his counter makes the attack less effective."
+            "answer_feedback": "Haas manages to figure out to attack us on Heather Dunbar trying to primary us, which is a good attack, and I'm proud of him for figuring it out. However, the difference is that my race was nationwide; his was statewide. The attack works well enough, but his counter makes the attack less effective."
         }
     },
     {
@@ -22611,7 +22612,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23022,
             "candidate": 1201,
-            "answer_feedback": "Haas can't attack us back. He knows it's true, everyone knows it's true. Without any defense his support obviously falls. Doesn't help us in Red states but within the new swing states we make gains."
+            "answer_feedback": "Haas can't attack us back. He knows it's true, everyone knows it's true. Without any defense, his support obviously falls. Doesn't help us in red states, but within the new swing states we make gains."
         }
     },
     {
@@ -22620,7 +22621,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23031,
             "candidate": 1201,
-            "answer_feedback": "The rallies seem to work well. Without Conway as lead Republican there is no more interest in voting Republican within these regions. Let alone a corporate Republican."
+            "answer_feedback": "The rallies seem to work well. Without Conway as lead Republican, there is no more interest in voting Republican within these regions—let alone a corporate Republican."
         }
     },
     {
@@ -22629,7 +22630,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23032,
             "candidate": 1201,
-            "answer_feedback": "The rallies go very well, the people are excited to finally have a candidate who listens to their concerns. Walker didn't campaign a single time in Florida or Georgia."
+            "answer_feedback": "The rallies go very well; the people are excited to finally have a candidate who listens to their concerns. Walker didn't campaign a single time in Florida or Georgia."
         }
     },
     {
@@ -22638,7 +22639,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23033,
             "candidate": 1201,
-            "answer_feedback": "The rallies go somewhat well, the people seem to get tired of politicians who come to their states and keep lying to them."
+            "answer_feedback": "The rallies go somewhat well; the people seem to get tired of politicians who come to their states and keep lying to them."
         }
     },
     {
@@ -22647,7 +22648,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23048,
             "candidate": 1201,
-            "answer_feedback": "Haas defends Reagan, calling him the defender of American values and the victor of the Cold War, ending the tyrannical dictatorial Communist Soviet Union. I think you can tell what type of politician he is. Sadly for me it seems to work. People quickly forget about all the damage Reagan has done."
+            "answer_feedback": "Haas defends Reagan, calling him the defender of American values and the victor of the Cold War, ending the tyrannical, dictatorial Communist Soviet Union. I think you can tell what type of politician he is. Sadly for me, it seems to work. People quickly forget about all the damage Reagan has done."
         }
     },
     {
@@ -22656,7 +22657,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23051,
             "candidate": 1201,
-            "answer_feedback": "Haas attacks me on AmWorks and says that the program might as well be called diet socialism. He rambles on for a while but the attacks seem to stick slightly. We are still considered the victors of the debate but it's considered as a smaller victory than expected."
+            "answer_feedback": "Haas attacks me on AmWorks and says that the program might as well be called diet socialism. He rambles on for a while, but the attacks seem to stick slightly. We are still considered the victors of the debate, but it's considered as a smaller victory than expected."
         }
     },
     {
@@ -22665,7 +22666,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23054,
             "candidate": 1201,
-            "answer_feedback": "The debate is seen as an overwhelming victory for us. Haas stumbled and couldn't defend himself one time. Without any defense he just looks like a pretty face with no substance. "
+            "answer_feedback": "The debate is seen as an overwhelming victory for us. Haas stumbled and couldn't defend himself one time. Without any defense, he just looks like a pretty face with no substance."
         }
     },
     {
@@ -22674,7 +22675,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23057,
             "candidate": 1201,
-            "answer_feedback": "Haas agrees, a few hours later he arrives and we shake hands for the cameras. He hates me but if there's anything good to say about him is that he always puts the nation above politics."
+            "answer_feedback": "Haas agrees; a few hours later he arrives, and we shake hands for the cameras. He hates me, but if there's anything good to say about him, it's that he always puts the nation above politics."
         }
     },
     {
@@ -22683,7 +22684,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23060,
             "candidate": 1201,
-            "answer_feedback": "They release both Susan and Caroline Miller but hold Jim as collateral. We take them but the raid ends up failing. One of the operatives escapes and Jim Miller is killed. America is terrified and of course Haas pushes the blame towards us."
+            "answer_feedback": "They release both Susan and Caroline Miller, but hold Jim as collateral. We take them, but the raid ends up failing. One of the operatives escapes, and Jim Miller is killed. America is terrified, and of course Haas pushes the blame towards us."
         }
     },
     {
@@ -22692,7 +22693,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23063,
             "candidate": 1201,
-            "answer_feedback": "They didn't even wait. They killed them all, neither I nor Haas expected it. The FBI raided their hideout and managed to take out one of them but the other escaped. Americans learn of this and blame me, Haas managed to shut his mouth for once and didn't shift blame."
+            "answer_feedback": "They didn't even wait. They killed them all; neither I nor Haas expected it. The FBI raided their hideout and managed to take out one of them, but the other escaped. Americans learn of this and blame me; Haas managed to shut his mouth for once and didn't shift blame."
         }
     },
     {
@@ -22701,7 +22702,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 23066,
             "candidate": 1201,
-            "answer_feedback": "They surprisingly agree to release the hostages but only 2 of the 3 end up leaving their compound. Jim Miller is held and when we reject the call unless he is released they end up murdering him. With this decision America is at war with ICO."
+            "answer_feedback": "They surprisingly agree to release the hostages, but only 2 of the 3 end up leaving their compound. Jim Miller is held, and when we reject the call unless he is released, they end up murdering him. With this decision, America is at war with ICO."
         }
     }
 ];

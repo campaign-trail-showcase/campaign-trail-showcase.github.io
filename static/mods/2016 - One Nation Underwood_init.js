@@ -4,18 +4,18 @@ campaignTrail_temp.election_json = [
         "pk": 20,
         "fields": {
             "year": 2016,
-            "summary": "<p>Garrett Walker was a failure. Plain and Simple. A man of no dignity, now stuck in his final hour</p><p>We've worked hard to get here, Claire and I. We have worked tirelessly since i was snubbed, for better or worse, of my promised position as secretary of state. Now i sit the Vice President. Quite the upgrade huh?</p> You loved watching me come here, now it's time to watch me go further. America made their bed, now I've taken it.",
+            "summary": "<p>Garrett Walker was a failure. Plain and simple. A man of no dignity, now stuck in his final hour.</p><p>We've worked hard to get here, Claire and I. We have worked tirelessly since I was snubbed, for better or worse, of my promised position as Secretary of State. Now I sit as Vice President. Quite the upgrade, huh?</p> You loved watching me come here; now it's time to watch me go further. America made their bed; now I've taken it.",
             "image_url": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Opening%20Gif.gif",
             "winning_electoral_vote_number": 270,
             "advisor_url": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Underwood.gif",
-            "recommended_reading": "<h4 style=\"margin-top: 0.5em;\">To the Player</h4><p>Thank you so much for playing this mod. I've been working on this for nearly half a year and is a major step up in size from my first mod. Hopefully a major step up in quality too. For those who don't know House of Cards: it's a Netflix show about Frank Underwood(no duh) as he climbs the political ladder by any means necessary. He murders people and sarcrifices the careers of good people like Walker to gain power. This mod might seem like it's praising him but trust me it's not.</p><br><p href=\"http://www.dolekemp96.org/main.htm\" target=\"_blank\">Now play the mod again. We need to dethrone W. and TNNW.</p><h4>Special Thanks to</h4><p>Playfuleffect <br>Without him helping with the code,lending me some of his like the variable tracker and tooltips, the mod wouldn't be what it is.<br><br><img src=\"https://file.garden/ajctXfqJL0tJxyhI/playfulleffect\" width=\"120px\"><br><br></p><h4>The codes I used for this mod:</h4><p>Music Player: W.</p> <p>Data visualizer, Dynamic election night: Little Big Man</p><p>Polling Graph: The Major Leagues</p><p>Banner changer: Moonbeam</p><p>State Highlighter: 2025 New Jersey Governor Election</p>",
+            "recommended_reading": "<h4 style=\"margin-top: 0.5em;\">To the Player</h4><p>Thank you so much for playing this mod. I've been working on this for nearly half a year, and it is a major step up in size from my first mod. Hopefully a major step up in quality too. For those who don't know House of Cards: it's a Netflix show about Frank Underwood (no duh) as he climbs the political ladder by any means necessary. He murders people and sacrifices the careers of good people like Walker to gain power. This mod might seem like it's praising him, but trust me, it's not.</p><br><p href=\"http://www.dolekemp96.org/main.htm\" target=\"_blank\">Now play the mod again. We need to dethrone W. and TTNW.</p><h4>Special Thanks to</h4><p>Playfuleffect <br>Without him helping with the code, lending me some of his like the variable tracker and tooltips, the mod wouldn't be what it is.<br><br><img src=\"https://file.garden/ajctXfqJL0tJxyhI/playfulleffect\" width=\"120px\"><br><br></p><h4>The codes I used for this mod:</h4><p>Music Player: W.</p> <p>Data visualizer, Dynamic election night: Little Big Man</p><p>Polling Graph: The Major Leagues</p><p>Banner changer: Moonbeam</p><p>State Highlighter: 2025 New Jersey Governor Election</p>",
             "has_visits": 1,
             "no_electoral_majority_image": "https://thecampaigntrail.net/static/images/2012-no-majority.jpg",
             "creator": "Your_Local_Bulgarian",
             "is_historical": true,
             "display_year": "One Nation Underwood",
             "recommended_reading_enabled": true,
-            "site_description": "<p>Garrett Walker was a failure. Plain and Simple. A man of no dignity, now stuck in his final hour</p><p>We've worked hard to get here, Claire and I. We have worked tirelessly since i was snubbed, for better or worse, of my promised position as secretary of state. Now i sit the Vice President. Quite the upgrade huh?</p> You loved watching me come here, now it's time to watch me go further. America made their bed, now I've taken it."
+            "site_description": "<p>Garrett Walker was a failure. Plain and simple. A man of no dignity, now stuck in his final hour.</p><p>We've worked hard to get here, Claire and I. We have worked tirelessly since I was snubbed, for better or worse, of my promised position as Secretary of State. Now I sit as Vice President. Quite the upgrade, huh?</p> You loved watching me come here; now it's time to watch me go further. America made their bed; now I've taken it."
         }
     }
 ];
@@ -79,14 +79,14 @@ campaignTrail_temp.candidate_json = [
             "party": "Democrat",
             "state": "South Carolina",
             "priority": 1,
-            "description": "<p><strong>The Blue Dog made of Iron</strong></p><p>Francis J. Underwood, the name everybody fears. I've climbed to the top of the nation all on my own. And you've been along for the ride. Enjoying the fall of democracy. Well now you've seen it firsthand. We'll just have to make you a bigger show this time.</p><p>I'm not doing this for charity, I'm not doing this for fun. I'm doing this because power is all that matters. When I have it all I won't let anyone stand in our way ever again. One Nation Underwood. 2020, 2024, 2028, 2032, 2036. A legacy enshrined, never to be tarnished",
+            "description": "<p><strong>The Blue Dog made of Iron</strong></p><p>Francis J. Underwood, the name everybody fears. I've climbed to the top of the nation all on my own. And you've been along for the ride. Enjoying the fall of democracy. Well, now you've seen it firsthand. We'll just have to make you a bigger show this time.</p><p>I'm not doing this for charity; I'm not doing this for fun. I'm doing this because power is all that matters. When I have it all, I won't let anyone stand in our way ever again. One Nation Underwood. 2020, 2024, 2028, 2032, 2036. A legacy enshrined, never to be tarnished.</p>",
             "color_hex": "#262641",
             "secondary_color_hex": "#515f72",
             "is_active": 1,
             "image_url": "https://file.garden/ajctXfqJL0tJxyhI/The%20House%20of%20Cards/Underwood%20Portrait.webp",
-            "electoral_victory_message": "<h3>Congratulations! You have won the 2016 election.</h3><p>In spite of a hard-fought challenge from Hillary Clinton, you have shocked the world with your election victory.</p><p>On the political front, you have the bully pulpit in your favor, but support in Congress in uncertain. Will you govern as a more traditional conservative, or will you make a break from orthodoxy?</p>",
+            "electoral_victory_message": "<h3>Congratulations! You have won the 2016 election.</h3><p>In spite of a hard-fought challenge from Hillary Clinton, you have shocked the world with your election victory.</p><p>On the political front, you have the bully pulpit in your favor, but support in Congress is uncertain. Will you govern as a more traditional conservative, or will you make a break from orthodoxy?</p>",
             "electoral_loss_message": "<h3>Sorry! You have lost the 2016 election.</h3><p>Many of your supporters are despondent that you have faltered to the likes of Hillary Clinton. Republicans in general believe this was a very winnable election, and are enraged that you came in to blow it. Luckily, there are any number of ways for you to take advantage of your newfound exposure. One rumor even has you founding a television station to profit from the aggrieved sensibilities of your followers. The future is in your hands.</p>",
-            "no_electoral_majority_message": "<h3>Wow! You have pulled out 2016 election.</h3><p>No candidate secured a majority in the Electoral College. However, the Republicans won a majority in Congress and will elevate you to the Presidency. Time will tell how things go in that regard. Any mutual affection between you and Congress is predicted to be short-lived, but you've pulled off a number of surprises to get this far.</p>",
+            "no_electoral_majority_message": "<h3>Wow! You have pulled out the 2016 election.</h3><p>No candidate secured a majority in the Electoral College. However, the Republicans won a majority in Congress and will elevate you to the Presidency. Time will tell how things go in that regard. Any mutual affection between you and Congress is predicted to be short-lived, but you've pulled off a number of surprises to get this far.</p>",
             "description_as_running_mate": "'",
             "candidate_score": 1,
             "running_mate": false
@@ -102,7 +102,7 @@ campaignTrail_temp.candidate_json = [
             "party": "Republican",
             "state": "National",
             "priority": 2,
-            "description": "<p><strong>The Grand Old Party</p></strong><p>The last line of defense against the Underwoods. The GOP has had a field day with the Walker presidency and it seems that the Underwood Presidency will be no different.</p><p>The Party is divided however, the three main candidates running in 2016 are all determined to win the primaries since that seems like the bigger challenge. Underwood is polling up to 18% lower than the Republicans. </p><p>The three candidates are New York Governor Will Conway, Wyoming Senator Curtis Haas and Arizona Senator Hector Mendoza",
+            "description": "<p><strong>The Grand Old Party</strong></p><p>The last line of defense against the Underwoods. The GOP has had a field day with the Walker presidency, and it seems that the Underwood presidency will be no different.</p><p>The party is divided, however; the three main candidates running in 2016 are all determined to win the primaries, since that seems like the bigger challenge. Underwood is polling up to 18% lower than the Republicans.</p><p>The three candidates are New York Governor Will Conway, Wyoming Senator Curtis Haas, and Arizona Senator Hector Mendoza.</p>",
             "color_hex": "#792020",
             "secondary_color_hex": "#7d4a4a",
             "is_active": 1,
@@ -179,7 +179,7 @@ campaignTrail_temp.candidate_json = [
             "electoral_victory_message": "'",
             "electoral_loss_message": "'",
             "no_electoral_majority_message": "'",
-            "description_as_running_mate": "<p>The Current leaders of the Republican Party. William Conway, Hector Mendoza and Curtis Haas have put aside their differences to focus on negating as much of Underwood's Policies as possible. This is a very loose alliance but it will last at least until the primaries.</p>",
+            "description_as_running_mate": "<p>The current leaders of the Republican Party. William Conway, Hector Mendoza, and Curtis Haas have put aside their differences to focus on negating as much of Underwood's policies as possible. This is a very loose alliance, but it will last at least until the primaries.</p>",
             "candidate_score": 0,
             "running_mate": true
         }
@@ -225,7 +225,7 @@ campaignTrail_temp.candidate_json = [
             "electoral_victory_message": "'",
             "electoral_loss_message": "'",
             "no_electoral_majority_message": "'",
-            "description_as_running_mate": "<p>Ben Carson was a candidate for President in 2016, with a long history within the evangelical community. He has never served in political office, a fact which may be an asset in this election. Carson was one of the Trump's first opponents to publicly endorse him, and he consistently polled relatively high in the black community during the primary season. However, he has also made a number of bizarre statements and may be vulnerable to a sustained attack campaign.</p>",
+            "description_as_running_mate": "<p>Ben Carson was a candidate for President in 2016, with a long history within the evangelical community. He has never served in political office, a fact which may be an asset in this election. Carson was one of Trump's first opponents to publicly endorse him, and he consistently polled relatively high in the black community during the primary season. However, he has also made a number of bizarre statements and may be vulnerable to a sustained attack campaign.</p>",
             "candidate_score": 0,
             "running_mate": true
         }
@@ -248,7 +248,7 @@ campaignTrail_temp.candidate_json = [
             "electoral_victory_message": "'",
             "electoral_loss_message": "'",
             "no_electoral_majority_message": "'",
-            "description_as_running_mate": "<p>Jeff Sessions, a Senator from Alabama, was the first major Republican politician to endorse your candidacy. He could help shore up some potentially shaky support on the right of the Republican party. Conversely, Alabama is not competitive, and sustained attacks on Hillary Clinton may be all that is needed to keep that wing in line.</p>",
+            "description_as_running_mate": "<p>Jeff Sessions, a Senator from Alabama, was the first major Republican politician to endorse your candidacy. He could help shore up some potentially shaky support on the right of the Republican Party. Conversely, Alabama is not competitive, and sustained attacks on Hillary Clinton may be all that is needed to keep that wing in line.</p>",
             "candidate_score": 0,
             "running_mate": true
         }
@@ -271,7 +271,7 @@ campaignTrail_temp.candidate_json = [
             "electoral_victory_message": "'",
             "electoral_loss_message": "'",
             "no_electoral_majority_message": "'",
-            "description_as_running_mate": "With Walkers resignation the Vice Presidency has been left empty...for now",
+            "description_as_running_mate": "With Walker's resignation, the Vice Presidency has been left empty... for now.",
             "candidate_score": 0,
             "running_mate": true
         }
@@ -399,7 +399,7 @@ campaignTrail_temp.candidate_json = [
             "last_name": "Baraka",
             "election": 20,
             "party": "Green",
-            "state": "Washington DC",
+            "state": "Washington, D.C.",
             "priority": 15,
             "description": "'",
             "color_hex": "#00C100",
