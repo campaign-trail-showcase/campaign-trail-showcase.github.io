@@ -682,6 +682,11 @@ h2.headline_pretty {
 	margin: 0
 }
 
+font#wittyquote {
+    display: block;
+    margin-bottom: 4px;
+}
+
 .below_header {
 	background: none;
 	margin: 0;
@@ -1169,7 +1174,7 @@ input.game_answers {
 	float: left;
 	margin-top: 1em;
 	margin-left: 1em;
-	background-color: #BFE6FF
+	/* background-color: #BFE6FF */
 }
 
 #menu_container_poll {
@@ -1178,13 +1183,13 @@ input.game_answers {
 	float: left;
 	margin-top: 1em;
 	margin-left: 1em;
-	background-color: #BFE6FF
+	/* background-color: #BFE6FF */
 }
 
 #overall_result_container {
 	height: 50%;
 	width: 100%;
-	background-color: #BFE6FF
+	/* background-color: #BFE6FF */
 }
 
 #overall_result {
@@ -1221,7 +1226,7 @@ input.game_answers {
 #state_result_container {
 	height: 50%;
 	width: 100%;
-	background-color: #BFE6FF
+	/* background-color: #BFE6FF */
 }
 
 #state_result {
