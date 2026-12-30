@@ -48317,20 +48317,22 @@ if (gameWindowNode) {
 // Separate from the tooltips, this is just the hover tooltips when
 // checking the map. Taken from TTNW and rewritten for this mod.
 class ChartEnhancer {
+  static sheet = new CSSStyleSheet();
+  static stylesInjected = false;
+
   constructor() {
-    this.isProcessing = false;
+    this.lastTarget = null;
+    this.observer = null;
+    this.observeRoot = null;
     this.initializeStyles();
     this.initializeReplacements();
     this.init();
   }
 
   initializeStyles() {
-    if (document.getElementById('ce-tooltip-styles')) return;
+    if (ChartEnhancer.stylesInjected) return;
 
-    const style = document.createElement('style');
-    style.id = 'ce-tooltip-styles';
-
-    style.textContent = `
+    ChartEnhancer.sheet.replaceSync(`
       .ce-tooltip-container {
         position: relative;
         cursor: help;
@@ -48340,72 +48342,80 @@ class ChartEnhancer {
         border-bottom: 1px dotted blue;
       }
 
-	  .ce-tooltip {
-		visibility: hidden;
-		opacity: 0;
-		pointer-events: none;
-		transition: opacity 0.3s ease, visibility 0s 0.3s;
+      .ce-tooltip {
+        visibility: hidden;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease, visibility 0s 0.3s;
 
-		position: absolute;
-		top: 50%;
-		right: 100%;
-		transform: translateY(-50%);
-		margin-right: 10px;
-		z-index: 1;
+        position: absolute;
+        top: 50%;
+        right: 100%;
+        transform: translateY(-50%);
+        margin-right: 10px;
+        z-index: 10;
 
-		background-color: #333;
-		color: #fff;
-		font-family: Segoe UI, sans-serif !important;
-		padding: 10px;
-		border-radius: 6px;
-		box-sizing: border-box;
-
-		width: 200px;
-		text-align: center;
-
-		display: flex;
-		flex-direction: column;
-		align-items: center;
-		gap: 8px;
-	}
-
-      .ce-tooltip-container:hover .ce-tooltip {
-        /* Make visible on hover */
-        visibility: visible;
-        opacity: 1;
-
-        /* Hover-specific styles */
-        pointer-events: auto;
-        transition-delay: 0s;
         background-color: #201F1A;
-        background-image: url("https://file.garden/aNtAfG887DiA_7lO/Obamanation/XaihWSv.png");
+        background-image:
+          linear-gradient(rgba(20, 19, 16, 0.45), rgba(20, 19, 16, 0.45)),
+          url("https://file.garden/aNtAfG887DiA_7lO/Obamanation/XaihWSv.png");
         background-size: cover;
-        font-family: Segoe UI, sans-serif !important;
+        background-position: center;
+
+        color: #ffffff;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+        font-family: "Segoe UI", sans-serif !important;
         font-style: normal !important;
-        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        font-weight: normal;
+        font-size: 13px;
+        padding: 10px;
+        border-radius: 6px;
+        box-sizing: border-box;
+
+        width: 200px;
+        text-align: center;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
       }
 
-	  .ce-tooltip img {
-		display: block;
-		max-width: 85%;
-		height: auto;
-		margin: 0;
-	}
+      .ce-tooltip-container:hover .ce-tooltip {
+        visibility: visible;
+        opacity: 1;
+        pointer-events: auto;
+        transition-delay: 0s;
+      }
 
-    `;
-    document.head.appendChild(style);
+      .ce-tooltip img {
+        display: block;
+        max-width: 85%;
+        height: auto;
+        margin: 0;
+      }
+    `);
+
+    document.adoptedStyleSheets = [
+      ...document.adoptedStyleSheets,
+      ChartEnhancer.sheet
+    ];
+
+    ChartEnhancer.stylesInjected = true;
   }
 
   createTooltip(text, { img, title, name, desc }) {
-    const imgHtml = img ? `<img src="${img}" alt="${name || text}">` : '';
+    const imgHtml = img ? `<img data-src="${img}" alt="${name || text}" decoding="async">` : '';
     const titleHtml = title ? `${title}<br>` : '';
     const nameHtml = name ? `<b>${name}</b><br>` : '';
     const descHtml = desc ? `${desc}` : '';
 
     return `<span class="ce-tooltip-container">${text}<span class="ce-tooltip">` +
-           `${imgHtml}` +
-           `${titleHtml}${nameHtml}${descHtml}` +
-           `</span></span>`;
+      `${imgHtml}` +
+      `<div class="ce-text">${titleHtml}${nameHtml}${descHtml}</div>` +
+      `</span></span>`;
   }
 
   initializeReplacements() {
@@ -48633,54 +48643,125 @@ class ChartEnhancer {
         desc: "JESUS FUCKING CHRIST!"
       })]
     ]);
+
+    // pre-parse tooltip HTML into reusable <template> fragments
+    this.templates = new Map();
+    for (const [key, html] of this.replacements) {
+      const tpl = document.createElement('template');
+      tpl.innerHTML = html;
+      this.templates.set(key, tpl);
+    }
+
+    const escapedKeys = Array.from(this.replacements.keys())
+      .sort((a, b) => b.length - a.length)
+      .map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+
+    const pattern = `\\b(${escapedKeys.join('|')})\\b`;
+    this.testRegex = new RegExp(pattern);
+    this.matchRegex = new RegExp(pattern, 'g');
   }
 
-  processChart() {
-    if (this.isProcessing) return;
-
-    const element = document.getElementById("overall_result");
-    if (!element) return;
-
-    const content = element.innerHTML;
-
-    if (content.includes('class="ce-tooltip"')) {
-      return;
-    }
-
-    this.isProcessing = true;
-
-    let newContent = content;
-    let hasChanges = false;
-
-    for (const [searchText, replacement] of this.replacements) {
-      if (newContent.includes(searchText)) {
-        newContent = newContent.replace(new RegExp(searchText, 'g'), replacement);
-        hasChanges = true;
+  processChart(element) {
+    // collect matching text nodes before mutating DOM
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT, {
+      acceptNode: (node) => {
+        const parent = node.parentElement;
+        if (!parent || parent.closest('.ce-tooltip-container, script, style')) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return this.testRegex.test(node.nodeValue)
+          ? NodeFilter.FILTER_ACCEPT
+          : NodeFilter.FILTER_SKIP;
       }
-    }
+    });
 
-    if (hasChanges) {
-      element.innerHTML = newContent;
+    const matches = [];
+    let current;
+    while ((current = walker.nextNode())) {
+      matches.push(current);
     }
+    if (matches.length === 0) return;
 
-    setTimeout(() => {
-      this.isProcessing = false;
-    }, 100);
+    this.observer?.disconnect();
+    try {
+      for (const textNode of matches) {
+        const text = textNode.nodeValue;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+
+        this.matchRegex.lastIndex = 0;
+        let match;
+        while ((match = this.matchRegex.exec(text)) !== null) {
+          if (match.index > lastIndex) {
+            fragment.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+          }
+          fragment.appendChild(this.templates.get(match[1]).content.cloneNode(true));
+          lastIndex = this.matchRegex.lastIndex;
+        }
+
+        if (lastIndex < text.length) {
+          fragment.appendChild(document.createTextNode(text.slice(lastIndex)));
+        }
+
+        textNode.replaceWith(fragment);
+      }
+    } finally {
+      this.observe();
+    }
+  }
+
+  observe() {
+    if (this.observer && this.observeRoot) {
+      this.observer.observe(this.observeRoot, { childList: true, subtree: true });
+    }
   }
 
   init() {
-    const checkAndProcess = () => {
-      this.processChart();
-    };
+    this.observeRoot = document.getElementById("game_window") || document.body;
 
-    this.intervalId = setInterval(() => {
-      requestAnimationFrame(checkAndProcess);
-    }, 200);
+    this.onPointerEnter = (e) => {
+      const img = e.target.closest?.('.ce-tooltip-container')?.querySelector('img[data-src]');
+      if (img) {
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+      }
+    };
+    this.observeRoot.addEventListener('pointerenter', this.onPointerEnter, true);
+
+    this.observer = new MutationObserver((mutations) => {
+      const element = document.getElementById("overall_result");
+      if (!element) {
+        this.lastTarget = null;
+        return;
+      }
+
+      // skip unrelated mutations when #overall_result is already present
+      if (element === this.lastTarget) {
+        const touched = mutations.some(m => m.addedNodes.length > 0 && element.contains(m.target));
+        if (!touched) return;
+      } else {
+        this.lastTarget = element;
+      }
+
+      this.processChart(element);
+    });
+
+    // if #overall_result already exists
+    const existing = document.getElementById("overall_result");
+    if (existing) {
+      this.lastTarget = existing;
+      this.processChart(existing);
+    }
+
+    this.observe();
   }
 
   destroy() {
-    if (this.intervalId) {
-      clearInterval(this.intervalId);
+    this.observer?.disconnect();
+    this.observer = null;
+
+    if (this.observeRoot && this.onPointerEnter) {
+      this.observeRoot.removeEventListener('pointerenter', this.onPointerEnter, true);
     }
   }
 }
