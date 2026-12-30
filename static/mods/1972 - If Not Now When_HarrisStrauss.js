@@ -30504,64 +30504,53 @@ if (
     (ans === 2293 || ans === 2294 || ans === 2295 || ans === 2296) &&
     campaignTrail_temp.player_answers.includes(2047)
 ) {
+    const order = ["labor", "establishment", "left", "minorities", "reformers", "south"];
+    const normalizeKey = names =>
+        names.sort((a, b) => order.indexOf(a) - order.indexOf(b)).join("_");
 
     const v = window.campaignVars;
 
     const map = {
-        "labor_establishment": 11025,
-        "labor_left": 11225,
-        "labor_minorities": 11425,
+        // Two-faction combinations (with South)
         "labor_south": 11625,
-        "establishment_left": 11825,
-        "establishment_minorities": 12025,
         "establishment_south": 12225,
-        "left_minorities": 12425,
         "left_south": 12625,
         "minorities_south": 12825,
-        "labor_establishment_left": 13025,
-        "labor_establishment_minorities": 13225,
-        "labor_establishment_south": 13425,
-        "labor_left_minorities": 13625,
-        "labor_left_south": 13825,
-        "labor_minorities_south": 14025,
-        "establishment_left_minorities_labor": 15025,
-        "establishment_left_south_labor": 15225,
-        "establishment_minorities_south_labor": 15425,
-        "labor_left_minorities_south": 15625,
-        "labor_establishment_minorities_south": 15825,
-        "labor_establishment_left_minorities_south": 16025,
+        "reformers_south": 13825,
 
-        "reformers_south": 2025,
-        "establishment_reformers": 16225,
-        "labor_reformers": 16425,
-        "left_reformers": 16625,
-        "minorities_reformers": 16825,
-        "establishment_reformers_south": 17025,
+        // Three-faction combinations (with South)
+        "labor_establishment_south": 14425,
+        "labor_left_south": 14825,
+        "labor_minorities_south": 15025,
+        "establishment_left_south": 15425,
+        "establishment_minorities_south": 15625,
+        "left_minorities_south": 15825,
+        "establishment_reformers_south": 16625,
         "labor_reformers_south": 17225,
-        "left_reformers_south": 17425,
-        "minorities_reformers_south": 17625,
-        "labor_establishment_reformers": 17825,
-        "establishment_left_reformers": 18025,
-        "establishment_minorities_reformers": 18225,
-        "labor_left_reformers": 18425,
-        "labor_minorities_reformers": 18625,
-        "left_minorities_reformers": 18825,
-        "labor_establishment_reformers_south": 19025,
-        "establishment_left_reformers_south": 19225,
-        "establishment_minorities_reformers_south": 19425,
-        "labor_left_reformers_south": 19625,
-        "labor_minorities_reformers_south": 19825,
-        "left_minorities_reformers_south": 20025,
-        "establishment_labor_left_reformers": 20225,
-        "establishment_labor_minorities_reformers": 20425,
-        "establishment_left_minorities_reformers": 20625,
-        "labor_left_minorities_reformers": 20825,
-        "establishment_labor_left_reformers_south": 21025,
-        "establishment_labor_minorities_reformers_south": 21225,
-        "establishment_left_minorities_reformers_south": 21425,
-        "labor_left_minorities_reformers_south": 21625,
-        "establishment_labor_left_minorities_reformers": 21825,
-        "establishment_labor_left_minorities_reformers_south": 22025
+        "left_reformers_south": 17625,
+        "minorities_reformers_south": 17825,
+
+        // Four-faction combinations (with South)
+        "labor_establishment_left_south": 18225,
+        "labor_establishment_minorities_south": 18425,
+        "labor_left_minorities_south": 18625,
+        "establishment_left_minorities_south": 18825,
+        "labor_establishment_reformers_south": 19425,
+        "labor_left_reformers_south": 19825,
+        "labor_minorities_reformers_south": 20025,
+        "establishment_left_reformers_south": 20425,
+        "establishment_minorities_reformers_south": 20625,
+        "left_minorities_reformers_south": 20825,
+
+        // Five-faction combinations (with South)
+        "labor_establishment_left_minorities_south": 21025,
+        "labor_establishment_left_reformers_south": 21425,
+        "labor_establishment_minorities_reformers_south": 21625,
+        "labor_left_minorities_reformers_south": 21825,
+        "establishment_left_minorities_reformers_south": 22025,
+
+        // Six-faction combination
+        "labor_establishment_left_minorities_reformers_south": 22225
     };
 
     const factions = [
@@ -30582,106 +30571,23 @@ if (
             v.reformers
         )
     ) {
-
         factions.sort((a, b) => b.value - a.value);
 
-        // First faction among the five non-South factions
-        const first = factions[0];
+        const picked = [factions[0].name, "south"];
+        for (let i = 1; i < factions.length; i++) {
+            if (factions[i - 1].value - factions[i].value < 5) {
+                picked.push(factions[i].name);
+            } else {
+                break;
+            }
+        }
 
-        // First is 5+ ahead of second:
-        // South + first
-        if (first.value - factions[1].value >= 5) {
-
-            const key = [first.name, "south"]
-                .sort()
-                .join("_");
-
+        const key = normalizeKey(picked);
+        if (map[key]) {
             campaignTrail_temp.questions_json[
                 campaignTrail_temp.question_number + 1
             ] = tunnel(map[key]);
-
-            return;
         }
-
-        // First and second are within 5.
-        // If second is 5+ ahead of third:
-        // South + first + second
-        if (factions[1].value - factions[2].value >= 5) {
-
-            const key = [
-                first.name,
-                factions[1].name,
-                "south"
-            ]
-                .sort()
-                .join("_");
-
-            campaignTrail_temp.questions_json[
-                campaignTrail_temp.question_number + 1
-            ] = tunnel(map[key]);
-
-            return;
-        }
-
-        // First, second, and third are within 5.
-        // If third is 5+ ahead of fourth:
-        // South + first + second + third
-        if (factions[2].value - factions[3].value >= 5) {
-
-            const key = [
-                first.name,
-                factions[1].name,
-                factions[2].name,
-                "south"
-            ]
-                .sort()
-                .join("_");
-
-            campaignTrail_temp.questions_json[
-                campaignTrail_temp.question_number + 1
-            ] = tunnel(map[key]);
-
-            return;
-        }
-
-        // First four are within 5.
-        // If fourth is 5+ ahead of fifth:
-        // South + first + second + third + fourth
-        if (factions[3].value - factions[4].value >= 5) {
-
-            const key = [
-                first.name,
-                factions[1].name,
-                factions[2].name,
-                factions[3].name,
-                "south"
-            ]
-                .sort()
-                .join("_");
-
-            campaignTrail_temp.questions_json[
-                campaignTrail_temp.question_number + 1
-            ] = tunnel(map[key]);
-
-            return;
-        }
-
-        // All five non-South factions are within 5.
-        // South + all five = six-way compromise
-        const key = [
-            first.name,
-            factions[1].name,
-            factions[2].name,
-            factions[3].name,
-            factions[4].name,
-            "south"
-        ]
-            .sort()
-            .join("_");
-
-        campaignTrail_temp.questions_json[
-            campaignTrail_temp.question_number + 1
-        ] = tunnel(map[key]);
 
         return;
     }
@@ -30853,479 +30759,132 @@ const map = {
    FIRST CONVENTION QUESTION CLUSTERS
 ========================= */
 
-// TWO CLUSTER
-if (ans === 21097) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-}
-if (ans === 21098) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-}
-if (ans === 21297) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-}
-if (ans === 21298) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-}
-if (ans === 21497) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-}
-if (ans === 21498) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-}
-if (ans === 21697) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-}
-if (ans === 21698) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-}
-if (ans === 21897) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-}
-if (ans === 21898) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-}
-if (ans === 22097) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-}
-if (ans === 22098) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-}
-if (ans === 22297) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-}
-if (ans === 22298) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-}
-if (ans === 22497) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-}
-if (ans === 22498) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-}
-if (ans === 22697) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-}
-if (ans === 22698) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-}
-if (ans === 22897) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-}
-if (ans === 22898) {
-    campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-}
-// THREE CLUSTER
+// TWO CLUSTER (reformers: 13025–13825)
+const twoWayClusterRoutes = {
+    23097: 15426, 23098: 16026, // 13025: est, ref
+    23297: 15226, 23298: 16026, // 13225: labor, ref
+    23497: 15026, 23498: 16026, // 13425: left, ref
+    23697: 15826, 23698: 16026, // 13625: min, ref
+    23897: 16026, 23898: 15626  // 13825: ref, south
+};
 
-if (ans === 23097) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23098) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23099) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
+if (twoWayClusterRoutes[ans]) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(twoWayClusterRoutes[ans]);
 }
 
-// 13225
-if (ans === 23297) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23298) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23299) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
+// THREE & FOUR CLUSTER (14025–20825, with Kennedy fallback if unity < -12)
+const threeFourWayClusterRoutes = {
+    // 14025: labor, est, left
+    24097: 15226, 24098: 15426, 24099: 15026,
+    // 14225: labor, est, min
+    24297: 15226, 24298: 15426, 24299: 15826,
+    // 14425: labor, est, south
+    24497: 15226, 24498: 15426, 24499: 15626,
+    // 14625: labor, left, min
+    24697: 15226, 24698: 15026, 24699: 15826,
+    // 14825: labor, left, south
+    24897: 15226, 24898: 15026, 24899: 15626,
+    // 15025: labor, min, south
+    25097: 15226, 25098: 15826, 25099: 15626,
+    // 15225: est, left, min
+    25297: 15426, 25298: 15026, 25299: 15826,
+    // 15425: est, left, south
+    25497: 15426, 25498: 15026, 25499: 15626,
+    // 15625: est, min, south
+    25697: 15426, 25698: 15826, 25699: 15626,
+    // 15825: left, min, south
+    25897: 15026, 25898: 15826, 25899: 15626,
+    // 16025: est, labor, ref
+    26097: 15426, 26098: 15226, 26099: 16026,
+    // 16225: est, left, ref
+    26297: 15426, 26298: 15026, 26299: 16026,
+    // 16425: est, min, ref
+    26497: 15426, 26498: 15826, 26499: 16026,
+    // 16625: est, ref, south
+    26697: 15426, 26698: 16026, 26699: 15626,
+    // 16825: labor, left, ref
+    26897: 15226, 26898: 15026, 26899: 16026,
+    // 17025: labor, min, ref
+    27097: 15226, 27098: 15826, 27099: 16026,
+    // 17225: labor, ref, south
+    27297: 15226, 27298: 16026, 27299: 15626,
+    // 17425: left, min, ref
+    27497: 15026, 27498: 15826, 27499: 16026,
+    // 17625: left, ref, south
+    27697: 15026, 27698: 16026, 27699: 15626,
+    // 17825: min, ref, south
+    27897: 15826, 27898: 16026, 27899: 15626,
+
+    // 18025: labor, est, left, min
+    28097: 15226, 28098: 15426, 28099: 15026, 28100: 15826,
+    // 18225: labor, est, left, south
+    28297: 15226, 28298: 15426, 28299: 15026, 28300: 15626,
+    // 18425: labor, est, min, south
+    28497: 15226, 28498: 15426, 28499: 15826, 28500: 15626,
+    // 18625: labor, left, min, south
+    28697: 15226, 28698: 15026, 28699: 15826, 28700: 15626,
+    // 18825: est, left, min, south
+    28897: 15426, 28898: 15026, 28899: 15826, 28900: 15626,
+    // 19025: labor, est, left, ref
+    29097: 15226, 29098: 15426, 29099: 15026, 29100: 16026,
+    // 19225: labor, est, min, ref
+    29297: 15226, 29298: 15426, 29299: 15826, 29300: 16026,
+    // 19425: labor, est, ref, south
+    29497: 15226, 29498: 15426, 29499: 16026, 29500: 15626,
+    // 19625: labor, left, min, ref
+    29697: 15226, 29698: 15026, 29699: 15826, 29700: 16026,
+    // 19825: labor, left, ref, south
+    29897: 15226, 29898: 15026, 29899: 16026, 29900: 15626,
+    // 20025: labor, min, ref, south
+    30097: 15226, 30098: 15826, 30099: 16026, 30100: 15626,
+    // 20225: est, left, min, ref
+    30297: 15426, 30298: 15026, 30299: 15826, 30300: 16026,
+    // 20425: est, left, ref, south
+    30497: 15426, 30498: 15026, 30499: 16026, 30500: 15626,
+    // 20625: est, min, ref, south
+    30697: 15426, 30698: 15826, 30699: 16026, 30700: 15626,
+    // 20825: left, min, ref, south
+    30897: 15026, 30898: 15826, 30899: 16026, 30900: 15626
+};
+
+if (threeFourWayClusterRoutes[ans]) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(
+        window.campaignVars.partyUnity >= -12
+            ? threeFourWayClusterRoutes[ans]
+            : 16226
+    );
 }
 
-// 13425
-if (ans === 23497) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23498) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23499) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
+// FIVE & SIX CLUSTER (21025–22225, with Kennedy fallback if unity < -15)
+const fiveSixWayClusterRoutes = {
+    // 21025: labor, est, left, min, south
+    31097: 15226, 31098: 15426, 31099: 15026, 31100: 15826, 31197: 15626,
+    // 21225: labor, est, left, min, ref
+    31297: 15226, 31298: 15426, 31299: 15026, 31300: 15826, 31397: 16026,
+    // 21425: labor, est, left, ref, south
+    31497: 15226, 31498: 15426, 31499: 15026, 31500: 16026, 31597: 15626,
+    // 21625: labor, est, min, ref, south
+    31697: 15226, 31698: 15426, 31699: 15826, 31700: 16026, 31797: 15626,
+    // 21825: labor, left, min, ref, south
+    31897: 15226, 31898: 15026, 31899: 15826, 31900: 16026, 31997: 15626,
+    // 22025: est, left, min, ref, south
+    32097: 15426, 32098: 15026, 32099: 15826, 32100: 16026, 32197: 15626,
+    // 22225: labor, est, left, min, ref, south
+    32297: 15226, 32298: 15426, 32299: 15026, 32300: 15826, 32397: 16026, 32398: 15626
+};
 
-// 13625
-if (ans === 23697) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23698) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23699) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-
-// 13825
-if (ans === 23897) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23898) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 23899) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-
-// 14025
-if (ans === 24097) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24098) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24099) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-
-// 14225
-if (ans === 24297) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24298) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24299) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-
-// 14425
-if (ans === 24497) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24498) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24499) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-
-// 14625
-if (ans === 24697) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24698) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24699) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-
-// 14825
-if (ans === 24897) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24898) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 24899) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-// FOUR CLUSTER
-// 15025
-if (ans === 25097) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25098) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25099) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25100) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-// 15225
-if (ans === 25297) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25298) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25299) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25300) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-// 15425
-if (ans === 25497) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25498) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25499) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25500) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-// 15625
-if (ans === 25697) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25698) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25699) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25700) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-// 15825
-if (ans === 25897) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25898) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25899) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 25900) {
-    if (window.campaignVars.partyUnity >= -12) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-// FIVE CLUSTER
-// 16025
-if (ans === 26097) {
-    if (window.campaignVars.partyUnity >= -15) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15026);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 26098) {
-    if (window.campaignVars.partyUnity >= -15) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15226);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 26099) {
-    if (window.campaignVars.partyUnity >= -15) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15426);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 26100) {
-    if (window.campaignVars.partyUnity >= -15) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15826);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
-}
-if (ans === 26101) {
-    if (window.campaignVars.partyUnity >= -15) {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(15626);
-    } else {
-        campaignTrail_temp.questions_json[campaignTrail_temp.question_number + 1] = tunnel(16226);
-    }
+if (fiveSixWayClusterRoutes[ans]) {
+    campaignTrail_temp.questions_json[
+        campaignTrail_temp.question_number + 1
+    ] = tunnel(
+        window.campaignVars.partyUnity >= -15
+            ? fiveSixWayClusterRoutes[ans]
+            : 16226
+    );
 }
 
 /* =========================
@@ -32974,7 +32533,9 @@ if (
     ] = tunnel(12628);
 }
 else if (
-    (ans === 22105 || ans === 22106 || ans === 22107 || ans === 22108 || ans === 22305 || ans === 22306 || ans === 22307 || ans === 22508 || ans === 22505 || ans === 22506 || ans === 22507 || ans === 22508)
+    (ans === 22105 || ans === 22106 || ans === 22107 || ans === 22108 ||
+     ans === 22305 || ans === 22306 || ans === 22307 || ans === 22308 ||
+     ans === 22505 || ans === 22506 || ans === 22507 || ans === 22508)
 ) {
     campaignTrail_temp.questions_json[
         campaignTrail_temp.question_number + 1
@@ -34807,6 +34368,16 @@ if (
   ans === 23359 ||
   ans === 23360 ||
 
+  ans === 22957 ||
+  ans === 22958 ||
+  ans === 22959 ||
+  ans === 22960 ||
+
+  ans === 23957 ||
+  ans === 23958 ||
+  ans === 23959 ||
+  ans === 23960 ||
+
   ans === 24557 ||
   ans === 24558 ||
   ans === 24559 ||
@@ -34882,6 +34453,7 @@ window.ctsAchievement = function(name) {
 const endingAnswers = [
     21357, 21358, 21359, 21360,
     22157, 22158, 22159, 22160,
+    22957, 22958, 22959, 22960,
     23157, 23158, 23159, 23160,
     23357, 23358, 23359, 23360,
     23957, 23958, 23959, 23960,
