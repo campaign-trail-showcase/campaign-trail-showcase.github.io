@@ -35,7 +35,7 @@ campaignTrail_temp.credits = "DrAkira";
 setInterval(() => {
     const electionSelect = document.getElementById("election_id");
     if (electionSelect) {
-        if (electionSelect.value === "762") {
+        if (electionSelect.value === "20") {
             campaignTrail_temp.code2_id = "762Namek";
         }
     }
