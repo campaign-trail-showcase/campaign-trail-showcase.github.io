@@ -11787,8 +11787,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 20,
         "scope": "yuuki",
         "trigger": "AYQ12",
-        "gate": "YQ12-[13",
-        "author": "] Shiohama Hidaka",
+        "gate": "YQ12-[13]",
+        "author": "Shiohama Hidaka",
         "handle": "@hidaka_asougi",
         "text": "Candidate Oshima of the Culinary Research Club did not take kindly to our courtyard interview today #Takafuji2010",
         "avatar": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Hidaka.webp",
@@ -12565,8 +12565,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 47,
         "scope": "yuuki",
         "trigger": "AYQ31A",
-        "gate": "YQ31A-[12",
-        "author": "] Asougi Campus Desk",
+        "gate": "YQ31A-[12]",
+        "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Leaked records show GA lieutenants offering stipends and extra club funds to poach Oojima volunteers #Takafuji2010",
         "avatar": "",
@@ -12610,8 +12610,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 49,
         "scope": "yuuki",
         "trigger": "AYQ32",
-        "gate": "YQ32-[12",
-        "author": "and Route != E] kazu",
+        "gate": "YQ32-[12] and Route != E",
+        "author": "kazu",
         "handle": "@kazu_3b",
         "text": "oojima's people got our guy kicked off the metro plaza today. cool",
         "avatar": "",
@@ -17168,13 +17168,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (!snap) return post.text;
 
         if (!snap.isFinal) {
-            return "Preliminary #Takafuji2010 model: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% over " + snap.secondName +
+            return "Early #Takafuji2010 tracking: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% over " + snap.secondName +
                 " (" + snap.firstPct.toFixed(1) + "%–" + snap.secondPct.toFixed(1) + "%)";
         }
 
-        return "Final Runoff model: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% (" +
-            snap.firstPct.toFixed(1)    + "% to " + snap.secondName + "'s " + snap.secondPct.toFixed(1) + "%) with MoE ±2.8%, " +
-            snap.closestName            + " turnout crucial #Takafuji2010";
+        return "Final Runoff projection: " + snap.firstName + " +" + snap.margin.toFixed(1) + "% (" +
+            snap.firstPct.toFixed(1) + "% to " + snap.secondName + "'s " + snap.secondPct.toFixed(1) + "%, MoE ±2.8%). " +
+            snap.closestName + " turnout decisive #Takafuji2010";
     }
 
     function getDynamicReplyText(reply, meta) {
@@ -17184,21 +17184,21 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const h = String(reply.handle || "").toLowerCase();
 
         if (!snap.isFinal) {
-            if (h === "@shohei_track" && /\+\d/.test(reply.text)) {
-                if (snap.firstName === "Satsuki") return "+" + snap.margin.toFixed(1) + "% already? wrap it up";
-                return snap.firstName + " up +" + snap.margin.toFixed(1) + "%? wait till real ballots drop, Satsuki still takes it";
+            if (h === "@shohei_track") {
+                if (snap.firstName === "Satsuki") return "+" + snap.margin.toFixed(1) + "% already? pack it up, treasury wins again";
+                return snap.firstName + " up +" + snap.margin.toFixed(1) + "%? wait till real ballots drop, treasury still takes it";
             }
 
             if (h === "@asahara_256") {
-                if (snap.margin <= 6)   return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is within baseline variance";
-                if (snap.margin <= 12)  return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a measurable margin, though early Primary figures remain volatile";
-                                        return "Minor tickets and undecideds stand at " + snap.restPct.toFixed(1) + "%, concentrated in 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a wide early lead, subject to turnout variance";
+                if (snap.margin <= 6)   return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is within margin of error";
+                if (snap.margin <= 12)  return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a measurable margin, though early figures remain volatile";
+                                        return snap.restPct.toFixed(1) + "% minor tickets and undecideds, mostly 1st-Years and AHW. +" + snap.margin.toFixed(1) + "% is a wide early lead, subject to turnout variance";
             }
         } else {
-            if (h === "@asahara_256" && /^Correct\./i.test(reply.text) && snap.margin > 2.8) return "Models still assume normal turnout. Please vote";
+            if (h === "@asahara_256" && snap.margin > 2.8) return "Models still assume normal turnout. Please vote";
 
             if (h === "@shota_2a") {
-                if (snap.margin <= 2.8) return "+" + snap.margin.toFixed(1) + "% with a 2.8 margin is just \"we have no idea\"";
+                if (snap.margin <= 2.8) return "+" + snap.margin.toFixed(1) + "% with a 2.8 margin is basically a coin flip";
                 if (snap.margin <= 8)   return "+" + snap.margin.toFixed(1) + "%? watch " + snap.firstName + " still sweat it out tomorrow";
 
                 return "+" + snap.margin.toFixed(1) + "%? yeah nobody's sweating tomorrow's count";
@@ -17208,22 +17208,29 @@ table.takafuji-styled-table .takafuji-table-swatch {
         return reply.text;
     }
 
+    function getDokkeiModelKind(post) {
+        if (!post || String(post.handle || "").toLowerCase() !== "@dokkei256") return null;
+        const txt = post.text || "";
+
+        if (/^(?:Early|Preliminary)\s+#Takafuji2010\s+(?:tracking|model):/i.test(txt))  return "early";
+        if (/^Final\s+Runoff\s+(?:projection|model):/i.test(txt))                       return "final";
+
+        return null;
+    }
+
     function syncTweetSeen() {
         const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
         const curSlot   = getCurrentTweetSlot();
 
         for (let i = 0; i < allPosts.length; i++) {
-            const p = allPosts[i];
+            const p         = allPosts[i];
+            const modelKind = getDokkeiModelKind(p);
 
             if (!takafujiTweetSeen[p.id] && isTweetUnlocked(p)) {
-                let modelSnap = null;
-
-                if (String(p.handle || "").toLowerCase() === "@dokkei256") {
-                    if      (/^Preliminary #Takafuji2010 model:/i.test(p.text || ""))   modelSnap = computeDokkeiModelSnapshot(false);
-                    else if (/^Final Runoff model:/i.test(p.text || ""))                modelSnap = computeDokkeiModelSnapshot(true);
-                }
-
+                const modelSnap = modelKind ? computeDokkeiModelSnapshot(modelKind === "final") : null;
                 takafujiTweetSeen[p.id] = {firstSlot: curSlot, seq: ++takafujiTweetSeq, modelSnap: modelSnap};
+            } else if (takafujiTweetSeen[p.id] && modelKind && !takafujiTweetSeen[p.id].modelSnap) {
+                takafujiTweetSeen[p.id].modelSnap = computeDokkeiModelSnapshot(modelKind === "final");
             }
         }
     }
@@ -18442,7 +18449,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const mainArea  = document.getElementById("main_content_area");
         const mapCont   = document.getElementById("map_container");
 
-        if (!finalBtn || !mainArea || !mapCont) return;
+        if (!finalBtn || !mainArea || !mapCont)                 return;
+        if (document.getElementById("resume_questions_button")) return;
 
         mainArea.classList.add("takafuji-election-night");
         closeTweetWindow();
@@ -19106,6 +19114,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     window.handleFinalResults(500);
                     if (typeof window.m === "function") window.m();
                 } else {
+                    if (typeof window.takafujiFinalizePrimary === "function") window.takafujiFinalizePrimary();
+
                     ct.question_number++;
                     if (typeof window.nextQuestion === "function") window.nextQuestion();
 
@@ -20835,8 +20845,8 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
             if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "Poll" && val > -50 && !takafujiState.nuked[1002]) {
             const staffClamped  = Math.max(-10, Math.min(10, Number(takafujiState.Staff) || 0));
-            const staffMult     = val > 0 ? (1 + staffClamped * 0.03) : (1 - staffClamped * 0.02);
-            const delta         = val * (val > 0 ? 0.008 : 0.050) * staffMult;
+            const staffMult     = val > 0 ? (1 + staffClamped * 0.02) : (1 - staffClamped * 0.02);
+            const delta         = val * (val > 0 ? 0.0065 : 0.050) * staffMult;
 
             globals.push({cand: 1002, mult: +(delta / SATSUKI_BASE_MULT[1002]).toFixed(4)});
         } else if (v === "MoheijiPoll" && val > -50 && !takafujiState.nuked[1003]) {
@@ -21126,13 +21136,21 @@ function resolveOutcome(choice) {
     for (const o of outs) {
         const c = (o.cond || "").trim();
 
-        if (!c)                                                                                     return o;
-        if (c === "[Poise >= 2]"            && takafujiState.Poise  >= 2)                           return o;
-        if (c === "[Poise < 2]"             && takafujiState.Poise  <  2)                           return o;
-        if (c === "[Poise >= 4]"            && takafujiState.Poise  >= 4)                           return o;
-        if (c === "[Poise < 4]"             && takafujiState.Poise  <  4)                           return o;
-        if (c === "[Poise >= 6, else 50%]"  && (takafujiState.Poise >= 6 || Math.random() < 0.5))   return o;
-        if (c === "[Fail]")                                                                         return o;
+        if (!c)                                                     return o;
+        if (c === "[Poise >= 2]"    && takafujiState.Poise  >= 2)   return o;
+        if (c === "[Poise < 2]"     && takafujiState.Poise  <  2)   return o;
+        if (c === "[Poise >= 4]"    && takafujiState.Poise  >= 4)   return o;
+        if (c === "[Poise < 4]"     && takafujiState.Poise  <  4)   return o;
+
+        if (c === "[Poise >= 6, else 50%]") {
+            const gap   = Math.max(0, 6 - (Number(takafujiState.Poise) || 0));
+            const prob  = gap <= 0 ? 100 : Math.max(25, 100 - gap * 15);
+
+            if (Math.random() * 100 < prob) return o;
+            continue;
+        }
+
+        if (c === "[Fail]") return o;
     }
 
     return outs[outs.length - 1];
