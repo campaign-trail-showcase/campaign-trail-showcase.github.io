@@ -13207,53 +13207,49 @@ const mainEndings = [
     <div class="letter-title">only time makes it human</div>
   </div>
 
-  <p>The television screen had gone to dead gray snow about twenty minutes ago. Charlie Brown lay curled sideways on the sunken cushions of the couch, shoes still on, his hands buried deep inside his jacket pockets and his knees drawn up toward his ribs. Outside, the rain kept hammering against the bay window in violent, rattling bursts. The numbers were still going around in his head… the margins, all the lost votes in the cafeteria, and surely all the looks of pity in the gym when the final tally went up. He was glad he didn’t see it. But it wasn’t just that he’d lost, it was this feeling that the whole thing had been some cosmic joke, and he had been stupid enough to set the punchline up himself.</p>
+  <p>It had been maybe twenty minutes since the television screen had turned into nothing but gray snow, completely dead. Charlie Brown lay curled on his side on the sunken cushions of his couch, sneakers still on, with his hands buried in his jacket pockets and his knees drawn up against his ribs. Outside, the rain kept hammering the window in violent bursts that rattled the glass. He was starting to get worried. The numbers were still going around in his head… the margin, the whole vote count in the cafeteria, and surely, all the looks of pity in the gym when the final tally came in. He was glad he hadn’t seen it; he could already imagine the result. He was a loser, he had always been. But what bothered him wasn’t just that he’d lost, to be fair; it was the feeling that he had been so naive, so stupid, that this time he had planned his own defeat.</p>
   
-  <p>He hated it. He hated the school, he hated the election, but most of all he hated the fact that somehow, the world was always going to find a way to put him flat on his back again. Every damn time.</p>
-  
-  <p>A moment later, the front door unlocked with a click, followed by the wet thud of boots being kicked off in the entryway. A fairly cold draft swept into the living room, and with it carrying the smell of rain. Roy was there.</p>
+  <p>He hated all of it. He hated the school, he hated the election, and, above all, he hated the fact that, somehow, the world was always going to find a way to knock him flat on his back again. Every fucking time. This one was no different. A moment later, the front door to the living room unlocked with a click, and Charlie heard the sound of some kind of footwear (boots?) being left in the entryway. A cold draft swept into the room, carrying with it the smell of rain. Petrichor, he remembered, was a good smell. And there was Roy.</p>
 
-  <p><span class="dialogue">“Man,”</span> he muttered as he shuffled into the dim room, rubbing his palms together. <span class="dialogue">“It’s like forty degrees out there, and your porch light isn’t even on. What the hell? I nearly broke my neck on a skateboard.”</span></p>
+  <p>He had on a plaid flannel shirt in shades of moss green and wine red, faded from too many washes and far too big for him. Only someone like Roy would wear that piece of junk. Over it, he wore a brown corduroy jacket, worn through at the elbows, which, despite looking like a thrift-store find, suited him quite well. The hems of his pants were dark with water, as was his gray beanie, now far more soaked, and which barely held back the hair falling over his eyes. Without the boots, he was left in his wool socks, one apparently different from the other.</p>
 
-  <p>Charlie didn’t turn around, however. He just kept staring at the static flickering across his cathode-ray tube TV.</p>
+  <p><span class="dialogue">“Man,”</span> he muttered, shuffling into the dark room and rubbing his hands together. <span class="dialogue">“It’s like forty degrees out there, and it’s coming down like the end of the world. And your porch light isn’t even on. What the hell? I nearly broke my neck on your skateboard…”</span></p>
 
-  <p><span class="dialogue">“Go home, Roy,”</span> he said quietly. His throat felt like sandpaper. <span class="dialogue">“Party’s over, we got killed.”</span></p>
+  <p>Charlie, however, didn’t turn around, and kept staring at the static flickering across the screen of his tube TV. <span class="dialogue">“Go home, Roy,”</span> he said very quietly. <span class="dialogue">“Party’s over, we got slaughtered. I don’t even want to see my face in the mirror anymore.”</span></p>
 
   <div class="fold-line"></div>
 
-  <p>Roy didn’t leave, however. He gave a low, irritated huff instead, walked around the coffee table, and dropped onto the sofa beside Charlie, making the old springs groan. He hated seeing the place like this, with the whole living room feeling so… dead, for the lack of a better word. This house, this whole place had seen better days. More than that, he hated the sour gloom coming off Charlie, because he knew that particular look by now.</p>
+  <p>Roy, however, didn’t leave. Instead, he let out a very low huff, walked around the coffee table, and dropped onto the couch beside Charlie, sending all its dust up into the air. (great.) He hated seeing the place like this, the whole living room feeling so… dead, for lack of a better word. That house, that whole place, to be honest, had seen better days. More than that, he didn’t like seeing the gloom coming off Charlie, especially that droopy sad-sack face he got whenever he was down. He really looked a lot like, say, condensed milk pastry when he was like this.</p>
 
-  <p><span class="dialogue">“Oh, shut up, Chuck,”</span> Roy said, slumping back into the cushions and staring at the ceiling. <span class="dialogue">“Seriously. You gotta stop doing that thing, acting like you personally invented suffering and all.”</span></p>
+  <p><span class="dialogue">“Oh, shut up, Chuck,”</span> Roy said, sinking into the cushions and staring at the ceiling. <span class="dialogue">“Seriously, man. You gotta stop acting like you invented suffering. There are people in the world today who’ve got it ten times worse than you.”</span></p>
 
-  <p><span class="dialogue">“I ran a joke campaign,”</span> Charlie said, his jaw tightening. <span class="dialogue">“And look what it did to me. Linus is president, everybody laughed. It was all completely pointless.”</span> He swallowed, staring at the television. <span class="dialogue">“None of it meant anything.”</span></p>
+  <p><span class="dialogue">“I ran a campaign everybody saw as a joke,”</span> Charlie said, his jaw tightening. <span class="dialogue">“And look where it got me. Linus is president, which is no news to anyone, and everybody laughed at me. It was all so useless.”</span> He swallowed, staring at the television. <span class="dialogue">“<em>I</em> was useless, none of it meant a damn thing.”</span></p>
 
-  <p><span class="dialogue">“It meant something to me,”</span> Roy said. He said it almost casually, sure, but there was something underneath it that made Charlie finally look over. Roy wasn’t really smiling, as if he had just said more than he meant to and was trying to decide whether he regretted it.</p>
+  <p><span class="dialogue">“Well… it meant something to me,”</span> Roy said. He said it almost offhandedly, sure, but it was enough to make Charlie finally look at him. Roy wasn’t exactly smiling, to be honest. In a way, he had said far more than he should have. Yeah, he really needed to learn to keep his mouth shut more often.</p>
 
   <div class="section-break">· · ·</div>
   
-  <p><span class="dialogue">“You remember when my family moved here?”</span> Roy asked, still looking up at the ceiling. <span class="dialogue">“My folks were fighting all the time. Like, every night. They’d be screaming at each other until three in the morning, breaking dishes, throwing stuff at the walls, all that shit. My dad slept on the porch half the week. And my mom kept threatening to put us in her car and drive straight into Lake Superior.”</span></p>
+  <p><span class="dialogue">“Remember when my family moved here?”</span> Roy asked, still looking at the ceiling. <span class="dialogue">“My folks were fighting all the time. Like, seriously, every night. They’d be screaming at each other till three in the morning, breaking plates, throwing stuff at the walls, all that shit. My dad slept on the porch half the week, and my mom kept threatening to put us in the car and drive straight into Lake Superior.”</span></p>
 
-  <p>He paused for a moment, rubbing his hands together even though they had stopped shaking.</p>
+  <p>Roy gave a slight laugh. He paused for a moment but kept rubbing his hands together, even though they had already stopped shaking.</p>
   
-  <p><span class="dialogue">“I used to sit behind the bleachers after school for hours because I didn’t want to go home yet,”</span> he said. <span class="dialogue">“I figured everybody around here was either fake, crazy, or just waiting for the right moment to screw you over. Then I met you.”</span></p>
+  <p><span class="dialogue">“And I used to sit behind the bleachers after school, for hours, I dunno, because I didn’t wanna go home yet,”</span> he said. <span class="dialogue">“I wasn’t happy there. To this day I avoid being there, I really don’t like it. And around here, I figured nobody was gonna like me, or put up with me, or else they’d ditch me after a while. Then I met you.”</span></p>
 
-  <p>Roy finally turned his head, looking at Charlie in the gray light of the television.</p>
+  <p>Eventually, Roy finally turned his head and looked at Charlie in the light of the television. <span class="dialogue">“You didn’t want anything from me, really,”</span> he went on. <span class="dialogue">“You… y-you didn’t care if I was a loser or if my grades were crap. And you didn’t try to tell me everything was fine, or that I was wrong, o-or anything like that. I remember… I remember when you gave me half your sandwich and let me sit there.”</span> A small smile tugged at his mouth. <span class="dialogue">“And that’s when we became friends. Things got a little better after that, Charlie. So, yeah, the election sucked, I know, but it doesn’t get to erase all that.”</span></p>
 
-  <p><span class="dialogue">“You didn’t really want anything from me,”</span> he continued. <span class="dialogue">“You… you didn’t care that I was a loser or that my grades were crap. You didn’t try to tell me everything was gonna be okay, either. I remember… I remember when you gave me half your sandwich and let me sit there.”</span> A small smile tugged at his mouth. <span class="dialogue">“Things got a little better after that, Chuck. So, yeah, the election sucked, but it doesn’t get to erase all that.”</span></p>
-
-  <p>Charlie stared at him. The knot in his chest, tight and burning with weeks of cynicism and humiliation, seemed to loosen just a little. He opened his mouth to say something. An apology, maybe, an excuse, perhaps, maybe probably some miserable joke, but nothing came out.</p>
+  <p>Charlie kept looking at him. A knot formed in his chest, but after a few seconds it seemed to loosen just a little. He opened his mouth to say something. An apology, maybe? An excuse, who knows, maybe probably some really depressing joke, but nothing came out.</p>
 
   <div class="fold-line"></div>
   
-  <p>Before Charlie could figure out what to do with himself, though, Roy shifted a little closer. He leaned over, tilted his head, and gently bumped his nose against Charlie’s cold, damp one. Charlie flinched, more from surprise than anything else, but Roy didn’t pull away. He stayed there for a moment in the dark, and let his forehead resting lightly against Charlie’s.</p>
+  <p>Before Charlie could figure out what exactly to say, though, Roy shifted a little closer. He leaned in, tilted his head slightly, and gently touched his nose to Charlie’s. Oh. It was very cold, and a little damp too. Charlie flinched, more from surprise than anything else, but Roy didn’t pull away either. He stayed there for a moment in the dark and let his forehead rest lightly against Charlie’s. <em>Oh.</em></p>
+
+  <p><span class="dialogue">“It’s what they say. The sooner kids talk, the sooner they talk back,”</span> Roy murmured, with a faint smile in his voice. <span class="dialogue">“So I hope you never say a word.”</span></p>
+
+  <p>A sigh escaped through Charlie’s nose. When he looked into Roy’s tired, half-lidded eyes, the corner of his mouth twitched upward. <span class="dialogue">“You’re full of shit, Roy,”</span> he remarked.</p>
+
+  <p><span class="dialogue">“Yeah,”</span> Roy said with a little smile, settling into the couch and picking up the remote. <span class="dialogue">“I know. Now go to sleep, man. It’s getting late.”</span></p>
   
-  <p><span class="dialogue">“It’s what they say. The sooner kids talk, the sooner they talk back,”</span> Roy murmured, a faint smile in his voice. <span class="dialogue">“So I hope you never say a word.”</span></p>
-  
-  <p>A quiet breath escaped Charlie’s nose. He looked into Roy’s tired, half-lidded eyes. The corner of Charlie’s mouth twitched upward. <span class="dialogue">“You’re an idiot, Roy,”</span> he muttered.</p>
-  
-  <p><span class="dialogue">“Yeah,”</span> Roy said with a small smile, settling back into the couch and reaching for the remote. <span class="dialogue">“I know. Now go to sleep, dude. It’s getting late.”</span></p>
-  
-  <p>He clicked the television off. The static disappeared, leaving the living room in a soft-ish darkness with only the rain against the window and the faint creak of the old couch beneath them. For the first time all night, Charlie closed his eyes and let himself breathe.</p>
+  <p>He turned off the television, and with that the static vanished, leaving the room in a soft sort of darkness, where the only thing they could hear was the rain against the window. For the first time that night, Charlie closed his eyes and let himself breathe.</p>
 
 </div>`,
     song: {
@@ -14284,7 +14280,7 @@ const mainEndings = [
   {
     id: "rage",
     condition: (ev) => charlieWin && anti_establishment >= 5 && support_burnouts >= 3,
-    image: "https://i.pinimg.com/1200x/f8/05/c7/f805c76d3c7a89a986a9137fbc598976.jpg",
+    image: "https://f.i.uol.com.br/fotografia/2021/09/22/1632322930614b45725c43a_1632322930_3x2_lg.jpg",
     title: "finally enough love",
     html: `<style>
   @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap');
@@ -14407,33 +14403,29 @@ const mainEndings = [
     <div class="letter-title">finally enough love</div>
   </div>
 
-  <p>The fire alarm had been screaming its pulse for about twenty minutes now, but nobody was calling the engines. Pig-Pen dragged the soles of his unlaced work boots through two inches of pulverized drywall and torn social studies syllabi. Across the ceiling of the second-floor hallway, the emergency strobe lights pulsed in violent white spasms, cutting through clouds of airborne plaster, ozone, and also sweet clove smoke. And a the end of the corridor, those long-despised clear backpacks were burning inside a steel recycling bin, with their toxic, chemical stink drifting in thick black curls toward the tiles. Around him, a very kind group of students were tossing desks into barricades, laughing like hyenas in the flickering strobes.</p>
+  <p>The fire alaarm just screamed and screamed and screamed. It had been going like that for about twenty, maybe twenty-five minutes, he wasn’t all that sure. The only thing he knew was that nobody had called the fire department… which was to be expected. Pig-Pen dragged the soles of his unlaced boots through dozens and hundreds of torn papers. He didn’t know where they’d come from, but anyway… across the ceiling of the second-floor hallway, the strobe lights pulsed violently, almost several times a second. He could almost believe he was at a rave, and the smoke drifting through the halls didn’t help much. He could see that, at the end of that hallway, those ridiculous, hideous clear backpacks were burning inside a trash can. The stench was horrible, quite toxic. There were probably more of them burnt around the place, but that wasn’t a problem.</p>
 
-  <p>Oh, they could do whatever they wanted now…!</p>
+  <p>After all, now they could do whatever they damn well pleased…!</p>
 
-  <p>Midway down the hall, Pig-Pen stopped in front of the vending machine outside the gym. This ancient monstrosity had swallowed forty of his quarters since sophomore year. He pressed the button for a grape soda. Its internal motor gave a pathetic, wheezing click and died. Yup, this one was completely jammed. Broken.</p>
+  <p>Halfway down the hall, Pig-Pen stopped in front of a vending machine across from the gym. That monstrosity had to be at least a decade old, and it had swallowed more than forty of his coins since sophomore year. He tried again, pressing the button for a grape soda. The motor inside let out a strange, sort of asthmatic noise and died. Yup, this one here was broken all right, for good this time.</p>
 
   <div class="fold-line"></div>
 
-  <p>Pig-Pen could’ve reacted to this in a lot of different ways, as he had done so previously. Instead, he rocked back on his heels, took a breath, and casually slammed his forehead straight through the front plexiglass panel. The impact landed with a tremendous <i>CRACK</i>, sending a spiderweb of fracture lines across the casing and showering the linoleum in heavy plastic shards. Pig-Pen blinked through the glittering dust, surprisingly unfazed, reached his grimy arm through the jagged hole, and plucked an aluminum can off the top row.</p>
+  <p>Pig-Pen could have reacted in a number of ways, as he had before. Instead, he rocked back on his heels, took a deep breath, and, with all his natural ease, drove his forehead straight through the front plexiglass panel. The impact came with a tremendous <em>CRACK</em>, spreading a web of fractures across the casing, and dumping heavy shards of plastic onto the hallway floor. Pig-Pen blinked through the dust, surprisingly unfazed, stuck his arm through the machine’s newest hole, and fished an aluminum can off the top row. He wasn’t crazy, of course, this was not true. He just liked to be very direct.</p>
 
-  <p>Pig-Pen wasn’t crazy, of course. He just liked to be very direct.</p>
-
-  <p>A warm trickle of crimson was leaking from a shallow nick above his nose, pooling across his upper lip. He caught his reflection in a surviving shard of mirror attached to a nearby locker. He paused, admired the cut, and casually used the side of his dirty thumb to smear the blood outward across his philtrum into a neat, distinguished little mustache. Nice. He studied it for two seconds, and nodded in approval.</p>
+  <p>A warm, crimson trickle ran from a little cut above his nose and pooled on his upper lip. It stung a bit. He caught his reflection in a shard of mirror that had survived the incident, near a locker. He stopped, admired his new cut, and, with the side of his dirty thumb, smeared the blood outward across his lip, shaping a somewhat neat and distinguished little mustache. <em>Cool.</em> He studied it for two seconds and moved on.</p>
 
   <div class="section-break">· · ·</div>
 
-  <p>Cracking the tab on the grape soda with a crisp <i>hiss-pop</i>, Pig-Pen strolled toward the administrative wing, leaving behind a trail of clay, drywall powder, and faint drops of red along the floor. But none of that was particularly important, even as the emergency alarms seemed to keep rhythm with his boots. At the end of the hall stood the frosted glass door: <i>OFFICE OF THE PRINCIPAL</i>. The lair of Othmar I, the Bastard.</p>
+  <p>Cracking open the grape soda, Pig-Pen strolled toward the school’s administrative wing, doing his best to ignore the trail of clay, drywall dust, and also blood now spread across the floor. Everything was fine, everything was normal. None of that mattered much. He kept walking, as the alarms kept time with the rhythm of his boots. At the end of the hallway stood a frosted glass door: <i>PRINCIPAL’S OFFICE</i>. The lair of Othmar I, the Bastard.</p>
 
-  <p>Pig-Pen didn’t bother knocking. He kicked the latch through the doorframe with one shove of his boot, sending the door banging against the drywall. Inside, the room’s only desk was buried under half-shredded records. Sitting frozen behind it in the dark, clutching an unhooked telephone receiver to his ear like a weapon, was Principal Othmar.</p>
+  <p>Unsurprisingly, Pig-Pen didn’t even bother knocking. He tore the latch from the doorframe with a single blow of his left boot, sending the door crashing into the wall. Inside, the room’s only desk was buried under documents half-shredded in several different ways. Sitting behind it, frozen in the dark, clutching an off-the-hook telephone to his ear as if it were a weapon, was Principal Othmar.</p>
 
-  <div class="fold-line"></div>
+  <p>The principal merely raised his eyes, and whatever words he had died in his throat. How was it possible, all of this? He couldn’t believe what he was seeing. Framed in the doorway was an apparition of the apocalypse, the Devil, a spawn of Satan… Charlie… or something like it. It really was the demon in the flesh. If he stayed here, he would not get out alive, there was just no way. The only thing Othmar managed to do was open his mouth and let out a shriek of panic — <em>“EEEEEEEE-YAAAGH!”</em> —, dropping the phone into his lap. He scrambled out of his swivel chair and went past Pig-Pen almost blindly, bolting down the smoky hallway toward somewhere safer (the parking lot, maybe?), as fast as his orthopedic loafers would allow.</p>
 
-  <p>The principal looked up, and whatever words he had died in his throat. How could it be? Framed in the doorway was an apparition of doom, the Devil, a spawn of Satan… Charlie… or anything close to it. A strange teenager he was, sipping a grape soda through a bloody mustache, glittering shards of glass tangled in his hair, and beyond it all, an expression of serenity in his eyes. The only thing Othmar could do was open his mouth and let out a high-pitched shriek of panic — <i>“EEEEEEEE-YAAAGH!”</i> — as he dropped the phone receiver into his lap, scrambled out of his swivel chair, and bolted blindly past Pig-Pen, sprinting down the smoky hallway toward the parking lot as fast as his orthopedic loafers could carry him.</p>
+  <p>With a shrug, Pig-Pen stepped politely aside to let the old man through, watching his silhouette with some curiosity. Once the hallway was clear and the man was gone, he went over to the principal’s desk, took another sip of soda, and sprawled in the leather chair, still warm, that Othmar had just vacated. It was a pretty comfortable chair. Not so comfortable was the headache he was now starting to feel. Still, he crossed his boots right on the edge of that mahogany blotter. He smiled, feeling the soda hit his throat and the blood under his nose dry a little. This is it. That was it. They’d done it. They were it, and he was <i>it</i>.</p>
 
-  <p>Shrugging, Pig-Pen stepped aside politely to let the old man pass, watching his silhouette with some curiosity. Once the hallway was clear, Pig-Pen walked over to the executive desk, took another sip of his soda, and slouched into the warm leather chair Othmar had just vacated. He crossed his heavy boots right over the edge of the mahogany blotter. He smiled, feeling the soda hit his throat and the blood drying comfortably beneath his nose. This is it. This was it. They were it, he was <i>it</i>.</p>
-
-  <p>He let out a low chuckle. <span class="dialogue">“Finally,”</span> he murmured to the empty office. <span class="dialogue">“Finally enough love.”</span></p>
+  <p>He let out a low chuckle. <span class="dialogue">“Finally,”</span> he murmured to the empty room. <span class="dialogue">“Finally, enough love.”</span></p>
 
 </div>`,
     song: {
@@ -15754,103 +15746,79 @@ const mainEndings = [
     <div class="letter-title">back to the shack</div>
   </div>
 
-  <p>It was terrible. The gym smelled like streamers and spilled fruit punch, and every flat surface had someone’s shoe on it. Linus Van Pelt, now the Student Council President-elect, stood in the approximate center of this good chaos, and tried to look like a man who had expected exactly this all along.</p>
+  <p>It was awful. Someone had spilled the fruit punch, and the whole gym had been left smelling horrible. Still, Linus Van Pelt, now the oh-so-great Student Council President-elect, stood more or less at the center of that chaos, trying to pretend all of it was normal. It wasn’t, of course, but he liked to pretend that, yes, everything was okay. It had all been.</p>
 
-  <p>Of course, he <i>had</i> expected exactly this all along. The polls had said so. <em>Every</em> poll had given him at least a seventeen-point lead. Still, he thought, there is something about winning that refused to feel familiar to him until he was actually in it, surrounded by such uncultured people.</p>
+  <p>He had figured this moment would come. His polls had said so, of course; <em>every</em> one gave him at least however many points of a lead. But how many didn’t matter, since, after all, he had won. Still, it was a little strange that it really, actually was happening. He had actually won. And to think that he was celebrating it surrounded by such uncultured people…</p>
 
-  <p>Schroeder had found a portable speaker from somewhere and was playing something triumphant, and hopefully not German, that nobody could identify but that felt exactly right. Franklin, who shouldn’t have been there but could never miss the opportunity, was shaking hands with what seemed like a structurally improbable number of people. And even Pig-Pen, who was a patriot at heart, had thrown an entire bag of confetti at himself.</p>
-
-  <div class="fold-line"></div>
-
-  <p>The school had, as it turned out, come to its senses. They always did, Linus thought — eventually. You just had to give them the facts, state your case clearly, and then trust, with a kind of faith that was admittedly difficult to maintain around the third week of campaigning, that people were fundamentally reasonable.</p>
-
-  <p>His security blanket was tucked under one arm. He’d nearly left it at home for the victory speech, thinking it unpresidential, but Sally had looked at him with an expression that said <span class="dialogue">“don’t you dare”</span> without moving her mouth, and so here it was, and here he was, and he was beginning to suspect it had been the right call all along.</p>
-
-  <div class="section-break">· · ·</div>
-
-  <p>The call came at eleven-fourteen. Linus had just accepted a second cup of fruit punch; it was a gift, from a seventh grader whose name he thankfully hadn’t caught, and who looked at him as if he were someone bestowing something sacred. Pathetic. It was then that his phone buzzed on the folding table.</p>
-
-  <p>The contact name read: <em>CHARLIE BROWN (DO NOT PICK UP DURING DEBATE PREP).</em></p>
-
-  <p>Sighing, he picked up.</p>
-
-  <p>The sound on the other end was approximately what he had anticipated. There was a long, wet, and uh, architecturally complex sniff. Then a pause, then another sniff, of a slightly different register, and finally, Charlie Brown said, in a voice that was doing an extremely brave impression of being composed:</p>
-
-  <p><span class="dialogue">“Linus.”</span></p>
-
-  <p><span class="dialogue">“Charlie Brown.”</span></p>
-
-  <p><span class="dialogue">“Well,”</span> said Charlie Brown. <span class="dialogue">“Well. I suppose. I suppose you— <em>snf</em>— y-you think you’re pretty smart.”</span></p>
-
-  <p>At that point, Schroeder had turned the music down. Several people were looking at Linus, knowing that <i>something</i> interesting was about to be happening. Linus straightened up and felt a complicated duty settle across his shoulders, not unlike a mortarboard.</p>
-
-  <p><span class="dialogue">“I think,”</span> he said, warmly and at a volume just appropriate enough for everyone to hear, <span class="dialogue">“that I’m very grateful. Really, Charlie Brown, truly.”</span></p>
-
-  <p><span class="dialogue">“Grateful,”</span> said Charlie, on the other end, with a wet noise. <span class="dialogue">“<em>Grateful.</em> You wanna know what you are? You are— you are a two-faced, wishy-washy, pseudo-intellectual, pompous little b—”</span></p>
-
-  <p><span class="dialogue">“—example of what this school can be,”</span> Linus finished, aloud, as if reading it off a card. He smiled at Schroeder, who gave him a careful thumbs-up. <span class="dialogue">“That means so much coming from you, really.”</span></p>
-
-  <p>There was a sound on the other end that sounded like he was trying to swallow a cactus.</p>
-
-  <p><span class="dialogue">“I,”</span> replied Charlie, <span class="dialogue">“did not <em>say</em>—”</span></p>
-
-  <p><span class="dialogue">“I know,”</span> said Linus, pleasantly. <span class="dialogue">“I know exactly what you said, Charlie Brown. And I want you to know I hear you. I hear all of it.”</span></p>
+  <p>Schroeder had found a portable speaker somewhere, since he hadn’t managed to bring his home theater system from his house. It wouldn’t really make much sense, to be fair. He was playing Babyface’s greatest hits, which Linus found nice. His friend Franklin, who shouldn’t have been there, since he was supposed to have some degree of impartiality, hadn’t missed the opportunity to have some fun, and there he was, shaking hands with a comically large number of people. Several of them had even thrown a whole bag of confetti on themselves. It was a great party.</p>
 
   <div class="fold-line"></div>
 
-  <p>Another long pause, another sniff. Shit, was he going to do that all night? There was a muffled sound in the background that Linus thought might be Snoopy, though Snoopy’s contribution to the emotional atmosphere of any given situation was always a matter of interpretation. Poor dog.</p>
-
-  <p><span class="dialogue">“You know what your problem is?”</span> Charlie said, and his voice was going thin and cracked around the edges. <span class="dialogue">“You always think you know everything. You with your— your philosophy, and that <i>fucking</i> blanket, and your big words—”</span></p>
-
-  <p><span class="dialogue">“Your generosity tonight is really something,”</span> said Linus, to the rest of the gym. Franklin gave him a look. Was he still supposed to be there? Linus gave Franklin a very small shake of his head anyway.</p>
-
-  <p><span class="dialogue">“—and nobody ever listens to me and I had <em>good ideas</em>, Linus, I had genuinely good ideas, and everyone just— everyone just laughs, they always just laugh, and I—”</span></p>
-
-  <p>There was a pause in which Linus stopped performing for everyone else.</p>
-
-  <p><span class="dialogue">“I know, Charlie Brown,”</span> he said, quieter now. <span class="dialogue">“I know you did.”</span></p>
+  <p>The school, as it turned out, had finally come to its senses. They always did, Linus thought, sooner or later. It was so simple. You just had to present the facts, state your arguments clearly, and that was that, settled. He wished his blanket were there under his arm, but he had had to leave it at home. It was too old now, falling apart. Him as much as the blanket. It didn’t need to see all this.</p>
 
   <div class="section-break">· · ·</div>
 
-  <p>There was another long silence. In it, Linus could hear, very faintly, some breathing on the other side of the line. Charlie seemed tired. This was not unusual, obviously, but he recognized it because he had heard it many times before, across many years, and because Charlie Brown had always required exactly this much effort just to get through an ordinary day, which was perhaps why he was the way he was, which was, erm, to say… exhausting, and impossible, and, once, the truest friend Linus had ever had.</p>
+  <p>The call came at eleven-fourteen. Linus had just accepted a second cup of punch; it was a gift from dear Tapioca Pudding, who looked at him as if he were something sacred. Of course he wasn’t, it was pathetic. That was when his phone buzzed on the table. He already knew whose name it would be: Charlie Brown. Sighing, he picked up. The sound on the other end was more or less what he had expected. There was a long, wet, and, uh, kind of strange sniff. Then a pause, then another sniff, this one in a slightly different register, and, thank God, at last, he finally said something.</p>
 
-  <p><span class="dialogue">“I’m gonna go,”</span> said Charlie Brown, finally.</p>
+  <p><span class="dialogue">“Linus?”</span></p>
+
+  <p><span class="dialogue">“Charlie. How are things?”</span></p>
+
+  <p><span class="dialogue">“Well,”</span> said Charlie. <span class="dialogue">“Well, uh. I suppose. I suppose you… <em>snf</em>… y-you think you’re pretty smart.”</span></p>
+
+  <p>By then, Schroeder had already turned the music down. Several people were looking at Linus, knowing that <i>something</i> interesting was about to happen. Linus straightened up and tried to disguise what the call was about. It was no big deal, really.</p>
+
+  <p><span class="dialogue">“I think,”</span> he said, in a lower voice, <span class="dialogue">“that I’m very grateful. Very happy, really, from the bottom of my heart.”</span></p>
+
+  <p><span class="dialogue">“Grateful?”</span> said Charlie, on the other end. <span class="dialogue">“<em>Grateful</em>, of course you are. You wanna know what you are? You are… you are a phony, a wishy-washy, a pseudo-intellectual, a pompous little son of a b—”</span></p>
+
+  <p><span class="dialogue">“—best example of what this school can be,”</span> Linus finished aloud, almost as if reading it off a card. He smiled at Schroeder, who gave him a cautious thumbs-up. <span class="dialogue">“That means so much coming from you, really. I… I understand you.”</span></p>
+
+  <p>There was a noise on the other end, and Linus almost thought Charlie was choking on a cactus or something. Or, perhaps, on his own failures. <span class="dialogue">“I,”</span> Charlie replied, <span class="dialogue">“did not <em>say</em>…”</span></p>
+
+  <p><span class="dialogue">“I know, I know,”</span> said Linus. <span class="dialogue">“I know what you mean. But I just want you to know that I’m listening to you, to every word. Now seriously, let’s take it easy…”</span></p>
+
+  <div class="fold-line"></div>
+
+  <p>After so many pauses and so many sniffs, Linus was in disbelief. Holy shit, was he going to do this all night? There was a muffled sound in the background that Linus thought might be Snoopy, although he was certain Snoopy would <em>never</em> pull a stunt like this on him over the phone. Poor dog.</p>
+
+  <p><span class="dialogue">“You know what your problem is?”</span> said Charlie, his voice getting higher and higher. <span class="dialogue">“You always think you know everything. You with your… your philosophy, and that <i>fucking</i> blanket, and your big words…”</span></p>
+
+  <p><span class="dialogue">“Your generosity tonight is really something,”</span> Linus said, to the rest of the gym. Franklin shot him a look. The guy was still here? Damn. Even so, Linus shook his head at Franklin, very slightly.</p>
+
+  <p><span class="dialogue">“…and nobody ever listens to me, and I had <em>good ideas</em>, Linus, I had really good ideas, and everyone just… everyone just laughs, they always laugh, you laugh, and I…”</span></p>
+
+  <p>There was a brief pause, and Linus lowered his head. <span class="dialogue">“I know, Charlie,”</span> he said, quieter now. <span class="dialogue">“I didn’t want this to happen, not the way it did. I really mean it.”</span></p>
+
+  <div class="section-break">· · ·</div>
+
+  <p>There was another long silence. In it, Linus could hear, very faintly, breathing on the other end of the line. Charlie seemed tired, and honestly, Linus was tired too. The call was so confusing to make sense of, he no longer knew what to say, and listening to Charlie was making him feel quite awful. It was sad to hear so many bad things from someone who had been the one true friend Linus ever had.</p>
+
+  <p><span class="dialogue">“I’m gonna go,”</span> Charlie said, at last.</p>
 
   <p><span class="dialogue">“Okay,”</span> said Linus.</p>
 
-  <p><span class="dialogue">“I mean it, I’m going.”</span></p>
+  <p><span class="dialogue">“I-I mean it, I’m going.”</span></p>
 
-  <p><span class="dialogue">“I know, I know.”</span></p>
+  <p><span class="dialogue">“I know, I know.”</span> The line stayed open, though. In the background, Linus could hear some sounds of the Brown household. Apparently, he wasn’t having much fun with anyone that night.</p>
 
-  <p>The line stayed open, though. In the background of the call, Linus could hear the quiet sounds of the Brown household. It seemed he wasn’t having much fun with anyone tonight.</p>
+  <p><span class="dialogue">“Well, that’s it,”</span> said Charlie Brown. <span class="dialogue">“Congratulations, I guess. We can talk later, I’m not doing well right now. G-good night.”</span></p>
 
-  <p><span class="dialogue">“Okay,”</span> said Charlie Brown. <span class="dialogue">“Okay, well. Congratulations, I guess. Good night.”</span></p>
-
-  <p>He hung up.</p>
-
-  <p>Or — Linus was fairly certain he hadn’t, actually. At least not yet. He stood there another moment, with the phone to his ear, listening to the silence that was not quite silence, and then he said, very quietly, <span class="dialogue">“Good night, Charlie Brown,”</span> and ended the call himself.</p>
+  <p>And he hung up. But Linus was almost certain he <em>hadn’t</em>, actually, at least not yet. He stood there a moment longer, the phone to his ear, listening to the silence of the call, and then said, very quietly, <span class="dialogue">“Good night, my dear friend,”</span> and ended the call himself.</p>
 
   <div class="fold-line"></div>
 
-  <p>Eventually, the gym reconvened around him as Schroeder turned the music back up. Someone put more fruit punch in his cup without asking, which he found oddly touching. And Franklin clapped him on the shoulder, saying something that was lost in the general noise and probably didn’t need to be heard. He would hear a lot of these tonight, too.</p>
-
-  <p>Then Lucy was beside him. She had materialized from, uh, wherever Lucy materialized from — she did this; she had always done this, too. Although she seemed to have been paying attention to him, Lucy would never intend to admit this.</p>
+  <p>Little by little, the gym took shape around him again, especially when Schroeder turned the music back up. Someone poured more punch into his cup without asking, which he found oddly touching. It was good to know that people here liked him! Eventually, Lucy appeared at his side. She had materialized from, uh, wherever she had been before. He didn’t even remember seeing her there that night.</p>
 
   <p><span class="dialogue">“So,”</span> she said.</p>
 
   <p><span class="dialogue">“So?”</span> said Linus.</p>
 
-  <p><span class="dialogue">“We’ve got a lot of stuff to do now, you know. Real, uh, stuff! School board meetings, budget hearings… oh, I feel like a superintendent already! Someone’s got to fix the situation with the vending machines in the east hall, you know. That’s been a problem for like, three semesters now?”</span></p>
+  <p><span class="dialogue">“We’ve got a ton of stuff to do now, you know. Like, uh, real stuff! School board meetings, budget hearings… oh, I feel like a superintendent already! One day I’m gonna wake up and blow up all those vending machines in the hallways… put in something healthier, you know… that’s been a problem for, like, three semesters now?”</span></p>
 
   <p><span class="dialogue">“I’m aware,”</span> said Linus.</p>
 
-  <p>Lucy reached over, without ceremony, and put her hand on top of his head. It was a single pat. For someone who had known him since before he had opinions, which for Linus was a very short interval indeed, that was probably enough.</p>
-
-  <p><span class="dialogue">“Come on,”</span> she said. <span class="dialogue">“Schroeder found more punch.”</span></p>
-
-  <p>She walked back into the noise. Linus stood still a moment longer, fruit punch in hand, now president of something, listening to the gymnasium celebrate.</p>
-
-  <p>He sighed.</p>
+  <p>Lucy reached out and, without much enthusiasm, put her hand on top of his head. It was a single pat, nothing more. Linus didn’t react much, though. <span class="dialogue">“Come on,”</span> she said. <span class="dialogue">“Let’s have some fun, at least one more time.”</span> And as she went back into the noise, Linus stood there a moment longer, listening to the gym celebrate, he frowned.</p>
 </div>`,
     song: {
       title: "Corridor of Dreams",
@@ -25424,10 +25392,10 @@ table, td, th { border: none; }
       </div>
 
       <div class="onion-body">
-        <p><span class="onion-dateline">SCHAUMBURG, IL —</span> While clearing out an obsolete folder on his AOL Instant Messenger client Tuesday evening, local resident Brian Hendershot, 23, discovered that a high school acquaintance who died in 2002 was still staring back at him from the digital void: a tiny, pixelated image of an unsmiling cartoon boy in a yellow shirt.</p>
-		
-		<p>The account, registered under the screen name <i>iamananchorman</i>, has remained marked as “Offline” for approximately 1,180 consecutive days. Its accompanying 48-by-48-pixel buddy icon, a low-resolution image of <i>Peanuts</i> protagonist Charlie Brown, has survived server migrations, technological obsolescence, and the physical decay of the human body.</p>
-		
+		<p><span class="onion-dateline">SCHAUMBURG, IL —</span> Scrolling past over 70 screen names in search of someone who might help him move a futon, area man Brian Hendershot, 23, was confronted Tuesday by the Charlie Brown buddy icon of a high school friend who has been dead since 2002.</p>
+
+        <p>“Look, I swear I clicked it by accident, and there’s that face,” said Hendershot, indicating the 48-by-48-pixel image of the <em>Peanuts</em> cartoon child, whose mouth consists of a single worried line. “I was in a really good mood, too. I’d just had a burrito, and then I saw it and was like… no way, bro. I felt really sad all of a sudden.”</p>
+	  		
         <div class="aim-mock">
           <div class="aim-icon">
             <img src="https://file.garden/aNtAfG887DiA_7lO/TML_2000/charliehead.jpg" alt="AIM Icon">
@@ -25439,37 +25407,36 @@ table, td, th { border: none; }
           </div>
         </div>
 		
-		<p>“It’s kinda bizarre,” said Hendershot, staring at his monitor as he adjusted his office chair. “My college friends have pictures of themselves doing keg stands in Cabo. My sister has a picture of her baby, the girl from my tenth-grade chemistry class even has a State Farm headshot. And then there’s this guy, whose profile picture is just a chronically depressed six-year-old whose dog doesn’t even remember his name. Tragic, I think.”</p>
-
-		<p>Cultural historians note that between 1997 and 2001, an entire generation of disaffected suburban teenagers engaged in an unofficial, darkly ironic recontextualization of the newspaper funny pages. Rather than seeing Charles M. Schulz’s syndicated strip as a wholesome holiday diversion for grandparents, thousands of angst-ridden adolescents listening to post-punk and failing remedial geometry adopted Charlie Brown as one of the patron saints of unmedicated clinical dread.</p>
-
-		<p>“Cartoons are designed to exist in a kind of permanent, frictionless purgatory,” said Dr. Kenneth Miller, a professor of media studies at Northwestern University. “When you look at it, Calvin and Hobbes never had to pay off an auto loan, and Garfield never had to watch his 401(k) crater in the dot-com bust, but Charlie Brown was different. His entire existence was built around emotional failure. He never kicked the football, his baseball team lost nine hundred games in a row, and every autumn some little girl charged him five cents to explain why he was fundamentally unlovable.”</p>
+		<p>According to Hendershot, the account has not signed on in more than 1,280 days, a period during which he has earned a communications degree, gone through two cell phone plans, and grown what he described as “most of a goatee.” The icon, ultimately, has done none of these things.</p>
 		
-		<p>“For a sixteen-year-old in the year 2000 who just got dumped at a diner, spent two months spreading vicious political gossip in the school hallway, and realized adulthood was a trap,” Miller added, “putting a 48-pixel image of that round-headed kid next to your screen name was the digital equivalent of carving an open wound into your desk with a compass.”</p>
+		<p>“Everybody else moved on,” Hendershot said. “It’s kinda bizarre, he’s just had that profile picture for so long. Maybe he really liked Peanuts, I never bothered to ask, but um, it’s just Charlie Brown staring at me. It kinda creeps me out a little bit.”</p>
 		
-		<p>According to surviving logs, the user profile for <i>iamananchorman</i> has remained unchanged since the week of the 2000 presidential election. The bio contains no contact information, listing only the user’s astrological sign, an ASCII art divider, and an eight-word lyric from a Radiohead B-side: <i>“I’m not living, I’m just killing time.”</i> The final recorded away message merely reads: <i>“~*went for a walk in the rain, don’t bother calling*~.”</i></p>
-
-		<p>Hendershot admitted that he occasionally considers deleting the screen name to tidy up his buddy list, but has never brought himself to right-click and hit “Remove.” “In a weird way, it feels disrespectful,” Hendershot said, quietly closing the AIM window and returning to a Microsoft Excel spreadsheet. “I mean, real people get older, stop talking to their childhood friends, and eventually die. But as long as that AOL server is plugged in somewhere, that poor bastard never has to grow up and find out how much worse it gets.”</p>
+		<p>The profile, which Hendershot reviewed for the first time since sophomore year of college, lists the user’s location as “Nowhere,” his interests as “N/A,” and his occupation as “ha.” It also features a lyric to an obscure B-side from the British band Suede, <em>Europe is My Playground</em>, bracketed on either side by 11 tildes.</p>
+		
+		<p>Experts say the phenomenon is increasingly common among Americans who came of age with instant messaging, many of whom now maintain contact lists that are part address book, and also part cemetery. “Previous generations could lose touch with the dead in a more natural, healthy manner, but not in the 21st century,” said Dr. Kenneth Miller, a professor of media studies at Northwestern University. “Today’s young adult is informed several times a day that a deceased acquaintance is ‘Offline,’ as though he might just be at dinner, and it desensitizes the whole experience of death.”</p>
+		
+		<p>Miller also noted that the choice of icon was in no way unusual for a teenage boy of the period. “Around the turn of the millennium, any young man who wished to communicate that no one understood him didn’t have many options. A Fight Club quote, a lowercase screen name, more Fight Club quotes, and of course Charlie Brown,” Miller said. “To use all of them would be quite a cry for attention..”</p>
+		
+		<p>Hendershot confirmed that he has twice right-clicked the screen name with the intention of removing it, only to be asked by the software whether he was sure. “Am I <i>sure</i>?” said Hendershot. “No, Jesus. What kind of question is that?”</p>
       </div>
 
     <div class="onion-sidebar">
-      <div class="onion-sidebox">
-        <div class="onion-sidebox-hdr">News in Brief</div>
-        <div class="onion-sidebox-body">
-          <p><b>Local Man Who Put 'Calvin Pissing' Decal on Truck Now Senior Vice President of Human Resources</b></p>
-          <p><b>Adult Realizes Garfield’s Deep Existential Hatred of Mondays Was Actually Modest Understatement</b></p>
-          <p><b>Former Class Radical Discovers Corporation Has Unlimited Supply of Replacement Hall Passes</b></p>
-        </div>
-      </div>
-
-      <div class="onion-sidebox">
-        <div class="onion-sidebox-hdr">Opinion</div>
-        <div class="onion-sidebox-body">
-          <p><i>“Why We Should Have Invaded Bahrein Sooner”</i><br>
-          <span style="font-size:9.5px; color:#666;">— By Chris Cillizza</span></p>
-        </div>
+      <div class="onion-sidebox-hdr">News in Brief</div>
+      <div class="onion-sidebox-body">
+        <p><b>Why We Should Have Invaded Bahrein Sooner, by Chris Cillizz</i><br>
+        <p><b>Fixed World Series Heralds First-Ever Moment Of Excitement In Baseball</b></p>
+        <p><b>All Of Pregnant Woman’s Favorite Names Used Up On Cats</b></p>
       </div>
     </div>
+
+    <div class="onion-sidebox">
+      <div class="onion-sidebox-hdr">Also In This Issue</div>
+      <div class="onion-sidebox-body">
+        <p><b>Bush To Increase Funding For Hope-Based Initiatives</b></p>
+        <p><b>Scientific American Somehow Makes Woman Feel Bad About Her Body</b></p>
+      </div>
+     </div>
+  </div>
 
   </div>
 
@@ -26516,11 +26483,11 @@ table, td, th { border: none; }
 
   <div class="cr-header">
     <div class="cr-logo">Charlie Rose</div>
-    <div class="cr-sub">Transcript Excerpt — PBS</div>
+    <div class="cr-sub">Transcript excerpt — PBS</div>
   </div>
 
   <div class="cr-meta">
-    Original Air Date: November 12, 2003<br>
+    Original air date: November 12, 2003<br>
     Guest: Former President Gerald R. Ford
   </div>
 
@@ -26528,82 +26495,82 @@ table, td, th { border: none; }
 
     <div class="cr-line cr-rose">
       <div class="cr-speaker">Charlie Rose</div>
-      <div class="cr-text">…but let me go back to what you wrote about Nixon. Because you argue in the essay… you write that the pardon was, for you, the ultimate confrontation with the “Big Other”.</div>
+      <div class="cr-text">…but let’s get back to what you wrote about Nixon recently. Because you argue in your essay… you say that his pardon was, for you, the ultimate confrontation with the “Big Other.” </div>
     </div>
 
     <div class="cr-line">
       <div class="cr-speaker">Gerald Ford</div>
-      <div class="cr-text">That’s exactly right, Charlie. Because when you pardon Richard Nixon—</div>
+      <div class="cr-text">Yes, that’s exactly right. Let’s recap a little. When I decided to go ahead—</div>
     </div>
 
     <div class="cr-line cr-rose">
       <div class="cr-speaker">Charlie Rose</div>
-      <div class="cr-text"><em><span class="cr-action">(interrupting)</span></em> But people didn’t see it as the Symbolic order as you suggested. They saw it as a corrupt bargain, a quid pro quo.</div>
+      <div class="cr-text"><em><span class="cr-action">(interrupting)</span></em> But people didn’t see this as the Symbolic Order, as you suggest in your essay. Generally, they would see a corrupt deal, a quid pro quo. That’s what happened, there wasn’t that Lacanian moment you mention.</div>
     </div>
 
     <div class="cr-line">
       <div class="cr-speaker">Gerald Ford</div>
-      <div class="cr-text">Of course they did. Because they were entirely trapped in the Imaginary, they were projecting their own anxieties onto the event. But you step into the Oval Office under those circumstances, and you realize very quickly that the presidency strips you of your subjectivity. I was no longer Jerry Ford, I became a signifier. And Nixon had become the symptom. The whole country was caught in this neurotic loop, obsessing over the tapes. And if you read Lacan’s seminar on “The Purloined Letter,” the tapes are precisely that— the hidden object that dictates the entire structure of the discourse, even when unseen. The pardon was, to put it plainly, the intervention of the Real.</div>
+      <div class="cr-text">Of course there was. Look, we Americans were trapped in the Imaginary, projecting our own anxieties onto the event. I understand that, truly. But you walk into the Oval Office under those circumstances and, well, you realize very quickly that the presidency strips you of your subjectivity. It demands that of you; it forces that upon you. I was no longer Jerry Ford, I had become a signifier, and Nixon had become the symptom. The entire country was trapped in a neurotic cycle, obsessed with the tapes. And if you read Lacan’s seminar on “The Purloined Letter”, as many Americans have already done, you’ll see that the tapes are precisely that: an object that dictated the entire structure of discourse, even without being seen. Nixon’s pardon was, to put it plainly, the intervention of the Real.</div>
     </div>
 
     <div class="cr-line cr-rose">
       <div class="cr-speaker">Charlie Rose</div>
-      <div class="cr-text">Which brings me to today. Because you look at the political landscape heading into 2004, you look at the Democratic field challenging President Bush. John Kerry, Howard Dean, Ted Turner, Wesley Clark, and now—</div>
+      <div class="cr-text">Well… um… okay. So, that brings me to the present day. As you observe the political landscape heading into 2004, we have the Democratic field challenging President Bush. John Kerry, Howard Dean, Ted Turner, Wesley Clark, and now…</div>
     </div>
 
     <div class="cr-line">
       <div class="cr-speaker">Gerald Ford</div>
-      <div class="cr-text">Trump.</div>
+      <div class="cr-text"><em><span class="cr-action">(smirking)</span></em> Trump.</div>
     </div>
 
     <div class="cr-line cr-rose">
       <div class="cr-speaker">Charlie Rose</div>
-      <div class="cr-text">Donald Trump, yes. Running as a Democrat, throwing out the rulebook…</div>
+      <div class="cr-text">Donald Trump, yes, the tycoon. Running as a Democrat, after all that mess in 2000. You…</div>
     </div>
 
     <div class="cr-line">
       <div class="cr-speaker">Gerald Ford</div>
-      <div class="cr-text"><em><span class="cr-action">(nodding slowly)</span></em> Well, Trump is fascinating. He is a walking, breathing manifestation of the Mirror Stage.</div>
+      <div class="cr-text"><em><span class="cr-action">(nodding slowly)</span></em> Well, Trump is fascinating. He is, in a way, a living, walking, breathing manifestation of the Mirror Stage.</div>
     </div>
 
     <div class="cr-line cr-rose">
       <div class="cr-speaker">Charlie Rose</div>
-      <div class="cr-text">Explain that.</div>
+      <div class="cr-text">I don’t understand.</div>
     </div>
 
     <div class="cr-line">
       <div class="cr-speaker">Gerald Ford</div>
-      <div class="cr-text">He is completely captivated by his own specular image, Charlie. There is no mediation through the Symbolic order for him. He bypasses the law, he bypasses standard political decorum, and he speaks directly from the id. Bush, Cheney, Kerry— well, I see they are all trying to operate within the Symbolic. They talk about tax credits, healthcare savings accounts, etcetera, but you can see Trump just points out the lack in the Other.</div>
+      <div class="cr-text">He’s completely captivated by his own mirror image, his specular image, Charlie. It’s actually quite simple. For him, there’s no mediation through the Symbolic order. When he flouts the law, he flouts customary political decorum and speaks directly from the id. Bush, Cheney, Kerry… O’Donnell, too… well, I see that they all try to operate within the Symbolic. They talk about tax credits, health savings accounts, et cetera, we all see that, but you can see that Trump simply points out the lack in the Other. </div>
     </div>
 
     <div class="cr-line cr-rose">
       <div class="cr-speaker">Charlie Rose</div>
-      <div class="cr-text">He exposes the lack, you say?</div>
+      <div class="cr-text">And is that what makes him more palatable to the electorate?</div>
     </div>
 
     <div class="cr-line">
       <div class="cr-speaker">Gerald Ford</div>
-      <div class="cr-text">Precisely. He functions as a disruption of the Symbolic. But, Charlie, this is entirely an Imaginary ego-struggle. It’s pure narcissism masquerading as policy. Now, getting back to what I was saying about <em>jouissance</em> and the executive branch…</div>
+      <div class="cr-text">In a way, yes. He acts as a rupture in the Symbolic. But, Charlie, this is nothing more than a battle of egos in the Imaginary. It’s pure narcissism, plain and simple, disguised as public policy. The electorate knows full well how to respond to these kinds of candidates. Now, getting back to what I was saying about <em>jouissance</em> and executive power…</div>
     </div>
 
     <div class="cr-line cr-rose">
       <div class="cr-speaker">Charlie Rose</div>
-      <div class="cr-text">But let me just ask you this, because people are wondering. Do you think a disruption like that can win? Does the American public want the id? Would someone like, say, you—</div>
+      <div class="cr-text">W-wait a minute. Let me ask you something, because people are wondering. Do you think a breakaway candidate like this could… actually win? Do the American people want the id, I don’t know? Could someone like, say, you…</div>
     </div>
 
     <div class="cr-line">
       <div class="cr-speaker">Gerald Ford</div>
-      <div class="cr-text"><em><span class="cr-action">(sighs slightly, waving a hand)</span></em> Charlie, electoral politics is just the management of collective neurosis. We vote to sustain our own fantasies, plain and simple. Whether Donald Trump wins the nomination, or whether John Kerry wins it, or if is someone like Mickey Mouse, it is completely immaterial to the underlying psychological structure of the state. The symptom will just manifest elsewhere, understand this. What I find much more interesting, and what I was trying to get at in the <em>Review</em>, is how the concept of the <em>objet petit a</em> relates to the presidential veto power.</div>
+      <div class="cr-text"><em><span class="cr-action">(sighs lightly, making a gesture with his hand)</span></em> Don’t be frivolous. Electioral politics is just the management of our collective neurosis. We vote to sustain our own fantasies, our madness, pure and simple. Whether Donald Trump wins the nomination, whether John Kerry wins, or whether it’s someone like Mickey Mouse, that’s completely irrelevant to the underlying psychological structure of the state. Do you understand? That symptom will simply manifest itself elsewhere— understand that. Now, what I find much more interestin, and what I was trying to get at in the <em>Review</em>, is how the concept of the <em>objet petit a</em> relates to the presidential veto power.</div>
     </div>
 
     <div class="cr-line cr-rose">
       <div class="cr-speaker">Charlie Rose</div>
-      <div class="cr-text"><em><span class="cr-action">(smiles, leaning forward)</span></em> The veto power.</div>
+      <div class="cr-text"><em><span class="cr-action">(smiles, leaning forward)</span></em> The veto power…</div>
     </div>
 
     <div class="cr-line">
       <div class="cr-speaker">Gerald Ford</div>
-      <div class="cr-text">Yes. The veto is the ultimate expression of the unattainable object of desire in the legislative process. Congress produces the bill, the demand, and the President, through the veto, introduces the cut, the lack. And so what you have is the castration of the legislative body. I vetoed sixty-six bills during my time in office, Charlie. And every time I did it, I was inadvertently demonstrating the impossibility of complete political wholeness. We are all just chasing the lost object…</div>
+      <div class="cr-text">Yes, of course. The veto is the ultimate expression of the unattainable object of desire in the legislative process. Congress produces the bill, the demand, and the president, through the veto, introduces the cut, the lack. What we have, then, in a sense, is the castration of the legislative body. I vetoed sixty-six bills during my term, Charlie. I could have vetoed at least one more. And every time I did so, I inadvertently demonstrated the impossibility of political wholeness. We are all just chasing after the lost object…</div>
     </div>
 
   </div>
@@ -33285,53 +33252,51 @@ table, td, th { border: none; }
     <div class="letter-title">boy strange</div>
   </div>
 
-  <p>The envelope had been sitting on his desk for three hours.</p>
+  <p>The envelope had been sitting on top of his desk for about three hours now. Charlie Brown had found it that afternoon, wedged at the bottom of his mailbox and tucked under a grocery flyer. The “From” field was blank, but the handwriting on the front, however, was unmistakable. It had been years since he’d seen that neat, slightly slanted handwriting—infinitely better than his own sloppy scrawl.</p>
 
-  <p>Charlie Brown had found it jammed at the bottom of the mailbox that afternoon, wedged beneath a grocery circular. The return address was blank. The handwriting on the front, however, was unmistakable. He hadn’t seen that precise, slightly slanted script in years.</p>
+  <p>He sat on the edge of the bed, as his room was bathed in the cool moonlight streaming through his window. He was shivering. His last letter to this person had been a distressing and rather disordered confession, which he regretted ever sending. He’d written it at two in the morning, exhausted and in tears; his sister even thought he was high. He had detailed every aspect of his ruined friendship with Linus and his isolation from everything and everyone in the school hallways, confessing that the world would be a lighter place without him. It was true, no matter how many times he told himself otherwise. Not anymore. And that was a message cast into the void, nothing more; he didn’t expect a reply.</p>
 
-  <p>He sat on the edge of his bed, the room washed in the cold, pale blue of moonlight filtering through the windowpanes. He was trembling. His last letter to his pen-pal had been a frantic, messy confession. He had written it at two in the morning, shaking and crying, outlining every ounce of his ruined friendship with Linus and the suffocating isolation of the school hallways, and confessing the terrifying, absolute certainty that the world would be lighter without him in it. And it was a message sent into the void, nothing more than that; he did not expect a reply.</p>
-
-  <p>He swallowed hard, carefully sliding his thumb under the flap of the envelope. Charlie pulled out two sheets of blue stationery, unfolded them, and began to read.</p>
+  <p>He swallowed hard and carefully slid his thumb under the flap of the envelope. Charlie pulled out two sheets of blue stationery, in perfect condition, unfolded them, and began to read.</p>
 
   <p class="written-word">“Dear Charlie Brown,”</p>
 
-  <p class="written-word">“I was surprised to find an envelope with your name on it in my box after all this time. I thought you had forgotten about me. But my heart sank to the floor when I read the words inside.”</p>
+  <p class="written-word">“It was a pleasant surprise to find an envelope with your name on it in my mailbox after so long. I thought you’d forgotten about me! I hope your family is doing well. But my heart sank when I read what was inside. Why do you feel that way?”</p>
 
-  <p class="written-word">“You told me that you did something unforgivable. You said that you looked at your best friend, the boy who always carried a blanket, and you tore him down just so you could finally stand on a pedestal. That whatever victories you had in the last couple of months felt like poison in your veins. And that you are so exhausted by your own failures that you want to stop existing entirely.”</p>
+  <p class="written-word">“You told me you did something unforgivable—several things, in fact. You said you looked at your best friend—the one with the blanket—and destroyed him just so you could finally climb onto a pedestal. That all the victories you’ve had in recent months make you feel like they’ve injected poison into your veins… and that you’re so exhausted by your own failures that you want to cease to exist. I understand you, believe me.”</p>
 
-  <p class="written-word">“I am writing this back to you immediately because I need you to listen to me: do not do it.”</p>
+  <p class="written-word">“But I’m responding with some urgency so that you’ll listen to me: don’t do that.”</p>
 
-  <p>Charlie squeezed his eyes shut. His chest hitched; it was a sharp, ragged sound breaking the silence of the bedroom.</p>
+  <p>Charlie closed his eyes tightly. His chest jolted, and a high-pitched, choked sound broke the silence in the room.</p>
 
-  <p class="written-word">“People make terrible, ugly mistakes when they are desperate to be seen,” <span style="font-style: normal; color: #1e293b;">the letter continued.</span> “You ran a cruel campaign because you have spent your entire life being the punchline, and you finally wanted to be the hero. But true monsters do not lie awake in the dark weeping over the pain they have caused. And true monsters do not feel the agonizing regret that is radiating off the pages of your letter.”</p>
+  <p class="written-word">“People make all kinds of terrible mistakes in their lives, especially when they’re in despair. Whether to achieve something, to stand out, or simply to be seen,” <span style="font-style: normal; color: #1e293b;">the letter continued.</span> “Maybe you launched a cruel campaign because, after so many years of being the butt of jokes, you finally wanted to be the hero. There’s nothing exactly wrong with that, but you’re not a cruel person. You’re not. Real monsters don’t lie awake at night, crying over the pain they’ve caused. At least not those who, like us, are human, and would feel—as anyone would—all the pain and remorse that pours from the pages of your letter.”</p>
 
-  <p class="written-word">“The fact that your soul is aching right now is the absolute proof that you are still a good person.”</p>
+  <p class="written-word">“If your soul is, in some way, aching right now, it’s absolute proof that you’re still a good person. Just like all of us.”</p>
 
   <div class="section-break">· · ·</div>
 
-  <p class="written-word">“You feel like you have ruined everything. Perhaps you have ruined this one thing. But life is vast, Charlie Brown, and your town is such a remarkably small piece of it. Do not let one terrible chapter convince you to burn the whole book.”</p>
+  <p class="written-word">“You feel like you’ve ruined everything. Maybe you’ve ruined that one thing, or maybe that series of moments. But life is vast, Charlie Brown, and your town is just a tiny little piece of it. We’re young! We have so much to learn and do. Don’t let one terrible chapter in this story convince you to burn everything you’ve written so far.”</p>
 
-  <p class="written-word">“Tomorrow will come. You will have to walk down those hallways, and you will have to face him, and worse, you will have to face yourself. It will be agonizing. You will have to live with the consequences of your ambition. But you will survive it. I know your friend will too. You two just need time.”</p>
+  <p class="written-word">“I know it’s hard. Tomorrow you’ll wake up, have some coffee, take a shower, get ready, and you’ll have to face those hallways. You’ll probably have to face him—and, worse, you’ll have to face yourself. It won’t be a very pleasant experience, and you might have to live with the consequences of your ambition. But you’ll get through this; I know you will. I know your friend will, too—you both just need time. Just like you, he’s human, too.”</p>
 
-  <p class="written-word">“There is a deep, quiet grace in living with our mistakes and choosing to be better anyway. You owe it to Linus, and you owe it to yourself, to stay here and try to be better. You cannot fix the bridge if you are gone.”</p>
+  <p class="written-word">“There’s a certain grace, in a way, in coming to terms with our mistakes and, even so, choosing to be a better person. Monks believe that, if I’m not mistaken. I know that you and Linus will do that eventually—try to be better people. But there’s no way to fix anything if you’re no longer here. If I can barely imagine the pain I’d feel if you weren’t here anymore, imagine his? And that of your friends and family?”</p>
 
   <div class="fold-line"></div>
 
-  <p class="written-word">“I don’t know if we will ever meet. But I have known you through your words for a very long time. I know the boy who manages the baseball team that never wins. I know the boy who loves his cute, erratic little dog. And I know the boy who never, ever gives up.”</p>
+  <p class="written-word">“I don’t know if we’ll ever meet. I hope so. But I’ve known you through your words for a long time, and they’re the ones that have always enchanted me. I wanted to be like you—the boy who leads a baseball team, the boy who loves his cute little dog. But what I really wanted to be was the one who never, ever gives up. You.”</p>
 
-  <p class="written-word">“I trust that boy. I trust him to stay strong, I trust him to keep breathing. I feel for him, and I hope you will too.”</p>
+  <p class="written-word">“I trust this boy. I trust that he’ll stay strong; I trust that he’ll keep breathing. I feel for him, and I hope you do too. It’s thanks to him that I’m still here.”</p>
 
-  <p class="written-word">“Forgive yourself enough to stay alive, Charlie Brown. Please.”</p>
+  <p class="written-word">“Forgive yourself, Charlie Brown. If you won’t do it for him, then do it for me. Please.”</p>
 
-  <p class="written-word">“Always, your pen-pal.”</p>
+  <p class="written-word">“A big hug, your pen-pal.”</p>
 
-  <p>The pages slipped from Charlie’s fingers, drifting like blue leaves to the floorboards.</p>
+  <p>The pages slipped from Charlie’s fingers and floated like little blue leaves to the floor.</p>
 
-  <p>He didn’t try to catch them this time. He just sat there, with his hands empty, and letting the words echo in the hollowed-out spaces of his chest. For a moment, the room was perfectly still. And then, Charlie slid off the edge of the mattress, falling to his knees on the cold wood, and wept.</p>
+  <p>This time, he didn’t try to catch them. He stood there, empty-handed, letting the words echo in the emptiest corners of his mind. For a moment, he felt his body completely still. And then Charlie slipped off the edge of the mattress, fell to his knees on the wooden floor of his bedroom, and cried.</p>
 
-  <p>He cried for the things he couldn’t take back, for his dog, for his friend, for his friendships, and he cried for the terrible weight he had been carrying, but as he gasped for air in the dark, he realized something profound: he was still breathing.</p>
+  <p>How could anyone like him, after everything he’d done? There was no way he deserved even a thousandth of the affection he saw in the words of that letter. He could barely remember the last time someone had said such beautiful things about him. He wasn’t worthy of any of it, he knew, but just knowing that someone believed in him made him tremble all over. </p>
 
-  <p>And as he cried there in the dark, the moonlight caught the edge of the fallen paper. He didn’t feel entirely fixed, and he knew tomorrow would be incredibly hard. But for the first time in a very long time, as he sat there in the quiet, Charlie Brown wanted to see the morning.</p>
+  <p>And as he cried there in the dark, the moonlight touched the edge of the fallen piece of paper. He didn’t feel happy, and he knew the next day would be incredibly difficult. But for the first time in a while, sitting there in the silence, Charlie Brown wanted to see the sunrise.</p>
 
 </div>`
   },
@@ -34468,64 +34433,64 @@ table, td, th { border: none; }
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">Hey.</div>
+    <div class="dialogue">Hey, dude.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="dialogue">Rerun? Is everything alright? It’s the middle of the afternoon.</div>
+    <div class="dialogue">Rerun? What is it, is everything okay? It’s the middle of the afternoon, you never call me at this hour.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">I just got home from school, Mom’s not here. I’m standing in your old room.</div>
+    <div class="dialogue">I just got home from school, Mom’s not here yet. So… I’m in your old room and—</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="dialogue">Have you been going through my things again? I cataloged all my belongings before I left for New Haven.</div>
+    <div class="dialogue">Ah, have you been going through my things again? Cut it out. You know I cataloged all my belongings before I left home, and I don’t want you rummaging through them again.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">You don’t have any things. You took all your boring books and left the closet completely empty. It’s depressing.</div>
+    <div class="dialogue">But you don’t have anything left in there, man. You took all your boring books and left the closet completely empty. It’s kinda depressing, actually… such a waste of space…</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="dialogue">It is called minimalism, Rerun. You’ll learn that when you get older. I find that an excess of material possessions tethers the mind to the—</div>
+    <div class="dialogue">Of course, I wasn’t about to leave anything of mine lying around. It’s called <em>minimalism</em>, Rerun. You’ll learn that someday, when you’re older and grow up to be someone important. In fact, I find that an excess of material possessions tethers the mind to the—</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
     <div class="action-note">[a loud, thoroughly unimpressed sigh]</div>
-    <div class="dialogue">Yeah, yeah, the earthly plane, whatever. You know what your problem is, Linus?</div>
+    <div class="dialogue">Yeah, yeah, shut up, whatever. You know what your problem is, Linus?</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="dialogue">Problem? I was not aware I had a problem. I am currently maintaining a 3.9 GPA.</div>
+    <div class="dialogue">Problem? What problem? I don’t get you, Linus. I don’t have these problems you keep talking about…</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">Oh you do. You won that stupid election two years ago, you got into the fancy college, you have everything you said you wanted… and you’re still acting like a sad little kid.</div>
+    <div class="dialogue">Oh, you do. You won that stupid election two years ago, you got into that fancy college of yours, you have everything you said you wanted… and you’re still acting like the pathetic little bastard you’ve always been.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
     <div class="action-note">[the sound of pages turning abruptly stops]</div>
-    <div class="dialogue">Oh, please. That is a remarkably reductive assessment of my—</div>
+    <div class="dialogue">Oh, please. I’m not half the things you think I am. Frankly, that is a rather reductive assessment of my—</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">You’re hiding in another state because you’re scared of running into Charlie Brown at the grocery store. Come on. And now you’re using all your big words, thinking you’re some sort of sexy mofo, only so you don’t have to admit you’re just sitting in the dark feeling sorry for yourself.</div>
+    <div class="dialogue">Everybody knows you’re hiding out in another state because you’re scared of running into Charlie Brown on the street. Give it a rest, dude. And now you’re using all these big words, thinking you’re hot stuff and whatnot, but everyone who hears you talk like that just thinks you’re a huge jerk.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="dialogue">I am <i>not</i> hiding. I am pursuing an elite secondary education. And I do not feel sorry for myself; unlike some of these losers, I am merely contemplating the inherent emptiness of institutional achievement.</div>
+    <div class="dialogue">I am <i>not</i> hiding. Everyone can see I am just pursuing an elite higher education. What did you want me to do, babysit you for life? And I do not feel sorry for myself, no; unlike some of these losers… I am merely contemplating the inherent emptiness of institutional achievement. You get that, right?</div>
   </div>
 
   <div class="transcript-line">
@@ -34536,38 +34501,38 @@ table, td, th { border: none; }
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
     <div class="dialogue">I—</div>
-    <div class="action-note">[a beat of profound, defensive silence]</div>
-    <div class="dialogue">Who told you that? It’s safely secured in a drawer.</div>
+    <div class="action-note">[a small beat of silence]</div>
+    <div class="dialogue">Who told you that? I’m keeping it safe, what the hell are you thinking?</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">You’re an adult now, Linus. Stop acting like you’re still eight, it’s exhausting for the rest of us. </div>
+    <div class="dialogue">You’re an adult now, Linus. Stop acting like you’re still eight, it’s exhausting for the rest of us.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="dialogue">…is there a reason you called to berate me?</div>
+    <div class="dialogue">…is there a reason you called, other than to berate me?</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">Mom says you’re thinking about staying in Connecticut for the summer to do research. Please don’t.</div>
+    <div class="dialogue">Mom says you’re thinking about staying in Connecticut for the summer to do research. But um… pllease don’t.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="dialogue">I have opportunities here, brother. Grants! I am working closely with the philosophy department on a paper regarding moral absolutism.</div>
+    <div class="dialogue">Look, I have opportunities here, brother. Grants! I am working closely with the philosophy department on a paper regarding moral absolutism, I think you’d love it.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">Come home. You need to touch some actual grass and be normal for a minute. I’ll even let you teach me how to shoot a basketball.</div>
+    <div class="dialogue">Can— can you come home, please? You need to touch some actual grass and be normal for a minute. I’ll even let you teach me how to shoot a basketball.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="dialogue">You hate basketball.</div>
+    <div class="dialogue">I thought you hated basketball?</div>
   </div>
 
   <div class="transcript-line">
@@ -34577,13 +34542,13 @@ table, td, th { border: none; }
 
   <div class="transcript-line">
     <div class="speaker linus">LINUS:</div>
-    <div class="action-note">[the static hums quietly on the line, followed by a faint, reluctant exhale]</div>
-    <div class="dialogue">…I will keep that in mind.</div>
+    <div class="action-note">[the static continues on the line, before it is eventually followed by a faint exhale]</div>
+    <div class="dialogue">…I will keep that in mind. I can’t make any promises but um, I’ll see what I can do.</div>
   </div>
 
   <div class="transcript-line">
     <div class="speaker rerun">RERUN:</div>
-    <div class="dialogue">Good. See ya.</div>
+    <div class="dialogue">Good, good, thank you. See ya!</div>
   </div>
 
   <div class="transcript-line">
