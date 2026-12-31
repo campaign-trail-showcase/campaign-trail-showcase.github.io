@@ -3918,5 +3918,21 @@
     "aliases": ["KoiChoco", "Koi to Senkyo to Chocolate", "Love, Election, and Chocolate", "2010 Takafuji"],
     "awards": "",
     "awardimageurls": ""
+  },
+    {
+    "value": "2026 SC Senate",
+    "text": "2026 South Carolina Senate Race",
+    "mode": "new",
+    "tags": "Historical State",
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "Rubio 2024",
+    "text": "The Post-Trump Era: Rubio 2024",
+    "mode": "new",
+    "tags": "Althist",
+    "awards": "",
+    "awardimageurls": ""
   }
 ]
