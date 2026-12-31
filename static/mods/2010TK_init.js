@@ -868,7 +868,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #game_window        button,
 .overlay_window     button,
 #map_footer         button,
-.footer             button,
+.footer             button, #copyLinkButton,
 #site_credits       button,
 #achwindow          button:not(#achclose):not(.pin-button),
 #benefitwindow      button:not(#benefitclose),
@@ -904,7 +904,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 #game_window        button:hover,
 .overlay_window     button:hover,
 #map_footer         button:hover,
-.footer             button:hover,
+.footer             button:hover, #copyLinkButton:hover,
 #site_credits       button:hover,
 #achwindow          button:not(#achclose):not(.pin-button):hover,
 #benefitwindow      button:not(#benefitclose):hover,
@@ -920,6 +920,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 .overlay_window     button:active,
 #map_footer         button:active,
 .footer             button:active,
+#copyLinkButton:active,
 #site_credits       button:active,
 #achwindow          button:not(#achclose):not(.pin-button):active,
 #benefitwindow      button:not(#benefitclose):active,
@@ -933,6 +934,7 @@ form[name="election_year"], form[name="candidate"], form[name="running mate"], f
 
 #game_window    button:disabled,
 .footer         button:disabled,
+#copyLinkButton:disabled,
 #site_credits   button:disabled,
 #achwindow      button:disabled {
     opacity     : 0.5           !important;
@@ -1081,8 +1083,13 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     padding         : 0         !important;
 }
 
-#takafujiCheatBar.is-open   {display    : inline-flex   !important}
-#copyLinkButton             {margin     : 0             !important}
+#takafujiCheatBar.is-open {display: inline-flex !important}
+
+#copyLinkButton {
+    margin          : 0                 !important;
+    font-family     : var(--tk-font)    !important;
+    text-decoration : none              !important;
+}
 
 #music_player:not([style*="display: none"]):not([style*="display:none"]) {
     display     : inline-flex   !important;
@@ -2538,7 +2545,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         else        openTakafujiAchievements    ();
     }
 
-    function showTakafujiAchToast(achName, achData) {
+    function showTakafujiToast(opts) {
         if (typeof document === "undefined" || !document.body) return;
         let stack = document.getElementById("tk-ach-toast-stack");
 
@@ -2559,15 +2566,17 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             iconWrap.innerHTML  = "";
             const glyph         = document.createElement("span");
             glyph.className     = "tk-ach-icon-fallback";
-            glyph.textContent   = "★";
+
+            if (opts && opts.iconHtml)  glyph.innerHTML     = opts.iconHtml;
+            else                        glyph.textContent   = (opts && opts.iconGlyph) || "★";
 
             iconWrap.appendChild(glyph);
         }
 
-        if (achData && achData.image) {
+        if (opts && opts.image) {
             const img   = document.createElement("img");
-            img.src     = achData.image;
-            img.alt     = achName;
+            img.src     = opts.image;
+            img.alt     = opts.title || "";
             img.onerror = mountFallback;
 
             iconWrap.appendChild(img);
@@ -2577,17 +2586,18 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         body.className      = "tk-ach-body";
         const kicker        = document.createElement("div");
         kicker.className    = "tk-ach-toast-kicker";
-        kicker.textContent  = "Achievement Unlocked";
+        kicker.textContent  = (opts && opts.kicker) || "";
         const title         = document.createElement("div");
         title.className     = "tk-ach-title";
-        title.textContent   = achName;
+        title.textContent   = (opts && opts.title) || "";
         const desc          = document.createElement("div");
         desc.className      = "tk-ach-desc";
-        desc.textContent    = (achData && achData.description) || "";
+        desc.textContent    = (opts && opts.desc) || "";
 
-        body    .appendChild(kicker);
-        body    .appendChild(title);
-        body    .appendChild(desc);
+        if (kicker  .textContent) body.appendChild(kicker);
+        if (title   .textContent) body.appendChild(title);
+        if (desc    .textContent) body.appendChild(desc);
+
         toast   .appendChild(iconWrap);
         toast   .appendChild(body);
         stack   .appendChild(toast);
@@ -2597,7 +2607,97 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         setTimeout(function () {
             toast.classList.remove("is-visible");
             setTimeout(function () {toast.remove()}, 260);
-        }, 4800);
+        }, (opts && opts.durationMs) || 4800);
+    }
+
+    function showTakafujiAchToast(achName, achData) {showTakafujiToast({
+        kicker      : "Achievement Unlocked",
+        title       : achName,
+        desc        : (achData && achData.description) || "",
+        image       : achData && achData.image,
+        iconGlyph   : "★",
+        durationMs  : 4800
+    })}
+
+    function getTakafujiModLink() {
+        try {
+            const url       = new URL(window.location.href);
+            const modName   = (typeof getCurrentModName === "function" && getCurrentModName()) || window.modBeingPlayed || url.searchParams.get("modName");
+
+            if (modName) url.searchParams.set("modName", modName);
+            return url.toString();
+        } catch (e) {return window.location.href}
+    }
+
+    function copyTakafujiModLink() {
+        const link      = getTakafujiModLink();
+        const linkSvg   = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>';
+
+        function notifyResult(ok) {showTakafujiToast({
+            kicker      : ok ? "Link Copied" : "Copy Failed",
+            title       : "Takafuji Campaign Trail",
+            desc        : ok ? "Link copied to clipboard" : "Could not copy link to clipboard",
+            iconHtml    : linkSvg,
+            durationMs  : 3600
+        })}
+
+        function fallbackCopy() {try {
+            const ta = document.createElement("textarea");
+            ta.value = link;
+
+            ta.setAttribute("readonly", "");
+
+            ta.style.position   = "fixed";
+            ta.style.opacity    = "0";
+
+            document.body.appendChild(ta);
+            ta.select();
+
+            const ok = document.execCommand("copy");
+
+            ta.remove       ();
+            notifyResult    (Boolean(ok));
+        } catch (e) {notifyResult(false)}}
+
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+            navigator.clipboard.writeText(link).then(function () {notifyResult(true)}, fallbackCopy);
+        } else fallbackCopy();
+    }
+
+    if (typeof window !== "undefined") window.takafujiCopyModLink = copyTakafujiModLink;
+
+    function patchCopyLinkButton() {
+        const btn = document.getElementById("copyLinkButton");
+        if (!btn) return;
+
+        if (btn.textContent.trim() !== "Copy")  btn.textContent = "Copy";
+        if (btn.hasAttribute("onclick"))        btn.removeAttribute("onclick");
+        if (btn.dataset.takafujiCopyMoved)      return;
+
+        btn.dataset.takafujiCopyMoved = "1";
+
+        const footer    = document.querySelector        (".footer");
+        const achBtn    = document.getElementById       ("achButton");
+        const hr        = footer ? footer.querySelector (":scope > hr") : null;
+
+        if (footer && btn.parentElement === footer) {
+            if      (achBtn     && achBtn.parentElement === footer  && btn.nextElementSibling !== achBtn)   footer.insertBefore(btn, achBtn);
+            else if (!achBtn    && hr                               && btn.nextElementSibling !== hr)       footer.insertBefore(btn, hr);
+        }
+    }
+
+    if (typeof document !== "undefined" && !document._takafujiCopyLinkBound) {
+        document._takafujiCopyLinkBound = true;
+
+        document.addEventListener("click", function (ev) {
+            const btn = ev.target && ev.target.closest ? ev.target.closest("#copyLinkButton") : null;
+            if (!btn) return;
+
+            ev.preventDefault           ();
+            ev.stopImmediatePropagation ();
+            ev.stopPropagation          ();
+            copyTakafujiModLink         ();
+        }, true);
     }
 
     function unlockTakafujiAchievement(achName) {
@@ -3307,9 +3407,11 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             });
 
             const siteCredits   = document.getElementById("site_credits");
+            const copyLinkInit  = document.getElementById("copyLinkButton");
             const achBtnInit    = document.getElementById("achButton");
 
-            if (achBtnInit) footer.insertBefore(achBtnInit, hr);
+            if (copyLinkInit)   footer.insertBefore(copyLinkInit,   hr);
+            if (achBtnInit)     footer.insertBefore(achBtnInit,     hr);
 
             footer.insertBefore(cheatToggleBtn, hr);
             if (goBackBtn) footer.insertBefore(goBackBtn, hr);
@@ -3427,6 +3529,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
         syncConsoleButton       ();
         syncAchButton           ();
         syncCheatAvailability   ();
+        patchCopyLinkButton     ();
 
         if (typeof window.syncVariableChangesButton === "function") window.syncVariableChangesButton();
 
@@ -3448,6 +3551,23 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
                 }
             }
         }).observe(document.body, {childList: true});
+
+        const footerEl = document.querySelector(".footer");
+
+        if (footerEl && !footerEl.dataset.takafujiCopyObserved) {
+            footerEl.dataset.takafujiCopyObserved = "1";
+
+            new MutationObserver(function (mutations) {
+                for (let i = 0; i < mutations.length; i++) {
+                    const added = mutations[i].addedNodes;
+
+                    for (let j = 0; j < added.length; j++) {
+                        const node = added[j];
+                        if (node && node.nodeType === 1 && node.id === "copyLinkButton") patchCopyLinkButton();
+                    }
+                }
+            }).observe(footerEl, {childList: true});
+        }
     }
 
     if (typeof document !== "undefined" && !document._takafujiTooltipBound) {
