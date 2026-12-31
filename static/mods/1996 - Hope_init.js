@@ -557,37 +557,121 @@ jet_data = {
 
 
 corrr = `\n<h2 style="margin-bottom: 4px; color: white; font-weight: bold; text-shadow: 1px 1px 0 #026d93; font-size: 48px;"><span class="typewriter">HOPE</span></h2>`;
-nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#004F6E";
+const themeData = {
+    "Classic": {
+        headerSrc: "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/Banner",
+        coloring_title: "#004F6E",
+        coloring_window: "#004F6E",
+        containerColor: "#ffffff",
+        extraCss: `
+        #state_info h3, #overall_result h3, #state_result h3, .game_header, .campaign_trail_start_emphasis {
+          background: linear-gradient(rgb(0, 79, 110) 0%, rgb(0, 91, 130) 50%, rgb(0, 109, 150) 100%) !important;
+          text-shadow: none !important;
+        }
+        #game_window {
+          background-image: url("https://file.garden/aNtjn2887DiA_8HP/Window%20Cartoon.png") !important;
+        }
+        body {
+          background: url(https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/DC%20Background) !important;
+          position: relative !important;
+          background-position: 25% 75% !important;
+          background-repeat: no-repeat !important;
+          background-size: cover !important;
+        }
+        `
+    },
+    "Hope CD": {
+        headerSrc: "https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Hope_CD_Banner_2.png%3Fex%3D6945b6da%26amp%3Bis%3D6944655a%26amp%3Bhm%3D62d5654273a8e709ec07c8aa1512a514b9e89ddfe2934538301c8a6347a197d6%26amp%3B%3D%26amp%3Bformat%3Dwebp%26amp%3Bquality%3Dlossless%26amp%3Bwidth%3D1392%26amp%3Bheight%3D422",
+        coloring_title: "#004F6E",
+        coloring_window: "#5986f8",
+        containerColor: "#ffffff",
+        extraCss: `
+        #state_info h3, #overall_result h3, #state_result h3, .game_header, .campaign_trail_start_emphasis {
+          background: linear-gradient(rgb(89, 134, 248) 0%, rgb(89, 134, 248) 50%, rgb(0, 109, 150) 100%) !important;
+          border: 1px solid #03476f !important;
+        }
+        #game_window {
+          background-image: url("https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Hope%20Drawing%20Dark") !important;
+        }
 
+        body {
+          background: url(https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/DC%20Background) !important;
+          position: relative !important;
+          background-position: 25% 75% !important;
+          background-repeat: no-repeat !important;
+          background-size: cover !important;
+        }
 
-nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#ffffff";
+        #player {
+          height: 191px !important;
+          background-image: linear-gradient(to right bottom, rgb(245, 88, 88), rgb(186, 13, 13)) !important;
+          border-radius: 12px !important;
+          border: 3px solid rgb(68, 68, 68) !important;
+          box-shadow: rgba(0, 0, 0, 0.6) 0px 4px 8px, rgba(255, 255, 255, 0.04) 0px 0px 6px inset, rgba(0, 0, 0, 0.5) 0px -2px 2px inset, rgba(255, 255, 255, 0.05) 0px 2px 2px inset !important;
+          position: relative !important;
+        }
 
+        #overall_election_details th, .final_results_table th, #state_result_data_summary table th, td#running-mate, td#running-mate-historical {
+          background-color: #396ae5 !important;
+        }
 
-nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = "#004F6E"
+        #overall_election_details table, .final_results_table, #state_result_data_summary table, #main_content_area table {
+          background-color: rgb(106, 139, 223) !important;
+        }
+        `
+    }
+};
 
+let activeTheme = "Classic";
+window.liveSoundtrack = 0;
 
-$("#game_window")[0].style.backgroundSize = "cover"; 
+function applyTheme(themeName) {
+    const config = themeData[themeName];
+    if (!config) throw new Error(`Unknown theme: ${themeName}`);
+    activeTheme = themeName;
 
+    let styleElement = document.getElementById("custom-theme-styles");
+    if (!styleElement) {
+        styleElement = document.createElement("style");
+        styleElement.id = "custom-theme-styles";
+        document.head.appendChild(styleElement);
+    }
+    styleElement.textContent = config.extraCss;
 
-document.getElementsByClassName("game_header")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_title;
+    document.getElementById("header").src = config.headerSrc;
+    nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = config.coloring_title;
+    nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = config.coloring_window;
+    document.querySelector(".game_header").style.backgroundColor = config.coloring_title;
+    const gameWindow = document.getElementById("game_window");
+    gameWindow.style.backgroundColor = config.coloring_window;
+    gameWindow.style.backgroundSize = "cover";
+    document.querySelector(".container").style.backgroundColor = config.containerColor;
 
+    if (config.playlist) {
+        window.liveSoundtrack = 0;
+        changePlaylist(config.playlist);
+    }
+}
 
-$("#game_window")[0].style.backgroundColor = nct_stuff.themes[nct_stuff.selectedTheme].coloring_window;
+applyTheme("Classic");
 
-
-$(".container")[0].style.backgroundColor = "#ffffff";
-
-
-document.getElementById("header").src = "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/Banner";
-
-
-
-document.body.background = "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/DC%20Background";
-document.body.style.backgroundPosition = "25% 75%";
-document.body.style.backgroundRepeat = "no-repeat";
-document.body.style.backgroundSize = "cover"; // or "contain" depending on your needs
-
-
+const oldPicker = document.getElementById("themePicker");
+const newPicker = document.createElement("select");
+newPicker.id = "themePicker";
+newPicker.setAttribute("aria-label", "Theme");
+Object.keys(themeData).forEach(key => {
+    const option = document.createElement("option");
+    option.value = key;
+    option.textContent = key;
+    newPicker.appendChild(option);
+});
+newPicker.value = "Classic";
+newPicker.addEventListener("change", (e) => applyTheme(e.target.value));
+if (oldPicker) {
+    oldPicker.replaceWith(newPicker);
+} else {
+    (document.getElementById("theme_picker") || document.querySelector(".footer") || document.getElementById("game_window")).appendChild(newPicker);
+}
 
 document.getElementById("inner_window_1").children[0].innerHTML="<h3>Are you ready to be President of the United States?</i></h3>"
 
@@ -2286,6 +2370,8 @@ function changePlaylist(newPlaylist) {
   const audio = document.getElementById("audio");
   audio.src = playlist.getCurrentSong().audioLink;
   audio.play();
+  document.getElementById("tiny-play").style.visibility = "visible";
+  document.getElementById("tiny-Pause").style.visibility = "hidden";
 }
 window.changePlaylist=changePlaylist
 
@@ -2396,7 +2482,105 @@ const song8 = new Song(
   playlist.addSong(song6);
   playlist.addSong(song7);
   playlist.addSong(song8);
-	
+
+  const hopecd = new Playlist();
+const cd1 = new Song(
+        "Don't Stop",
+        "Fleetwood Mac",
+        "https://audio.jukehost.co.uk/TmLgh4fOUUg0XL5ld4SABZc0DlUOsp36",
+        "3:13"
+      );
+
+  const cd2 = new Song(
+        "For Once In My Life",
+        "Stevie Wonder",
+        "https://audio.jukehost.co.uk/JJZCEsKd9jgmEsE4N11eAE0OGcpJESFn",
+        "2:49"
+      );
+  
+      const cd3 = new Song(
+      "Hound Dog",
+      "Elvis Presley",
+      "https://audio.jukehost.co.uk/V8Fc7ZhJh6tHRXk63vyygWVf88yVXEcZ",
+      "2:18"
+      );
+  
+      const cd4 = new Song(
+      "Uptown Girl",
+      "Billy Joel",
+      "https://audio.jukehost.co.uk/LpRATLUtWycgf6dpnk9d8DBuy3uXEu2H",
+      "3:19"
+      );
+    
+      const cd5 = new Song(
+        "Underground",
+        "Ben Folds Five",
+        "https://audio.jukehost.co.uk/72JQKSbz7R0rWYCumPitIxZxaDqHqfmT",
+        "4:11"
+      );
+      const cd6 = new Song(
+        "You Make Loving Fun",
+        "Fleetwood Mac",
+        "https://audio.jukehost.co.uk/lEeD3Y8rRhxnn7eJgYMHxeBGwJ3LYh3j",
+        "3:33"
+        );
+        const cd7 = new Song(
+        "All My Life",
+        "The Beatles",
+        "https://audio.jukehost.co.uk/1A604X7I9MMmJXMgp0UlRCJDtAu0RPkT",
+        "2:27"
+      );
+
+const cd8 = new Song(
+        "Butterfly",
+        "Jamiroquai",
+        "https://audio.jukehost.co.uk/9yVGFl9QpF5PQRFAyGKzvEZr3xYq0Bw5",
+        "4:30"
+      );
+
+      const cd9 = new Song(
+      "About A Girl",
+      "Nirvana",
+      "https://audio.jukehost.co.uk/Qw8QV1DSPqWMvKuf1rEEJ38wwaUAqgJh",
+      "2:48"
+    );
+    
+      const cd10 = new Song(
+        "Seems Hard",
+        "The Cardigans",
+        "https://audio.jukehost.co.uk/Kn4YXWqNQ01ABgMAJWsgcYZiMvwKpapf",
+        "3:56"
+      );
+  
+      const cd11 = new Song(
+      "A Song For You",
+      "Leon Russell",
+      "https://audio.jukehost.co.uk/10sbgg4yzHdGQFz241gS8du6rVFLZOVf",
+      "4:08"
+      );
+  
+      const cd12 = new Song(
+        "Everything You Know Is Wrong",
+        "Weird Al Yankovic",
+        "https://audio.jukehost.co.uk/SPIHfPTBVrdg3Xe4eW9aAbSCQeBtcbzC",
+        "3:47"
+      );
+
+    hopecd.addSong(cd1);
+    hopecd.addSong(cd2);
+    hopecd.addSong(cd3);
+    hopecd.addSong(cd4);
+    hopecd.addSong(cd5);
+    hopecd.addSong(cd6);
+    hopecd.addSong(cd7);
+    hopecd.addSong(cd8);
+    hopecd.addSong(cd9);
+    hopecd.addSong(cd10);
+    hopecd.addSong(cd11);
+    hopecd.addSong(cd12);
+  themeData["Classic"].playlist = primaryPlaylist;
+  themeData["Hope CD"].playlist = hopecd;
+
   const playerContainer = document.createElement("div");
   playerContainer.id = "player";
 
@@ -2664,17 +2848,10 @@ audio.addEventListener("timeupdate", function () {
   document.body.appendChild(audio);
   audio.play();
 
-let usingSecondary = false;
-
   liveButton.addEventListener("click", () => {
-  usingSecondary = !usingSecondary;
-
-  if (usingSecondary) {
-    changePlaylist(secondaryPlaylist);
-  } else {
-    changePlaylist(primaryPlaylist);
-  }
-});
+    window.liveSoundtrack = window.liveSoundtrack ? 0 : 1;
+    changePlaylist(window.liveSoundtrack ? secondaryPlaylist : themeData[activeTheme].playlist);
+  });
 
 liveButton.addEventListener("mousedown", () => {
   liveButton.style.transform = "translateY(1px)";
