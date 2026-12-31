@@ -3919,9 +3919,17 @@
     "awards": "",
     "awardimageurls": ""
   },
-    {
+  {
+    "value": "2022 Malaysia",
+    "text": "2022 Malaysia",
+    "mode": "new",
+    "tags": "Historical International",
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
     "value": "2026 SC Senate",
-    "text": "2026 South Carolina Senate Race",
+    "text": "The 2026 South Carolina Senate Race",
     "mode": "new",
     "tags": "Historical State",
     "awards": "",
