@@ -372,6 +372,18 @@ function prepareLegacyAchievementStorage(modName) {
   }
 }
 
+function areAllKnownModsLoaded() {
+  if (typeof originalModsData === "undefined" || !Array.isArray(originalModsData)) {
+    return true;
+  }
+  const loaded = getLoadedMetadataSet();
+  const known = getKnownAchievementModNames();
+  for (let i = 0; i < known.length; i++) {
+    if (!loaded.has(known[i])) return false;
+  }
+  return true;
+}
+
 // checks whether an achievement is unlocked specifically for a given mod
 function isAchievementUnlocked(modName, achName, achData = null) {
   if (!unlockedAch) return false;
@@ -404,7 +416,7 @@ function isAchievementUnlocked(modName, achName, achData = null) {
       window.modBeingPlayed === modName &&
       _hasOwn.call(window.campaignTrail_temp?.achievements || {}, achName)
     ) {
-      migrateLegacyAchievement(modName, achName, currentData, legacy);
+      migrateLegacyAchievement(modName, achName, currentData, legacy, areAllKnownModsLoaded());
       return true;
     }
 
@@ -433,7 +445,9 @@ function isAchievementUnlocked(modName, achName, achData = null) {
         return true;
       }
       if (count === 1 && ownerMod === modName) {
-        migrateLegacyAchievement(modName, achName, currentData, legacy);
+        if (areAllKnownModsLoaded()) {
+          migrateLegacyAchievement(modName, achName, currentData, legacy);
+        }
         return true;
       }
       return false;
