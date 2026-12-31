@@ -1,5 +1,11 @@
 // preserve native getItem so we can read clean storage internally
 const _rawStorageGetItem = Storage.prototype.getItem;
+const _hasOwn = Object.prototype.hasOwnProperty;
+
+// cache virtualized "unlockedAch" JSON
+let _cachedAchRaw = null;
+let _cachedAchActiveMod = null;
+let _cachedAchVirtualJson = null;
 
 // intercept localStorage.getItem("unlockedAch") so mods reading raw JSON can get flat keys
 Storage.prototype.getItem = function (key) {
@@ -9,19 +15,25 @@ Storage.prototype.getItem = function (key) {
     return rawData;
   }
 
+  const activeMod =
+    (typeof getCurrentModName === "function" ? getCurrentModName() : null) ||
+    window.modBeingPlayed ||
+    "";
+
+  if (rawData === _cachedAchRaw && activeMod === _cachedAchActiveMod && _cachedAchVirtualJson !== null) {
+    return _cachedAchVirtualJson;
+  }
+
   try {
     const parsed = JSON.parse(rawData);
     const virtualPayload = { ...parsed };
-    const activeMod =
-      (typeof getCurrentModName === "function" ? getCurrentModName() : null) ||
-      window.modBeingPlayed;
 
     // map all namespaced achievements to flat names: "Mod:Ach" -> "Ach"
     for (const k of Object.keys(parsed)) {
       const colonIdx = k.indexOf(":");
       if (colonIdx !== -1) {
         const flatName = k.slice(colonIdx + 1);
-        if (!virtualPayload[flatName]) {
+        if (!_hasOwn.call(virtualPayload, flatName) || !virtualPayload[flatName]) {
           virtualPayload[flatName] = parsed[k];
         }
       }
@@ -37,7 +49,11 @@ Storage.prototype.getItem = function (key) {
       }
     }
 
-    return JSON.stringify(virtualPayload);
+    const serialized = JSON.stringify(virtualPayload);
+    _cachedAchRaw = rawData;
+    _cachedAchActiveMod = activeMod;
+    _cachedAchVirtualJson = serialized;
+    return serialized;
   } catch (e) {
     return rawData;
   }
@@ -45,12 +61,85 @@ Storage.prototype.getItem = function (key) {
 
 // achievement storage & state
 let unlockedAch = {};
+let lastSyncedUnlockedAchRaw = null;
+let unlockedAchFlatIndex = null;
+
 try {
   const storedAch = _rawStorageGetItem.call(localStorage, "unlockedAch");
+  lastSyncedUnlockedAchRaw = storedAch;
   unlockedAch = storedAch ? JSON.parse(storedAch) : {};
 } catch (e) {
   console.error("Error while loading achievements:", e);
+  lastSyncedUnlockedAchRaw = null;
   unlockedAch = {};
+}
+
+function invalidateUnlockedAchIndex() {
+  unlockedAchFlatIndex = null;
+}
+
+function indexUnlockedAchKey(key) {
+  if (!unlockedAchFlatIndex || typeof key !== "string") return;
+  const colonIdx = key.indexOf(":");
+  if (colonIdx !== -1) {
+    const flatName = key.slice(colonIdx + 1);
+    if (!unlockedAchFlatIndex.has(flatName)) {
+      unlockedAchFlatIndex.set(flatName, key);
+    }
+  }
+}
+
+function getUnlockedAchFlatIndex(obj) {
+  if (obj === unlockedAch && unlockedAchFlatIndex) {
+    return unlockedAchFlatIndex;
+  }
+
+  const index = new Map();
+  const keys = Object.keys(obj);
+  for (let i = 0; i < keys.length; i++) {
+    const key = keys[i];
+    const colonIdx = key.indexOf(":");
+    if (colonIdx !== -1) {
+      const flatName = key.slice(colonIdx + 1);
+      if (!index.has(flatName)) {
+        index.set(flatName, key);
+      }
+    }
+  }
+
+  if (obj === unlockedAch) {
+    unlockedAchFlatIndex = index;
+  }
+  return index;
+}
+
+function persistUnlockedAch() {
+  try {
+    const serialized = JSON.stringify(unlockedAch);
+    localStorage.setItem("unlockedAch", serialized);
+    lastSyncedUnlockedAchRaw = serialized;
+  } catch (e) {
+    console.error("Error while saving achievements:", e);
+  }
+}
+
+function syncUnlockedAchFromStorage() {
+  try {
+    const stored = _rawStorageGetItem.call(localStorage, "unlockedAch");
+    if (stored === lastSyncedUnlockedAchRaw) {
+      return false;
+    }
+    lastSyncedUnlockedAchRaw = stored;
+    unlockedAch = stored ? JSON.parse(stored) : {};
+    invalidateUnlockedAchIndex();
+    window.unlockedAch = createUnlockedAchProxy(unlockedAch);
+    modCompletionCache = null;
+    lastCacheUpdate = 0;
+    return true;
+  } catch (e) {
+    console.error("Error while syncing achievements:", e);
+    return false;
+  }
 }
 
 // mainly for combo mods (see 1974NY and 1974KS), but allows
@@ -66,21 +155,47 @@ function createUnlockedAchProxy(target) {
         window.modBeingPlayed;
 
       // check current mod first to avoid cross-mod name collisions
-      if (activeMod && obj[`${activeMod}:${prop}`] !== undefined) {
+      if (activeMod && _hasOwn.call(obj, `${activeMod}:${prop}`)) {
         return obj[`${activeMod}:${prop}`];
       }
 
-      // search for any namespaced key ending with ":<prop>"
-      for (const key of Object.keys(obj)) {
-        if (key.endsWith(`:${prop}`)) {
-          return obj[key];
-        }
+      const flatIndex = getUnlockedAchFlatIndex(obj);
+      const matchedKey = flatIndex.get(prop);
+      if (matchedKey !== undefined && _hasOwn.call(obj, matchedKey)) {
+        return obj[matchedKey];
       }
       return undefined;
+    },
+    set(obj, prop, value) {
+      obj[prop] = value;
+      if (obj === unlockedAch) {
+        indexUnlockedAchKey(prop);
+      }
+      return true;
+    },
+    deleteProperty(obj, prop) {
+      const deleted = delete obj[prop];
+      if (deleted && obj === unlockedAch && typeof prop === "string" && prop.includes(":")) {
+        invalidateUnlockedAchIndex();
+      }
+      return deleted;
     },
   });
 }
 window.unlockedAch = createUnlockedAchProxy(unlockedAch);
+
+if (typeof window.addEventListener === "function") {
+  window.addEventListener("storage", (e) => {
+    if (e.key === "unlockedAch" || e.key === null) {
+      syncUnlockedAchFromStorage();
+      if (isAchWindowVisible()) {
+        addAllAchievements();
+      } else {
+        achNeedsRenderOnOpen = true;
+      }
+    }
+  });
+}
 
 let currentAchPage = 1;
 const achievementsPerPage = 5;
@@ -101,6 +216,19 @@ try {
 let isAchUIInitialized = false;
 let pinnedAchMods = new Set();
 let achievementMetadataLoadPromise = null;
+let currentViewLoadToken = 0;
+let isWaitingForCurrentViewMetadata = false;
+let achNeedsRenderOnOpen = false;
+const METADATA_FETCH_CONCURRENCY = 16;
+const modNameCollator = typeof Intl !== "undefined" ? new Intl.Collator() : null;
+
+function compareModNames(a, b) {
+  return modNameCollator ? modNameCollator.compare(a, b) : a.localeCompare(b);
+}
+
+function isAchWindowVisible() {
+  return !achWindow || achWindow.style.display !== "none";
+}
 
 try {
   const storedPinned = localStorage.getItem("pinnedAchMods");
@@ -150,23 +278,47 @@ function expandFavoriteSet(favSet) {
 let achievementsCache = null;
 let modCompletionCache = null;
 let lastCacheUpdate = 0;
+let lastCacheFavsKey = "";
+let legacyMigrationBatchDepth = 0;
+let hasPendingLegacyMigrationSave = false;
 const CACHE_TTL = 5000; // 5 seconds
 
-function migrateLegacyAchievement(modName, achName, achData, legacy, removeLegacy = true) {
-  if (!modName || !legacy || unlockedAch[`${modName}:${achName}`] != null) return;
+function beginLegacyMigrationBatch() {
+  legacyMigrationBatchDepth++;
+}
 
-  unlockedAch[`${modName}:${achName}`] = {
+function endLegacyMigrationBatch() {
+  if (legacyMigrationBatchDepth > 0) {
+    legacyMigrationBatchDepth--;
+  }
+  if (legacyMigrationBatchDepth === 0 && hasPendingLegacyMigrationSave) {
+    hasPendingLegacyMigrationSave = false;
+    persistUnlockedAch();
+  }
+}
+
+function migrateLegacyAchievement(modName, achName, achData, legacy, removeLegacy = true) {
+  const namespacedKey = `${modName}:${achName}`;
+  if (!modName || !legacy || _hasOwn.call(unlockedAch, namespacedKey) && unlockedAch[namespacedKey] != null) {
+    return;
+  }
+
+  unlockedAch[namespacedKey] = {
     ...(legacy === true ? achData : legacy),
     modName,
     achName,
   };
-  if (removeLegacy) delete unlockedAch[achName];
-
-  try {
-    localStorage.setItem("unlockedAch", JSON.stringify(unlockedAch));
-  } catch (e) {
-    console.error("Error while migrating achievements:", e);
+  indexUnlockedAchKey(namespacedKey);
+  if (removeLegacy) {
+    delete unlockedAch[achName];
   }
+
+  if (legacyMigrationBatchDepth > 0) {
+    hasPendingLegacyMigrationSave = true;
+    return;
+  }
+
+  persistUnlockedAch();
 }
 
 function prepareLegacyAchievementStorage(modName) {
@@ -175,10 +327,33 @@ function prepareLegacyAchievementStorage(modName) {
   const currentAchievements = allAch[modName];
   if (!currentAchievements) return;
 
+  const modAchKeys = Object.keys(currentAchievements);
+  const candidates = [];
+  for (let i = 0; i < modAchKeys.length; i++) {
+    const achName = modAchKeys[i];
+    if (!_hasOwn.call(unlockedAch, achName) || unlockedAch[achName] == null) continue;
+    const namespacedKey = `${modName}:${achName}`;
+    if (_hasOwn.call(unlockedAch, namespacedKey) && unlockedAch[namespacedKey] != null) continue;
+    candidates.push(achName);
+  }
+
+  if (candidates.length === 0) return;
+
+  const ownersOutsideCurrent = new Set();
+  const currentPrefix = `${modName}:`;
+  const unlockedKeys = Object.keys(unlockedAch);
+  for (let i = 0; i < unlockedKeys.length; i++) {
+    const key = unlockedKeys[i];
+    const colonIdx = key.indexOf(":");
+    if (colonIdx !== -1 && !key.startsWith(currentPrefix)) {
+      ownersOutsideCurrent.add(key.slice(colonIdx + 1));
+    }
+  }
+
   let changed = false;
-  for (const achName of Object.keys(currentAchievements)) {
+  for (let i = 0; i < candidates.length; i++) {
+    const achName = candidates[i];
     const legacy = unlockedAch[achName];
-    if (legacy == null || unlockedAch[`${modName}:${achName}`] != null) continue;
 
     if (legacy?.modName && legacy.modName !== modName) {
       delete unlockedAch[achName];
@@ -186,21 +361,14 @@ function prepareLegacyAchievementStorage(modName) {
       continue;
     }
 
-    const hasNamespacedOwner = Object.keys(unlockedAch).some((key) =>
-      key.endsWith(`:${achName}`) && key !== `${modName}:${achName}`
-    );
-    if (hasNamespacedOwner) {
+    if (ownersOutsideCurrent.has(achName)) {
       delete unlockedAch[achName];
       changed = true;
     }
   }
 
   if (changed) {
-    try {
-      localStorage.setItem("unlockedAch", JSON.stringify(unlockedAch));
-    } catch (e) {
-      console.error("Error while preparing achievements:", e);
-    }
+    persistUnlockedAch();
   }
 }
 
@@ -209,11 +377,15 @@ function isAchievementUnlocked(modName, achName, achData = null) {
   if (!unlockedAch) return false;
 
   // check namespaced composite key: "modName:achName"
-  if (modName && unlockedAch[`${modName}:${achName}`] != null) {
-    return true;
+  if (modName) {
+    const namespacedKey = `${modName}:${achName}`;
+    if (_hasOwn.call(unlockedAch, namespacedKey) && unlockedAch[namespacedKey] != null) {
+      return true;
+    }
   }
 
   // check legacy flat key: "achName"
+  if (!_hasOwn.call(unlockedAch, achName)) return false;
   const legacy = unlockedAch[achName];
   if (legacy != null) {
     // if explicit modName metadata exists on the saved object
@@ -230,12 +402,9 @@ function isAchievementUnlocked(modName, achName, achData = null) {
       legacy === true &&
       modName &&
       window.modBeingPlayed === modName &&
-      Object.prototype.hasOwnProperty.call(
-        window.campaignTrail_temp?.achievements || {},
-        achName,
-      )
+      _hasOwn.call(window.campaignTrail_temp?.achievements || {}, achName)
     ) {
-      migrateLegacyAchievement(modName, achName, achData, legacy);
+      migrateLegacyAchievement(modName, achName, currentData, legacy);
       return true;
     }
 
@@ -249,23 +418,19 @@ function isAchievementUnlocked(modName, achName, achData = null) {
       return false; // same achievement name, but belongs to another mod
     }
 
-    if (legacy === true && modName && typeof allAch === "object" && allAch !== null) {
-      const matchingMods = Object.keys(allAch).filter((mod) => allAch[mod]?.[achName]);
-      if (matchingMods.length > 1) {
-        migrateLegacyAchievement(modName, achName, currentData, legacy, false);
-        return true;
-      }
-    }
-
-    // if only one mod across all known mods defines this achievement name
     if (modName && typeof allAch === "object" && allAch !== null) {
       let count = 0;
       let ownerMod = null;
       for (const m in allAch) {
-        if (allAch[m]?.[achName]) {
+        if (_hasOwn.call(allAch, m) && allAch[m]?.[achName]) {
           count++;
           ownerMod = m;
+          if (count > 1) break;
         }
+      }
+      if (legacy === true && count > 1) {
+        migrateLegacyAchievement(modName, achName, currentData, legacy, false);
+        return true;
       }
       if (count === 1 && ownerMod === modName) {
         migrateLegacyAchievement(modName, achName, currentData, legacy);
@@ -382,34 +547,61 @@ function unlockAchievement(name, targetModName = null) {
   };
 
   unlockedAch[unlockKey] = achRecord;
+  indexUnlockedAchKey(unlockKey);
 
-  try {
-    localStorage.setItem("unlockedAch", JSON.stringify(unlockedAch));
-  } catch (e) {
-    console.error("Error while saving achievements:", e);
-  }
+  persistUnlockedAch();
   window.unlockedAch = createUnlockedAchProxy(unlockedAch);
 
   // invalidate cache
   modCompletionCache = null;
   lastCacheUpdate = 0;
 
-  addAllAchievements();
+  if (isAchWindowVisible()) {
+    addAllAchievements();
+  } else {
+    achNeedsRenderOnOpen = true;
+  }
 }
 
 const achWindow = document.getElementById("achwindow");
 const achButton = document.getElementById("achButton");
 const achContent = document.getElementById("achcontent");
 
+const IGNORED_ACHIEVEMENT_MODS = new Set(["other", "0000Random_Mod"]);
+
 function getKnownAchievementModNames() {
   const officialMods = (typeof originalModsData !== "undefined" && Array.isArray(originalModsData))
-    ? originalModsData.map((entry) => entry.value).filter(Boolean)
+    ? originalModsData
+        .filter((entry) =>
+          entry &&
+          entry.value &&
+          entry.visibility !== "off" &&
+          !IGNORED_ACHIEVEMENT_MODS.has(entry.value)
+        )
+        .map((entry) => entry.value)
     : [];
   const customModNames = (typeof customMods !== "undefined" && customMods instanceof Set)
-    ? Array.from(customMods)
+    ? Array.from(customMods).filter(Boolean)
     : [];
 
   return Array.from(new Set([...officialMods, ...customModNames]));
+}
+
+function getTargetModsForCurrentView() {
+  const currentMod = getCurrentModName();
+
+  if (!showAllModsLegacyAch && currentMod) {
+    return Array.from(expandFavoriteSet(new Set([currentMod])));
+  }
+
+  if (showOnlyFavoriteMods) {
+    const knownMods = new Set(getKnownAchievementModNames());
+    const expandedFavs = expandFavoriteSet(getFavoriteMods());
+    const targets = new Set([...expandedFavs, ...pinnedAchMods]);
+    return Array.from(targets).filter((modName) => knownMods.has(modName));
+  }
+
+  return getKnownAchievementModNames();
 }
 
 function showAchievementLoadingState(message) {
@@ -420,68 +612,158 @@ function showAchievementLoadingState(message) {
   `;
 }
 
-async function ensureAchievementMetadataLoaded() {
-  if (achievementMetadataLoadPromise) {
-    return achievementMetadataLoadPromise;
+function getSharedInFlightMap() {
+  if (!(window.inFlightModMetadata instanceof Map)) {
+    window.inFlightModMetadata = new Map();
+  }
+  return window.inFlightModMetadata;
+}
+
+function getLoadedMetadataSet() {
+  if (!(window.loadedMetadataMods instanceof Set)) {
+    window.loadedMetadataMods = new Set();
+  }
+  return window.loadedMetadataMods;
+}
+
+async function runWithConcurrency(items, limit, worker) {
+  if (items.length === 0) return;
+  let nextIndex = 0;
+  const workerCount = Math.min(Math.max(1, limit), items.length);
+  const runners = Array.from({ length: workerCount }, async () => {
+    while (nextIndex < items.length) {
+      const idx = nextIndex++;
+      await worker(items[idx]);
+    }
+  });
+  await Promise.all(runners);
+}
+
+async function fetchAndExtractSingleModMetadata(modName) {
+  const loadedMetadataMods = getLoadedMetadataSet();
+  if (loadedMetadataMods.has(modName)) return;
+
+  const inFlightMap = getSharedInFlightMap();
+  const existingPromise = inFlightMap.get(modName);
+  if (existingPromise) {
+    try {
+      const rawModText = await existingPromise;
+      if (rawModText && !loadedMetadataMods.has(modName) && typeof extractModMetadata === "function") {
+        extractModMetadata(rawModText, modName);
+      }
+    } catch (error) {
+      console.error(`Failed while awaiting in-flight metadata for ${modName}:`, error);
+    } finally {
+      loadedMetadataMods.add(modName);
+    }
+    return;
   }
 
-  const loadedMetadataMods = window.loadedMetadataMods || new Set();
-  window.loadedMetadataMods = loadedMetadataMods;
+  const isCustom = typeof customMods !== "undefined" && customMods instanceof Set && customMods.has(modName);
 
-  const modNames = getKnownAchievementModNames();
+  const loadPromise = (async () => {
+    if (isCustom) {
+      if (typeof getModFromDB === "function") {
+        const modData = await getModFromDB(modName);
+        return modData?.code1 || null;
+      }
+      return null;
+    }
 
-  // filter based on whether we have examined the metadata at all,
-  // rather than checking if they have achievements in allAch
+    const safeFileName = modName.replace(/:/g, " -");
+    const res = await fetch(`../static/mods/${safeFileName}_init.js`);
+    if (!res.ok) return null;
+    return await res.text();
+  })();
+
+  inFlightMap.set(modName, loadPromise);
+
+  try {
+    const rawModText = await loadPromise;
+    if (rawModText && !loadedMetadataMods.has(modName) && typeof extractModMetadata === "function") {
+      extractModMetadata(rawModText, modName);
+    }
+  } catch (error) {
+    console.error(`Failed to preload achievements metadata for ${modName}:`, error);
+  } finally {
+    inFlightMap.delete(modName);
+    // always mark as loaded (even on failure or if empty) to prevent refetching
+    loadedMetadataMods.add(modName);
+  }
+}
+
+async function ensureAchievementMetadataLoaded(targetModNames = null, options = {}) {
+  const { onProgress = null, concurrency = METADATA_FETCH_CONCURRENCY } = options;
+  const loadedMetadataMods = getLoadedMetadataSet();
+  const modNames = Array.isArray(targetModNames)
+    ? Array.from(new Set(targetModNames.filter(Boolean)))
+    : getKnownAchievementModNames();
+
+  // filter based on whether we have examined the metadata at all
   const missingMods = modNames.filter((modName) => !loadedMetadataMods.has(modName));
 
   if (missingMods.length === 0) {
     return;
   }
 
-  achievementMetadataLoadPromise = (async () => {
-    const batchSize = 15;
+  let completed = 0;
+  const total = missingMods.length;
+  if (typeof onProgress === "function") {
+    onProgress(completed, total);
+  }
 
-    for (let i = 0; i < missingMods.length; i += batchSize) {
-      const batch = missingMods.slice(i, i + batchSize);
-
-      await Promise.allSettled(batch.map(async (modName) => {
-        try {
-          if (typeof customMods !== "undefined" && customMods instanceof Set && customMods.has(modName)) {
-            if (typeof getModFromDB === "function") {
-              const modData = await getModFromDB(modName);
-              if (modData?.code1 && typeof extractModMetadata === "function") {
-                extractModMetadata(modData.code1, modName);
-              }
-            }
-            return;
-          }
-
-          const res = await fetch(`../static/mods/${modName}_init.js`);
-          if (!res.ok) return;
-
-          const rawModText = await res.text();
-          if (typeof extractModMetadata === "function") {
-            extractModMetadata(rawModText, modName);
-          }
-        } catch (error) {
-          console.error(`Failed to preload achievements metadata for ${modName}:`, error);
-        } finally {
-          // always mark as loaded (even on failure or if empty) to prevent refetching
-          loadedMetadataMods.add(modName);
-        }
-      }));
+  const runPromise = runWithConcurrency(missingMods, concurrency, async (modName) => {
+    await fetchAndExtractSingleModMetadata(modName);
+    completed++;
+    if (typeof onProgress === "function") {
+      onProgress(completed, total);
     }
+  });
 
+  achievementMetadataLoadPromise = runPromise;
+  try {
+    await runPromise;
     achievementsCache = null;
     modCompletionCache = null;
     lastCacheUpdate = 0;
-  })();
-
-  try {
-    await achievementMetadataLoadPromise;
   } finally {
-    achievementMetadataLoadPromise = null;
+    if (achievementMetadataLoadPromise === runPromise) {
+      achievementMetadataLoadPromise = null;
+    }
   }
+}
+
+async function loadAndRenderAchievements() {
+  const loadToken = ++currentViewLoadToken;
+  const targetMods = getTargetModsForCurrentView();
+  const loadedMetadataMods = getLoadedMetadataSet();
+  const missingCount = targetMods.filter((modName) => !loadedMetadataMods.has(modName)).length;
+
+  if (missingCount === 0) {
+    isWaitingForCurrentViewMetadata = false;
+    addAllAchievements();
+    return;
+  }
+
+  isWaitingForCurrentViewMetadata = true;
+  showAchievementLoadingState(
+    missingCount === 1
+      ? "Loading achievements..."
+      : `Loading achievements... (0/${missingCount})`
+  );
+
+  await ensureAchievementMetadataLoaded(targetMods, {
+    onProgress: (done, total) => {
+      if (loadToken !== currentViewLoadToken) return;
+      if (total > 1) {
+        showAchievementLoadingState(`Loading achievements... (${done}/${total})`);
+      }
+    },
+  });
+
+  if (loadToken !== currentViewLoadToken) return;
+  isWaitingForCurrentViewMetadata = false;
+  addAllAchievements();
 }
 
 async function openAchievements() {
@@ -493,14 +775,9 @@ async function openAchievements() {
   if (achWindow) {
     achWindow.style.display = "block";
   }
-  showAchievementLoadingState("Loading achievements...");
   centerAchievementsWindow();
 
-  // ensure the full achievements dataset is available before rendering.
-  await ensureAchievementMetadataLoaded();
-
-  // run the render logic.
-  addAllAchievements();
+  await loadAndRenderAchievements();
 }
 
 function setupAchievementUI() {
@@ -800,6 +1077,9 @@ function togglePinnedMod(modName) {
     console.error("Error saving pinned achievements:", e);
   }
 
+  modCompletionCache = null;
+  lastCacheUpdate = 0;
+
   addAllAchievements();
 }
 
@@ -851,7 +1131,7 @@ function addSortingControls() {
   favoritesButton.addEventListener("click", () => {
     showOnlyFavoriteMods = !showOnlyFavoriteMods;
     currentAchPage = 1;
-    addAllAchievements();
+    loadAndRenderAchievements();
   });
   controlsContainer.appendChild(favoritesButton);
 
@@ -889,7 +1169,7 @@ function addLegacyViewControls() {
       showOnlyFavoriteMods = false;
     }
     currentAchPage = 1;
-    addAllAchievements();
+    loadAndRenderAchievements();
   });
 
   const label = document.createElement("label");
@@ -957,10 +1237,13 @@ function addSearchBar() {
 
 function getModCompletionData(forceRefresh = false) {
   const now = Date.now();
+  const favMods = getFavoriteMods();
+  const favsKey = Array.from(favMods).sort().join(",");
 
   if (
     !forceRefresh &&
     modCompletionCache &&
+    favsKey === lastCacheFavsKey &&
     now - lastCacheUpdate < CACHE_TTL
   ) {
     return modCompletionCache;
@@ -970,37 +1253,42 @@ function getModCompletionData(forceRefresh = false) {
     return [];
   }
 
-  const favMods = getFavoriteMods();
   const allModNames = Object.keys(allAch);
 
-  modCompletionCache = allModNames.map((modName) => {
-    let count = 0;
-    let total = 0;
-    const currentModAch = allAch[modName];
+  beginLegacyMigrationBatch();
+  try {
+    modCompletionCache = allModNames.map((modName) => {
+      let count = 0;
+      let total = 0;
+      const currentModAch = allAch[modName];
 
-    if (currentModAch) {
-      const keys = Object.keys(currentModAch);
-      total = keys.length;
-      for (let i = 0; i < total; i++) {
-        const achName = keys[i];
-        const achData = currentModAch[achName];
-        if (isAchievementUnlocked(modName, achName, achData)) {
-          count++;
+      if (currentModAch) {
+        const keys = Object.keys(currentModAch);
+        total = keys.length;
+        for (let i = 0; i < total; i++) {
+          const achName = keys[i];
+          const achData = currentModAch[achName];
+          if (isAchievementUnlocked(modName, achName, achData)) {
+            count++;
+          }
         }
       }
-    }
 
-    const percentComplete = total > 0 ? (count / total) * 100 : 0;
-    return {
-      modName,
-      count,
-      total,
-      percentComplete,
-      isPinned: pinnedAchMods.has(modName),
-      isFavorite: favMods.has(modName),
-    };
-  });
+      const percentComplete = total > 0 ? (count / total) * 100 : 0;
+      return {
+        modName,
+        count,
+        total,
+        percentComplete,
+        isPinned: pinnedAchMods.has(modName),
+        isFavorite: favMods.has(modName),
+      };
+    });
+  } finally {
+    endLegacyMigrationBatch();
+  }
 
+  lastCacheFavsKey = favsKey;
   lastCacheUpdate = now;
   return modCompletionCache;
 }
@@ -1041,7 +1329,7 @@ function renderModList(modsToRender, useLazyLoading = false) {
     const holder = document.createElement("div");
     holder.classList.add("achHolder");
 
-    if (isModFullyCompleted(modName)) {
+    if (total > 0 && count === total) {
       holder.classList.add("ach-black-border");
       holder.title = "All mod achievements unlocked!";
     }
@@ -1055,19 +1343,8 @@ function renderModList(modsToRender, useLazyLoading = false) {
       theme = customModBoxThemes[modName];
     }
 
-    // loop through achievements
-    const modAchievements = allAch[modName];
-    if (modAchievements) {
-      for (const ach in modAchievements) {
-        if (
-          filterResult === true ||
-          (filterResult instanceof Set && filterResult.has(ach))
-        ) {
-          const achObj = modAchievements[ach];
-          addAchivement(ach, achObj, subHolder, theme, useLazyLoading, modName);
-        }
-      }
-    }
+    // achievements are lazy-rendered into subHolder on first expand
+    let achRendered = false;
 
     const actionsContainer = document.createElement("div");
     actionsContainer.classList.add("mod-actions");
@@ -1101,6 +1378,23 @@ function renderModList(modsToRender, useLazyLoading = false) {
 
     labelHolder.onclick = () => {
       const isVisible = subHolder.classList.contains("visible");
+      if (!isVisible && !achRendered) {
+        const modAchievements = allAch[modName];
+        if (modAchievements) {
+          const achFragment = document.createDocumentFragment();
+          for (const ach in modAchievements) {
+            if (
+              filterResult === true ||
+              (filterResult instanceof Set && filterResult.has(ach))
+            ) {
+              addAchivement(ach, modAchievements[ach], achFragment, theme, useLazyLoading, modName);
+            }
+          }
+          subHolder.appendChild(achFragment);
+        }
+        achRendered = true;
+      }
+
       toggle.innerText = isVisible ? "+" : "-";
       subHolder.classList.toggle("visible");
 
@@ -1162,16 +1456,9 @@ function addAllAchievements() {
 function performRender() {
   if (!contentContainerElement) return;
 
-  // re-sync in case an achievement was unlocked during the session
-  try {
-    const stored = _rawStorageGetItem.call(localStorage, "unlockedAch");
-    if (stored) {
-      unlockedAch = JSON.parse(stored);
-      window.unlockedAch = createUnlockedAchProxy(unlockedAch);
-    }
-  } catch (e) {}
-  modCompletionCache = null;
-  lastCacheUpdate = 0;
+  // only re-parse unlockedAch if raw localStorage changed externally
+  syncUnlockedAchFromStorage();
+  achNeedsRenderOnOpen = false;
 
   // register active in-memory mod achievements into allAch if missing
   if (window.campaignTrail_temp?.achievements) {
@@ -1182,8 +1469,7 @@ function performRender() {
     }
   }
 
-  if (achievementMetadataLoadPromise) {
-    showAchievementLoadingState("Loading achievements...");
+  if (isWaitingForCurrentViewMetadata) {
     return;
   }
 
@@ -1258,22 +1544,22 @@ function performRender() {
   switch (achSortMethod) {
     case "percentComplete":
       processedData.sort(
-        (a, b) => b.isPinned - a.isPinned || b.percentComplete - a.percentComplete || a.modName.localeCompare(b.modName),
+        (a, b) => b.isPinned - a.isPinned || b.percentComplete - a.percentComplete || compareModNames(a.modName, b.modName),
       );
       break;
     case "mostAch":
       processedData.sort(
-        (a, b) => b.isPinned - a.isPinned || b.total - a.total || a.modName.localeCompare(b.modName),
+        (a, b) => b.isPinned - a.isPinned || b.total - a.total || compareModNames(a.modName, b.modName),
       );
       break;
     case "leastAch":
       processedData.sort(
-        (a, b) => b.isPinned - a.isPinned || a.total - b.total || a.modName.localeCompare(b.modName),
+        (a, b) => b.isPinned - a.isPinned || a.total - b.total || compareModNames(a.modName, b.modName),
       );
       break;
     default:
       processedData.sort(
-        (a, b) => b.isPinned - a.isPinned || a.modName.localeCompare(b.modName),
+        (a, b) => b.isPinned - a.isPinned || compareModNames(a.modName, b.modName),
       );
   }
 
@@ -1284,7 +1570,6 @@ function performRender() {
   if (showAllModsLegacyAch) {
     const fragment = renderModList(processedData, true);
     contentContainerElement.appendChild(fragment);
-    requestAnimationFrame(() => setupLazyLoading(contentContainerElement));
   } else {
     totalAchPages = Math.ceil(processedData.length / achievementsPerPage);
     if (currentAchPage > totalAchPages && totalAchPages > 0)
