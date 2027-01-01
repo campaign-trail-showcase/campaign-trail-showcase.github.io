@@ -28015,7 +28015,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
 		"fields": {
 			"candidate": 77,
 			"state": 203,
-			"state_multiplier": 1.51598923234
+			"state_multiplier": 1.52131236354
 		}
 	},
 	{
@@ -30997,7 +30997,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25003.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.05185
+			"global_multiplier": 0.06285
 		}
 	},
 	{
@@ -31027,7 +31027,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25002.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.04685
+			"global_multiplier": 0.05785
 		}
 	},
 	{
@@ -31047,7 +31047,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25001.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.05185
+			"global_multiplier": 0.06285
 		}
 	},
 	{
@@ -31067,7 +31067,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25017.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -31127,7 +31127,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25020.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.05185
+			"global_multiplier": 0.06285
 		}
 	},
 	{
@@ -31207,7 +31207,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26003.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.01705
+			"global_multiplier": 0.02805
 		}
 	},
 	{
@@ -31227,7 +31227,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26001.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.06215
+			"global_multiplier": 0.07315
 		}
 	},
 	{
@@ -31247,7 +31247,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26004.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.06215
+			"global_multiplier": 0.07315
 		}
 	},
 	{
@@ -31277,7 +31277,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26006.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.06855
+			"global_multiplier": 0.07955
 		}
 	},
 	{
@@ -31307,7 +31307,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26006.55,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.06855
+			"global_multiplier": 0.07955
 		}
 	},
 	{
@@ -31337,7 +31337,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26007.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": -0.00235
+			"global_multiplier": 0.00865
 		}
 	},
 	{
@@ -31397,7 +31397,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26012.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": -0.00235
+			"global_multiplier": 0.00865
 		}
 	},
 	{
@@ -31477,7 +31477,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26018.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.05185
+			"global_multiplier": 0.06285
 		}
 	},
 	{
@@ -31537,7 +31537,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26021.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.06215
+			"global_multiplier": 0.07315
 		}
 	},
 	{
@@ -31557,7 +31557,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26023.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.01705
+			"global_multiplier": 0.02805
 		}
 	},
 	{
@@ -31607,7 +31607,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26024.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.06215
+			"global_multiplier": 0.07315
 		}
 	},
 	{
@@ -31627,7 +31627,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26026.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.06855
+			"global_multiplier": 0.07955
 		}
 	},
 	{
@@ -34947,7 +34947,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25007.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.043825
+			"global_multiplier": 0.054825
 		}
 	},
 	{
@@ -34977,7 +34977,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25008.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.071325
+			"global_multiplier": 0.082325
 		}
 	},
 	{
@@ -34997,7 +34997,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25009.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.058825
+			"global_multiplier": 0.069825
 		}
 	},
 	{
@@ -35017,7 +35017,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 2500911.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.045925
+			"global_multiplier": 0.056925
 		}
 	},
 	{
@@ -35167,7 +35167,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 85024.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": -0.015
+			"global_multiplier": 0.0133
 		}
 	},
 	{
@@ -35177,7 +35177,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 85024.5,
 			"candidate": 77,
 			"affected_candidate": 79,
-			"global_multiplier": -0.025
+			"global_multiplier": -0.051
 		}
 	},
 	{
@@ -50157,7 +50157,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25018.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50167,7 +50167,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25019.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50177,7 +50177,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25019.55,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50187,7 +50187,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25021.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50197,7 +50197,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25022.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50207,7 +50207,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 25022.55,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50217,7 +50217,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26002.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50227,7 +50227,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26005.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50237,7 +50237,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26008.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03195
+			"global_multiplier": 0.04295
 		}
 	},
 	{
@@ -50247,7 +50247,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26009.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03195
+			"global_multiplier": 0.04295
 		}
 	},
 	{
@@ -50257,7 +50257,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26011.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03195
+			"global_multiplier": 0.04295
 		}
 	},
 	{
@@ -50267,7 +50267,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26013.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03195
+			"global_multiplier": 0.04295
 		}
 	},
 	{
@@ -50277,7 +50277,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26014.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03195
+			"global_multiplier": 0.04295
 		}
 	},
 	{
@@ -50287,7 +50287,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26015.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03195
+			"global_multiplier": 0.04295
 		}
 	},
 	{
@@ -50297,7 +50297,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26016.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03195
+			"global_multiplier": 0.04295
 		}
 	},
 	{
@@ -50307,7 +50307,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26017.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03195
+			"global_multiplier": 0.04295
 		}
 	},
 	{
@@ -50317,7 +50317,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26019.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50327,7 +50327,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26020.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50337,7 +50337,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26020.55,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50347,7 +50347,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26022.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -50357,7 +50357,7 @@ campaignTrail_temp.answer_score_global_json = [
 			"answer": 26025.5,
 			"candidate": 77,
 			"affected_candidate": 78,
-			"global_multiplier": 0.03855
+			"global_multiplier": 0.04955
 		}
 	},
 	{
@@ -108509,7 +108509,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 181,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.105
+		"state_multiplier": -0.18
 	}
 },
 {
@@ -108520,7 +108520,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 222,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.0775
+		"state_multiplier": -0.1375
 	}
 },
 {
@@ -108531,7 +108531,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 197,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.095
+		"state_multiplier": -0.15
 	}
 },
 {
@@ -108542,7 +108542,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 204,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.1025
+		"state_multiplier": -0.1775
 	}
 },
 {
@@ -108553,7 +108553,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 190,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.0575
+		"state_multiplier": -0.1125
 	}
 },
 {
@@ -108564,7 +108564,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 189,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.0525
+		"state_multiplier": -0.08
 	}
 },
 {
@@ -108575,7 +108575,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 198,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.1
+		"state_multiplier": -0.16
 	}
 },
 {
@@ -108586,7 +108586,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 220,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.09
+		"state_multiplier": -0.16
 	}
 },
 {
@@ -108597,7 +108597,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 184,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.0775
+		"state_multiplier": -0.125
 	}
 },
 {
@@ -108608,7 +108608,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 223,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.0725
+		"state_multiplier": -0.12
 	}
 },
 {
@@ -108619,7 +108619,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 216,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.0725
+		"state_multiplier": -0.12
 	}
 },
 {
@@ -108630,7 +108630,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 213,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.06
+		"state_multiplier": -0.115
 	}
 },
 {
@@ -108641,7 +108641,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 229,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.06
+		"state_multiplier": -0.095
 	}
 },
 {
@@ -108652,7 +108652,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 226,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.0425
+		"state_multiplier": -0.0775
 	}
 },
 {
@@ -108663,7 +108663,7 @@ campaignTrail_temp.answer_score_state_json = [
 		"state": 205,
 		"candidate": 77,
 		"affected_candidate": 77,
-		"state_multiplier": -0.055
+		"state_multiplier": -0.075
 	}
 },
 	{
@@ -344919,9 +344919,9 @@ function updateCandidates(type, amt){
                 if (nafta_expanded == 1 || e.player_answers.includes(900015553)) {
                     opponents.taylor += (0.56*amt)
                 } else if (e.player_answers.includes(900015553.5)) {
-                    opponents.taylor += (0.48*amt)
+                    opponents.taylor += (0.42*amt)
                 } else {
-                    opponents.taylor += (0.40*amt)
+                    opponents.taylor += (0.34*amt)
                 }
             }
             if(cheney_active == 1){
@@ -345011,11 +345011,11 @@ function updateCandidates(type, amt){
             }
             if(gramm_active == 1){
                 if (Ideology >= 8) {
-                    opponents.gramm += (0.56 + Math.min(0.76, Math.log2(1 + Math.max(0, Ideology - 7)) * 0.32))*amt
+                    opponents.gramm += (0.58 + Math.min(0.80, Math.log2(1 + Math.max(0, Ideology - 7)) * 0.34))*amt
                 } else if (Ideology >= 7) {
-                    opponents.gramm += (0.48*amt)
+                    opponents.gramm += (0.52*amt)
                 } else if (Ideology >= 6) {
-                    opponents.gramm += (0.30*amt)
+                    opponents.gramm += (0.32*amt)
                 } else if (Ideology >= 3) {
                    opponents.gramm += (0.08*amt)
                 } else if (Ideology >= 1) {
@@ -345115,16 +345115,18 @@ function updateCandidates(type, amt){
             }
             if(taylor_active == 1){
                 if (Ideology >= 12) {
-                    opponents.taylor -= (0.28 + Math.min(0.22, Math.log2(1 + Math.max(0, Ideology - 11)) * 0.09))*amt
+                    opponents.taylor -= (0.38 + Math.min(0.28, Math.log2(1 + Math.max(0, Ideology - 11)) * 0.11))*amt
                 } else if (Ideology >= 10) {
-                    opponents.taylor -= (0.20 + Math.min(0.14, Math.log2(1 + Math.max(0, Ideology - 9)) * 0.06))*amt
+                    opponents.taylor -= (0.28 + Math.min(0.20, Math.log2(1 + Math.max(0, Ideology - 9)) * 0.08))*amt
                 } else if (Ideology >= 8) {
-                    opponents.taylor -= (0.14*amt)
+                    opponents.taylor -= (0.20*amt)
                 } else if (Ideology >= 7) {
-                    opponents.taylor -= (0.10*amt)
+                    opponents.taylor -= (0.15*amt)
                 } else if (Ideology >= 5) {
-                    opponents.taylor -= (0.06*amt)
+                    opponents.taylor -= (0.10*amt)
                 } else if (Ideology >= 4) {
+                    opponents.taylor -= (0.06*amt)
+                } else if (Ideology >= 3) {
                     opponents.taylor -= (0.03*amt)
                 }
             }
@@ -345277,7 +345279,7 @@ function updateCandidates(type, amt){
                 }
             }
             if(taylor_active == 1){
-                opponents.taylor += (-0.56*amt)
+                opponents.taylor += (-0.48*amt)
             }
             if(buchanan_active == 1){
                 if (Ideology <= -8) {
@@ -358867,7 +358869,7 @@ Party = "R"; Year = 2005;
   showGingrichterm = true
   opponentwon2000 = true;
   goreNominee2000 = true;
-  if (activeGOPEV >= 505) {
+  if (activeGOPEV >= 515) {
   showWhitman2term = true
   showScottParazynski122term = true
   showObama201term = true
@@ -388443,7 +388445,7 @@ if (e.player_answers.includes(900015552) && (e.player_answers.includes(97018.5) 
 <div class="walrus-section">Politics</div>
 <h2 class="walrus-title">Doug Ford Wins 2018 Canadian Federal Election, Set to Become 24th Canadian Prime Minister</h2>
 <div class="walrus-byline">May 15, 2018 &nbsp; · &nbsp; <b>By Susan Delacourt</b></div>
-<p>Doug Ford, the Conservative leader and MP for Etobicoke North, defeated Chrystia Freeland’s Liberals in yesterday’s federal election. With 77 per cent of the seats in the House of Commons, Ford won the largest majority in the modern Conservative Party’s history and the largest share of seats for a centre-right party since John Diefenbaker’s sweep in 1958. Peter Julian’s New Democrats will form the Official Opposition. The Liberals held only a handful of seats. Freeland lost her own.</p>
+<p>Doug Ford, the Conservative leader and MP for Etobicoke North, defeated Chrystia Freeland’s Liberals in yesterday’s federal election. With 77 per cent of the seats in the House of Commons, Ford won the largest majority in the modern Conservative Party’s history and the largest share of seats for a centre-right party since John Diefenbaker’s sweep in 1958. Jagmeet Singh’s New Democrats will form the Official Opposition. The Liberals held only a handful of seats. Freeland lost her own.</p>
 <p>The Liberals had been in power for nearly 10 years, following their landslide victory in 2008. Canada was hit hard during the Great Recession due to former Prime Minister Stockwell Day’s massive deregulatory policies relating to the housing and banking sectors.</p>
 <p>Following their victory, Prime Minister Dominic LeBlanc instituted a variety of measures to stabilize the housing industry, imposing penalties on banks for irresponsible lending and pumping liquidity into the Toronto Stock Exchange, which lost 40 per cent of its value from 2007 to 2009.</p>
 <p>LeBlanc was rewarded with another majority in 2013 for his efforts, but his contribution to Canadian political culture may have been even more significant: restoring Canadians’ faith in the Liberal Party.</p>
@@ -388451,7 +388453,7 @@ if (e.player_answers.includes(900015552) && (e.player_answers.includes(97018.5) 
 <p>However, once Russia, China, and, most significantly, France recognized and began diplomatic relations with Quebec, the dam began to break, and Chrétien resigned in 1997, forever being known as the leader who lost Canada. He was tragically killed by an assailant in 2003 while walking through downtown Toronto. The case remains open.</p>
 <p>Following Chrétien’s departure, Prime Minister Paul Martin negotiated the exit and subsequently resigned following Quebec’s official departure in the spring of 1998. The Liberals chose Health Minister Allan Rock at a June convention, and he led them into the fall election with barely four months to prepare. During this time of chaos, the right-wing factions of Canada united and chose Stockwell Day to lead the party into a massive majority in the October 1998 federal election, winning 75 per cent of the seats in the House of Commons. Day was able to win reelection in 2003 on the weight of his economic reforms, combined with Canada moving massively to the right without Quebec.</p>
 <p>Prime Minister Day was also able to complete negotiations regarding the long-awaited trade deal between Canada, Quebec, the US, and Mexico, called the North American Trade Alliance, in May of 1999. Day’s decision to give the US more control over Canada's banks, telecommunications companies, and housing sectors proved to be fatal. Quebec and Mexico, while affected by the financial crisis, were able to withstand much of the damage by protecting those same industries from the United States.</p>
-<p>LeBlanc’s victory and policies were able to restore international trust and confidence in Canadian bonds and markets, but the large tasks of the PMO took their toll on the man from Moncton. LeBlanc resigned in 2015, citing fatigue, and left the government in the hands of Chrystia Freeland. Freeland’s honeymoon lasted about six months. As she began to pursue more conservative fiscal policies, Julian picked up support in ridings the Liberals had held under LeBlanc.</p>
+<p>LeBlanc’s victory and policies were able to restore international trust and confidence in Canadian bonds and markets, but the large tasks of the PMO took their toll on the man from Moncton. LeBlanc resigned in 2015, citing fatigue, and left the government in the hands of Chrystia Freeland. Freeland’s honeymoon lasted about six months. As she began to pursue more conservative fiscal policies, the NDP picked up support in ridings the Liberals had held under LeBlanc.</p>
 <p>“Today is a new day for Canada,” Ford said. “Now is the time to rid ourselves of the Liberal stagnation and weak Liberal leadership and become a stronger, more prosperous Canada than before!” he yelled before an adoring audience. Time will tell if Mr. Ford lives up to his promises. His brother Rob has no problem telling other reporters that he will.</p>
 </div></div>`)
     pagenumber += 1
@@ -390279,10 +390281,10 @@ const hopeCapitolSenate1996Contests = {
     CO:{old:'Hank Brown',winner:['Wayne Allard','R'],other:['Tom Strickland','D'],type:'open'},
     DE:{old:'Joe Biden',winner:['Joe Biden','D'],type:'incumbent'},
     GA:{old:'Sam Nunn',winner:['Max Cleland','D'],other:['Guy Millner','R'],isaksonNominee:['Johnny Isakson','R'],type:'open'},
-    ID:{old:'Larry Craig',winner:['Larry Craig','R'],type:'incumbent'},
+    ID:{old:'Larry Craig',winner:['Larry Craig','R'],other:['Walt Minnick','D'],type:'incumbent'},
     IL:{old:'Paul Simon',winner:['Richard Durbin','D'],other:['Al Salvi','R'],type:'open'},
     IA:{old:'Tom Harkin',winner:['Tom Harkin','D'],other:['Jim Lightfoot','R'],type:'incumbent'},
-    KS:{old:'Nancy Kassebaum',winner:['Pat Roberts','R'],type:'open'},
+    KS:{old:'Nancy Kassebaum',winner:['Pat Roberts','R'],other:['Sally Thompson','D'],type:'open'},
     KY:{old:'Mitch McConnell',winner:['Mitch McConnell','R'],other:['Steve Beshear','D'],type:'incumbent'},
     LA:{old:'J. Bennett Johnston',winner:['Mary Landrieu','D'],other:['Woody Jenkins','R'],type:'open'},
     ME:{old:'William Cohen',winner:['Susan Collins','R'],other:['Joseph E. Brennan','D'],type:'open'},
@@ -390376,7 +390378,6 @@ function hopeCapitol1996DoleHouseScale(change) {
     else if (outcome === 'minor') factor = 46 / 54;
     else if (outcome === 'disaster') factor = 103 / 54;
     if (change > 0) change = Math.round(change * factor);
-    if (outcome === 'disaster' && change > 7) change = 7;
     return change;
 }
 
@@ -390871,7 +390872,18 @@ function hopeCapitol1996HouseDemocraticChange(margin, presidential) {
     const value = Number(margin || 0);
     if (hopeCapitol1996DolePath()) {
         let change = -6;
-        if (value >= 16) change = 5;
+        if (value >= 40) change = 54;
+        else if (value >= 36) change = 48;
+        else if (value >= 33) change = 42;
+        else if (value >= 30) change = 36;
+        else if (value >= 28) change = 32;
+        else if (value >= 26) change = 27;
+        else if (value >= 24) change = 22;
+        else if (value >= 22) change = 18;
+        else if (value >= 20) change = 14;
+        else if (value >= 18) change = 11;
+        else if (value >= 16) change = 8;
+        else if (value >= 14) change = 6;
         else if (value >= 11) change = 4;
         else if (value >= 5.5) change = 3;
         else if (value >= 2) change = 2;
@@ -390880,17 +390892,27 @@ function hopeCapitol1996HouseDemocraticChange(margin, presidential) {
         if (presidential && Number(presidential.demEV || 0) === 538) change += 1;
         change = hopeCapitol1996DoleHouseScale(change);
         change += hopeCapitol1996SouthernHouseAdjustment(presidential);
-        return Math.max(-7,Math.min(7,change));
+        return Math.max(-7,Math.min(value >= 14 ? 99 : 7,change));
     }
     let change = -8;
-    if (value >= 22) change = 14;
-    else if (value >= 17) change = 11;
+    if (value >= 40) change = 56;
+    else if (value >= 36) change = 50;
+    else if (value >= 33) change = 44;
+    else if (value >= 30) change = 38;
+    else if (value >= 28) change = 34;
+    else if (value >= 26) change = 30;
+    else if (value >= 24) change = 26;
+    else if (value >= 22) change = 22;
+    else if (value >= 20) change = 18;
+    else if (value >= 17) change = 14;
+    else if (value >= 15) change = 11;
     else if (value >= 13) change = 8;
     else if (value >= 10.5) change = 6;
     else if (value >= 5.5) change = 3;
     else if (value >= 2) change = 1;
     else if (value >= -1) change = -2;
     else if (value >= -5) change = -5;
+    if (value >= 13 && hopeCapitolOutcome() === 'disaster') change = Math.round(change * 103 / 54);
     if (presidential && Number(presidential.demEV || 0) === 538) change += 1;
     const ideologyBand = hopeCapitol1996IdeologyBand();
     if (ideologyBand === 'conservative') change += 1;
@@ -390938,6 +390960,8 @@ function hopeCapitol1996SenateWinner(state, presidential, priorRoster) {
     }
     if (state === 'SC' && ((['buchanan','taylor'].includes(nominee) && southernMargin >= 9 && national >= 15) || (southernMargin >= 16 && national >= 21))) return contest.other.slice();
     if (state === 'WY' && stateMargin >= 1 && national >= 12) return contest.other.slice();
+    if (state === 'ID' && ['buchanan','taylor','specter'].includes(nominee) && stateMargin >= 4 && national >= 18) return contest.other.slice();
+    if (state === 'KS' && nominee === 'buchanan' && stateMargin >= 9 && national >= 19) return contest.other.slice();
     if (state === 'IA' && stateMargin <= -11 && national <= -13) return contest.other.slice();
     if (state === 'MN' && stateMargin <= -12 && national <= -12) return contest.other.slice();
     if (state === 'MT' && stateMargin <= -9 && national <= -8) return contest.other.slice();
@@ -390957,8 +390981,9 @@ function hopeCapitol1996SenateWinner(state, presidential, priorRoster) {
     if (hopeCapitol1996DolePath()) {
         if (state === 'ME' && ((stateMargin >= 11 && national >= 13) || (stateMargin >= 9 && national >= 10 && LEGWin >= 3 && scandal <= 2))) return contest.other.slice();
         if (state === 'VA' && ((stateMargin >= 13 && national >= 17) || (stateMargin >= 10 && national >= 15 && LEGWin >= 3 && scandal <= 2))) return contest.other.slice();
-        if (state === 'KY' && Ideology <= -2 && stateMargin >= 18 && national >= 22) return contest.other.slice();
+        if (state === 'KY' && ((Ideology <= -2 && stateMargin >= 18 && national >= 22) || (stateMargin >= 21 && national >= 25))) return contest.other.slice();
         if (state === 'TX' && bryantNominee && national >= 14 && stateMargin >= 3.5) return contest.bryantNominee.slice();
+        if (state === 'TX' && stateMargin >= 13 && national >= 24) return contest.other.slice();
         if (state === 'NH' && ((stateMargin >= 12 && national >= 10) || (stateMargin >= 9 && national >= 8.5 && LEGWin >= 3 && scandal <= 2))) return contest.other.slice();
         if (state === 'OR') {
             const smithAlreadyServing = (priorRoster.OR || []).some(member => member[0] === 'Gordon Smith');
@@ -390979,7 +391004,7 @@ function hopeCapitol1996SenateWinner(state, presidential, priorRoster) {
     }
     if (state === 'ME' && stateMargin >= 8 && national >= 11) return contest.other.slice();
     if (state === 'VA' && stateMargin >= 9 && national >= 12) return contest.other.slice();
-    if (state === 'KY' && Ideology <= -2 && stateMargin >= 15 && national >= 19) return contest.other.slice();
+    if (state === 'KY' && ((Ideology <= -2 && stateMargin >= 15 && national >= 19) || (stateMargin >= 18 && national >= 22))) return contest.other.slice();
     if (state === 'NC' && southernMargin >= 9 && national >= 14) return contest.other.slice();
     if (state === 'TX' && bryantNominee && nominee !== 'gramm' && national >= 11.5 && stateMargin >= 2) return contest.bryantNominee.slice();
     if (state === 'AL' && ['cheney','bono','lugar'].includes(nominee) && national >= 5.2) return contest.other.slice();
@@ -390989,9 +391014,11 @@ function hopeCapitol1996SenateWinner(state, presidential, priorRoster) {
     if (state === 'TX' && ['wilson','taylor','buchanan'].includes(nominee) && national >= 12.6) return (bryantNominee ? contest.bryantNominee : contest.other).slice();
     if (state === 'TX' && ['bono','lugar'].includes(nominee) && national >= 13.6) return (bryantNominee ? contest.bryantNominee : contest.other).slice();
     if (state === 'TX' && nominee === 'specter' && national >= 8.9) return (bryantNominee ? contest.bryantNominee : contest.other).slice();
+    if (state === 'TX' && nominee !== 'gramm' && stateMargin >= 10 && national >= 20) return contest.other.slice();
     if (state === 'NH' && ((stateMargin >= 15 && national >= 10) || (ideologyBand === 'liberal' && stateMargin >= 8 && national >= 7) || (sweep && stateMargin > 0))) return contest.other.slice();
     if (state === 'CO' && stateMargin >= 8 && national >= 10) return contest.other.slice();
     if (state === 'AL' && nomineeGroup === 'northeastern' && southernMargin >= 8 && national >= 12) return contest.other.slice();
+    if (state === 'AL' && southernMargin >= 4 && national >= 17) return contest.other.slice();
     if (state === 'NC' && southernMargin >= 5 && national >= 18) return contest.other.slice();
     if (state === 'AR' && ((ideologyBand === 'conservative' && southernMargin >= 12 && national >= 5) || (nomineeGroup === 'northeastern' && southernMargin >= 18.5 && national >= 7) || (southernMargin >= 24 && national >= 13))) return contest.other.slice();
     if (state === 'GA' && ((southernMargin <= -8 || national <= -4) || (ideologyBand === 'liberal' && southernMargin <= 1.5) || (nomineeGroup === 'southern' && southernMargin <= -2.5) || (civilUnions && southernMargin <= -2.5))) return (isaksonNominee ? contest.isaksonNominee : contest.other).slice();
@@ -391025,9 +391052,10 @@ function hopeCapitol1996SenateRoster(priorRoster, presidential) {
         if (state === 'GA' && ['specter','lugar'].includes(String(typeof republican !== 'undefined' ? republican : '').toLowerCase()) && Ideology <= -2 && LEGWin >= 3 && scandal <= 2) winners[state][0].primary = '1996 Republican runoff: Johnny Isakson defeats Guy Millner';
     });
     if (hopeCapitolDoleResigned()) {
-        hopeCapitolReplaceSenator(roster,'KS','Sheila Frahm',['Sam Brownback','R']);
+        const kansasSpecial = Number(presidential.stateMargins.KS || 0) >= -2 && Number(presidential.margin || 0) >= 20 ? ['Jill Docking','D'] : ['Sam Brownback','R'];
+        hopeCapitolReplaceSenator(roster,'KS','Sheila Frahm',kansasSpecial);
         if (!winners.KS) winners.KS = [];
-        winners.KS.push({name:'Sam Brownback',party:'R',old:'Sheila Frahm',type:'special'});
+        winners.KS.push({name:kansasSpecial[0],party:kansasSpecial[1],old:'Sheila Frahm',type:'special'});
     }
     return {roster:roster,winners:winners};
 }
@@ -391037,7 +391065,7 @@ function hopeCapitol1996Snapshot(base) {
     if (!presidential) return base;
     const democraticChange = hopeCapitol1996HouseDemocraticChange(presidential.margin,presidential);
     const independent = 2;
-    const normalHouseD = Math.max(145,Math.min(230,Number(base.house.d || 0) + democraticChange));
+    const normalHouseD = Math.max(145,Math.min(290,Number(base.house.d || 0) + democraticChange));
     const normalHouseR = 435 - normalHouseD - independent;
     const reformHouse = hopeCapitol1996ReformHouseSeats(presidential);
     let houseD = normalHouseD;
