@@ -5,9 +5,9 @@ campaignTrail_temp.election_json = [
       "fields": {
           "year": 2000,
           "summary": "<p>In times of war, Bill Clinton is the peacemaker. He's the man who defied the odds, gliding from stage to stage across the country. He has brought a nation to the negotiation table, uniting America’s diverse strands and building an impossibly open coalition out of the rubble of the Bush era. Now, he sits in the White House, face to face with a fretful task. To make everything after this his mark upon the world.\n</p><p>Staring beyond a window in the office he's fought towards his entire life, he remembers where and why he started: <b style=\"color:#005B82; font-size: 1.3em;\">Hope</b>. Hope, that in an epoch of uproar and anxiety, Bill can finally bring about the peace that has always been deserved. That in the battlefield of Washington, he will draft a ceasefire and establish a New Covenant with the American people that will stand for centuries.</p>",
-          "image_url": "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/Election%20Desc",
+          "image_url": "https://file.garden/aNtjn2887DiA_8HP/Election_Desc_Cinematic_Edit.gif",
           "winning_electoral_vote_number": 270,
-          "advisor_url": "https://files.catbox.moe/j9lmic.gif",
+          "advisor_url": "https://file.garden/aNtjn2887DiA_8HP/j9lmic_v2.gif",
           "recommended_reading": "<h4 style=\"margin-top: 0.5em;\">General Overviews</h4></a><a href=\"https://www.amazon.com/My-Life-Bill-Clinton/dp/140003003X\" target=”_blank”>Bill Clinton - My Life</a></br></a><a href=\"https://www.amazon.com/Losers-Road-Everyplace-White-House/dp/0679768092\" target=”_blank”>Michael Lewis - Losers: The Road to Everyplace but the White House</a></br><a href=\"https://www.amazon.com/Inside-Clinton-White-House-History/dp/0190605464\" target=”_blank”>Russell L. Riley - Inside the Clinton White House: An Oral History</a></br><a href=\"https://www.amazon.com/Toward-Millennium-Elections-Larry-Sabato/dp/0205199070\" target=”_blank”>Larry Sabato - Toward the Millennium: The Elections of 1996</a></br><a href=\"https://www.amazon.com/Fabulous-Failure-Presidency-Transformation-Capitalism-ebook/dp/B0BYRP2G4X\" target=”_blank”>Nelson Lichtenstein and Judith Stein - A Fabulous Failure: The Clinton Presidency and the Transformation of American Capitalism</a></br><a href=\"https://www.amazon.com/One-Left-Lie-Triangulations-Jefferson/dp/1859847366\" target=”_blank”>	Christopher Hitchens - No One Left to Lie To: The Triangulations of William Jefferson Clinton</a></br><a href=\"https://www.amazon.com/Survivor-Bill-Clinton-White-House/dp/0375760849\" target=”_blank”>John Harris - The Survivor: Bill Clinton in the White House</a><br><a href=\"https://web.archive.org/web/20040808100222/http://www.cnn.com/ALLPOLITICS/1996/candidates\" target=”_blank”>CNN AllPolitics</a><h4>Specific Topics</h4><a href=\"https://archive.org/details/presidentialfoll00hall\" target=”_blank”>Ralph Z. Hallow & Bradley S. O'Leary - Presidential Follies : Those Who Would be President and Those Who Should Think Again!</a></br><a href=\"https://www.amazon.com/Vast-Conspiracy-Scandal-Brought-President-ebook/dp/B009UAO1KQ\" target=”_blank”>Jeffery Toobin - A Vast Conspiracy: The Real Story of the Sex Scandal That Nearly Brought Down a President</a></br>",
           "has_visits": 1,
           "no_electoral_majority_image": "https://i.postimg.cc/NFm78C3B/2nkj42.png",
@@ -42,7 +42,7 @@ campaignTrail_temp.candidate_json = [
           "color_hex": "#0B2E9D",
           "secondary_color_hex": "#547BE3",
           "is_active": 1,
-          "image_url": "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/BC%20Background",
+          "image_url": "https://file.garden/aNtjn2887DiA_8HP/BC_Background_Cinematic_Edit.gif",
           "electoral_victory_message": "<h3>Congratulations! You have won the 1996 election.</h3><p>Congrats dude.</p>",
           "electoral_loss_message": "<h3>Sorry! You have lost the 1996 election.</h3><p>damn</p>",
           "no_electoral_majority_message": "<h3>Sorry! You have lost in a squeaker.</h3><p>No candidate achieved a majority of the electoral votes, marking the first time this has happened since 1824. Fortunately for you, the majority of U.S. states have Republican controlled congressional delegations, and they will cast their votes accordingly.</p><p>Given the incredibly close nature of the election, you will surely be expected to govern as a moderate, conciliatory President. Right??</p>",
@@ -134,7 +134,76 @@ campaignTrail_temp.candidate_json = [
           "color_hex": "#0000f5",
           "secondary_color_hex": "#FFA0A0",
           "is_active": 0,
-          "image_url": "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/AlG%20Background",
+          "image_url": "https://file.garden/aNtjn2887DiA_8HP/AlG_Background_Cinematic_Edit.gif",
+          "electoral_victory_message": "''",
+          "electoral_loss_message": "''",
+          "no_electoral_majority_message": "''",
+          "description_as_running_mate": "<p>Al Gore is the man in the shadows. Bleeding into the background, his role changes every day of the week: an Atari Democrat, a southern-fried conservative, and the environmental conscience of Congress. The truth? He has always aligned himself with what he believes is best for the country, even if it means straddling factions, even if the spotlight is just out of reach. The man, raised by a politician and hardened by Vietnam, has always carried a sense of duty transcending any labeling. He believes that good will rise no matter what. <p><p> When he was added to the ticket, pundits were baffled, two young, Southern Democrats? Yet, alongside Slick Willy, Ozone Man has kept his place in Clintonworld, always possessing a keen eye for detail and legislation. From his seat in the Naval Observatory, Al Gore knows it is not his time. But one thing is clear: when his turn comes, he <i>will</i> make the most of it. \n\n</p>",
+          "candidate_score": 0,
+          "running_mate": true
+      }
+  },
+  {
+      "model": "campaign_trail.candidate",
+      "pk": 82,
+      "fields": {
+          "first_name": "Richard",
+          "last_name": "Gephardt",
+          "election": 9,
+          "party": "Democratic",
+          "state": "Missouri",
+          "priority": 5,
+          "description": "''",
+          "color_hex": "#0000f5",
+          "secondary_color_hex": "#FFA0A0",
+          "is_active": 0,
+          "image_url": "https://file.garden/aOp8cCiQ5ho9r5b1/Richard%20Gephardt%20Background%20GIF.gif",
+          "electoral_victory_message": "''",
+          "electoral_loss_message": "''",
+          "no_electoral_majority_message": "''",
+          "description_as_running_mate": "<p>Al Gore is the man in the shadows. Bleeding into the background, his role changes every day of the week: an Atari Democrat, a southern-fried conservative, and the environmental conscience of Congress. The truth? He has always aligned himself with what he believes is best for the country, even if it means straddling factions, even if the spotlight is just out of reach. The man, raised by a politician and hardened by Vietnam, has always carried a sense of duty transcending any labeling. He believes that good will rise no matter what. <p><p> When he was added to the ticket, pundits were baffled, two young, Southern Democrats? Yet, alongside Slick Willy, Ozone Man has kept his place in Clintonworld, always possessing a keen eye for detail and legislation. From his seat in the Naval Observatory, Al Gore knows it is not his time. But one thing is clear: when his turn comes, he <i>will</i> make the most of it. \n\n</p>",
+          "candidate_score": 0,
+          "running_mate": true
+      }
+  },
+  {
+      "model": "campaign_trail.candidate",
+      "pk": 83,
+      "fields": {
+          "first_name": "Robert",
+          "last_name": "Reich",
+          "election": 9,
+          "party": "Democratic",
+          "state": "Massachusetts",
+          "priority": 5,
+          "description": "''",
+          "color_hex": "#0000f5",
+          "secondary_color_hex": "#FFA0A0",
+          "is_active": 0,
+          "image_url": "https://file.garden/aOp8cCiQ5ho9r5b1/Robert%20Reich%20Background%20GIF%20(1).gif",
+          "electoral_victory_message": "''",
+          "electoral_loss_message": "''",
+          "no_electoral_majority_message": "''",
+          "description_as_running_mate": "<p>Al Gore is the man in the shadows. Bleeding into the background, his role changes every day of the week: an Atari Democrat, a southern-fried conservative, and the environmental conscience of Congress. The truth? He has always aligned himself with what he believes is best for the country, even if it means straddling factions, even if the spotlight is just out of reach. The man, raised by a politician and hardened by Vietnam, has always carried a sense of duty transcending any labeling. He believes that good will rise no matter what. <p><p> When he was added to the ticket, pundits were baffled, two young, Southern Democrats? Yet, alongside Slick Willy, Ozone Man has kept his place in Clintonworld, always possessing a keen eye for detail and legislation. From his seat in the Naval Observatory, Al Gore knows it is not his time. But one thing is clear: when his turn comes, he <i>will</i> make the most of it. \n\n</p>",
+          "candidate_score": 0,
+          "running_mate": true
+      }
+  },
+  {
+      "model": "campaign_trail.candidate",
+      "pk": 84,
+      "fields": {
+          "first_name": "John",
+          "last_name": "Sculley",
+          "election": 9,
+          "party": "Democratic",
+          "state": "New York",
+          "priority": 5,
+          "description": "''",
+          "color_hex": "#0000f5",
+          "secondary_color_hex": "#FFA0A0",
+          "is_active": 0,
+          "image_url": "https://file.garden/aOp8cCiQ5ho9r5b1/John%20Sculley%20Background%20GIF.png",
           "electoral_victory_message": "''",
           "electoral_loss_message": "''",
           "no_electoral_majority_message": "''",
@@ -169,6 +238,30 @@ campaignTrail_temp.running_mate_json = [
       "fields": {
           "candidate": 77,
           "running_mate": 81
+      }
+  },
+  {
+      "model": "campaign_trail.running_mate",
+      "pk": 49,
+      "fields": {
+          "candidate": 78,
+          "running_mate": 82
+      }
+  },
+  {
+      "model": "campaign_trail.running_mate",
+      "pk": 50,
+      "fields": {
+          "candidate": 78,
+          "running_mate": 83
+      }
+  },
+  {
+      "model": "campaign_trail.running_mate",
+      "pk": 51,
+      "fields": {
+          "candidate": 78,
+          "running_mate": 84
       }
   },
   {
@@ -286,7 +379,31 @@ campaignTrail_temp.temp_election_list = [
   }
 ]
 
-EOHMap = true; 
+window.eoh_map_state = localStorage.getItem("hope_eoh_map_state") || "enabled";
+EOHMap = window.eoh_map_state !== "disabled"; 
+window.hope_dynamic_en_state = localStorage.getItem("hope_dynamic_en_state") || "disabled";
+campaignTrail_temp.dynamicEN = window.hope_dynamic_en_state === "enabled";
+
+// Alt portrait support, modeled on Obamanation's portrait toggle
+(function () {
+    if (typeof window === "undefined") return;
+
+    var HOPE_PORTRAITS = {
+        standard: {
+            clinton: "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%202%20Misc/Code%202%20Bill",
+            gore: "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%202%20Misc/Code%202%20Gore"
+        },
+        alt: {
+            clinton: "https://file.garden/aNtjn2887DiA_8HP/Code%202%20Bill%20alt.jpg",
+            gore: "https://file.garden/aNtjn2887DiA_8HP/Code%202%20Al%20alt%203.jpg"
+        }
+    };
+
+    window.getHopePortraitUrls = function() {
+        if (!window.campaignTrail_temp) window.campaignTrail_temp = {};
+        return window.campaignTrail_temp.use_alt_portraits === true ? HOPE_PORTRAITS.alt : HOPE_PORTRAITS.standard;
+    };
+})();
 
 function changeMap() { 
     var difficultyDiv = document.getElementById("difficulty_level");
@@ -303,22 +420,67 @@ function changeMap() {
         var colourCheckbox = document.createElement("input");
         colourCheckbox.type = "checkbox";
         colourCheckbox.id = "colour";
-        colourCheckbox.checked = false;
+        colourCheckbox.checked = !EOHMap;
         colourForm.appendChild(colourCheckbox);
 
         difficultyDiv.appendChild(colourForm);
+
+        // Alt portrait selection form
+        var portraitForm = document.createElement("form");
+        portraitForm.name = "portrait_selection";
+
+        var portraitHeader = document.createElement("h3");
+        portraitHeader.textContent = "Alt. Portraits";
+        portraitForm.appendChild(portraitHeader);
+
+        var portraitCheckbox = document.createElement("input");
+        portraitCheckbox.type = "checkbox";
+        portraitCheckbox.id = "portrait_checkbox";
+        portraitCheckbox.checked = campaignTrail_temp.use_alt_portraits === true;
+        portraitForm.appendChild(portraitCheckbox);
+
+        difficultyDiv.appendChild(portraitForm);
+
+        // Dynamic election night selection form
+        var dynamicENForm = document.createElement("form");
+        dynamicENForm.name = "dynamic_en_selection";
+
+        var dynamicENHeader = document.createElement("h3");
+        dynamicENHeader.textContent = "Dynamic Election Night?";
+        dynamicENForm.appendChild(dynamicENHeader);
+
+        var dynamicENCheckbox = document.createElement("input");
+        dynamicENCheckbox.type = "checkbox";
+        dynamicENCheckbox.id = "dynamic_en_checkbox";
+        dynamicENCheckbox.checked = campaignTrail_temp.dynamicEN === true;
+        dynamicENForm.appendChild(dynamicENCheckbox);
+
+        difficultyDiv.appendChild(dynamicENForm);
+
+        // Portrait checkbox logic
+        portraitCheckbox.addEventListener("change", function() {
+            campaignTrail_temp.use_alt_portraits = this.checked;
+            if (typeof window.refreshHopePortraits === "function") window.refreshHopePortraits();
+            try {
+                document.dispatchEvent(new CustomEvent("hopePortraitModeToggled", { detail: { enabled: this.checked } }));
+            } catch (e) {}
+        });
+
+        // Dynamic election night checkbox logic
+        dynamicENCheckbox.addEventListener("change", function() {
+            window.hope_dynamic_en_state = this.checked ? "enabled" : "disabled";
+            localStorage.setItem("hope_dynamic_en_state", window.hope_dynamic_en_state);
+            campaignTrail_temp.dynamicEN = this.checked === true;
+        });
 
         // Colour checkbox logic
         colourCheckbox.addEventListener("change", function() {
             var c = campaignTrail_temp.candidate_json;
             if (!c || c.length < 2) return;
 
-            if (this.checked) {
-             EOHMap = false; 
-    } else {
-             EOHMap = true; 
-
-            }
+            window.eoh_map_state = this.checked ? "disabled" : "enabled";
+            localStorage.setItem("hope_eoh_map_state", window.eoh_map_state);
+            EOHMap = window.eoh_map_state !== "disabled";
         });
 
         // Adjust difficulty header safely
@@ -341,16 +503,21 @@ function changeMap() {
 }
 
 // Observer wrapper
-if(!campaignTrail_temp.observer){
+if (!campaignTrail_temp.observer) {
     campaignTrail_temp.observer = true;
+	
+	const gameWindow = document.getElementById("game_window");
+    if (gameWindow) {
+        const masterObserver = new MutationObserver(function(mutations, obs) {
+            if (document.querySelector(".inner_window_question")) { // disconnect when code 2 loads
+                obs.disconnect();
+                return;
+            }
+            changeMap();
+        });
 
-    let masterObserver = new MutationObserver(function() {
-        masterObserver.disconnect();
-        changeMap();
-        masterObserver.observe(document.body, { childList: true, subtree: true });
-    });
-
-    masterObserver.observe(document.body, { childList: true, subtree: true });
+        masterObserver.observe(gameWindow, { childList: true, subtree: true });
+    }
 }
 
 let savedX = null;
@@ -514,13 +681,16 @@ const main_modder_list = [
   {img: "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/PC/Credits/Ronald%20Rouser",name: "Ronnie",title: "WRITER, CODER, AND ARTIST",description: "I'm so #blessed and #relatable #thankyougod #steveirwin #fcukstingrays"},
   {img: "https://file.garden/aShA23B3RjwUDNqK/mo%20udall.png",name: "UlricMorningstarG",title: "WRITER AND CODER",description: "I'm just a soul who's intentions are good, Oh Lord, please don't let me be misunderstood."},
   {img: "https://file.garden/aR6kfGEzxHQ5DUic/Rancorman.png",name: "<a href='https://www.reddit.com/user/StingrAeds/' target='_blank'>Metheguy</a>",title: "WRITING AND GFX",description: "Mayor Koch has stated that hate and rancor should be removed from our hearts. I do not think so."},
+  {img: "https://file.garden/aOp8cCiQ5ho9r5b1/contro.png",name: "Contro (FKA Agreeable)",title: "CODER AND WRITER",description: "Do your best!"},
+  {img: "https://file.garden/aNtjn2887DiA_8HP/robo.jpg",name: "RoboCartmen",title: "WRITER",description: "How did Nixonland end? It has not ended yet."},
+  {img: "https://file.garden/aYjZLAM7UCBtT7eY/siouxsie.png",name: "Siddhartha",title: "WRITER, CODER",description: "Let's do the Time Warp again!"},
   {img: "https://file.garden/aNtjn2887DiA_8HP/alt-bus.png",name: "Alternative-Bus8875",title: "WRITER",description: "Those Who Know #RipChippyDingo"},
   {img: "https://file.garden/aNtjn2887DiA_8HP/viva.png",name: "VivaRouis",title: "WRITER",description: "''Furries'' - MLB player Andrew McCutchen"},
   {img: "https://file.garden/aNtjn2887DiA_8HP/ae.png",name: "AlthoughEnjoyment",title: "WRITER",description: ""},
   {img: "https://file.garden/aNtjn2887DiA_8HP/strawberry.png",name: "Strawberrymaster",title: "CODER",description: "To be fair you need a very high IQ to understand rick and morty"},
   {img: "https://file.garden/aUjAupxGEFbQH4RI/Screenshot%202025-12-23%20110556.png",name: "<a href='https://x.com/Ohas56' target='_blank'>Ohas</a>",title: "CODER",description: "for the brave its Always hot chocolate and marshmallow season"},
   {img: "https://file.garden/aNtjn2887DiA_8HP/others.png",name: "OTHER CONTRIBUTORS",title: "WRITERS",description: "Cecilia, DalTheFox, Epicisman, Wafflelef, NaiminaOS, TheMcCain, SteamedHams, and Army."},
-  {img: "https://file.garden/aNtjn2887DiA_8HP/others.png",name: "ACKNOWLEDGEMENTS",title: "FORMER MEMBERS",description: "Agreeable and Theanswerisme, despite it all."},
+  {img: "https://file.garden/aNtjn2887DiA_8HP/abc.jpg",name: "ACKNOWLEDGEMENTS",title: "FORMER MEMBERS",description: "Theanswerisme, despite it all."},
   {img: "https://file.garden/aNtjn2887DiA_8HP/astro.png",name: "SPECIAL THANKS",title: "",description: "Astro to your map resource in EoH and to all of you for playing this mod!"},
 ];
 
@@ -542,7 +712,7 @@ jet_data = {
   "bannerImageUrl": "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/Banner",
   "endingTextColor": "#fff",
   "customQuote": "",
-  "gameTitle": "HOPE"
+  "gameTitle": "HOPE 64"
 }
 
 
@@ -563,10 +733,10 @@ const themeData = {
         coloring_title: "#004F6E",
         coloring_window: "#004F6E",
         containerColor: "#ffffff",
+        footerColor: "",
         extraCss: `
         #state_info h3, #overall_result h3, #state_result h3, .game_header, .campaign_trail_start_emphasis {
           background: linear-gradient(rgb(0, 79, 110) 0%, rgb(0, 91, 130) 50%, rgb(0, 109, 150) 100%) !important;
-          text-shadow: none !important;
         }
         #game_window {
           background-image: url("https://file.garden/aNtjn2887DiA_8HP/Window%20Cartoon.png") !important;
@@ -580,6 +750,145 @@ const themeData = {
         }
         `
     },
+    "Dark Mode": {
+        achievements: ["The Prosecution Rests"],
+        headerSrc: "https://file.garden/aYjZLAM7UCBtT7eY/dark_Banner.png",
+        coloring_title: "#004F6E",
+        coloring_window: "#003248",
+        containerColor: "#cbcbcb",
+        footerColor: "",
+        extraCss: `
+        #state_info h3, #overall_result h3, #state_result h3, .game_header, .campaign_trail_start_emphasis {
+          background: linear-gradient(#033451 0%, #03476f 100%) !important;
+          border: 1px solid #03476f !important;
+        }
+        #game_window {
+          background-image: url("https://file.garden/aYjZLAM7UCBtT7eY/dark_doodble_hope.png") !important;
+        }
+
+        body {
+          background: url(https://file.garden/aYjZLAM7UCBtT7eY/dark_background.png) !important;
+          position: relative !important;
+          background-position: 25% 75% !important;
+          background-repeat: no-repeat !important;
+          background-size: cover !important;
+        }
+
+        .container {
+          border: .3em solid #6C6C6C !important;
+        }
+        #overall_election_details table, .final_results_table, #state_result_data_summary table, #main_content_area table {
+          background-color: #03476f !important;
+        }
+
+        #overall_election_details th, .final_results_table th, #state_result_data_summary table th, td#running-mate, td#running-mate-historical {
+          background-color: #033451 !important;
+        }
+
+        #map_controls > div:first-child, #map_legend > div:first-child {
+          background: linear-gradient(90deg, #033451 0%, #03476f 100%) !important;
+        }
+
+        #map_container {
+          border-color: #033451 !important;
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 -1px 0 rgba(0, 0, 0, 0.06), 0 1px 0 #ffffff, 1px 2px 0 #03476f, 3px 4px 6px rgba(0, 0, 0, 0.18) !important;
+        }
+        `
+    },
+    "War Room": {
+        achievements: ["Mistakes Were Made", "Olympus Has Fallen"],
+        headerSrc: "https://file.garden/aYjZLAM7UCBtT7eY/war_banner.png",
+        coloring_title: "#004F6E",
+        coloring_window: "#665547",
+        containerColor: "#ffffff",
+        footerColor: "",
+        extraCss: `
+        #state_info h3, #overall_result h3, #state_result h3, .game_header, .campaign_trail_start_emphasis {
+          background: linear-gradient(#705e4f 0%, #96816b 100%) !important;
+          border: 1px solid #665547 !important;
+        }
+        #game_window {
+            background-image: url("https://file.garden/aNtjn2887DiA_8HP/Window%20Cartoon%20(1)-recolored%20(1).png") !important;
+        }
+        body {
+          background: url(https://file.garden/aYjZLAM7UCBtT7eY/war_room.png) !important;
+          position: relative !important;
+          background-position: 25% 75% !important;
+          background-repeat: no-repeat !important;
+          background-size: cover !important;
+        }
+
+        .typewriter {
+          text-shadow: 1px 1px 0 #665547 !important;
+        }
+
+        b {
+          color: rgb(102, 85, 71) !important;
+        }
+
+        #overall_election_details table, .final_results_table, #state_result_data_summary table, #main_content_area table {
+          background-color: #96816b !important;
+        }
+
+        #overall_election_details th, .final_results_table th, #state_result_data_summary table th, td#running-mate, td#running-mate-historical {
+          background-color: #705e4f !important;
+        }
+
+        #map_controls > div:first-child, #map_legend > div:first-child {
+          background: linear-gradient(90deg, #705e4f 0%, #96816b 100%) !important;
+        }
+
+        #map_container {
+          border-color: #705e4f !important;
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 -1px 0 rgba(0, 0, 0, 0.06), 0 1px 0 #ffffff, 1px 2px 0 #96816b, 3px 4px 6px rgba(0, 0, 0, 0.18) !important;
+        }
+        `
+    },
+    "Light Mode": {
+        achievements: ["And the Last Man"],
+        headerSrc: "https://file.garden/aYjZLAM7UCBtT7eY/light_banner.png",
+        coloring_title: "#004F6E",
+        coloring_window: "#006996",
+        containerColor: "#ffffff",
+        footerColor: "",
+        extraCss: `
+        #state_info h3, #overall_result h3, #state_result h3, .game_header, .campaign_trail_start_emphasis {
+          background: linear-gradient(#066ea5 0%, #0694cc 100%) !important;
+        }
+        #game_window {
+        background-image: url("https://file.garden/aYjZLAM7UCBtT7eY/light_doodble_hope.png") !important;
+        }
+        body {
+          background: url(https://file.garden/aYjZLAM7UCBtT7eY/light_background.png) !important;
+          position: relative !important;
+          background-position: 25% 75% !important;
+          background-repeat: no-repeat !important;
+          background-size: cover !important;
+        }
+        .typewriter {
+          text-shadow: 1px 1px 0 #00bcff !important;
+        }
+
+        #overall_election_details table, .final_results_table, #state_result_data_summary table, #main_content_area table {
+          background-color: #0694cc !important;
+        }
+
+        #overall_election_details th, .final_results_table th, #state_result_data_summary table th, td#running-mate, td#running-mate-historical {
+          background-color: #066ea5 !important;
+        }
+
+        #map_controls > div:first-child, #map_legend > div:first-child {
+          background: linear-gradient(90deg, #066ea5 0%, #0694cc 100%) !important;
+        }
+
+        #map_container {
+          border-color: #066ea5 !important;
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 -1px 0 rgba(0, 0, 0, 0.06), 0 1px 0 #ffffff, 1px 2px 0 #0694cc, 3px 4px 6px rgba(0, 0, 0, 0.18) !important;
+        }
+        `
+      
+    },
+
     "Hope CD": {
         headerSrc: "https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Hope_CD_Banner_2.png%3Fex%3D6945b6da%26amp%3Bis%3D6944655a%26amp%3Bhm%3D62d5654273a8e709ec07c8aa1512a514b9e89ddfe2934538301c8a6347a197d6%26amp%3B%3D%26amp%3Bformat%3Dwebp%26amp%3Bquality%3Dlossless%26amp%3Bwidth%3D1392%26amp%3Bheight%3D422",
         coloring_title: "#004F6E",
@@ -618,8 +927,25 @@ const themeData = {
         #overall_election_details table, .final_results_table, #state_result_data_summary table, #main_content_area table {
           background-color: rgb(106, 139, 223) !important;
         }
+
+        #map_controls > div:first-child, #map_legend > div:first-child {
+          background: linear-gradient(90deg, #396ae5 0%, #5986f8 100%) !important;
+        }
+
+        #map_container {
+          border-color: #396ae5 !important;
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 -1px 0 rgba(0, 0, 0, 0.06), 0 1px 0 #ffffff, 1px 2px 0 #5986f8, 3px 4px 6px rgba(0, 0, 0, 0.18) !important;
+        }
         `
     }
+};
+
+const themeElements = {
+    headerImg: document.getElementById("header"),
+    gameHeader: document.querySelector(".game_header"),
+    gameWindow: document.getElementById("game_window"),
+    container: document.querySelector(".container"),
+    footer: document.querySelector(".footer")
 };
 
 let activeTheme = "Classic";
@@ -636,17 +962,26 @@ function applyTheme(themeName) {
         styleElement.id = "custom-theme-styles";
         document.head.appendChild(styleElement);
     }
-    styleElement.textContent = config.extraCss;
 
-    document.getElementById("header").src = config.headerSrc;
-    nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = config.coloring_title;
-    nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = config.coloring_window;
-    document.querySelector(".game_header").style.backgroundColor = config.coloring_title;
-    const gameWindow = document.getElementById("game_window");
-    gameWindow.style.backgroundColor = config.coloring_window;
-    gameWindow.style.backgroundSize = "cover";
-    document.querySelector(".container").style.backgroundColor = config.containerColor;
+    if (themeElements.headerImg) themeElements.headerImg.src = config.headerSrc;
+    if (typeof nct_stuff !== "undefined" && nct_stuff.themes) {
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = config.coloring_title;
+        nct_stuff.themes[nct_stuff.selectedTheme].coloring_window = config.coloring_window;
+    }
+    if (themeElements.gameHeader) themeElements.gameHeader.style.backgroundColor = config.coloring_title;
+    if (themeElements.gameWindow) {
+        themeElements.gameWindow.style.backgroundSize = "cover";
+        if (config.coloring_window.indexOf("gradient(") !== -1) {
+            themeElements.gameWindow.style.background = config.coloring_window;
+        } else {
+            themeElements.gameWindow.style.backgroundColor = config.coloring_window;
+        }
+    }
+    if (themeElements.container) themeElements.container.style.backgroundColor = config.containerColor;
+    if (themeElements.footer) themeElements.footer.style.color = config.footerColor || "";
 
+    const commonCss = `@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');`;
+    styleElement.textContent = commonCss + config.extraCss;
     if (config.playlist) {
         window.liveSoundtrack = 0;
         changePlaylist(config.playlist);
@@ -659,19 +994,31 @@ const oldPicker = document.getElementById("themePicker");
 const newPicker = document.createElement("select");
 newPicker.id = "themePicker";
 newPicker.setAttribute("aria-label", "Theme");
-Object.keys(themeData).forEach(key => {
-    const option = document.createElement("option");
-    option.value = key;
-    option.textContent = key;
-    newPicker.appendChild(option);
-});
-newPicker.value = "Classic";
+function refreshThemePicker() {
+    const unlocked = JSON.parse(localStorage.getItem("unlockedAch") || "{}");
+    const selected = newPicker.value || "Classic";
+    newPicker.replaceChildren();
+    Object.keys(themeData).forEach(key => {
+        if (themeData[key].achievements && !themeData[key].achievements.every(name => unlocked[name])) return;
+        const option = document.createElement("option");
+        option.value = key;
+        option.textContent = key;
+        newPicker.appendChild(option);
+    });
+    newPicker.value = themeData[selected].achievements && !themeData[selected].achievements.every(name => unlocked[name])
+        ? "Classic" : selected;
+    if (newPicker.value !== activeTheme) applyTheme(newPicker.value);
+}
+refreshThemePicker();
+newPicker.addEventListener("focus", refreshThemePicker);
 newPicker.addEventListener("change", (e) => applyTheme(e.target.value));
 if (oldPicker) {
     oldPicker.replaceWith(newPicker);
 } else {
     (document.getElementById("theme_picker") || document.querySelector(".footer") || document.getElementById("game_window")).appendChild(newPicker);
 }
+
+
 
 document.getElementById("inner_window_1").children[0].innerHTML="<h3>Are you ready to be President of the United States?</i></h3>"
 
@@ -708,50 +1055,6 @@ function applyGlobalStyles(css, id = 'app-theme') {
     }
     el.textContent = css;
 }
-
-const crtstyles = `
-@keyframes flicker {
-  0%, 100% { opacity: 0.25; }
-  15% { opacity: 0.9; }
-  25% { opacity: 0.85; }
-  45% { opacity: 0.85; }
-  50% { opacity: 0.95; }
-  55% { opacity: 0.1; }
-  60% { opacity: 0.2; }
-}
-
-@keyframes textShadow {
-  /* maybe something here? */
-}
-
-.crt {
-  animation: textShadow 1.6s infinite;
-}
-
-.crt::before {
-  content: "";
-  display: block;
-  position: fixed;
-  inset: 0;
-  background: 
-    linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
-    linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
-  background-size: 100% 2px, 3px 100%;
-  z-index: 103;
-  pointer-events: none;
-}
-
-.crt::after {
-  content: "";
-  display: block;
-  position: fixed;
-  inset: 0;
-  background: rgba(186, 186, 186, 0.1);
-  opacity: 0;
-  z-index: 103;
-  pointer-events: none;
-}
-`
 
 const css = `
 /* fonts!*/
@@ -790,7 +1093,7 @@ const css = `
 }
 	
 #game_window {
-  background-image: url("https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/Window%20Cartoon"); 
+  background-image: url("https://file.garden/aNtjn2887DiA_8HP/Window%20Cartoon.png"); 
 	font-smooth: never;
   -webkit-font-smoothing: never;
   -moz-osx-font-smoothing: never;
@@ -828,11 +1131,12 @@ const css = `
   width: 244px;
 }
 
+/* Default pseudo-element properties */
 #running_mate_description_window::after {
-  background-image: url("https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/AlG");
-  height: 280px;
-  width: 250px;
+  content: "";
+  display: block;
 }
+
 /*code 2 setup*/
 
 /*basic recolouring*/
@@ -945,7 +1249,7 @@ td#running-mate-historical {
 
 .inner_window_sign_display,
 #state_info,
-.inner_window_question, {
+.inner_window_question {
   border-style: double;
   border-color: #C9C9C9;
   background-color: #FFFFFF;
@@ -963,12 +1267,39 @@ td#running-mate-historical {
 }
 .inner_window_question {
   background-color: #FFFFFF;
-  margin: 0
+  margin: 0;
   padding-top: .3em;
   text-align: center;
-  height: 58%;
+  height: auto;
+  min-height: 26.1em;
   position: relative;
   clear: both;
+}
+
+@media only screen and (min-width: 769px) {
+  #game_window:has(.inner_window_question) {
+    height: auto;
+    min-height: 45em;
+  }
+  #game_window:has(.inner_window_question) #candidate_pic,
+  #game_window:has(.inner_window_question) #running_mate_pic {
+    height: 12.6em;
+  }
+  #game_window:has(.inner_window_question) .inner_window_sign_display {
+    height: 12.6em;
+    margin-bottom: -.4em;
+  }
+  .inner_inner_window {
+    display: flow-root;
+    height: auto;
+    min-height: 22.185em;
+  }
+  #question_form {
+    margin-bottom: -.85em;
+  }
+  .inner_window_question > p {
+    margin-bottom: .3em;
+  }
 }
 
 .inner_window_question h3 {
@@ -980,8 +1311,6 @@ box-shadow:
   inset 0 -1px 0 rgba(100, 130, 255, 0.1);
 padding: 2px 4px;
 text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.3);
-animation: fadeInScale 0.3s cubic-bezier(0.3, 1.2, 0.2, 1) forwards;
-transition: transform 0.2s ease-in-out, box-shadow 0.3s ease;
 }
 
 
@@ -1028,6 +1357,20 @@ transition: transform 0.2s ease-in-out, box-shadow 0.3s ease;
   	      0px 0px 1px rgba(32, 29, 26, 0.15);
           }
 
+@keyframes hope-dialog-appear {
+  from { opacity: .60; }
+  to { opacity: 1; }
+}
+
+@keyframes hope-browser-appear {
+  from { opacity: .35; }
+  to { opacity: 1; }
+}
+
+#credits_popup_window {
+  animation: hope-browser-appear 220ms cubic-bezier(.18, .65, .28, 1);
+}
+
 /* advisor feedback window */
 	
 .overlay_window h3 {
@@ -1052,6 +1395,7 @@ transition: transform 0.2s ease-in-out, box-shadow 0.3s ease;
   transform: translate(-50%, -50%);
   z-index: 100;
   font-family: "MS Sans Serif", "Microsoft Sans Serif", sans-serif;
+  animation: hope-dialog-appear 200ms ease-out;
 }
 
 #visit_content {
@@ -1113,7 +1457,7 @@ transition: transform 0.2s ease-in-out, box-shadow 0.3s ease;
   padding: 5px 11px 3px 13px;
 }
 
-#ok_button:focus, #no_feedback_button:focus, #new_game_button:focus, #cancel_button:focus, #confirm_visit_button:focus, #no_visit_button:focus, #overlay_result_button:active {
+#ok_button:focus, #no_feedback_button:focus, #new_game_button:focus, #cancel_button:focus, #confirm_visit_button:focus, #no_visit_button:focus, #overlay_result_button:focus {
   outline: 1px dotted #000000;
   outline-offset: -4px;
 }
@@ -1220,21 +1564,6 @@ background: #024E71;
 }
 
 
-@keyframes windowPop {
-  0% {
-    transform: scale(0.95);
-    opacity: 0;
-  }
-  100% {
-    transform: scale(1);
-    opacity: 1;
-  }
-}
-
-.window {
-  animation: windowPop 0.34s ease-out;
-}
-
 body {
 cursor: url('https://cur.cursors-4u.net/cursors/cur-11/cur1017.cur'), auto;
 -webkit-font-smoothing: none;
@@ -1244,18 +1573,28 @@ text-rendering: optimizeSpeed;
 }
 
 .window {
-  opacity: 0;
-  transform: scale(0.97);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  opacity: 1;
+  transform: none;
+  transition: none;
 }
 
 .window.done {
   opacity: 1;
-  transform: scale(1);
+  transform: none;
 }
 
 .inner_window_w_desc {
   border: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay_window,
+  #credits_popup_window {
+    animation: none !important;
+  }
+  #question_form input[type="radio"] + label {
+    transition: none !important;
+  }
 }
 
 /*question checking stuff*/
@@ -1335,6 +1674,10 @@ label {
   font-weight: 400;
   line-height: 1.2;
   border-bottom: 2px solid transparent;
+}
+
+#question_form input[type="radio"] + label {
+  transition: border-bottom-color 175ms ease-out;
 }
 
 #question_form input[type="radio"]:checked + label {
@@ -1890,12 +2233,241 @@ label[for^="game_answers"] {
 	align-items: initial !important;
 }
 */
+
+#overall_result .hope-pie-wrap {
+    display: block;
+    position: relative;
+    margin: 0 3px 2px;
+    padding: 2px 6px 2px;
+    background: #ffffff;
+    border: none;
+}
+#overall_result .hope-pie-wrap > ul {
+    margin: 0 !important;
+    padding: 0 0 0 17px !important;
+    border: 0 !important;
+    background: none !important;
+    color: #000000 !important;
+    font: var(--hope-pie-font, 15px)/20px Arial, Helvetica, sans-serif !important;
+    white-space: nowrap;
+    overflow: visible;
+    text-align: left;
+    position: relative;
+    z-index: 2;
+}
+#overall_result .hope-pie-wrap > ul .mytooltip {
+    color: blue !important;
+    text-decoration: underline !important;
+}
+#overall_result .hope-pie-wrap > ul .mytooltip:hover {
+    color: purple !important;
+}
+#overall_result .hope-pie-wrap > ul b { font-weight: bold !important; }
+#overall_result .hope-pie-dots {
+    position: absolute;
+    top: 3px;
+    left: 7px;
+    display: flex;
+    flex-direction: column;
+    pointer-events: none;
+}
+#overall_result .hope-pie-dots i {
+    display: block;
+    width: 10px;
+    height: 10px;
+    margin: 5px 0;
+    border-radius: 50%;
+    box-shadow: inset -1px -1px 0 rgba(0,0,0,.3);
+}
+#overall_result .hope-pie-row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 2px;
+    padding-top: 2px;
+    border-top: 1px dotted #808080;
+}
+#overall_result .hope-pie-row > svg {
+    display: block;
+    flex: 0 0 auto;
+    width: 102px;
+    max-width: 100%;
+    height: auto;
+}
+#overall_result .hope-pie-legend {
+    flex: 0 1 auto;
+    min-width: 0;
+    text-align: left;
+    font: 12px/1.4 Arial, Helvetica, sans-serif !important;
+    color: #333333;
+}
+#overall_result .hope-pie-legend > span { display: block; white-space: normal; }
+#overall_result .hope-pie-legend i {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 4px;
+    vertical-align: 0;
+}
+#overall_result_container, #overall_result { height: auto !important; min-height: 0 !important; }
+
 `;
 
 ensureMetaViewport();
 
-applyGlobalStyles(crtstyles, 'crt-style');
 applyGlobalStyles(css, 'mod-style');
+
+var hopePieState = null;
+var hopePieResults = null;
+var hopePieView = "";
+
+function hopePieArc(cx, cy, r, a0, a1) {
+    if (a1 - a0 >= Math.PI * 2 - 0.000001)
+        return "M" + (cx - r) + " " + cy + " a" + r + " " + r + " 0 1 0 " + (2 * r) + " 0 a" + r + " " + r + " 0 1 0 " + (-2 * r) + " 0Z";
+    var x0 = cx + r * Math.sin(a0), y0 = cy - r * Math.cos(a0);
+    var x1 = cx + r * Math.sin(a1), y1 = cy - r * Math.cos(a1);
+    return "M" + cx + " " + cy + " L" + x0.toFixed(2) + " " + y0.toFixed(2) + " A" + r + " " + r + " 0 " + (a1 - a0 > Math.PI ? 1 : 0) + " 1 " + x1.toFixed(2) + " " + y1.toFixed(2) + "Z";
+}
+
+function hopePieShade(hex) {
+    var n = parseInt(hex.slice(1), 16);
+    return "rgb(" + Math.round(((n >> 16) & 255) * 0.55) + "," + Math.round(((n >> 8) & 255) * 0.55) + "," + Math.round((n & 255) * 0.55) + ")";
+}
+
+function updateHopePie() {
+    var ul = document.getElementById("switchingEst");
+    if (!ul || typeof e === "undefined" || !e.candidate_json) return;
+    var wrap = ul.parentNode && ul.parentNode.classList.contains("hope-pie-wrap") ? ul.parentNode : null;
+    var evButton = document.getElementById("ev_est");
+    if (evButton && evButton.style.display === "none") {
+        if (wrap) {
+            wrap.parentNode.insertBefore(ul, wrap);
+            wrap.remove();
+        }
+        hopePieView = "ev";
+        return;
+    }
+    var pvButton = document.getElementById("pvswitcher");
+    var national = !!pvButton && /state estimate/i.test(pvButton.textContent || "");
+    var scores = [];
+    if (national) {
+        (window.nn2 || []).forEach(function (c) {
+            if (c && Number.isFinite(c.pvp) && c.pvp > 0) scores.push({ pk: c.pk, percent: c.pvp });
+        });
+    } else if (hopePieResults && hopePieState != null) {
+        var state = hopePieResults.find(function (s) { return s.state == hopePieState; });
+        if (state) state.result.forEach(function (c) {
+            if (Number.isFinite(c.percent) && c.percent > 0) scores.push({ pk: c.candidate, percent: c.percent });
+        });
+    }
+    if (!scores.length) return;
+    scores.sort(function (a, b) { return b.percent - a.percent; });
+    var candidates = e.candidate_json;
+    var total = scores.reduce(function (n, s) { return n + s.percent; }, 0);
+    var visible = [];
+    var plainLabels = ul.cloneNode(true);
+    plainLabels.querySelectorAll(".ce-tooltip, .mytooltiptext").forEach(function (el) { el.remove(); });
+    plainLabels.innerHTML.split(/<br\s*\/?>/i).forEach(function (part) {
+        var text = part.replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+        var match = /^(.*?)\s*[-–]\s*([\d.]+)\s*%$/.exec(text);
+        if (match) visible.push({ name: match[1].trim(), label: match[2] + "%" });
+    });
+    if (!visible.length) return;
+    var key = (national ? "pv" : hopePieState) + "|" + scores.map(function (s) { return s.pk + ":" + s.percent.toFixed(5); }).join(",") + "|" + visible.map(function (r) { return r.name + r.label; }).join(",") + "|" + candidates.map(function (c) { return c.pk + ":" + c.fields.last_name + ":" + c.fields.color_hex; }).join(",");
+    if (wrap && wrap.pollKey === key) return;
+    if (!wrap) {
+        wrap = document.createElement("div");
+        wrap.className = "hope-pie-wrap";
+        ul.parentNode.insertBefore(wrap, ul);
+        wrap.appendChild(ul);
+    }
+    wrap.pollKey = key;
+    wrap.querySelectorAll(".hope-pie-dots, .hope-pie-row").forEach(function (el) { el.remove(); });
+    var dots = document.createElement("div");
+    dots.className = "hope-pie-dots";
+    visible.forEach(function (r) {
+        var candidate = candidates.find(function (c) { return c.fields.last_name.toLowerCase() === r.name.toLowerCase(); });
+        var dot = document.createElement("i");
+        dot.style.backgroundColor = candidate && candidate.fields.color_hex || "#888888";
+        dots.appendChild(dot);
+    });
+    wrap.appendChild(dots);
+    for (var fs = 15; fs >= 11; fs--) {
+        wrap.style.setProperty("--hope-pie-font", fs + "px");
+        if (ul.scrollWidth <= ul.clientWidth + 1) break;
+    }
+    var W = 96, R = 42, cx = 48, cy = 44, sy = 0.62, depth = 9, a = 0;
+    var sides = "", lines = "", top = "";
+    scores.forEach(function (s) {
+        var candidate = candidates.find(function (c) { return c.pk == s.pk; });
+        var color = candidate && /^#[0-9a-f]{6}$/i.test(candidate.fields.color_hex) ? candidate.fields.color_hex : "#888888";
+        var a1 = a + s.percent / total * Math.PI * 2;
+        var begin = Math.max(a, Math.PI / 2), end = Math.min(a1, Math.PI * 1.5);
+        if (end - begin > 0.000001) {
+            var x0 = cx + R * Math.sin(begin), y0 = cy - R * Math.cos(begin);
+            var x1 = cx + R * Math.sin(end), y1 = cy - R * Math.cos(end);
+            var large = end - begin > Math.PI ? 1 : 0;
+            var path = "M" + x0.toFixed(3) + " " + y0.toFixed(3) + " A" + R + " " + R + " 0 " + large + " 1 " + x1.toFixed(3) + " " + y1.toFixed(3) +
+                " L" + x1.toFixed(3) + " " + (y1 + depth / sy).toFixed(3) + " A" + R + " " + R + " 0 " + large + " 0 " + x0.toFixed(3) + " " + (y0 + depth / sy).toFixed(3) + "Z";
+            sides += '<path d="' + path + '" fill="' + hopePieShade(color) + '"/>';
+        }
+        if (a > Math.PI / 2 && a < Math.PI * 1.5) {
+            var bx = cx + R * Math.sin(a), by = cy - R * Math.cos(a);
+            lines += '<path d="M' + bx.toFixed(3) + ' ' + by.toFixed(3) + ' v' + (depth / sy).toFixed(3) + '" fill="none" stroke="#000" stroke-width="0.8" vector-effect="non-scaling-stroke"/>';
+        }
+        top += '<path d="' + hopePieArc(cx, cy, R, a, a1) + '" fill="' + color + '" stroke="#000" stroke-width="0.8" vector-effect="non-scaling-stroke"/>';
+        a = a1;
+    });
+    var mode = national ? "pv" : "st";
+    var sweep = hopePieView !== mode;
+    hopePieView = mode;
+    var maskId = "hpm" + Math.floor(Math.random() * 1e9);
+    var C = (2 * Math.PI * (R + 14)).toFixed(1);
+    var mask = '<mask id="' + maskId + '" maskUnits="userSpaceOnUse" x="-40" y="-40" width="180" height="220"><circle cx="' + cx + '" cy="' + (cy + 6) + '" r="' + (R + 14) + '" fill="none" stroke="#fff" stroke-width="' + (2 * R + 28) + '" transform="rotate(-90 ' + cx + ' ' + (cy + 6) + ')" stroke-dasharray="' + (sweep ? "0 " + C : C + " 0") + '">' + (sweep ? '<animate attributeName="stroke-dasharray" from="0 ' + C + '" to="' + C + ' 0" dur="0.9s" fill="freeze"/>' : "") + '</circle></mask>';
+    var svg = '<svg class="hope-pie" viewBox="0 0 ' + W + ' ' + Math.ceil(2 * R * sy + depth + 6) + '" width="' + W + '" aria-label="' + (national ? "Estimated national popular vote" : "Estimated state popular vote") + '" role="img"><defs>' + mask + '</defs><g transform="translate(0 ' + (4 - (cy - R) * sy) + ') scale(1 ' + sy + ')" mask="url(#' + maskId + ')">' +
+        '<ellipse cx="' + (cx + 3) + '" cy="' + (cy + depth / sy + 5) + '" rx="' + R + '" ry="' + R + '" fill="rgba(0,0,0,.25)"/>' + sides + lines + top + '</g></svg>';
+    var row = document.createElement("div");
+    row.className = "hope-pie-row";
+    row.innerHTML = svg;
+    var shown = visible.map(function (v) { return v.name.toLowerCase(); });
+    var extra = scores.filter(function (s) {
+        var c = candidates.find(function (c) { return c.pk == s.pk; });
+        return c && shown.indexOf(c.fields.last_name.toLowerCase()) === -1;
+    });
+    if (extra.length) {
+        var legend = document.createElement("div");
+        legend.className = "hope-pie-legend";
+        extra.forEach(function (s) {
+            var c = candidates.find(function (c) { return c.pk == s.pk; });
+            var entry = document.createElement("span");
+            var dot = document.createElement("i");
+            dot.style.backgroundColor = c.fields.color_hex;
+            entry.appendChild(dot);
+            entry.appendChild(document.createTextNode(c.fields.last_name + " - " + (s.percent * 100 < 1 ? "<1" : Math.round(s.percent * 100)) + "%"));
+            legend.appendChild(entry);
+        });
+        row.appendChild(legend);
+    }
+    wrap.appendChild(row);
+}
+
+if (typeof window.setStatePollText === "function") {
+    var originalStatePollText = window.setStatePollText;
+    window.setStatePollText = function (state, polls) {
+        var result = originalStatePollText.apply(this, arguments);
+        hopePieState = state.pk;
+        hopePieResults = polls;
+        updateHopePie();
+        return result;
+    };
+}
+
+document.addEventListener("click", function (event) {
+    if (event.target.closest && event.target.closest("#pvswitcher, #ev_est")) requestAnimationFrame(updateHopePie);
+});
 
 // Tooltips
 
@@ -1957,23 +2529,38 @@ function addDynamicCSS() {
           font-style: normal !important;
       }
 
+      .mytooltip .mytooltiptext:has(img) {
+          width: 238px;
+          max-width: calc(100vw - 36px);
+          box-sizing: border-box;
+      }
+
       .mytooltip .mytooltiptext img {
-          max-width: 240px;
+          display: block;
+          width: auto;
           height: auto;
+          max-width: 100%;
+          max-height: 164px;
+          object-fit: contain;
+          object-position: center;
+          margin: 0 auto 7px;
+      }
+
+      @media (max-width: 600px) {
+          .mytooltip .mytooltiptext img {
+              max-height: 148px;
+          }
       }
 
       .mytooltip:hover .mytooltiptext {
           opacity: 1;
-          transition-delay: 0.5s;
-          box-shadow: inset 0 0 3px rgba(90, 120, 255, 0.25), 0 0 6px rgba(60, 110, 255, 0.15);
           transition-delay: 0.6s;
-          @keyframes crtFlicker {
-          0%   { opacity: 1; }
-          5%   { opacity: 0.9; }
-          10%  { opacity: 1; }
-          15%  { opacity: 0.95; }
-          100% { opacity: 1; }}
-}
+          box-shadow: inset 0 0 3px rgba(90, 120, 255, 0.25), 0 0 6px rgba(60, 110, 255, 0.15);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+          .mytooltip .mytooltiptext { transition: none !important; }
+          .mytooltip:hover .mytooltiptext { transition-delay: 0s !important; }
       }
   `;
 
@@ -1988,11 +2575,86 @@ function addDynamicCSS() {
 
 addDynamicCSS();
 
+
+setInterval(function() {
+  var vpSelect = document.getElementById("running_mate_id");
+  var descWindow = document.getElementById("running_mate_description_window");
+
+  if (!vpSelect || !descWindow) return;
+
+  var currentVP = vpSelect.value;
+
+
+  if (descWindow.dataset.activeVp === currentVP) return;
+  descWindow.dataset.activeVp = currentVP;
+
+  var dynamicStyle = document.getElementById("vp-dynamic-style");
+  if (!dynamicStyle) {
+    dynamicStyle = document.createElement("style");
+    dynamicStyle.id = "vp-dynamic-style";
+    document.head.appendChild(dynamicStyle);
+  }
+
+  if (currentVP === "81") { // Gore
+    dynamicStyle.innerHTML = `
+      #running_mate_description_window::after {
+        content: "";
+        display: block;
+        background-image: url("https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Code%201%20Misc/AlG");
+        height: 280px;
+        width: 250px;
+      }
+    `;
+  } else if (currentVP === "82") { // Gephardt
+    dynamicStyle.innerHTML = `
+      #running_mate_description_window::after {
+        content: "";
+        display: block;
+        background-image: url("https://file.garden/aOp8cCiQ5ho9r5b1/Richard%20Gephardt%20.png");
+        height: 400px;
+        width: 400px;
+        top: -84px;
+        background-position: 98% 65%;
+        background-repeat: no-repeat;
+      }
+    `;
+  } else if (currentVP === "83") { // Reich
+    dynamicStyle.innerHTML = `
+      #running_mate_description_window::after {
+        content: "";
+        display: block;
+        background-image: url("https://file.garden/aOp8cCiQ5ho9r5b1/Robert%20Reich.png");
+        height: 400px;
+        width: 400px;
+        top: -90px;
+        background-position: 30% 80%;
+        background-repeat: no-repeat;
+      }
+    `;
+  } else if (currentVP === "84") { // Sculley
+    dynamicStyle.innerHTML = `
+      #running_mate_description_window::after {
+        content: "";
+        display: block;
+        background-image: url("https://file.garden/aOp8cCiQ5ho9r5b1/John%20Sculley%20Picture%20Again.png");
+        height: 305px;
+        width: 226px;
+        top: 18px;
+        background-position: 40% 60%;
+        background-repeat: no-repeat;
+        overflow: auto;
+      }
+    `;
+  }
+}, 100);
+
 tooltipList = [
 // Personal people
-{searchString: "Hillary", explanationText: "<img src=https://files.catbox.moe/d5bw4k.png> My dream and nightmare. The smartest person in the room, and sometimes the hardest to love."},
+{searchString: "Hillary", explanationText: "<img src=https://files.catbox.moe/d5bw4k.png> My dream and nightmare. The smartest person in the room, and sometimes the hardest for you to love."},
 {searchString: "Chelsea", explanationText: "<img src=https://files.catbox.moe/rrzwd3.png> Energy. Light of my life, and the reason I stay grounded."},
 {searchString: "Socks", explanationText: "<img src=https://files.catbox.moe/5z63q1.png> White House royalty."},
+{searchString: "Hugh Hefner", explanationText: "<img src=https://i.imgur.com/evVJiyf.jpeg> One of your friends and a donor, a living ball of slime."},
+{searchString: "Hefner", explanationText: "<img src=https://i.imgur.com/evVJiyf.jpeg> One of your friends and a donor, a living ball of slime."},
 
 // Scandals
 {searchString: "Travelgate", explanationText: "<img src=https://files.catbox.moe/pmd622.png> Several Travel Office staffers were fired, allegedly to make room for personal friends."},
@@ -2009,62 +2671,68 @@ tooltipList = [
 {searchString: "Reich", explanationText: "<img src=https://files.catbox.moe/lfbx6p.png> Secretary of Labour. Probably the most liberal man in the cabinet."},
 {searchString: "Panetta", explanationText: "<img src=https://files.catbox.moe/8up2kq.png> A California budget hawk with an iron fist in a velvet glove."},
 {searchString: "Bentsen", explanationText: "<img src=https://files.catbox.moe/1lmiyw.png> He knew Jack Kennedy; he was a friend of his... The veteran Texas senator is one of the most important names in your cabinet."},
-{searchString: "Carville", explanationText: "<img src=https://files.catbox.moe/ameceb.png> It's the economy, stupid."},
-{searchString: "Betsy", explanationText: "<img src=https://files.catbox.moe/ya5dky.png> Current chief-of-staff, former hatchetman. She can play double duty still."},
-{searchString: "Perry", explanationText: "<img src=https://files.catbox.moe/tgn9qg.png> Sec. of Defense"},
-{searchString: "Morris", explanationText: "<img src=https://files.catbox.moe/ucwvqg.png> Your private whisperer"},
-{searchString: "Dick Morris", explanationText: "<img src=https://files.catbox.moe/ucwvqg.png> Your private whisperer"},
+{searchString: "Carville", explanationText: "<img src=https://files.catbox.moe/ameceb.png> A veteran of the War Room and the brain behind your win in '92."},
+{searchString: "Betsy", explanationText: "<img src=https://files.catbox.moe/ya5dky.png> Current chief-of-staff, former hatchetman. She can still play double duty."},
+{searchString: "Perry", explanationText: "<img src=https://files.catbox.moe/tgn9qg.png> Your soft-spoken Secretary of Defense. An old hand at the Pentagon dating back to Carter, and a good man to have in a crisis."},
+{searchString: "Morris", explanationText: "<img src=https://files.catbox.moe/ucwvqg.png> Your private whisperer."},
+{searchString: "Dick Morris", explanationText: "<img src=https://files.catbox.moe/ucwvqg.png> Your private whisperer."},
 {searchString: "Anthony Lake", explanationText: "<img src=https://files.catbox.moe/j2od7e.png> Last of the liberal internationalists. Still backing diplomacy in a town run by Reaganites and neocons."},
 {searchString: "Lake", explanationText: "<img src=https://files.catbox.moe/j2od7e.png> Last of the liberal internationalists. Still backing diplomacy in a town run by Reaganites and neocons. "},
-{searchString: "Alan Greenspan", explanationText: "<img src=https://files.catbox.moe/dsfqil.png> Chairman of the Fed. The unelected man who can sink your agenda with a single sentence. "}, // add some more stuff about him later
+{searchString: "Alan Greenspan", explanationText: "<img src=https://files.catbox.moe/dsfqil.png> Chairman of the Fed. The unelected man who can sink your agenda with a single sentence. "}, 
 {searchString: "Greenspan", explanationText: "<img src=https://files.catbox.moe/dsfqil.png> Chairman of the Fed. The unelected man who can sink your agenda with a single sentence. "},
 {searchString: "FED Chairman Alan Greenspan", explanationText: "<img src=https://files.catbox.moe/dsfqil.png> Chairman of the Fed. The unelected man who can sink your agenda with a single sentence. "},
-{searchString: "Secretary Christopher", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/WarrenChristopherTooltip.jpg> Thank you very much, Mr. Secretary of State. "},
+{searchString: "Secretary Christopher", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/WarrenChristopherTooltip.jpg> Your unflappable Secretary of State, and so dignified he eats M&Ms with a knife and fork. "},
+{searchString: "Warren Christopher", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/WarrenChristopherTooltip.jpg> Your unflappable Secretary of State, and so dignified he eats M&Ms with a knife and fork. "},
+{searchString: "Christopher", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/WarrenChristopherTooltip.jpg> Your unflappable Secretary of State, and so dignified he eats M&Ms with a knife and fork. "},
 {searchString: "Gore", explanationText: "<img src=https://i.postimg.cc/rsH9fn61/algoreandbillclinton.png> Your Vice President. Second in command, heir apparent, and the policy conscience you can’t always afford. "},
 {searchString: "Al Gore", explanationText: "<img src=https://i.postimg.cc/rsH9fn61/algoreandbillclinton.png> Your Vice President. Second in command, heir apparent, and the policy conscience you can’t always afford. "},
 {searchString: "Vice-President", explanationText: "<img src=https://i.postimg.cc/rsH9fn61/algoreandbillclinton.png> Al Gore. Your second in command, heir apparent, and the policy conscience you can’t always afford. "},
-{searchString: "Gene Sperling", explanationText: "<img src=https://i.postimg.cc/KYNq2pQr/gene.png>Deputy Director of the National Economic Council,. A young policy wonk who will produce the best plan out of this whole mess if given the guarantee it will pass Congress."},
+{searchString: "Gene Sperling", explanationText: "<img src=https://i.postimg.cc/KYNq2pQr/gene.png>Deputy Director of the National Economic Council. A young policy wonk who will produce the best plan out of this whole mess if given the guarantee it will pass Congress."},
 {searchString: "Sperling", explanationText: "<img src=https://i.postimg.cc/KYNq2pQr/gene.png>Deputy Director of the National Economic Council. A young policy wonk who will produce the best plan out of this whole mess if given the guarantee it will pass Congress."},
 {searchString: "Roger Altman", explanationText: "<img src=https://i.postimg.cc/VsrqBs2P/crime.png>Bentsen's Robin has the uncanny ability to never sleep and to remember every comma of every memo during budget negotiations."},
 {searchString: "Altman", explanationText: "<img src=https://i.postimg.cc/VsrqBs2P/crime.png>Bentsen's Robin has the uncanny ability to never sleep and to remember every comma of every memo during budget negotiations."},
 {searchString: "Alice Rivlin", explanationText: "<img src=https://i.postimg.cc/G20yXGW0/alice.png>Tough-as-nails economist and former director of the Congressional Budget Office. She has the experience to craft solid budgets and the ability to make people understand their necessity."},
 {searchString: "Rivlin", explanationText: "<img src=https://i.postimg.cc/G20yXGW0/alice.png>Tough-as-nails economist and former director of the Congressional Budget Office. She has the experience to craft solid budgets and the ability to make people understand their necessity."},
 {searchString: "Vince Foster", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/vince.png>Your White House Counsel and close friend."},
+{searchString: "Cisneros", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/cisneros%20(1).jpg>Your HUD Secretary and former mayor of San Antonio. Another promising Democrat with woman troubles."},
 {searchString: "Primus and Edelman", explanationText: "Two big government liberals in your orbit, both of whom hoped you'd be a lot less like Reagan, and a lot more like Robert Kennedy."},
+{searchString: "Stephanopoulos", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/rwgs.jpg> Your boy wonder from the '92 campaign, now tasked with explaining you to the press."},
+{searchString: "Harold Ickes", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hteex.jpg> Your deputy chief of staff. Worked for Jesse in '88 and knows his people well."},
 
 // Political people
 {searchString: "the Gipper", explanationText: "<img src=https://files.catbox.moe/bunzyj.png> Rode into Washington with a smile, a teleprompter, and the script to rewrite American politics."},
+{searchString: "The Gipper", explanationText: "<img src=https://files.catbox.moe/bunzyj.png> Rode into Washington with a smile, a teleprompter, and the script to rewrite American politics."},
 {searchString: "Reagan", explanationText: "<img src=https://files.catbox.moe/bunzyj.png> Rode into Washington with a smile, a teleprompter, and the script to rewrite American politics."},
-{searchString: "41", explanationText: "<img src=https://iili.io/qU29xPS.png> CIA hand. UN man. Yale skull. A Cold Warrior to the core: kind, cunning, and out of step with his party by the end."},
-{searchString: "Bush", explanationText: "<img src=https://iili.io/qU29xPS.png> CIA hand. UN man. Yale skull. A Cold Warrior to the core: kind, cunning, and out of step with his party by the end."},
+{searchString: "41", explanationText: "<img src=https://iili.io/qU29xPS.png> Old CIA hand, UN man, and a Skull and Bones boy back at Yale. A Cold Warrior to the core, kind and cunning both, who was out of step with his own party by the end."},
+{searchString: "Bush", explanationText: "<img src=https://iili.io/qU29xPS.png> Old CIA hand, UN man, and a Skull and Bones boy back at Yale. A Cold Warrior to the core, kind and cunning both, who was out of step with his own party by the end."},
 {searchString: "Ted Kennedy", explanationText: "<img src=https://files.catbox.moe/t6dqxt.png> The Lion of the Senate"},
+{searchString: "Kennedy", explanationText: "<img src=https://files.catbox.moe/t6dqxt.png> The Lion of the Senate"},
 {searchString: "Ted", explanationText: "<img src=https://files.catbox.moe/t6dqxt.png> The Lion of the Senate"},
 {searchString: "Mitchell", explanationText: "<img src=https://files.catbox.moe/ya0jbl.png> Senate Majority Leader. Quiet thunder from Maine, and the last liberal anyone listens to."},
 {searchString: "Foley", explanationText: "<img src=https://files.catbox.moe/p9b7gz.png> Speaker of the House. Courteous to a fault, and unfit for the age of knives."},
 {searchString: "Larry Craig", explanationText: "<img src=https://files.catbox.moe/fhx0vg.png> A Singing Senator from Idaho who isn't and never has been gay"},
 {searchString: "Michael Huffington", explanationText: "<img src=https://files.catbox.moe/py98xl.png> Swinging both ways in California"},
-{searchString: "Chuck Haytaian", explanationText: "<img src=https://files.catbox.moe/ah82of.png> Senator from New Jersey. A walking harassment lawsuit"},
+{searchString: "Chuck Haytaian", explanationText: "<img src=https://files.catbox.moe/ah82of.png> Senator from New Jersey. A walking harassment lawsuit."},
 {searchString: "Hatch", explanationText: "<img src=https://files.catbox.moe/3qmd92.png> Former chair of the Judiciary. A conservative, but not a bomb-thrower. Carries weight."},
 {searchString: "Orrin Hatch", explanationText: "<img src=https://files.catbox.moe/3qmd92.png> Former chair of the Judiciary. A conservative, but not a bomb-thrower. Carries weight."},
-{searchString: "Limbaugh", explanationText: "<img src=https://files.catbox.moe/1mm05p.png> The modern Charles Coughlin. Half as eloquent, twice as cruel. When he’s not calling your teenage daughter a dog, he's rallying for your destruction."},
-{searchString: "Rush Limbaugh", explanationText: "<img src=https://files.catbox.moe/1mm05p.png> The modern Charles Coughlin. Half as eloquent, twice as cruel. When he’s not calling your teenage daughter a dog, he's rallying for your destruction."},
 {searchString: "Joe Biden", explanationText: "<img src=https://files.catbox.moe/cjc70m.png> Veteran senator from Delaware: big on law and order."},
 {searchString: "Biden", explanationText: "<img src=https://files.catbox.moe/cjc70m.png> Veteran senator from Delaware: big on law and order."},
 {searchString: "Senator Biden", explanationText: "<img src=https://files.catbox.moe/cjc70m.png> Veteran senator from Delaware: big on law and order."},
-{searchString: "Jimmy Carter", explanationText: "<img src=https://files.catbox.moe/4qxyy8.png> Former President and current pain in the ass"},
-{searchString: "Carter", explanationText: "<img src=https://files.catbox.moe/4qxyy8.png> Former President, current pain in the ass"},
+{searchString: "Jimmy Carter", explanationText: "<img src=https://files.catbox.moe/4qxyy8.png> Former President and current pain in the ass."},
+{searchString: "Carter", explanationText: "<img src=https://files.catbox.moe/4qxyy8.png> Former President and current pain in the ass."},
 {searchString: "Evan Bayh", explanationText: "<img src=https://files.catbox.moe/gcj6g1.png> Your brand of politics adapted for the Midwestern market."},
 {searchString: "Howard Dean", explanationText: "<img src=https://files.catbox.moe/gb8uke.png> The best thing to come out of Vermont since Ben and Jerry's."},
 {searchString: "Mary Landrieu", explanationText: "<img src=https://files.catbox.moe/5ydy9v.png> A good Christian mother from Louisiana."},
-{searchString: "Danforth", explanationText: "<img src=https://files.catbox.moe/5s2xb6.png> A moral anchor of the GOP: civil, religious, and unshakably moderate."},
+{searchString: "John Danforth", explanationText: "<img src=https://files.catbox.moe/5s2xb6.png> A moral anchor of the GOP: civil, religious, and unshakably moderate."},
 {searchString: "Kerrey", explanationText: "<img src=https://files.catbox.moe/0cidqk.png> Decorated war hero, straight-talker, and prairie pragmatist."},
 {searchString: "Claiborne Pell", explanationText: "<img src=https://files.catbox.moe/37io3l.png> The greatest, least famous war hero."},
-{searchString: "Moynihan", explanationText: "<img src=https://iili.io/qUd4Obe.jpg> The foremost authority on welfare. A cerebral liberal, who knows how to change the system he so despises and yet hopelessly clings to."},
-{searchString: "Pat Moynihan", explanationText: "<img src=https://iili.io/qUd4Obe.jpg> The foremost authority on welfare. A cerebral liberal, who knows how to change the system he so despises and yet hopelessly clings to."},
+{searchString: "Pell", explanationText: "<img src=https://files.catbox.moe/37io3l.png> The greatest, least famous war hero."},
+{searchString: "Moynihan", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/Moynihan.jpg> The foremost authority on welfare. A cerebral liberal, who knows how to change the system he so despises and yet hopelessly clings to."},
+{searchString: "Pat Moynihan", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/Moynihan.jpg> The foremost authority on welfare. A cerebral liberal, who knows how to change the system he so despises and yet hopelessly clings to."},
 {searchString: "Gephardt", explanationText: "<img src=https://files.catbox.moe/vnw31w.png>House Minority Leader and political hack par excellence."},
 {searchString: "John Chafee", explanationText: "<img src=https://files.catbox.moe/aai1d0.png>GOP moderate and sponsor of the HEART act."},
-{searchString: "Begala", explanationText: "<img src=https://files.catbox.moe/igiub5.png>Chief stragetist of your 1992 bid, current informal advisor, and brains of the New Democrat project."},
-{searchString: "Paul Begala", explanationText: "<img src=https://files.catbox.moe/igiub5.png>Chief stragetist of your 1992 bid, current informal advisor, and brains of the New Democrat project."},
+{searchString: "Begala", explanationText: "<img src=https://files.catbox.moe/igiub5.png>Chief strategist of your 1992 bid, current informal advisor, and brains of the New Democrat project."},
+{searchString: "Paul Begala", explanationText: "<img src=https://files.catbox.moe/igiub5.png>Chief strategist of your 1992 bid, current informal advisor, and brains of the New Democrat project."},
 {searchString: "Anthony Pellicano", explanationText: "<img src=https://i.postimg.cc/25hDRzNg/Pellicano.png>A competent Hollywood fixer. Must not fall."},
 {searchString: "Pellicano", explanationText: "<img src=https://i.postimg.cc/25hDRzNg/Pellicano.png>A competent Hollywood fixer. Must not fall."},
 {searchString: "Radovan Karadžić", explanationText: "<img src=https://i.postimg.cc/q7c1XJFG/Karad-i.png>President of the Bosnian separatist Republika Srpska and convicted war criminal."},
@@ -2079,30 +2747,42 @@ tooltipList = [
 {searchString: "Glenn", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/glenn%20(1).png>Senator and astronaut from Ohio; probably could have been a fine president if not for his stiff personality."},
 {searchString: "John Glenn", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/glenn%20(1).png>Senator and astronaut from Ohio; probably could have been a fine president if not for his stiff personality."},
 {searchString: "Breaux", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/jb%20(1).png>Louisiana senator: a moderate, socially conservative, bipartisan type who looks like he ran headfirst into a stone wall."},
-{searchString: "David Pryor", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/davidp.png>Your friendly neighborhood Arkansan senator."},
-{searchString: "Pryor", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/davidp.png>Your friendly neighborhood Arkansan senator."},
-{searchString: "Dale Bumpers", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/gf.png>Your friendly, wise-cracking Arkansan senator."},
-{searchString: "Bumpers", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/gf.png>Your friendly, wise-cracking Arkansan senator."},
+{searchString: "David Pryor", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/Coke.jpg>Your friendly neighborhood Arkansan senator."},
+{searchString: "Pryor", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/Coke.jpg>Your friendly neighborhood Arkansan senator."},
+{searchString: "Dale Bumpers", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/gf.png>Your other friendly neighborhood Arkansan senator."},
+{searchString: "Bumpers", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/gf.png>Your other friendly neighborhood Arkansan senator."},
 {searchString: "Bob Graham", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/bobgraham.png>Helped Florida outpace the rest, first as governor and now as senator."},
 {searchString: "Graham", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/bobgraham.png>Helped Florida outpace the rest, first as governor and now as senator."},
-{searchString: "Governor Tucker and Susan McDougal", explanationText: "<img src=https://i.postimg.cc/4X56FvHP/collage-gov-susan-cropped-like-heads.png>Two Arkansans at the crater’s edge: your subpoenaed successor Jim Guy Tucker and Whitewater partner Susan McDougal in prosecutors’ sights."},
-{searchString: "Tucker and McDougal", explanationText: "<img src=https://i.postimg.cc/4X56FvHP/collage-gov-susan-cropped-like-heads.png>Two Arkansans at the crater’s edge: your subpoenaed successor Jim Guy Tucker and Whitewater partner Susan McDougal in prosecutors’ sights."},
+{searchString: "Governor Tucker, and Susan McDougal", explanationText: "<img src=https://i.postimg.cc/4X56FvHP/collage-gov-susan-cropped-like-heads.png>Two Arkansans at the crater’s edge: your subpoenaed successor Jim Guy Tucker and Whitewater partner Susan McDougal in prosecutors’ sights."},
+{searchString: "Tucker, and McDougal", explanationText: "<img src=https://i.postimg.cc/4X56FvHP/collage-gov-susan-cropped-like-heads.png>Two Arkansans at the crater’s edge: your subpoenaed successor Jim Guy Tucker and Whitewater partner Susan McDougal in prosecutors’ sights."},
 {searchString: "John Tower", explanationText: "<img src=https://i.postimg.cc/d3hKzwjr/tower.png>Former Texas Senator and would-be Secretary of Defense under George Bush. His nomination unexpectedly failed after revelations about his alleged alcoholism, womanizing, and corruption emerged. You can’t relate (to the first part)."},
 {searchString: "Henry González", explanationText: "<img src=https://i.postimg.cc/k46mH7cp/PICA-1994-01-666x1000-jpg.png>Elder Hispanic congressman from Texas. Stood for 36 hours straight against segregation and was called a pinko for it."},
 {searchString: "González", explanationText: "<img src=https://i.postimg.cc/k46mH7cp/PICA-1994-01-666x1000-jpg.png>Elder Hispanic congressman from Texas. Stood for 36 hours straight against segregation and was called a pinko for it."},
 {searchString: "Donna", explanationText: "<img src=https://i.postimg.cc/Gh3M3X0w/Shalala-portrait.png>Your Secretary of Health and Human Services. She hates politically incorrect speeches and keeps a low profile as our Designated Survivor."},
-{searchString: "Buckley", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Williamfbuckley.png> Darling Ideologue of the Reaganite Right. Known for the way he speaks softly in favor of outrageous policies, giving them unearned credibility."},
-{searchString: "Nancy Kassebaum's", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/NancyKassebaum.png> Dole's kinder gentler senatorial neighbor."},
-{searchString: "Bob H. Michel", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/roberthmichel.png> Longtime GOP House leader. A Midwestern institutionalist who still thinks politics is about governing."},
-{searchString: "Don Riegle,", explanationText: "<img src=https://i.postimg.cc/gkTwpV9T/Don-Riegle.png> Democratic Senator from Michigan. Chairman of the Senate Committee on Banking. David against the Goliath of business: the banks."},
+{searchString: "Buckley", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Williamfbuckley.png> Darling ideologue of the Reaganite Right. Known for the way he speaks softly in favor of outrageous policies, giving them unearned credibility."},
+{searchString: "Nancy Kassebaum's", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/NancyKassebaum.png> Dole's kinder, gentler senatorial neighbor."},
+{searchString: "Bob H. Michel", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/MichelLaugh.jpg> Longtime GOP House leader. A Midwestern institutionalist who still thinks politics is about governing."},
+{searchString: "Don Riegle", explanationText: "<img src=https://i.postimg.cc/gkTwpV9T/Don-Riegle.png> Democratic Senator from Michigan. Chairman of the Senate Committee on Banking. David against the Goliath of business: the banks."},
 {searchString: "Riegle", explanationText: "<img src=https://i.postimg.cc/gkTwpV9T/Don-Riegle.png> Democratic Senator from Michigan. Chairman of the Senate Committee on Banking. David against the Goliath of business: the banks."},
-{searchString: "Jesse Jackson", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/JesseJackson.png> A grandstanding blowhard with a taste for cameras, who’ll make you sweat for his blessing."},
+{searchString: "Perry Watkins", explanationText: "<img src=https://i.postimg.cc/k5jTxmXb/Perry-Watkins-(1).jpg> Recently deceased Gay activist and ex-soldier. He fought to a victorious end a protracted legal battle against his leadership that wished to snub his promotion and service over his sexual orientation, even after an excellent record. He is the kind of person Powell would rather people forget about."},
+{searchString: "Frank Richardson", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/1552.jpg> Wealthy Wall Street financier. His diary, detailing his affair with Kimba, found its way into the hands of his estranged wife and made Wood the tabloids' ''Love Judge.''"},
+{searchString: "Limbaugh", explanationText: "<img src=https://files.catbox.moe/1mm05p.png> The modern Charles Coughlin. Half as eloquent, twice as cruel. When he’s not calling your teenage daughter a dog, he's rallying for your destruction."},
+{searchString: "Rush Limbaugh", explanationText: "<img src=https://files.catbox.moe/1mm05p.png> The modern Charles Coughlin. Half as eloquent, twice as cruel. When he’s not calling your teenage daughter a dog, he's rallying for your destruction."},
+{searchString: "Ralph Reed", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/1101950515_400.jpg> Pat Robertson's man at the Christian Coalition. One of the more politically savvy men of the Religious Right."},
+{searchString: "Atwater", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/agwf.jpg> The brains behind Bush's campaign in '88. Spent his last days apologizing for much of his life's work."},
+{searchString: "Lee Atwater", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/agwf.jpg> The brains behind Bush's campaign in '88. Spent his last days apologizing for much of his life's work."},
+{searchString: "Paul Wellstone", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/we.jpg> Minnesota's junior senator. Still holding out hope that you'll give him single-payer."},
+{searchString: "Wellstone", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/we.jpg> Minnesota's junior senator. Still holding out hope that you'll give him single-payer."},
+{searchString: "Byrd", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/byrd.jpg> West Virginia's Senate traditionalist. Knows the rules of the Senate better than anybody in it."},
+{searchString: "Fawn Hall", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/trjrj.jpg> Ollie's former secretary. She had quite a bit to tell Congress about him back in '87."},
+{searchString: "Robert Corbin", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hetjhe.jpg> Former Arizona Attorney General and president of the NRA. Don't expect much in the way of compromise from him."},
+{searchString: "Jim Lehrer", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/htehe3.jpg> PBS newsman and America's go-to debate moderator."},
 
 
-// Running-Matse
+// Running-Mates
 {searchString: "former HUD Secretary Jack Kemp", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Jack%20Kemp%20Tooltip.png>"},
-{searchString: "fellow veteran John McCain", explanationtext: "<img src=https://i.postimg.cc/KzVtB8mN/John-Mc-Cain(1).jpg>"},
-{searchString: "With California AG Dan Lungren now standing beside him", explanationtext: "<img src=https://i.postimg.cc/kGWQFP1J/Dan-Lungren.png>"},
+{searchString: "fellow veteran John McCain by his side", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/san-diego-california-senator-john-mccain-speaks-during-the-republican-national-convention.png>"},
+{searchString: "With California AG Dan Lungren now standing beside him", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/me-rally-lungren-1024-rlcosta-mesarepublican-candidate-for-governor-dan-lungren-makes-his.png>"},
 {searchString: "smiling and nodding Mike Foster", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/MikeFoster.jpg>"},
 {searchString: "Governor John Engler", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/John%20Engler%20Tooltip.png>"},
 {searchString: "Senator Connie Mack", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Connie%20Mack%20III%20Tooltip.png>"},
@@ -2110,17 +2790,27 @@ tooltipList = [
 {searchString: "ultraconservative Senator Jesse Helms", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Jesse%20Helms%20Tooltip.png>"},
 {searchString: "VP nominee Fred Thompson", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Fred%20Thompson%20Tooltip.jpg>"},
 {searchString: "Oklahoma Senator Don Nickles", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Don%20Nickles%20Tooltip.jpg>"},
-{searchString: "Secretary of Defense under Nixon, Donald Rumsfeld", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Donald%20Rumsfeld%20Tooltip.jpg>"},
+{searchString: "Secretary of Defense under Ford, Donald Rumsfeld", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Donald%20Rumsfeld%20Tooltip.jpg>"},
 {searchString: "Ohio Governor George Voinovich", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/George%20Voinovich%20Tooltip.jpg>"},
 {searchString: "''glass-shattering'' running-mate Christie Whitman", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Christie%20Whitman%20Tooltip.jpg>"},
-
+{searchString: "Marc Racicot", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/Racicot.jpg>"},	
+{searchString: "his running mate, Kay Bailey Hutchison", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Kay%20Bailey%20Hutchison%20Tooltip.png>"},
+{searchString: "tailed by his running mate, Governor Jim Edgar", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/Edgar.webp>"},
+{searchString: "impeachment crusader Al D'Amato by his side", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/gettyimages-644189618-612x612.jpg>"},
+{searchString: "the first black VP nominee, J.C. Watts", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/Watts.webp>"},
+{searchString: "his running mate, Porter Goss", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/Goss.jpg>"},
+{searchString: "with Virginia Governor George Allen hurriedly elevated beside him", explanationText: "<img src=https://file.garden/Z7qfmQZIZjO_xV5N/GeorgieAllen.jpg>"},
+{searchString: "the modern-day MacArthur: Norman Schwarzkopf", explanationText: "<img src=https://files.catbox.moe/38w8fx.jpg>"},
+{searchString: "former SC Governor Carroll Campbell", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/a7b4886e-34d4-5816-9b5c-aecda8e4f9a8.image%20(1).jpg>"},
+{searchString: "Senator Ben Nighthorse Campbell", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/695540972b0000dd9c6831ea.webp>"},
+	
 
 
 // Legal people
-{searchString: "Kenneth Starr", explanationText: "<img src=https://files.catbox.moe/2k59l3.png> Whitewater prosecutor, Always needs to “figure something out.”"},
-{searchString: "Starr", explanationText: "<img src=https://files.catbox.moe/2k59l3.png> Whitewater prosecutor, Always needs to “figure something out.”"},
-{searchString: "Fiske", explanationText: "<img src=https://files.catbox.moe/icb8w8.png> Dignified proseuctor. Pushed out in favor of Ken Starr."},
-{searchString: "Robert Fiske", explanationText: "<img src=https://files.catbox.moe/icb8w8.png> Dignified proseuctor. Pushed out in favor of Ken Starr."},
+{searchString: "Kenneth Starr", explanationText: "<img src=https://files.catbox.moe/2k59l3.png> Whitewater prosecutor, always needs to “figure something out.”"},
+{searchString: "Starr", explanationText: "<img src=https://files.catbox.moe/2k59l3.png> Whitewater prosecutor always needs to “figure something out.”"},
+{searchString: "Fiske", explanationText: "<img src=https://files.catbox.moe/icb8w8.png> Dignified prosecutor. Pushed out in favor of Ken Starr."},
+{searchString: "Robert Fiske", explanationText: "<img src=https://files.catbox.moe/icb8w8.png> Dignified prosecutor. Pushed out in favor of Ken Starr."},
 {searchString: "Webster Hubbell", explanationText: "<img src=https://files.catbox.moe/zfeom3.png> Former Mayor of Little Rock. Loyal friend. Quiet fixer."},
 {searchString: "Hubbell", explanationText: "<img src=https://files.catbox.moe/zfeom3.png> Former Mayor of Little Rock. Loyal friend. Quiet fixer."},
 {searchString: "Hale", explanationText: "<img src=https://i.postimg.cc/VsTyn39G/Hale-1-1.png> Arkansas banker and convicted fraudster, whose tales of shady loans helped turn Whitewater into a federal case. "},
@@ -2130,13 +2820,14 @@ tooltipList = [
 {searchString: "Kimba Wood", explanationText: "<img src=https://i.postimg.cc/jdXfq33Z/woddsy.png> Your second choice for Attorney general. Liberal judge from New York and part-time Playmate. "},
 {searchString: "Kimba", explanationText: "<img src=https://i.postimg.cc/jdXfq33Z/woddsy.png> Your second choice for Attorney general. Liberal judge from New York and part-time Playmate. "},
 {searchString: "Zoe Baird", explanationText: "<img src=https://i.postimg.cc/CLPK63QT/kdfkf.png> Your first choice for Attorney General; an establishment pick under fire for her treatment of her illegal immigrant nanny. "},
+{searchString: "Baird", explanationText: "<img src=https://i.postimg.cc/CLPK63QT/kdfkf.png> Your first choice for Attorney General; an establishment pick under fire for her treatment of her illegal immigrant nanny. "},
 {searchString: "Zoë", explanationText: "<img src=https://i.postimg.cc/CLPK63QT/kdfkf.png> Your first choice for Attorney General; an establishment pick under fire for her treatment of her illegal immigrant nanny. "},
-{searchString: "Reno", explanationText: "<img src=https://i.postimg.cc/tR62JTkg/vvbl7d-1.png> Hillary's Choice for AG. Non-controversial and bullet proof."},
-{searchString: "Janet Reno", explanationText: "<img src=https://i.postimg.cc/tR62JTkg/vvbl7d-1.png> Hillary's Choice for AG. Non-controversial and bullet proof."},
-{searchString: "Janet", explanationText: "<img src=https://i.postimg.cc/tR62JTkg/vvbl7d-1.png> Hillary's Choice for AG. Non-controversial and bullet proof."},
+{searchString: "Reno", explanationText: "<img src=https://i.postimg.cc/tR62JTkg/vvbl7d-1.png> Hillary's Choice for AG. Non-controversial and bulletproof."},
+{searchString: "Janet Reno", explanationText: "<img src=https://i.postimg.cc/tR62JTkg/vvbl7d-1.png> Hillary's Choice for AG. Non-controversial and bulletproof."},
+{searchString: "Janet", explanationText: "<img src=https://i.postimg.cc/tR62JTkg/vvbl7d-1.png> Hillary's Choice for AG. Non-controversial and bulletproof."},
 {searchString: "James Woolsey", explanationText: "<img src=https://files.catbox.moe/3uck2z.png> CIA Director. A Cold War hawk you barely see and rarely think about."},
 {searchString: "Woolsey", explanationText: "<img src=https://files.catbox.moe/3uck2z.png> CIA Director. A Cold War hawk you barely see and rarely think about."},
-{searchString: "Lani Guinier", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/lani.png> Harvard educated voting-rights scholar, liberal favorite, and your failed appointment as Assistant Attorney General for Civil Rights."},
+{searchString: "Lani Guinier", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/lani.png> Harvard-educated voting-rights scholar, liberal favorite, and your failed appointment as Assistant Attorney General for Civil Rights."},
   
 
 // Foreign people
@@ -2144,9 +2835,10 @@ tooltipList = [
 {searchString: "Boris Yeltsin", explanationText: "<img src=https://files.catbox.moe/5iue9q.png> Elected, erratic, and armed. Friend or foe?"},
 {searchString: "Boris", explanationText: "<img src=https://files.catbox.moe/5iue9q.png> Elected, erratic, and armed. Friend or foe?"},
 {searchString: "Castro", explanationText: "<img src=https://files.catbox.moe/0e1ktt.png> A revolutionary, a dictator, and a headache that won’t go away. "},
-{searchString: "Kim Il Sung", explanationText: "<img src=https://files.catbox.moe/hhb51g.png> Supreme Leader of North Korea. Scum of the Earth, father of the dynasty, architect of starvation, and a relic of Stalin's world"},
+{searchString: "Kim Il Sung", explanationText: "<img src=https://files.catbox.moe/hhb51g.png> Supreme Leader of North Korea. Scum of the Earth, father of the dynasty, architect of starvation, and a relic of Stalin's world."},
 {searchString: "Slobodan Milosevic", explanationText: "<img src=https://files.catbox.moe/q8fxay.png> The last communist dictator in Europe, and would-be peacemaker turned war criminal."},
-{searchString: "Milosevic", explanationText: "<img src=https://files.catbox.moe/q8fxay.png> The last communist dictator in Europe, and would-be peacemaker turned war criminal."},
+{searchString: "Milosevic", explanationText: "<img src=https://files.catbox.moe/q8fxay.png> The last communist dictator in Europe and would-be peacemaker turned war criminal."},
+{searchString: "Milošević", explanationText: "<img src=https://files.catbox.moe/q8fxay.png> The last communist dictator in Europe and would-be peacemaker turned war criminal."},
 {searchString: "Saddam Hussein", explanationText: "<img src=https://files.catbox.moe/qats12.png> President of Iraq, Ba'athist strongman, butcher of the Kurds, and a modern-day Mussolini with oil wells and palaces. "},
 {searchString: "Saddam", explanationText: "<img src=https://files.catbox.moe/qats12.png> President of Iraq, Ba'athist strongman, butcher of the Kurds, and a modern-day Mussolini with oil wells and palaces."},
 {searchString: "Gennady Zyuganov", explanationText: "<img src=https://files.catbox.moe/eg8lxn.png> The other path. Is he the new Gorbachev or Stalin?"},
@@ -2157,7 +2849,7 @@ tooltipList = [
 {searchString: "President Salinas", explanationText: "<img src=https://i.postimg.cc/261YfmFW/3ntwda-1-1.png> An actual economist running the country: the possibly illegitimate, pro-NAFTA president of Mexico."},
 {searchString: "Salinas", explanationText: "<img src=https://i.postimg.cc/261YfmFW/3ntwda-1-1.png> An actual economist running the country: the possibly illegitimate, pro-NAFTA president of Mexico."},
 {searchString: "Ernesto Zedillo", explanationText: "<img src=https://i.postimg.cc/SK5yfjKC/3ntwda-1-1-1.png> The brand new President of Mexico, shoved into power, following assassination, and crisis."},
-{searchString: "Zedillo", explanationText: "<img src=https://i.postimg.cc/SK5yfjKC/3ntwda-1-1-1.png> The brand new President of Mexico, shoved into power, following assassination, and crisis."},
+{searchString: "Zedillo", explanationText: "<img src=https://i.postimg.cc/SK5yfjKC/3ntwda-1-1-1.png> The brand new President of Mexico, shoved into power, following assassination and crisis."},
 {searchString: "Prime Minister Chrétien", explanationText: "<img src=https://i.postimg.cc/Hn5CV2Ns/uiijah-2-1.png> The liberal, French-Canadian prime minister of Canada: fluent in the art of speaking from both sides of his mouth."},
 {searchString: "Jean Chrétien", explanationText: "<img src=https://i.postimg.cc/Hn5CV2Ns/uiijah-2-1.png> The liberal, French-Canadian prime minister of Canada: fluent in the art of speaking from both sides of his mouth."},
 {searchString: "Chrétien", explanationText: "<img src=https://i.postimg.cc/Hn5CV2Ns/uiijah-2-1.png> The liberal, French-Canadian prime minister of Canada: fluent in the art of speaking from both sides of his mouth."},
@@ -2190,19 +2882,27 @@ tooltipList = [
 {searchString: "Kabila", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Kabila%20Tooltip> Freedom fighter, or terrorist, or dictator-in-the-making — whatever it is, that line is becoming very blurry."},
 {searchString: "Shevardnadze", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/ggsgsdg.jpg> Ex-Soviet foreign affairs minister and current Georgian President. He is a world champion at walking the tightrope between Russian and Western interests."},
 {searchString: "Jiang Zemin", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/zem.jpg> China's President. Too young, too simple, sometimes naive."},
+{searchString: "Zemin", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/zem.jpg> China's President. Too young, too simple, sometimes naive."},
+{searchString: "Jiang", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/zem.jpg> China's President. Too young, too simple, sometimes naive."},
+{searchString: "Alexander Lukashenko", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/download%20(27)%20(1).jpg> President of Belarus since '94. A man in rather less of a hurry to leave the Soviet Union behind."},
+{searchString: "Lee Teng-hui", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/g.jpg>President of Taiwan and the architect of its democratization. His growing confidence in asserting Taiwan's sovereignty is making life difficult for you and Jiang alike."},
+{searchString: "Cassidy & Associates", explanationText: "A powerful Washington lobbying firm, retained by a Taiwanese think tank for $4.5 million. Apparently, getting a man into Cornell is easier when you have half of Congress behind you."},
+{searchString: "Nursultan Nazarbayev", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/erhrh.jpg> Kazakhstan's old Communist Party boss. Survived the dissolution of the Soviet Union with his job intact."},
+{searchString: "Leonid Kuchma", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/ehtejht.jpg> President of Ukraine since July 1994. Previously the general director of Yuzhmash, which manufactured intercontinental ballistic missiles for the Soviet Union."},
 
 
 
 // Miscellaneous tooltips
-{searchString: "Piss Christ", explanationText: "<img src=https://files.catbox.moe/vwsq4r.png> A photo of a crucifix submerged in the artist’s urine. Meant as a commentary on the commercialization of faith, but in Buchanan’s eyes, proof the White House is funding a war on religion."},
+{searchString: "Piss Christ", explanationText: "<img src=https://files.catbox.moe/vwsq4r.png> A photo of a crucifix submerged in the artist’s urine. Meant as a commentary on the commercialization of faith, but in Buchanan’s eyes, proof that the White House is funding a war on religion."},
 {searchString: "bizarre laugh", explanationText: "<img src=https://files.catbox.moe/sizudl.png> Is he okay?"},
 {searchString: "Dole-Gingrich", explanationText: "<img src=https://files.catbox.moe/rf4an7.png> The ticket"},
 {searchString: "Dole–Gingrich", explanationText: "<img src=https://files.catbox.moe/rf4an7.png> The ticket"},
-{searchString: "ISS", explanationText: "<img src=https://files.catbox.moe/vdwhqp.png> A science project in orbit, if Congress lets it live. A Cold War handshake held together by duct tape, dreams, and $100 billion."},
-{searchString: "International Space Station", explanationText: "<img src=https://files.catbox.moe/vdwhqp.png> A science project in orbit, if Congress lets it live. A Cold War handshake held together by duct tape, dreams, and $100 billion."},
+{searchString: "ISS", explanationText: "<img src=https://files.catbox.moe/vdwhqp.png> A science project in our orbit, if Congress lets it live. A Cold War handshake held together by duct tape, dreams, and $100 billion dollars."},
+{searchString: "International Space Station", explanationText: "<img src=https://files.catbox.moe/vdwhqp.png> A science project in our orbit, if Congress lets it live. A Cold War handshake held together by duct tape, dreams, and $100 billion dollars."},
+{searchString: "international space station", explanationText: "<img src=https://files.catbox.moe/vdwhqp.png> A science project in our orbit, if Congress lets it live. A Cold War handshake held together by duct tape, dreams, and $100 billion dollars."},
 {searchString: "Texas Super Collider", explanationText: "<img src=https://files.catbox.moe/ebapto.png> Half a hole in Texas meant to unlock the universe. Billions spent, tunnels carved — but will Congress finish the job or pull the plug?"},
 {searchString: "fourth fucking marriage", explanationText: "<img src=https://files.catbox.moe/kbsqd3.png> 3 girls and a Cher."},
-{searchString: "Ryan White", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/Ryan%20White%20Tooltip> A hemophiliac teenager from Indiana. He was infected with HIV at just 13 after a contaminated blood treatment. His fight to stay in school, despite a wave of backlash from a misinformed public, made him and his mother national figures in the effort to destigmatize the disease. He tragically died in 1990 at age 18; within a year, Congress passed the Ryan White CARE Act, the main provider of medical services for people with HIV/AIDS in the country."},
+{searchString: "Ryan White", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/Ryan%20White%20Tooltip> A hemophiliac teenager from Indiana. He was infected with HIV at just 13 after a contaminated blood transfusion. His fight to stay in school, despite a wave of backlash from a misinformed public, made him and his mother national figures in the effort to destigmatize the disease. He tragically died in 1990 at age 18; within a year, Congress passed the Ryan White CARE Act, the main provider of medical services for people with HIV/AIDS in the country."},
 {searchString: "Stone's back tattoo", explanationText: "<img src=https://iili.io/BnjndqQ.jpg> He had Tricky Dick’s back, and it seems the president returned the favor."},
 {searchString: "Keating Five", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Keating%205%20Tooltip> Five senators, Glenn, DeConcini, Riegle, McCain, and Cranston, were accused of improperly intervening for Lincoln Savings and Loan during the savings-and-loan crisis, then receiving a large contribution from its chairman, Charles H. Keating Jr. Glenn and McCain were cleared of malicious intent and outright impropriety, but not of the lingering stench of incompetence."},
 {searchString: "heart of Chicago", explanationText: "<img src=https://files.catbox.moe/9rtl3i.png> Host of the '96 DNC, where you'll be crowned in front of the world. "},
@@ -2213,51 +2913,106 @@ tooltipList = [
 {searchString: "fever dreams", explanationText: "<img src=https://files.catbox.moe/mrzh3m.png> Best-selling VHS. The Clinton Chronicles accuses you of drug smuggling, adultery, and murder."},
 {searchString: "Gore–Chernomyrdin", explanationText: "<img src=https://files.catbox.moe/2gzprl.png> U.S.–Russia task force to promote cooperation in energy, trade, science, and a multitude of other issues."},
 {searchString: "Clinton thumb", explanationText: "<img src=https://files.catbox.moe/hd14a9.png>Your characteristic hand gesture."},
-{searchString: "those tears you cried in 1980", explanationText: "<img src=https://files.catbox.moe/ttgm52.png> Thanks to Carter, you were defeated for re-election as Governor by Frank White."},
+{searchString: "the tears you shed back in 1980", explanationText: "<img src=https://files.catbox.moe/ttgm52.png> Thanks to Carter, you were defeated for re-election as Governor by Frank White."},
 {searchString: "This plan", explanationText: "<img src=https://files.catbox.moe/75sfqt.png>The only way."},
 {searchString: "UNOSOM II", explanationText: "<img src=https://i.postimg.cc/Znnfghp4/un-mission.png> United Nations Operation in Somalia II"},
 {searchString: "your attempts to destigmatize drug use", explanationText: "<img src=https://iili.io/qUde1kJ.png> But he didn't inhale!"},
 {searchString: "UNOSOM", explanationText: "<img src=https://i.postimg.cc/Znnfghp4/un-mission.png> United Nations Operation in Somalia II"},
-{searchString: "Vance–Owen agreement", explanationText: "<img src=https://i.postimg.cc/dtqqc6rs/540161-1-En-4-Fig1-HTML-1.png> Ceasefire and peace plan sponsored by the UN and UK splitting Bosnia into ten semi-autonomous regions. For it to pass, we'll need approval from faction leaders as well as the people they represent."},
-{searchString: "Vance–Owen plan", explanationText: "<img src=https://i.postimg.cc/dtqqc6rs/540161-1-En-4-Fig1-HTML-1.png> Ceasefire and peace plan sponsored by the UN and UK splitting Bosnia into ten semi-autonomous regions. For it to pass, we'll need approval from faction leaders as well as the people they represent."},
-{searchString: "Vance-Owen Peace plan", explanationText: "<img src=https://i.postimg.cc/dtqqc6rs/540161-1-En-4-Fig1-HTML-1.png> Ceasefire and peace plan sponsored by the UN and UK splitting Bosnia into ten semi-autonomous regions. For it to pass, we'll need approval from faction leaders as well as the people they represent."},
+{searchString: "Vance–Owen agreement", explanationText: "<img src=https://i.postimg.cc/dtqqc6rs/540161-1-En-4-Fig1-HTML-1.png> Ceasefire and peace plan sponsored by the UN and UK, splitting Bosnia into ten semi-autonomous regions. For it to pass, we'll need approval from faction leaders as well as the people they represent."},
+{searchString: "Vance–Owen plan", explanationText: "<img src=https://i.postimg.cc/dtqqc6rs/540161-1-En-4-Fig1-HTML-1.png> Ceasefire and peace plan sponsored by the UN and UK, splitting Bosnia into ten semi-autonomous regions. For it to pass, we'll need approval from faction leaders as well as the people they represent."},
+{searchString: "Vance-Owen Peace plan", explanationText: "<img src=https://i.postimg.cc/dtqqc6rs/540161-1-En-4-Fig1-HTML-1.png> Ceasefire and peace plan sponsored by the UN and UK, splitting Bosnia into ten semi-autonomous regions. For it to pass, we'll need approval from faction leaders as well as the people they represent."},
 {searchString: "Israeli Knesset", explanationText: "<img src=https://i.postimg.cc/MKSJ1hBD/ijp.png> Israel’s parliament: 120 seats of coalition chaos and shouting matches that somehow still pass laws."},
 {searchString: "Social Market", explanationText: "<img src=https://i.postimg.cc/QC1btQgG/socialmarket.png> Robert Reich’s social-market-economy proposals are based on the German model. Unlike the traditional Anglo-Saxon model, the state should not only regulate markets but also maintain socioeconomic justice. To some critics, that’s just a line in the tax code away from communism."},
 {searchString: "John F. Kennedy", explanationText: "<img src=https://files.catbox.moe/4fecja.png> The President people expected you to be. Meeting him in 1963 changed the course of your life."},
-{searchString: "Boll Weevil", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/bo.png> Nasty southern thing. A good analogy for remaining Dixiecrats."},
-{searchString: "Boll Weevils", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/bo.png> Nasty southern thing. A good analogy for remaining Dixiecrats."},
-{searchString: "Blue Dog", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Blue%20Dog%20Tooltip> A lot cuter than an insect."},
-{searchString: "Blue Dogs", explanationText: "<img src=https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Blue%20Dog%20Tooltip> A lot cuter than an insect."},
+{searchString: "JFK", explanationText: "<img src=https://files.catbox.moe/4fecja.png> The President people expected you to be. Meeting him in 1963 changed the course of your life."},
+{searchString: "Jack Kennedy", explanationText: "<img src=https://files.catbox.moe/4fecja.png> The President people expected you to be. Meeting him in 1963 changed the course of your life."},
+{searchString: "President Kennedy", explanationText: "<img src=https://files.catbox.moe/4fecja.png> The President people expected you to be. Meeting him in 1963 changed the course of your life."},
+{searchString: "Boll Weevil", explanationText: "<img src=https://files.catbox.moe/hz78m2.jpg> Nasty southern thing. A good analogy for remaining Dixiecrats."},
+{searchString: "Boll Weevils", explanationText: "<img src=https://files.catbox.moe/hz78m2.jpg> Nasty southern thing. A good analogy for remaining Dixiecrats."},
+{searchString: "Blue Dog", explanationText: "<img src=https://files.catbox.moe/xu3hqe.webp> A lot cuter than an insect."},
+{searchString: "Blue Dogs", explanationText: "<img src=https://files.catbox.moe/xu3hqe.webp> A lot cuter than an insect."},
+{searchString: "blue dogs", explanationText: "<img src=https://files.catbox.moe/xu3hqe.webp> A lot cuter than an insect."},
 {searchString: "McGovern's aide.", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/sdgsdgdsg.png> Everyone had their awkward hippie-era."},
 {searchString: "Christopher Reeve", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/christopher-reeve.png> Stuck in a wheelchair and yet unwilling to stop the fight for peace, justice, and the American way."},
-{searchString: "Mrs. Flowers.", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/GenniferFlowers.png> Another one of your 'bimbo eruptions.' Her coming forward nearly derailed your campaign in 1992."},
+{searchString: "Mrs. Flowers", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/GenniferFlowers.png> Another one of your 'bimbo eruptions.' Her coming forward nearly derailed your campaign in 1992."},
+{searchString: "Gennifer Flowers", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/GenniferFlowers.png> Another one of your 'bimbo eruptions.' Her coming forward nearly derailed your campaign in 1992."},
 {searchString: "Paula Jones", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Paula%20Jones.png> In a fairer world, her story could've been heard; in ours, it's one co-opted by partisan attack dogs eager for a bite. Don't let them win."},	
-{searchString: "Bill Doyle.", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Billdoyle.png> The drug dealing boyfriend of Cass Elliot. Was arrested following her death as a suspect. Later, he was proven innocent but imprisoned for his drug dealing and then released on a technicality by Phil Gramm as he was jailed for the wrong reason."},
-{searchString: "Doyle", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Billdoyle.png> The drug dealing boyfriend of Cass Elliot. Was arrested following her death as a suspect. Later, he was proven innocent but imprisoned for his drug dealing and then released on a technicality by Phil Gramm as he was jailed for the wrong reason."},
-{searchString: "‘’Truck Stop Women’’", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Truckstopwomen.png> Raunchy movie Gramm partially funded in the 70s with scenes featuring explicit sex. The reason they call him Porn-O-Gramm."},
-{searchString: "Nigeria-Biafra", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Biafra.png> One of your earliest fights and one of the most confusing conflicts of the Cold War. As if a rehearsal for the post-Soviet world, every nation used their influence to tear apart Nigeria, and its independent insurgent forces of Biafra to help their interests. The genocide that followed is what you had hoped to prevent in Rwanda. After all, the only thing that allowed it was the world not caring for the death of millions."},
+{searchString: "Bill Doyle", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Billdoyle.png> The drug-dealing boyfriend of Cass Elliot. She was arrested following her death as a suspect. Later, he was proven innocent but imprisoned for his drug dealing and then released on a technicality by Phil Gramm as he was jailed for the wrong reason."},
+{searchString: "Doyle", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Billdoyle.png> The drug dealing boyfriend of Cass Elliot. She was arrested following her death as a suspect. Later, he was proven innocent but imprisoned for his drug dealing and then released on a technicality by Phil Gramm as he was jailed for the wrong reason."},
+{searchString: "‘’Truck Stop Women’’", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Truckstopwomen.png> Raunchy movie Gramm partially funded in the 70s with scenes featuring explicit sex. The reason they call him Porn-O-Gramm. Besides, it's not even that good."},
+{searchString: "Nigeria-Biafra", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Biafra.png> One of your earliest fights and one of the most confusing conflicts of the Cold War. As if a rehearsal for the post-Soviet world, every nation used its influence to tear apart Nigeria and its independent insurgent forces of Biafra to help its interests. The genocide that followed is what you had hoped to prevent in Rwanda. After all, the only thing that allowed it was the world not caring for the death of millions."},
 {searchString: "Malcolm Sr", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Malcolmforbes.png> Some secrets exist only because some won't tolerate the truth."},
 {searchString: "Malcolm Forbes’", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/Malcolmforbes.png> Some secrets exist only because some won't tolerate the truth."},
 {searchString: "''Abortions for some, miniature American flags for others''", explanationText: "<img src=https://file.garden/aShA23B3RjwUDNqK/abortion%20for%20some.gif>"},
-{searchString: "General Powell", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/powell.png> America's favourite general and the guy Carville tells me I need to worry about."},
-{searchString: "super predators.", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hillary-superpredators.jpg> ''They are not just gangs of kids anymore. They are often the kinds of kids that are called 'super predators.' No conscience, no empathy. We can talk about why they ended up that way, but first we have to bring them to heel.''"},
+{searchString: "''superpredators.''", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hillary-superpredators.jpg> ''They are not just gangs of kids anymore. They are often the kinds of kids that are called 'super predators.' No conscience, no empathy. We can talk about why they ended up that way, but first we have to bring them to heel.''"},
+{searchString: "''super predators.''", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hillary-superpredators.jpg> ''They are not just gangs of kids anymore. They are often the kinds of kids that are called 'super predators.' No conscience, no empathy. We can talk about why they ended up that way, but first we have to bring them to heel.''"},
 {searchString: "McIssues", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/mcissues.jpg> Bite-sized initiatives for the American people to devour like fast food."},
-
+{searchString: "Christian Science", explanationText: "<img src=https://i.postimg.cc/XJ3JWR0w/IMG-8116.jpg> A barely Christian, non-scientific, rabidly anti-drug and anti alcohol faith healing cult. They became infamous for their anti-medicine views, denying critical care to their members, including sick children. They are also known for their lobbying effort pushing for federal of their faith healing hospital as well as religious exemption of medical care such as mandatory vaccination, resulting in outbreaks of measles in the 80´s."},
+{searchString: "David Miscavige", explanationText: "<img src=https://i.postimg.cc/T3tM1Bm5/david-miscavige.jpg> The clear-eyed, clear of engrams successor of L. Ron Hubbard scam empire. Making Hollywood stars waste so much money, people could call it redistributive taxation."},
+{searchString: "Scientology", explanationText: "<img src=https://i.postimg.cc/7Zn72nYn/IMG-8117-(2).jpg> A strange cult mixing self-help, spirituality, and UFO beliefs, founded by L. Ron Hubbard, an ex-Navy officer, ex-Satanist, and self-inserting pulp science-fiction writer. Since his death in 1986, they’ve continued recruiting through stars like John Travolta and Tom Cruise, embroiling millions in what resembles a religious Ponzi scheme."},
+{searchString: "sting on the FBI", explanationText: "<img src=https://i.postimg.cc/x1BvY18S/IMG-8118.jpg> Back in the 1970’s, trying to purge and steal unfavorable records and frame their adversary in the press, the church of Scientology infiltrated 136 government offices, including the FBI and IRS, and 29 other countries  in what they called \"Operation Snow White\" and \"Operation Freakout\". Those operations involving more than 5000 infiltrated agents led to the conviction of L. Ron’s wife Mary Sue and a dozen other criminals for conspiracy. They have since all been released."},
+{searchString: "Jehovah’s Witnesses", explanationText: "<img src=https://i.postimg.cc/W3jQVfGb/IMG-8119.jpg> An apocalyptic Christian cult famous for its numerous failed predictions of the end of the earth, their war against Christmas, and the people they send at your door every Friday. Their lobbying efforts to provide exemption for blood transfusion, opposition to what they call ''Babylon'' and their disfellowshipping of famous stars such as Michael, Janet and Jermaine Jackson led them to become a rather unpopular if unnervingly influential group in the American sphere."},
+{searchString: "PNTR", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/a%20(1).jpg> Permanent Normal Trade Relations. Would put an end to the annual fight in Congress over China's trade status and pave the way for its entry into the WTO."},
+{searchString: "United Relations Act of 1996", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/dv7SKuRyNckZ4oABHvSKokYhNG6SX6uyr-AS--FvpMALyXvunSGLhH7WanKnfCLfgQ5H93PtLji-46Iq8SLHN0WpYAP52XUZeZ8fSwaviRtJoYiGsHquDrl6tBjVEysh9Sputon-0jihKnVIZmDV9mSy4EdwwjiYATA9fhvZ-qRxTb_gCkhM8Vj4GL8KJ3cw%20(1).jpg> An agreement to further diplomatic and economic ties with the PRC. Both nations will be obliged to notify the other of major military exercises around Taiwan."},
+{searchString: "Clinton’s Three Noes", explanationText: "No support for Taiwanese independence, a two-China policy, or Taiwanese membership in international bodies requiring statehood. A considerable concession to Beijing."},
+{searchString: "Pacific Multilateral Dialogue Act", explanationText: "A permanent forum for the Pacific powers to discuss matters of regional security, much in the vein of the ASEAN Regional Forum."},
+{searchString: "Pacific Readiness Review of 1996", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/U6TN56JpBQ-P0Zbm62HfDvYbgpa6WjHH0Hxq8aGciAyT0U0yE1GWr895G89zsyEirAKX-rcHrTIH8w1r8zDU1AjVSsl0HVIH9mGhHz6VcoESAfUkoeuha1kCFgOAGKcO2n00cOCcWnfPxKIkNLXVrYfFIpbZQrJpbapBsYay0YQgbd6xJ0Qv9z6op5BpETQo%20(1).png> An overhaul of American naval and air assets in the Pacific, largely undertaken in consultation with the Japanese."},
+{searchString: "no forcible change to the status quo", explanationText: "An unofficial understanding between Beijing and Taipei that the question of Taiwanese sovereignty is not to be settled by force."},
+{searchString: "status quo ante bellum", explanationText: "The state of affairs before the war."},
+{searchString: "rolled-back pull-back", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/f5HSMlF72UIEDd7KL2dDjVkk1oiEdknQ5u2W4lCIs4b7wg_p7BAoUzNqRtG_Evn0vPd0Rc0Y1d7cnE2wgd7io_QdHGY6UubDsKRO2rRTZAkFdD9dCIgm2gOFCt7q-oYo7JCF6TigaRdAXeJVhVWGDvQABh7kRuwf0h3zr5sNsiE%20(1).jpg> A gradual, reciprocal withdrawal of American and Chinese forces, modelled after the removal of tanks from Checkpoint Charlie in October 1961."},
+{searchString: "rough armistice", explanationText: "Provides for a complete cessation of hostilities between China and Taiwan under Pakistani mediation, without prejudice to the political status of Taiwan."},
+{searchString: "agreement we made with North Korea in ’94", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/tii08s7qkslg1.jpeg> The Agreed Framework. The North Koreans agreed to freeze their nuclear program in exchange for 500,000 tons of fuel oil and two new reactors."},
+{searchString: "ASEAN Regional Forum", explanationText: "Fosters constructive dialogue and consultation on political and security issues of common interest and concern between the nations of the Asia-Pacific, including the United States and China."},
+{searchString: "WTO", explanationText: "The World Trade Organization (WTO). Provides the common institutional framework for the conduct of trade relations among its members, as the successor to GATT. China has been applying for membership since 1986."},
+{searchString: "IAEA", explanationText: "The International Atomic Energy Agency (IAEA). Ensures that nuclear materials and facilities under its supervision are not used in such a way as to further any military purpose."},
+{searchString: "question of China", explanationText: "The United States recognizes the People's Republic as the sole legal government of China, while maintaining cultural, commercial, and other unofficial relations with the people of Taiwan."},
+{searchString: "truce of 1953", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/heer.jpg> The agreement that brought an end to hostilities in Korea. Technically, the war has yet to end."},
+{searchString: "Koo and Wang", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/QQwIf2NtGkVISZDHF4_dkqp-1K3imQ-IkkwvgPAbuqpRD8v3HOPfarnC2jkmSxYKIFb3Dhj3jCDqRz9EY7ZUBpjLtB_-wfsQBPEgNGS5dEZCzCE5GGBtYs14J0x2bHwkqdU7kGIr8NNSpPZdg3AS0J6OifdW3pKsUtfanGMQRqTdgSgmgJkIagiEMNCMFInO%20(1).jpg> Koo Chen-fu and Wang Daohan. Signed the Singapore agreements of April 1993, providing for consultations between Taipei and Beijing on notarized documents, registered mail, and other matters."},
+{searchString: "Wei Jingsheng", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/aGzv4OJU7wGfCYAkmSy3Mw6VQGiwU9j0hnxOmfM4V5J7WLu9SaGLBv_2Nb1uqF9kgioleAlL2JpF-tU44uO4f6sVRaxM_KFOo4bTTtm1J5gtdJD-45UV-yDYY9kVQZnFcj6WedsfeFECQaT4240oaXDSsG3nfXGqDnWDnw1VKCsjN4k-X_4KeG3LSK_3t5fJ%20(1).jpg> Former electrician at the Beijing Zoo. Convicted of counter-revolutionary crimes in 1979."},
+{searchString: "START II", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/rwehehe.jpg> Strategic Arms Reduction Treaty II. Bush and Yeltsin's agreement in '93 to further reduce the nuclear arsenals of the two countries."},
+{searchString: "START III", explanationText: "Proposed successor to START II, further reducing the number of strategic nuclear warheads deployed by the United States and Russia."},
+{searchString: "Dayton Agreement", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hreherhh.jpg> The agreement to keep Bosnia intact as a nation, divided into two largely autonomous entities."},
+{searchString: "Republika Srpska", explanationText: " The Bosnian Serb republic, declared in '92 under Karadžić."},
+{searchString: "Inter-Entity Boundary Line", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hreeheh.jpg> The dividing line between Republika Srpska and the Bosniak-Croat federation."},
+{searchString: "Oslo II", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/herhe.jpg> An expansion of the '93 accords, giving the Palestinian Authority greater control over parts of the West Bank."},
+{searchString: "Golan Heights", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/VRSMFInkpcMDz5zxEWgMyoXHyNV3v1DvOPx2t5KKTSJ08YowKqMxNzegfUqyCVozMXPY4wmkNylzgQ_CFsGgE4bvSGZTY52nZBTX85mt3IgV2-yfZrGqMoHPsIYAQ5JAam3-iIHn_t_4-ZYkhCJoG2NkCywxcLRtecqCdG6pCcA.jpg> Syrian territory seized by Israel in '67 and annexed in '81. One of the great obstacles to peace with Syria."},
+{searchString: "Abkhazia and South Ossetia", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/EcdlZgNxCKsYgoZq11B-pu4cJP0kJHethglJUTMM_z1XlKqDRTbxG30ZGdN1RfH32FdWTQSo-sx6Wqfv5nnmOp8piCLEPcw7uvIjB2IVrIIR9Cy9OgN8vBXf_Z7DGTSShrI1G9cDKZfP6Oc1vjAzEJSNr1o0kr49bSTox5qSKow.jpg> Two separatist territories in Georgia, both looking more towards Moscow than Tbilisi."},
+{searchString: "Abkhazian and South Ossetian", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/EcdlZgNxCKsYgoZq11B-pu4cJP0kJHethglJUTMM_z1XlKqDRTbxG30ZGdN1RfH32FdWTQSo-sx6Wqfv5nnmOp8piCLEPcw7uvIjB2IVrIIR9Cy9OgN8vBXf_Z7DGTSShrI1G9cDKZfP6Oc1vjAzEJSNr1o0kr49bSTox5qSKow.jpg> Two separatist territories in Georgia, both looking more towards Moscow than Tbilisi."},
+{searchString: "GOPAC", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hrerhet.jpg> A Republican training organization run by Newt. Sends candidates cassette tapes and lists of words with which to describe Democrats, including sick, weird, pathetic, and traitors."},
+{searchString: "Anita Hill hearings", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/ah.jpg> The '91 hearings into Clarence Thomas's alleged sexual harassment of Anita Hill. Specter was particularly unkind to her."},
+{searchString: "The Torturers Lobby", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/rehehehehe.jpg> Black, Manafort, Stone & Kelly. A Washington lobbying firm whose clientele included the likes of Mobutu and other despots."},
+{searchString: "Garn–St. Germain Depository Institutions Act", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/tyjrjjtrrjr.jpg> Reagan-era banking deregulation. Gave the savings and loans considerably more freedom with other people's money."},
+{searchString: "TRACS", explanationText: "Transnational Association of Christian Colleges and Schools. Granted federal recognition during Lamar's tenure at Education."},
+{searchString: "Clipper Chip", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/chippy.jpg> An encryption chip designed by the NSA to be put into telephones, and allows the government to theoretically listen to all the phone calls they could ever want. "},
+{searchString: "1996 Telecom Act", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/rtrhep.jpg> Opens much of the telephone business to competition. Al's been waiting for this one."},
+{searchString: "NetDay", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/reherhaa.jpg> John Gage's initiative to wire American schools for the Internet with the help of volunteers."},
+{searchString: "Internet Neutrality Act", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/webserver.jpg> Legislation to keep the Internet free of corporate and governmental control."},
+{searchString: "Cybersecurity Act of 1996", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hrteh.jpg> Rockefeller's bill to give Washington greater authority over criminal activity on the Internet."},
+{searchString: "CERCLA", explanationText: "The Superfund law of 1980. Makes polluters liable for cleaning up their mess."},
+{searchString: "Byrd Rule", explanationText: "Keeps provisions unrelated to the budget out of reconciliation bills. Takes 60 votes to waive it."},
+{searchString: "Bipartisan Commission on Entitlement and Tax Reform", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/reherh.jpg> Kerrey and Danforth's commission on keeping America's entitlement programs solvent."},
+{searchString: "Waters-Rangel bill", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hehr.jpg> Reduces mandatory minimum sentences for drug possession and eliminates the difference between crack and powder cocaine, for which five grams of one gets you as much time as 500 of the other."},
+{searchString: "School-to-Work Opportunities", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/herrh.jpg> A program to get kids into employment through apprenticeships and vocational training."},
+{searchString: "National Service Initiative", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/YHqaCHim9npwWIgVOOLFTPXDoHQoFZLkLh7WZA5pJntyUxMZufJVHC4_m5-A8EOmWC7QBQzvUIeVK_QmQODrFZJR-7sV1qLr4BCNldEjC1_QlGQt_AiA1KxVJQoxKrBNEjc_kFQFCI_9gvdvtQu8v90DwWEoFqqQ-ufydV-ba3c%20(1).jpg> Your plan to put young Americans to work in their communities in exchange for help with college."},
+{searchString: "Kyoto Protocol", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/1997_Japan_Times_Kyoto_Protocol-1024x664.jpg> An international agreement to curb greenhouse gas emissions, particularly those of the industrialized world."},
+{searchString: "Peso Crisis", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/NOYv9cWRWuXK0QfG1vtTP2_lo98woMzVLWPBnKAioGvjCxHnbTDGyut_neiSdSckbw7li-l7MuORohIwBQJkD1gHP325gc3Awm3VPN_iBOJfRqFI_1tP8dq72FNCcJK9lRFAt38pWDr114X3TQn0A4lmXvdPZXp8QJTSElK9WeyIdxPAXp5kaHz3NZKecbQj.jpg> The collapse of the Mexican peso in December '94, just weeks into Zedillo's presidency."},
+{searchString: "Hermès spaceplane", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/hehe.png> Europe's would-be answer to the Space Shuttle. An awfully expensive undertaking."},
+{searchString: "making gun ownership even marginally harder", explanationText: "<img src=https://file.garden/aNtjn2887DiA_8HP/assaultweaponsban.jpg> The Federal Assault Weapons Ban (AWB). Prohibits the manufacture and sale of semi-automatic assault weapons and high-capacity magazines in major population centers. Also establishes stricter licensing standards for gun owners, on top of the background checks and waiting periods already in place. "},
 
 
 // Healthcare plans
 {searchString: "a deal that would save the plan", explanationText: "<img src=https://files.catbox.moe/rlvih0.jpg> A flexible plan requiring many companies to buy insurance for their employees in exchange for subsidies, as well as an expansion of Medicaid for the poor. Would reduce the number of uninsured in America by a quarter. "},
 {searchString: "Compromise Bill", explanationText: "<img src=https://files.catbox.moe/rlvih0.jpg> A flexible plan requiring many companies to buy insurance for their employees in exchange for subsidies, as well as an expansion of Medicaid for the poor. Would reduce the number of uninsured in America by a quarter. "},
-{searchString: "The alternative was, at the same time, more liberal and moderate,", explanationText: "<img src=https://files.catbox.moe/4wnw46.png> An expandable plan requiring most companies to buy insurance for their employees in exchange for subsidies for smaller enterprises as well as a federaly negotiated rates on fees and discount on prescription. Will reach universal coverage in 1998. "},
-{searchString: "it ends up less universal than you’d hoped", explanationText: "<img src=https://files.catbox.moe/4wnw46.png> An expandable plan requiring most companies to buy insurance for their employees in exchange for subsidies for smaller enterprises as well as a federaly negotiated rates on fees and discount on prescription. Will reach universal coverage in 1998. "},
-{searchString: "stripped out everything that made the bill worthwhile", explanationText: "<img src=https://files.catbox.moe/4dg5w5.jpg> The HEART plan requires all Americans to buy insurance with subsidies for low income households with voluntary pooling rules. As all costs are assumed by the government, the subsidies are constantly in question. "},
-{searchString: "the spirit of the law", explanationText: "<img src=https://i.postimg.cc/0QTz9QDD/HIAAcare.jpg> An agreement with health insurers to subsidize their operations in exchange for expanded coverage to the working poor. Data would reveal a drop in the number of uninsured in America, but paired with an increase of premiums and fees."},
-{searchString: "Big Oil–like special relation", explanationText: "<img src=https://i.postimg.cc/0QTz9QDD/HIAAcare.jpg> An agreement with health insurers to subsidize their operations in exchange for expanded coverage to the working poor. Data would reveal a drop in the number of uninsured in America, but paired with an increase of premiums and fees."},
+{searchString: "The alternative was, at the same time, more liberal and more moderate,", explanationText: "<img src=https://files.catbox.moe/4wnw46.png> An expandable plan requiring most companies to buy insurance for their employees in exchange for subsidies for smaller enterprises as well as federally negotiated rates on fees and discounts on prescription. Will reach universal coverage in 1998. "},
+{searchString: "it ends up less universal than you’d hoped", explanationText: "<img src=https://files.catbox.moe/4wnw46.png> An expandable plan requiring most companies to buy insurance for their employees in exchange for subsidies for smaller enterprises as well as federally negotiated rates on fees and discounts on prescriptions. Will reach universal coverage in 1998. "},
+{searchString: "stripped out everything that made the bill worthwhile", explanationText: "<img src=https://files.catbox.moe/4dg5w5.jpg> The HEART plan requires all Americans to buy insurance with subsidies for low-income households with voluntary pooling rules. As all costs are assumed by the government, the subsidies are constantly in question. "},
+{searchString: "the spirit of the law", explanationText: "<img src=https://i.postimg.cc/0QTz9QDD/HIAAcare.jpg> An agreement with health insurers to subsidize their operations in exchange for expanded coverage to the working poor. Data would reveal a drop in the number of uninsured in America, but paired with an increase in premiums and fees."},
+{searchString: "Big Oil–like special relation", explanationText: "<img src=https://i.postimg.cc/0QTz9QDD/HIAAcare.jpg> An agreement with health insurers to subsidize their operations in exchange for expanded coverage to the working poor. Data would reveal a drop in the number of uninsured in America, but paired with an increase in premiums and fees."},
 {searchString: "a government-led plan", explanationText: "<img src=https://files.catbox.moe/rlvih0.jpg> A flexible plan requiring many companies to buy insurance for their employees in exchange for subsidies, as well as an expansion of Medicaid for the poor. Would reduce the number of uninsured in America by a quarter. "},
-{searchString: "you believe the bill is as good as it will get while still retaining broad support", explanationText: "<img src=https://files.catbox.moe/he2x85.jpg> The bill requires all Americans to buy insurance with subsidies for low income households with voluntary pooling rules. As part of the cost are taken from corporations directly, the plan remains low in cost. "},
-{searchString: "and your bill has just cleared the Senate with a solid bipartisan majority", explanationText: "<img src=https://files.catbox.moe/he2x85.jpg> The bill requires all Americans to buy insurance with subsidies for low income households with voluntary pooling rules. As part of the cost are taken from corporations directly, the plan remains low in cost. "},
-{searchString: "the bill passes anyway", explanationText: "<img src=https://files.catbox.moe/he2x85.jpg> The bill requires all Americans to buy insurance with subsidies for low income households with voluntary pooling rules. As part of the cost are taken from corporations directly, the plan remains low in cost. "},
-{searchString: "to send this bill through", explanationText: "<img src=https://files.catbox.moe/he2x85.jpg> The bill requires all Americans to buy insurance with subsidies for low income households with voluntary pooling rules. As part of the cost are taken from corporations directly, the plan remains low in cost. "},
+{searchString: "you believe the bill is as good as it will get while still retaining broad support", explanationText: "<img src=https://files.catbox.moe/he2x85.jpg> The bill requires all Americans to buy insurance with subsidies for low-income households with voluntary pooling rules. As part of the cost is taken from corporations directly, the plan remains low in cost. "},
+{searchString: "and your bill has just cleared the Senate with a solid bipartisan majority", explanationText: "<img src=https://files.catbox.moe/he2x85.jpg> The bill requires all Americans to buy insurance with subsidies for low-income households with voluntary pooling rules. As part of the cost is taken from corporations directly, the plan remains low in cost. "},
+{searchString: "the bill passes anyway", explanationText: "<img src=https://files.catbox.moe/he2x85.jpg> The bill requires all Americans to buy insurance with subsidies for low-income households with voluntary pooling rules. As part of the cost is taken from corporations directly, the plan remains low in cost. "},
+{searchString: "to send this bill through", explanationText: "<img src=https://files.catbox.moe/he2x85.jpg> The bill requires all Americans to buy insurance with subsidies for low-income households with voluntary pooling rules. As part of the cost is taken from corporations directly, the plan remains low in cost. "},
 {searchString: "bureaucratic bill", explanationText: "<img src=https://files.catbox.moe/ep27nx.png> Plan requiring all companies to buy insurance for their employees, reducing the number of the uninsured to less than a million while being tied to the budget. "},
 {searchString: "your health-care bill", explanationText: "<img src=https://files.catbox.moe/tezgr1.webp> Plan requiring all Americans to have health insurance either through their employers or through the government with subsidies. "},
 {searchString: "HIAA", explanationText: "<img src=https://files.catbox.moe/lypehu.png> The Health Insurance Association of America. One of the biggest lobbies in the country. Currently floods the airwaves and spends millions opposing your agenda. "},
@@ -2272,34 +3027,16 @@ tooltipList = [
 {searchString: "but at least the rest of the bill was still there", explanationText: "<img src=https://iili.io/qUCNB8N.png> The Personal Responsibility and Work Opportunity Reconciliation Act (PRWORA). Replaces the Aid to Families with Dependent Children (AFDC) with the Temporary Aid for Needy Families (TANF), creating a block grant for states to dole out benefits under their close purview. Also mandates work requirements for welfare and limits benefits for welfare recipients. Will finally force the welfare queens and slobs out of the culture of poverty. "},
 {searchString: "and this one is headed for the books", explanationText: "<img src=https://iili.io/qUCNB8N.png> The Personal Responsibility and Work Opportunity Reconciliation Act (PRWORA). Replaces the Aid to Families with Dependent Children (AFDC) with the Temporary Aid for Needy Families (TANF), creating a block grant for states to dole out benefits under their close purview. Also mandates work requirements for welfare and limits benefits for welfare recipients. Will finally force the welfare queens and slobs out of the culture of poverty. "},
 {searchString: "The end result may be just okay", explanationText: "<img src=https://iili.io/qUCNB8N.png> The Personal Responsibility and Work Opportunity Reconciliation Act (PRWORA). Replaces the Aid to Families with Dependent Children (AFDC) with the Temporary Aid for Needy Families (TANF), creating a block grant for states to dole out benefits under their close purview. Also mandates work requirements for welfare and limits benefits for welfare recipients. Will finally force the welfare queens and slobs out of the culture of poverty." },
-{searchString: "your welfare proposal sails through with much greater ease", explanationText: "<img src=https://iili.io/qUCNB8N.png> The Personal Responsibility and Work Opportunity Reconciliation Act (PRWORA). Replaces the Aid to Families with Dependent Children (AFDC) with the Temporary Aid for Needy Families (TANF), creating a block grant for states to dole out benefits under their close purview. Also mandates work requirements for welfare and limits benefits for welfare recipients. Will finally force the welfare queens and slobs out of the culture of poverty." },
-{searchString: "With the bill finally passed", explanationText: "<img src=https://iili.io/qUCNYS2.webp>The Family Aid and Employment Incentive Act (FAEIA). Mandates long-term job training for recepients of the Aid to Families with Dependent Children (AFDC) and reduces bureaucratic inefficiencies within the US Deparment of Health and Human Services. Also create programs aiding students, veterans, and long-term recipients towards gaining employment, including certification exams, school-business collaborations, job fairs and career workshops, and job centers. Will finally teach a man how to fish." },
-{searchString: "As you sign the greatest bill you ever saw", explanationText: "<img src=https://iili.io/qUCNYS2.webp>The Family Aid and Employment Incentive Act (FAEIA). Mandates long-term job training for recepients of the Aid to Families with Dependent Children (AFDC) and reduces bureaucratic inefficiencies within the US Deparment of Health and Human Services. Also create programs aiding students, veterans, and long-term recipients towards gaining employment, including certification exams, school-business collaborations, job fairs and career workshops, and job centers. Will finally teach a man how to fish." },
-{searchString: "the bill passes through and reaches your desk", explanationText: "<img src=https://iili.io/qUCNYS2.webp>The Family Aid and Employment Incentive Act (FAEIA). Mandates long-term job training for recepients of the Aid to Families with Dependent Children (AFDC) and reduces bureaucratic inefficiencies within the US Deparment of Health and Human Services. Also create programs aiding students, veterans, and long-term recipients towards gaining employment, including certification exams, school-business collaborations, job fairs and career workshops, and job centers. Will finally teach a man how to fish." }
-            
-];
-  // Select the node that will be observed for mutations
-  const windowsAdvisorTargetNode = document.getElementById("game_window");
-  
-  // Options for the observer (which mutations to observe)
-  const windowsAdvisorConfig = { attributes: true, childList: true, subtree: true };
-  
-  // Callback function to execute when mutations are observed
-  const callback = (mutationList, observer) => {
-      visitWindow = document.getElementsByClassName("overlay_window")[0];
-  
-      if(visitWindow == null || visitWindow.classList.contains("done")) {
-          return;
-      }
-      visitWindow.classList.add("done");
-      visitWindow.classList.add("window");
-      let titleBar = visitWindow.querySelector("h3");
-      titleBar.classList.add("title-bar");
-      titleBar.classList.add("title-bar-text")
-      titleBar.style.paddingLeft = "3px";
-  };
+{searchString: "With the bill finally passed", explanationText: "<img src=https://iili.io/qUCNYS2.webp>The Family Aid and Employment Incentive Act (FAEIA). Mandates long-term job training for recipients of the Aid to Families with Dependent Children (AFDC) and reduces bureaucratic inefficiencies within the US Department of Health and Human Services. Also create programs aiding students, veterans, and long-term recipients towards gaining employment, including certification exams, school-business collaborations, job fairs, career workshops, and job centers. Will finally teach a man how to fish." },
+{searchString: "As you sign the greatest bill you ever saw", explanationText: "<img src=https://iili.io/qUCNYS2.webp>The Family Aid and Employment Incentive Act (FAEIA). Mandates long-term job training for recipients of the Aid to Families with Dependent Children (AFDC) and reduces bureaucratic inefficiencies within the US Department of Health and Human Services. Also create programs aiding students, veterans, and long-term recipients towards gaining employment, including certification exams, school-business collaborations, job fairs, career workshops, and job centers. Will finally teach a man how to fish." },
+{searchString: "the bill passes through and reaches your desk", explanationText: "<img src=https://iili.io/qUCNYS2.webp>The Family Aid and Employment Incentive Act (FAEIA). Mandates long-term job training for recipients of the Aid to Families with Dependent Children (AFDC) and reduces bureaucratic inefficiencies within the US Department of Health and Human Services. Also create programs aiding students, veterans, and long-term recipients towards gaining employment, including certification exams, school-business collaborations, job fairs, career workshops, and job centers. Will finally teach a man how to fish." },
+{searchString: "you have your workfare plan", explanationText: "<img src=https://iili.io/CCXdDgt.png>The Work and Responsibility Act (WRA). Establishes a new WORK program for recipients of aid for more than two years, where they will be assigned a subsidized private- or public-sector job with support services for childcare, transportation, and other necessities. Also increases AFDC benefits for current recipients and strengthens child support enforcement, with extensive paternity record-keeping and harsher penalties for delinquent parents. Will extend a hand to the single mothers and widows of America, a hand to lift them up. "},
+{searchString: "your workfare plan finds funding", explanationText: "<img src=https://iili.io/CCXdDgt.png>The Work and Responsibility Act (WRA). Establishes a new WORK program for recipients of aid for more than two years, where they will be assigned a subsidized private- or public-sector job with support services for childcare, transportation, and other necessities. Also increases AFDC benefits for current recipients and strengthens child support enforcement, with extensive paternity record-keeping and harsher penalties for delinquent parents. Will extend a hand to the single mothers and widows of America, a hand to lift them up. "},
+{searchString: "your welfare proposal sails through with much greater ease", explanationText: "<img src=https://iili.io/CCXdDgt.png>The Work and Responsibility Act (WRA). Establishes a new WORK program for recipients of aid for more than two years, where they will be assigned a subsidized private- or public-sector job with support services for childcare, transportation, and other necessities. Also increases AFDC benefits for current recipients and strengthens child support enforcement, with extensive paternity record-keeping and harsher penalties for delinquent parents. Will extend a hand to the single mothers and widows of America, a hand to lift them up. " },
 
-  
+];
+
+// Music player  
 class Song {
   constructor(title, artist, audioLink, duration) {
     this.title = title;
@@ -2416,6 +3153,7 @@ window.updateUI=updateUI
 
 
 function setupMusicPlayer() {
+  if (document.getElementById("player")) return;
   primaryPlaylist = new Playlist();
   playlist = primaryPlaylist;
 
@@ -2483,32 +3221,220 @@ const song8 = new Song(
   playlist.addSong(song7);
   playlist.addSong(song8);
 
+    const darktheme = new Playlist();
+    const dark1 = new Song(
+      "Head Like A Hole",
+      "Nine Inch Nails",
+      "https://audio.jukehost.co.uk/01a2a570-b515-70cb-a6a2-34488b7fbc84",
+      "5:00"
+    );
+    const dark2 = new Song(
+      "Stay Here",
+      "Swans",
+      "https://audio.jukehost.co.uk/01a2a56d-cdab-7369-b7c6-6734445fdf4e",
+      "5:35"
+    );
+    const dark3 = new Song(
+      "21st Century Schizoid Man",
+      "King Crimson",
+      "https://audio.jukehost.co.uk/01a2a56d-cf15-70a4-901b-af93d1e52eb9",
+      "7:22"
+    );
+    const dark4 = new Song(
+      "Nosferatu Man",
+      "Slint",
+      "https://audio.jukehost.co.uk/01a2a56d-cdac-7195-b5d9-419c1353ab31",
+      "5:34"
+    );
+    const dark5 = new Song(
+      "Lipstick on my Dick",
+      "Brainbombs",
+      "https://audio.jukehost.co.uk/01a2a56d-cda3-70df-8928-efb268cd2971",
+      "4:34"
+    );
+    const dark6 = new Song(
+      "Holiday in Cambodia",
+      "Dead Kennedys",
+      "https://audio.jukehost.co.uk/01a2a56d-cc8a-70e7-a9cc-a37a3bcf5062",
+      "3:44"
+    );
+    const dark7 = new Song(
+      "Wake Up",
+      "Rage Against the Machine",
+      "https://audio.jukehost.co.uk/01a2a56d-ce8d-72cc-8387-28ac6c40cd54",
+      "6:03"
+    );
+    const dark8 = new Song(
+      "I Know It's Over",
+      "The Smiths",
+      "https://audio.jukehost.co.uk/01a2a56d-ce6f-70f2-ab55-3a6381573966",
+      "5:49"
+    );
+    const dark9 = new Song(
+      "Carmelita",
+      "GG Allin",
+      "https://audio.jukehost.co.uk/01a2a56d-cc8a-71bf-b4de-93c1cdbcb540",
+      "2:59"
+    );
+    darktheme.addSong(dark1);
+    darktheme.addSong(dark2);
+    darktheme.addSong(dark3);
+    darktheme.addSong(dark4);
+    darktheme.addSong(dark5);
+    darktheme.addSong(dark6);
+    darktheme.addSong(dark7);
+    darktheme.addSong(dark8);
+    darktheme.addSong(dark9);
+
+    const wartheme = new Playlist();
+    const war1 = new Song(
+      "Target / Mechanical Man",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-0443-70a7-be94-7bf0003a931c",
+      "2:52"
+    );
+    const war2 = new Song(
+      "Radio",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-04f9-718b-ba47-3e8b1d4b0339",
+      "3:01"
+    );
+    const war3 = new Song(
+      "Demolition",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-0532-718e-bd2a-39c8c6f56ad6",
+      "3:02"
+    );
+    const war4 = new Song(
+      "Creeping Upon",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-0581-7188-b443-7b2a21fc827e",
+      "3:37"
+    );
+    const war5 = new Song(
+      "Depth Charge",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-053c-71f2-a9ca-7e5410a5ccb9",
+      "4:15"
+    );
+    const war6 = new Song(
+      "Iron Fist",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-04c7-73d5-b6ad-19214d321774",
+      "3:30"
+    );
+    const war7 = new Song(
+      "Drill",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-056c-7029-966b-08e73b24a426",
+      "4:27"
+    );
+    const war8 = new Song(
+      "Fight Win Prevail",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-027b-739b-a06a-e1e8e4fde8cf",
+      "0:53"
+    );
+    const war9 = new Song(
+      "Hell March",
+      "Frank Klepacki",
+      "https://audio.jukehost.co.uk/01a2a563-0584-723a-838f-ff24070c18aa",
+      "3:38"
+    );
+    wartheme.addSong(war1);
+    wartheme.addSong(war2);
+    wartheme.addSong(war3);
+    wartheme.addSong(war4);
+    wartheme.addSong(war5);
+    wartheme.addSong(war6);
+    wartheme.addSong(war7);
+    wartheme.addSong(war8);
+    wartheme.addSong(war9);
+
+    const lighttheme = new Playlist();
+    const light1 = new Song(
+      "Bittersweet Symphony",
+      "The Verve",
+      "https://audio.jukehost.co.uk/01a2a54e-209d-71a2-8d56-099cecf59b9d",
+      "5:57"
+    );
+    const light2 = new Song(
+      "Emergency on Planet Earth",
+      "Jamiroquai",
+      "https://audio.jukehost.co.uk/01a2a555-b9e7-722f-aaf5-91e3c1c07233",
+      "4:05"
+    );
+    const light3 = new Song(
+      "Basket Case",
+      "Green Day",
+      "https://audio.jukehost.co.uk/01a2a555-a528-7288-9e24-717f77424f7f",
+      "3:01"
+    );
+    const light4 = new Song(
+      "The Distance",
+      "Cake",
+      "https://audio.jukehost.co.uk/01a2a555-b973-73c0-8c54-51c6bc1adc48",
+      "3:00"
+    );
+    const light5 = new Song(
+      "Best Imitation of Myself",
+      "Ben Folds Five",
+      "https://audio.jukehost.co.uk/01a2a555-a528-73fa-a1f2-d946a2d017a4",
+      "2:38"
+    );
+    const light6 = new Song(
+      "All Eyez on Me",
+      "2Pac",
+      "https://audio.jukehost.co.uk/01a2a555-a623-71fc-9be6-03301ad4490b",
+      "5:07"
+    );
+    const light7 = new Song(
+      "Roll With It",
+      "Oasis",
+      "https://audio.jukehost.co.uk/01a2a555-b9fa-704a-979c-233ac9de3cd4",
+      "3:59"
+    );
+    const light8 = new Song(
+      "The Bends",
+      "Radiohead",
+      "https://audio.jukehost.co.uk/01a2a555-ba16-73bb-a667-85e83d495c5e",
+      "4:06"
+    );
+    lighttheme.addSong(light1);
+    lighttheme.addSong(light2);
+    lighttheme.addSong(light3);
+    lighttheme.addSong(light4);
+    lighttheme.addSong(light5);
+    lighttheme.addSong(light6);
+    lighttheme.addSong(light7);
+    lighttheme.addSong(light8);
+
   const hopecd = new Playlist();
 const cd1 = new Song(
         "Don't Stop",
         "Fleetwood Mac",
-        "https://audio.jukehost.co.uk/TmLgh4fOUUg0XL5ld4SABZc0DlUOsp36",
+        "https://audio.jukehost.co.uk/019f8745-72e3-7387-beb2-30d23cda814b",
         "3:13"
       );
 
   const cd2 = new Song(
         "For Once In My Life",
         "Stevie Wonder",
-        "https://audio.jukehost.co.uk/JJZCEsKd9jgmEsE4N11eAE0OGcpJESFn",
+        "https://audio.jukehost.co.uk/58c84b80-40b0-11f1-a012-fa163edb0845",
         "2:49"
       );
   
       const cd3 = new Song(
       "Hound Dog",
       "Elvis Presley",
-      "https://audio.jukehost.co.uk/V8Fc7ZhJh6tHRXk63vyygWVf88yVXEcZ",
+      "https://audio.jukehost.co.uk/5dd0c6dc-40b0-11f1-a012-fa163edb0845",
       "2:18"
       );
   
       const cd4 = new Song(
       "Uptown Girl",
       "Billy Joel",
-      "https://audio.jukehost.co.uk/LpRATLUtWycgf6dpnk9d8DBuy3uXEu2H",
+      "https://audio.jukehost.co.uk/542873c7-40b0-11f1-a012-fa163edb0845",
       "3:19"
       );
     
@@ -2525,9 +3451,9 @@ const cd1 = new Song(
         "3:33"
         );
         const cd7 = new Song(
-        "All My Life",
+        "In My Life",
         "The Beatles",
-        "https://audio.jukehost.co.uk/1A604X7I9MMmJXMgp0UlRCJDtAu0RPkT",
+        "https://audio.jukehost.co.uk/01a2c568-b258-70d1-bf52-14b411f2be0e",
         "2:27"
       );
 
@@ -2541,8 +3467,8 @@ const cd8 = new Song(
       const cd9 = new Song(
       "About A Girl",
       "Nirvana",
-      "https://audio.jukehost.co.uk/Qw8QV1DSPqWMvKuf1rEEJ38wwaUAqgJh",
-      "2:48"
+      "https://audio.jukehost.co.uk/01a2c56a-5546-735a-9cb0-7f5c32e7079d",
+      "2:50"
     );
     
       const cd10 = new Song(
@@ -2578,12 +3504,16 @@ const cd8 = new Song(
     hopecd.addSong(cd10);
     hopecd.addSong(cd11);
     hopecd.addSong(cd12);
-  themeData["Classic"].playlist = primaryPlaylist;
-  themeData["Hope CD"].playlist = hopecd;
 
+  themeData["Classic"].playlist = primaryPlaylist;
+  themeData["Dark Mode"].playlist = darktheme;
+  themeData["War Room"].playlist = wartheme;
+  themeData["Light Mode"].playlist = lighttheme;
+  themeData["Hope CD"].playlist = hopecd;
+  
+	
   const playerContainer = document.createElement("div");
   playerContainer.id = "player";
-
 
 
 
@@ -2896,66 +3826,42 @@ function setupSecondaryPlaylist() {
   secondaryPlaylist.addSong(alt6);
   secondaryPlaylist.addSong(alt7);
   secondaryPlaylist.addSong(alt8);
+
+  const hopecdLive = new Playlist();
+  const cdLive1 = new Song("Don't Stop (Live)", "Fleetwood Mac", "https://audio.jukehost.co.uk/01a2c549-cfed-73b7-bcee-be2dcaab815e", "3:51");
+  const cdLive2 = new Song("For Once In My Life (Live)", "Stevie Wonder", "https://audio.jukehost.co.uk/01a2c547-f302-7024-a5c2-cd576d08ddec", "3:56");
+  const cdLive3 = new Song("Hound Dog (Live)", "Elvis Presley", "https://audio.jukehost.co.uk/01a2c54c-289d-7224-aabe-4cdd6dbf86a6", "2:26");
+  const cdLive4 = new Song("Uptown Girl (Live)", "Billy Joel", "https://audio.jukehost.co.uk/01a2c54d-7492-7075-a5f6-6b3d21db685e", "3:10");
+  const cdLive5 = new Song("Underground (Live)", "Ben Folds Five", "https://audio.jukehost.co.uk/01a2c54f-af23-7315-a09c-2b2eade81af4", "4:39");
+  const cdLive6 = new Song("You Make Loving Fun (Live)", "Fleetwood Mac", "https://audio.jukehost.co.uk/01a2c551-a186-7110-8890-f91515f95735", "3:35");
+  const cdLive7 = new Song("In My Life (Live)", "George Harrison", "https://audio.jukehost.co.uk/01a2c554-c6a9-71f7-b7be-595022f102a1", "6:49");
+  const cdLive8 = new Song("Butterfly (Live)", "Jamiroquai", "https://audio.jukehost.co.uk/01a2c556-8e13-737e-9f74-e5d5027494ef", "7:18");
+  const cdLive9 = new Song("About A Girl (Live)", "Nirvana", "https://audio.jukehost.co.uk/01a2c558-3559-71d9-a46b-19f8a602fd4f", "2:44");
+  const cdLive10 = new Song("Celia Inside (Live)", "The Cardigans", "https://audio.jukehost.co.uk/01a2c559-d0cd-71fc-83cc-538951b4fe5d", "4:24");
+  const cdLive11 = new Song("A Song For You (Live)", "Leon Russell", "https://audio.jukehost.co.uk/01a2c55b-ba16-7049-9b85-587268807cb0", "4:30");
+  const cdLive12 = new Song("Everything You Know Is Wrong (Live)", "Weird Al Yankovic", "https://audio.jukehost.co.uk/01a2c55e-3acf-73d2-8b9f-02f79382dcca", "3:45");
+
+  hopecdLive.addSong(cdLive1);
+  hopecdLive.addSong(cdLive2);
+  hopecdLive.addSong(cdLive3);
+  hopecdLive.addSong(cdLive4);
+  hopecdLive.addSong(cdLive5);
+  hopecdLive.addSong(cdLive6);
+  hopecdLive.addSong(cdLive7);
+  hopecdLive.addSong(cdLive8);
+  hopecdLive.addSong(cdLive9);
+  hopecdLive.addSong(cdLive10);
+  hopecdLive.addSong(cdLive11);
+  hopecdLive.addSong(cdLive12);
+
+  themeData["Classic"].livePlaylist = secondaryPlaylist;
+  themeData["Hope CD"].livePlaylist = hopecdLive;
 }
 
 const gameWindow_player = document.getElementById("game_window");
 //use this function directly or put it in an event listener to start the music on the press of a certain button
 setupMusicPlayer();
 setupSecondaryPlaylist();
-// VHS CRT grain overlay
-document.body.classList.add("crt");
-const grainVideo = document.createElement('video');
-Object.assign(grainVideo, {
-  src: 'https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Misc/Crt%20Vid',
-  autoplay: true,
-  loop: true,
-  muted: true,
-  playsInline: true
-});
-
-Object.assign(grainVideo.style, {
-  position: 'fixed',
-  inset: '0',
-  width: '100%',
-  height: '100%',
-  objectFit: 'cover',
-  opacity: '0.051',
-  pointerEvents: 'none',
-  zIndex: '9998',
-  mixBlendMode: 'screen',
-  filter: 'blur(3px)'
-});
-
-document.body.appendChild(grainVideo);
-
-// CRT state management
-const crtStyle = document.createElement('style');
-document.head.appendChild(crtStyle);
-
-let crtOn = true;
-
-
-function toggleCRT() {
-  crtOn = !crtOn;
-  
-  // update CRT effects
-  crtStyle.textContent = crtOn ? "" : ".crt::before {background: none;}";
-  document.body.classList.toggle("crt", crtOn);
-  
-  // toggle video playback
-  if (crtOn) {
-    grainVideo.style.display = 'block';
-    grainVideo.currentTime = 0;
-    grainVideo.play().catch(e => console.log('Video play failed:', e));
-  } else {
-    grainVideo.pause();
-    grainVideo.style.display = 'none';
-  }
-  
-  if (typeof updateCandidateImages === 'function') {
-    updateCandidateImages();
-  }
-}
 
 if (localStorage.getItem("beatDoleKemp") == "true" && 
     localStorage.getItem("beatDoleLungren") == "true" && 
@@ -2979,23 +3885,222 @@ if (localStorage.getItem("beatDoleKemp") == "true" &&
       }
       localStorage.setItem('alertedlive','yes');
     }
-    liveButton.style.display = "block";
-    } else {
-    liveButton.style.display = "none";
+liveButton.style.display = "block";
+} else {
+liveButton.style.display = "none";
 }
 
-// toggle button
+// CRT filter management
+window.crt_state = localStorage.getItem("hope_crt_state") || "classic";
+
+const crtStyle = document.createElement('style');
+crtStyle.textContent = `
+    /* Classic */
+    @keyframes flicker {
+        0%, 100% { opacity: 0.25; }
+        15% { opacity: 0.9; }
+        25% { opacity: 0.85; }
+        45% { opacity: 0.85; }
+        50% { opacity: 0.95; }
+        55% { opacity: 0.1; }
+        60% { opacity: 0.2; }
+    }
+
+    body.crt::before {
+        content: "";
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: 
+            linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+            linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+        background-size: 100% 2px, 3px 100%;
+        z-index: 103;
+        pointer-events: none;
+    }
+
+    body.crt::after {
+        content: "";
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(186, 186, 186, 0.1);
+        opacity: 0;
+        z-index: 103;
+        pointer-events: none;
+    }
+
+    /* overlays */
+    #crt_overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 99999;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.2s ease;
+        display: none;
+    }
+
+    #crt_overlay.active {
+        display: block;
+        opacity: 1;
+    }
+
+    /* Lighter */
+    #crt_overlay.style-lighter {
+        background: linear-gradient(
+            rgba(18, 16, 16, 0) 0%, 
+            rgba(0, 0, 0, 0.08) 50%, 
+            rgba(18, 16, 16, 0) 100%
+        ),
+        linear-gradient(90deg, rgba(255, 0, 0, 0.01), rgba(0, 255, 0, 0.005), rgba(0, 0, 255, 0.01));
+        background-size: 100% 4px, 4px 100%;
+        box-shadow: inset 0 0 15rem rgba(0,0,0,0.25);
+    }
+
+    /* Minimal */
+    #crt_overlay.style-minimal {
+        background: linear-gradient(
+            rgba(0, 0, 0, 0) 80%, 
+            rgba(0, 0, 0, 0.05) 80%
+        );
+        background-size: 100% 5px;
+        box-shadow: none;
+    }
+`;
+document.head.appendChild(crtStyle);
+
+if (!document.getElementById('crt_overlay')) {
+    const overlayDiv = document.createElement('div');
+    overlayDiv.id = 'crt_overlay';
+    document.body.appendChild(overlayDiv);
+}
+
+function getOrCreateGrainVideo() {
+    let video = document.getElementById('crt_grain_video');
+    if (!video) {
+        video = document.createElement('video');
+        video.id = 'crt_grain_video';
+        Object.assign(video, {
+            src: 'https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Misc/Crt%20Vid',
+            autoplay: true,
+            loop: true,
+            muted: true,
+            playsInline: true
+        });
+
+        Object.assign(video.style, {
+            position: 'fixed',
+            inset: '0',
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            opacity: '0.051',
+            pointerEvents: 'none',
+            zIndex: '9998',
+            mixBlendMode: 'screen',
+            filter: 'blur(3px)',
+            display: 'none'
+        });
+        document.body.appendChild(video);
+    }
+    return video;
+}
+
+const crtStatesConfig = {
+    classic: { label: "Classic", color: "#00d2ff" },
+    lighter: { label: "Lighter", color: "#4caf50" },
+    minimal: { label: "Minimal", color: "#ffeb3b" },
+    off:     { label: "OFF",     color: "#f44336" }
+};
+
+window.applyCRTState = function(state) {
+    const overlay = document.getElementById('crt_overlay');
+    const video = getOrCreateGrainVideo();
+    if (!overlay) return;
+    
+    // reset all scanline state classes
+    document.body.classList.remove('crt');
+    overlay.classList.remove('style-classic', 'style-lighter', 'style-minimal', 'active');
+    
+    // stop and hide video by default
+    video.style.display = 'none';
+    video.pause();
+
+    // route active settings
+    if (state === 'classic') {
+        document.body.classList.add('crt');
+        
+        // display and play original video loop
+        video.style.display = 'block';
+        video.currentTime = 0;
+        video.play().catch(e => console.log('Grain video playback paused or deferred:', e));
+        
+    } else if (state === 'lighter' || state === 'minimal') {
+        overlay.classList.add(`style-${state}`);
+        overlay.classList.add('active');
+    }
+    
+    const config = crtStatesConfig[state];
+    const dashboardBtn = document.getElementById('crt_toggle_button');
+    const footerBtn = document.getElementById('crt_footer_button');
+    
+    const formattedText = `CRT: <span style='color:${config.color}; font-weight:bold;'>${config.label}</span>`;
+    
+    if (dashboardBtn) {
+        dashboardBtn.innerHTML = formattedText;
+    }
+    if (footerBtn) {
+        footerBtn.innerHTML = `Toggle CRT: <span style='color:${config.color}; font-weight:bold;'>${config.label}</span>`;
+    }
+
+    if (typeof updateCandidateImages === 'function') {
+        updateCandidateImages();
+    }
+};
+
+window.cycleCRT = function(e) {
+    if (e) {
+        e.preventDefault();
+        e.stopPropagation();
+    }
+    
+    const states = ["classic", "lighter", "minimal", "off"];
+    let currentIndex = states.indexOf(window.crt_state);
+    let nextIndex = (currentIndex + 1) % states.length;
+    
+    window.crt_state = states[nextIndex];
+    
+    localStorage.setItem("hope_crt_state", window.crt_state);
+    
+    window.applyCRTState(window.crt_state);
+};
+
+window.applyCRTState(window.crt_state);
+
 const footer = document.querySelector(".footer");
-const button = document.createElement("button");
-button.style.cssText = 'font-weight: bold; height: 19.49px;';
-button.textContent = "Toggle CRT Lines";
-button.addEventListener("click", toggleCRT);
-footer.insertBefore(button, footer.firstChild);
+if (footer && !document.getElementById("crt_footer_button")) {
+    const btn = document.createElement("button");
+    btn.id = "crt_footer_button";
+    btn.style.cssText = 'font-weight: bold; height: 19.49px; margin-right: 5px;';
+    btn.addEventListener("click", window.cycleCRT);
+    footer.insertBefore(btn, footer.firstChild);
+    
+    window.applyCRTState(window.crt_state);
+}
 
 RecReading=true
 e.collect_results=true;
 
 campaignTrail_temp.achievements = {
+    "Happy now?" : {
+        "image" : "https://file.garden/aNtjn2887DiA_8HP/PerotEndorsesBilly.png",
+        "description" : "Win over Ross Perot in the Specter–Campbell campaign after balancing the budget and rejecting free trade.",
+        "cannotBeCheated" : true
+    },
     "Where's The Outrage?" : {
         "image" : "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Achievements/Opponents/Dole",
         "description" : "Win reelection against Bob Dole.",
@@ -3038,7 +4143,7 @@ campaignTrail_temp.achievements = {
   },
   "Big Time" : {
     "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/Cheney.png",
-    "description" : "Win reelection against Dick Cheney",
+    "description" : "Win reelection against Dick Cheney.",
     "cannotBeCheated" : true
   },
   "Goin' Home" : {
@@ -3056,6 +4161,46 @@ campaignTrail_temp.achievements = {
     "description" : "Win reelection against Bill Weld.",
     "cannotBeCheated" : true
   },
+  "Nixon's Favorite Mayor" : {
+      "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/Lugar.png",
+      "description" : "Win reelection against Richard Lugar.",
+      "cannotBeCheated" : true
+    },
+    "Bear Trap" : {
+      "image" : "https://file.garden/aR6kfGEzxHQ5DUic/SadMorry.png",
+      "description" : "Win reelection against Morry Taylor.",
+      "cannotBeCheated" : true
+    },
+  "Pit Puppy" : {
+      "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/Pit%20Puppy.png",
+      "description" : "Mash a potatoe.",
+      "cannotBeCheated" : true
+    },
+  "Ar-Busted" : {
+      "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/Ar-Busted.png",
+      "description" : "Strike out a nepobaby.",
+      "cannotBeCheated" : true
+    },
+  "Mistakes Were Made" : {
+      "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/Mistakes%20Were%20Made%20Achievement%20Icon%20Special.png",
+      "description" : "Get America to remember the time.",
+      "cannotBeCheated" : true
+    },
+  "Big Fat Idiot" : {
+      "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/Big%20Fat%20Idiot%20Achievement%20Icon%20Special.png",
+      "description" : "Smoke a victory cigar.",
+      "cannotBeCheated" : true
+    },
+    "Battlefield Earth" : {
+    "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/Battlefield%20Earth%20Achievement.png",
+    "description" : "Make two wrongs into a right.",
+    "cannotBeCheated" : true
+    },
+  "Three L's" : {
+      "image" : "https://file.garden/aNtjn2887DiA_8HP/three%20losers.jpg",
+      "description" : "Face three losers.",
+      "cannotBeCheated" : true
+    },
   "Peacenik" : {
         "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/DoleMcCain.png",
         "description" : "Face Dole-McCain for re-election.",
@@ -3066,7 +4211,12 @@ campaignTrail_temp.achievements = {
         "description" : "Face Dole-Lungren for re-election.",
         "cannotBeCheated" : true
     },
-  "Speechless" : {
+  "Between the Bushes" : {
+    "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/HidingInTheBushes.png",
+    "description" : "Achieve historic results.",
+    "cannotBeCheated" : true
+  },
+	"Speechless" : {
     "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Speechless%20Award%20icon.png",
     "description" : "Outscheme the Schemer.",
     "cannotBeCheated" : true
@@ -3074,6 +4224,16 @@ campaignTrail_temp.achievements = {
     "Holy War" : {
     "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Achievement%20Icons/Holy%20War%20Achievement%20Icon.png",
     "description" : "Reveal a white lie and start a crusade.",
+    "cannotBeCheated" : true
+  },
+  "Lee Atwater? Me?" : {
+    "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Lee%20Atwater%3F%20Me%3F%20Achievement%20Icon.png",
+    "description" : "Stop, stop! He's already dead!",
+    "cannotBeCheated" : true
+  },
+  "Won't Back Down" : {
+    "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Mess%20With%20The%20Bull%20Achievement%20Icon.png",
+    "description" : "Get the horns.",
     "cannotBeCheated" : true
   },
   "Comeback Kid" : {
@@ -3176,6 +4336,11 @@ campaignTrail_temp.achievements = {
     "description" : "Find the cost of clean hands.",
     "cannotBeCheated" : true
   },
+  "China Syndrome" : {
+    "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/Chinagate.png",
+    "description" : "Force the man in the shadows into the spotlight.",
+    "cannotBeCheated" : true
+  },
   "Shir LaShalom" : {
     "image" : "https://iili.io/qSXZxg2.png",
     "description" : "Sing a song for peace.",
@@ -3201,25 +4366,35 @@ campaignTrail_temp.achievements = {
       "description" : "Разбуди врага, которого считали побеждённым.",
       "cannotBeCheated" : true
   },
+  "Pens over Swords" : {
+      "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/PensOverSwords.png",
+      "description" : "Learn from the mistakes of the Cold War.",
+      "cannotBeCheated" : true
+  },
+  "One Second to Midnight" : {
+      "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/Midnight.png",
+      "description" : "Cross the final red line.",
+      "cannotBeCheated" : true
+  },
+  "Wolverines" : {
+      "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/Wolverines.png",
+      "description" : "Hold onto leadership as the Red Star rises.",
+      "cannotBeCheated" : true
+  },
+  "Log Cabin" : {
+      "image" : "https://file.garden/aNtjn2887DiA_8HP/Log%20Cabin.png",
+      "description" : "Bring back a little Lincoln in the Grand Old Party.",
+      "cannotBeCheated" : true
+  },
   "The End of History" : {
       "image" : "https://iili.io/qSXZ6LG.jpg",
       "description" : "Win it all.",
       "cannotBeCheated" : true
   },
   "And the Last Man" : {
-      "image" : "https://iili.io/qSXsqWx.png",
-      "description" : "Fulfill all your promises and lead into the new millenium.",
+      "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/538%20(1).png",
+      "description" : "Fulfill all your promises and lead into the new millennium.",
       "cannotBeCheated" : true
   },
   }
-
-
-
-
-
-
-
-
-
-
-
+  
