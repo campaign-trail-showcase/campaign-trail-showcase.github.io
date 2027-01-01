@@ -33,6 +33,7 @@ campaignTrail_temp.election_json = [
             "year": 2016,
             "display_year": "2004: MHD",
             "summary": "<div style='box-sizing:border-box;overflow-y:auto;max-height:220px;padding:0 8px 0 0;line-height:1.35;'><p style='margin:0 0 9px;line-height:1.35;'>Joe Lieberman’s narrow victory four years earlier left him with a divided party and an uneasy public. The Iraq War initially rallied support behind his steady, security‑first message, but with the conflict dragging on and frustrations mounting, confidence in his leadership has begun to erode, causing an organized anti-war movement to take hold, the first of its kind since Vietnam.</p><p style='margin:0 0 9px;line-height:1.35;'>Lieberman must defend his foreign‑policy record, reassure a war‑weary electorate, and hold together a fractious Democratic coalition.</p><p style='margin:0;line-height:1.35;'>Riding a wave of anti-war sentiment, Clint Eastwood has clinched the Republican nomination. He must channel grassroots anger over Iraq while convincing traditional Republicans that his insurgent campaign can be trusted to lead.</p></div>",
+            "summary": "<p style='margin:0 0 9px;line-height:1.35;'>Joe Lieberman’s narrow victory four years earlier left him with a divided party and an uneasy public. The Iraq War initially rallied support behind his steady, security‑first message, but with the conflict dragging on and frustrations mounting, confidence in his leadership has begun to erode, causing an organized anti-war movement to take hold, the first of its kind since Vietnam.</p><p style='margin:0 0 9px;line-height:1.35;'>Lieberman must defend his foreign‑policy record, reassure a war‑weary electorate, and hold together a fractious Democratic coalition.</p><p style='margin:0;line-height:1.35;'>Riding a wave of anti-war sentiment, Clint Eastwood has clinched the Republican nomination. He must channel grassroots anger over Iraq while convincing traditional Republicans that his insurgent campaign can be trusted to lead.</p>",
             "image_url": "https://i.imgur.com/2lPRMrX.png",
             "winning_electoral_vote_number": 270,
             "advisor_url": "https://i.imgur.com/yAiaQHr.png",
@@ -63,6 +64,7 @@ setInterval(() => {
         }
     }
 }, 100);
+
 
 campaignTrail_temp.candidate_json = [
     {
@@ -306,6 +308,22 @@ campaignTrail_temp.opponents_weighted_json = [
     }
 ]
 
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#660000",
+    "header_text_color": "#ffffff",
+    "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
+    "description_background_color": "#f8f8f8",
+    "description_text_color": "#000000",
+    "main_color": "#e2d1b0",
+    "secondary_color": "#ffffff",
+    "secondary_hover_color": "#dbdcdf",
+    "scrollbar_color": "#ffffff #e2d1b0",
+    "scrollbar_width": "auto",
+    "image_border": "4px solid #111827",
+    "ui_text_color": "#111827"
+};
+
+
 jet_data = {
     "headerColor": "#660000",
     "windowColor": "#ffffff",
@@ -544,6 +562,7 @@ generateTime = () => {
       height:150px;
       width:200px;
       background-color:#660000;
+      color:#fff;
       float:right;
       padding: 10px;
     `
@@ -640,7 +659,7 @@ generateTime = () => {
 function newMusicPlayer() {
   trackSel = document.createElement("div");
   trackSel.id = "trackSelParent"
-  let z = `<br><br><br><br><br><br><br><br><br><br><div id='trackSel' style="text-align:left;border-style:solid;border-width:3px;overflow-y: scroll;overflow-x: hidden;height:200px; width:400px;background-color:#660000;float:right;">`
+  let z = `<br><br><br><br><br><br><br><br><br><br><div id='trackSel' style="text-align:left;border-style:solid;border-width:3px;overflow-y: scroll;overflow-x: hidden;height:200px; width:400px;background-color:#660000;color:#fff;float:right;">`
   z += `<b><select id='selectSoundtrack'><option value='`+soundtracks[e.selectedSoundtrack].name+`'>`+soundtracks[e.selectedSoundtrack].name+"</option>"
   for (i in soundtracks) {
     if (soundtracks[e.selectedSoundtrack] != soundtracks[i]) {
