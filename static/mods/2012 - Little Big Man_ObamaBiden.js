@@ -46331,13 +46331,15 @@ window.dynamicEndingTable = { tick: onGameWindowChangeCandidates };
 })();
 
 // Separate from the tooltips, this is just the hover tooltips when
-// checking the map. Taken from TTNW, rewritten for OBN Deluxe, and used here.
+// checking the map. Taken from TTNW and rewritten for OBN Deluxe
 class ChartEnhancer {
   static sheet = new CSSStyleSheet();
   static stylesInjected = false;
 
   constructor() {
-    this.isProcessing = false;
+    this.lastTarget = null;
+    this.observer = null;
+    this.observeRoot = null;
     this.initializeStyles();
     this.initializeReplacements();
     this.init();
@@ -46348,12 +46350,9 @@ class ChartEnhancer {
 
     ChartEnhancer.sheet.replaceSync(`
       .ce-tooltip-container {
-        position: relative;
         cursor: help;
-        display: inline-block;
         opacity: 1;
-        transition-delay: 0.1s;
-        border-bottom: 1px dotted blue;
+        border-bottom: 1px dotted darkblue;
       }
 
       .ce-tooltip {
@@ -46363,40 +46362,25 @@ class ChartEnhancer {
         transition: opacity 0.3s ease, visibility 0s 0.3s;
 
         position: absolute;
-        top: 50%;
-        right: 100%;
-        transform: translateY(-50%);
-        margin-right: 10px;
-        z-index: 1;
+		top: 6.4em; /* 50% */
+		right: calc(20.5% + 12px); /* 100% */
+        /*transform: translateY(-50%);
+        margin-right: 10px;*/
+        z-index: 10;
 
-        background: linear-gradient(#606c38, #283618);
-        color: #fff;
-        font-family: Arial, sans-serif !important;
-        padding: 12px 14px;
-        line-height: 1.3;
-        border-radius: 8px;
+        background-color: #d3d3d3;
+        color: #000000;
+        font-family: Univers, Arial, sans-serif !important;
+        font-style: normal !important;
+        padding: 8px;
+        border-radius: 6px;
         box-sizing: border-box;
 
-        width: 210px;
+        width: 200px;
         text-align: center;
+        line-height: 1.2;
 
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 5px;
-
-        box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.25);
-      }
-
-      .ce-tooltip::after {
-        content: "";
-        position: absolute;
-        top: 50%;
-        left: 100%;
-        transform: translateY(-50%);
-        border-width: 6px;
-        border-style: solid;
-        border-color: transparent transparent transparent #283618;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
       }
 
       .ce-tooltip-container:hover .ce-tooltip {
@@ -46404,31 +46388,49 @@ class ChartEnhancer {
         opacity: 1;
         pointer-events: auto;
         transition-delay: 0s;
-
-        font-family: Arial, sans-serif !important;
-        font-style: normal !important;
       }
 
       .ce-tooltip img {
         display: block;
-        max-width: 85%;
+        max-width: 50%;
         height: auto;
-        margin: 0;
-        border-radius: 4px;
+        margin: 0 auto 10px;
       }
 
       .ce-tooltip .ce-position {
-        font-size: 0.95em;
+        font-size: 13px;
+        font-weight: bold;
+        margin: 2px 0;
+        text-align: center;
+        color: #000000;
       }
 
       .ce-tooltip .ce-name {
-        font-size: 1em;
-        font-weight: 600;
+        font-size: 15px;
+        font-weight: bold;
+        margin: 3px 0;
+        text-align: center;
+        color: #000000;
       }
 
       .ce-tooltip .ce-desc {
-        margin-top: 1px;
+        font-size: 12px;
+        font-weight: normal;
+        margin: 2px 0;
+        text-align: left;
+        line-height: 1.25;
+        color: #000000;
       }
+	  
+	  .ce-tooltip {
+		background: linear-gradient(180deg, #4b5d3f 0%, #24301c 100%);
+		border: 1px solid #7d9268;
+		box-shadow: 0px 6px 16px rgba(18, 26, 13, 0.45);
+	}
+	.ce-tooltip .ce-position { color: #d5e2c8; }
+	.ce-tooltip .ce-name     { color: #ffffff; }
+	.ce-tooltip .ce-desc     { color: #e8efe2; }
+	.ce-tooltip img          { border: 1px solid rgba(213, 226, 200, 0.35); }
     `);
 
     document.adoptedStyleSheets = [
@@ -46440,14 +46442,13 @@ class ChartEnhancer {
   }
 
   createTooltip(text, { img, title, name, desc }) {
-    const imgHtml = img ? `<img src="${img}" alt="${name || text}">` : '';
-    const nameHtml = name ? `<div class="ce-position">${name}</div>` : '';
-    const titleHtml = title ? `<div class="ce-name">${title}</div>` : '';
+    const imgHtml = img ? `<img data-src="${img}" alt="${title || text}" decoding="async">` : '';
+    const positionHtml = name ? `<div class="ce-position">${name}</div>` : '';
+    const nameHtml = title ? `<div class="ce-name">${title}</div>` : '';
     const descHtml = desc ? `<div class="ce-desc">${desc}</div>` : '';
 
     return `<span class="ce-tooltip-container">${text}<span class="ce-tooltip">` +
-      `${imgHtml}` +
-      `${nameHtml}${titleHtml}${descHtml}` +
+      `${imgHtml}${positionHtml}${nameHtml}${descHtml}` +
       `</span></span>`;
   }
 
@@ -46502,7 +46503,7 @@ class ChartEnhancer {
         desc: "I don't even know anymore."
       })],
       ["Johnson", this.createTooltip("Johnson", {
-        img: "https://preview.redd.it/favorite-3rd-party-candidates-v0-jp3ga95ws6hc1.jpeg?width=640&crop=smart&auto=webp&s=788dd2dffc2b49c81f4e2b64608e9406bed4bedb",
+        img: "https://preview.redd.it/favorite-3rd-party-candidates-v0-jp3ga95ws6hc1.jpeg?width=640&crop=smart&auto=webp&s=788dd2dffc2b49c81f4e2b4608e9406bed4bedb",
         title: "Gary Johnson",
         name: "Former Governor",
         desc: "Used to call you on your shellphone."
@@ -46555,7 +46556,6 @@ class ChartEnhancer {
         name: "Actress",
         desc: "Dreams not yet shattered."
       })],
-
       ["Nixon", this.createTooltip("Nixon", {
         img: "https://harpersbazaar.com.au/wp-content/uploads/2023/07/miranda-hobbes.jpg",
         title: "Cynthia Nixon",
@@ -46563,54 +46563,125 @@ class ChartEnhancer {
         desc: "It's okay, she's on Valium."
       })]
     ]);
+
+    // pre-parse tooltip HTML into reusable <template> fragments
+    this.templates = new Map();
+    for (const [key, html] of this.replacements) {
+      const tpl = document.createElement('template');
+      tpl.innerHTML = html;
+      this.templates.set(key, tpl);
+    }
+
+    const escapedKeys = Array.from(this.replacements.keys())
+      .sort((a, b) => b.length - a.length)
+      .map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+
+    const pattern = `\\b(${escapedKeys.join('|')})\\b`;
+    this.testRegex = new RegExp(pattern);
+    this.matchRegex = new RegExp(pattern, 'g');
   }
 
-  processChart() {
-    if (this.isProcessing) return;
-
-    const element = document.getElementById("overall_result");
-    if (!element) return;
-
-    const content = element.innerHTML;
-
-    if (content.includes('class="ce-tooltip"')) {
-      return;
-    }
-
-    this.isProcessing = true;
-
-    let newContent = content;
-    let hasChanges = false;
-
-    for (const [searchText, replacement] of this.replacements) {
-      if (newContent.includes(searchText)) {
-        newContent = newContent.replace(new RegExp(searchText, 'g'), replacement);
-        hasChanges = true;
+  processChart(element) {
+    // collect matching text nodes before mutating DOM
+    const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT, {
+      acceptNode: (node) => {
+        const parent = node.parentElement;
+        if (!parent || parent.closest('.ce-tooltip-container, script, style')) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return this.testRegex.test(node.nodeValue)
+          ? NodeFilter.FILTER_ACCEPT
+          : NodeFilter.FILTER_SKIP;
       }
-    }
+    });
 
-    if (hasChanges) {
-      element.innerHTML = newContent;
+    const matches = [];
+    let current;
+    while ((current = walker.nextNode())) {
+      matches.push(current);
     }
+    if (matches.length === 0) return;
 
-    setTimeout(() => {
-      this.isProcessing = false;
-    }, 100);
+    this.observer?.disconnect();
+    try {
+      for (const textNode of matches) {
+        const text = textNode.nodeValue;
+        const fragment = document.createDocumentFragment();
+        let lastIndex = 0;
+
+        this.matchRegex.lastIndex = 0;
+        let match;
+        while ((match = this.matchRegex.exec(text)) !== null) {
+          if (match.index > lastIndex) {
+            fragment.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+          }
+          fragment.appendChild(this.templates.get(match[1]).content.cloneNode(true));
+          lastIndex = this.matchRegex.lastIndex;
+        }
+
+        if (lastIndex < text.length) {
+          fragment.appendChild(document.createTextNode(text.slice(lastIndex)));
+        }
+
+        textNode.replaceWith(fragment);
+      }
+    } finally {
+      this.observe();
+    }
+  }
+
+  observe() {
+    if (this.observer && this.observeRoot) {
+      this.observer.observe(this.observeRoot, { childList: true, subtree: true });
+    }
   }
 
   init() {
-    const checkAndProcess = () => {
-      this.processChart();
+    this.observeRoot = document.getElementById("game_window") || document.body;
+	
+	this.onPointerEnter = (e) => {
+      const img = e.target.closest?.('.ce-tooltip-container')?.querySelector('img[data-src]');
+      if (img) {
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+      }
     };
+    this.observeRoot.addEventListener('pointerenter', this.onPointerEnter, true);
 
-    this.intervalId = setInterval(() => {
-      requestAnimationFrame(checkAndProcess);
-    }, 200);
+    this.observer = new MutationObserver((mutations) => {
+      const element = document.getElementById("overall_result");
+      if (!element) {
+        this.lastTarget = null;
+        return;
+      }
+
+      // skip unrelated mutations when #overall_result is already present
+      if (element === this.lastTarget) {
+        const touched = mutations.some(m => m.addedNodes.length > 0 && element.contains(m.target));
+        if (!touched) return;
+      } else {
+        this.lastTarget = element;
+      }
+
+      this.processChart(element);
+    });
+
+    // if #overall_result already exists
+    const existing = document.getElementById("overall_result");
+    if (existing) {
+      this.lastTarget = existing;
+      this.processChart(existing);
+    }
+
+    this.observe();
   }
 
   destroy() {
-    if (this.intervalId) {
-      clearInterval(this.intervalId);
+    this.observer?.disconnect();
+    this.observer = null;
+	
+	if (this.observeRoot && this.onPointerEnter) {
+      this.observeRoot.removeEventListener('pointerenter', this.onPointerEnter, true);
     }
   }
 }

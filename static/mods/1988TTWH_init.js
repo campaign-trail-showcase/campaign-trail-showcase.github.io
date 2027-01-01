@@ -60,7 +60,7 @@ campaignTrail_temp.modBoxTheme = {
   "description_background_color" : "#2c5683",
   "main_color" : "#219cbb",
   "secondary_color" : "#2c5683",
-  "ui_text_color": "#821e7c"
+  "ui_text_color": "#ffabfa"
 }
 
 const style_overwrite = document.createElement("style");

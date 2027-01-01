@@ -78,3 +78,18 @@ HistEV=["282","256","–","–"];
 HistPV=["45,001,514","44,776,824","6,798,895","1,622,940"];
 HistPVP=["45.8%","45.6%","6.9%","1.7%"];
 RecReading = true
+
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#343260",
+    "header_text_color": "#ffffff",
+    "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
+    "description_background_color": "#f8f8f8",
+    "description_text_color": "#000000",
+    "main_color": "#f7f7ea",
+    "secondary_color": "#2563eb",
+    "secondary_hover_color": "#467aee",
+    "scrollbar_color": "#2563eb #f7f7ea",
+    "scrollbar_width": "auto",
+    "image_border": "4px solid #111827",
+    "ui_text_color": "#ffffff"
+};

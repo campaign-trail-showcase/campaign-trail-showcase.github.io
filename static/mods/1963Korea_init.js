@@ -374,7 +374,7 @@ $("#game_window")[0].style.backgroundImage = "url(https://raw.githubusercontent.
 
 campaignTrail_temp.modBoxTheme = {
      "header_color": "#000000",
-     "header_text_color": "#835b39",
+     "header_text_color": "#d2925c",
      "description_text_color": "#000000",
      "description_background_color": "#969696",
      "main_color": "#282828",

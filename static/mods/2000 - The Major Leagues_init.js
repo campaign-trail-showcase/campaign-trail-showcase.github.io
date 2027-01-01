@@ -1,7 +1,7 @@
 /*
 * @title: 2000: The Major Leagues / The Major Leagues / 2000P
 * @author: StrawberryMaster & Friends
-* @version: 1.4.8
+* @version: 1.5.0
 * @description: The 2000 election in the eyes of Charlie Brown (and a couple of others, too)
 *
 * Coding license: Apache License 2.0
@@ -139,6 +139,7 @@ const recommendedReadingContent = `
       <span id="rpage2" class="rec-credits-content" style="display: none;">
         <h4>Notes on the in-game code</h4>
         <ul>
+			    <li>Some of the writing in this mod was originally written in Portuguese, and translated to English with the help of <a href="https://www.deepl.com/pt-BR/translator">DeepL</a>, a translation tool.</li>
             <li>A couple of the features here (e.g. the tooltip system, the start screen menu, etc.) were taken from
                 <i>2016: A Lifetime of This</i> and/or <i>2012: Little Big Man</i>. I do provide more explanation on the post-credits section there on what
                 was rewritten for this mod and what was created from scratch.</li>
@@ -215,15 +216,15 @@ const recommendedReadingContent = `
 			</li>
 			<li>
 				<strong>How does the “Linus Bond” stat actually work? Does keeping it high help me win?</strong><br>
-				Not directly, no. The Linus Bond is a stat that tracks the state of your personal relationship. You can absolutely win the election while driving your bond with him into the negative — in fact, some of the most ruthless (and effective) strategies require you to do just that! Conversely, you can maintain a high bond and still lose the election, and vice-versa. What it <em>does</em> affect is the narrative, the tone of your interactions, and the ultimate outcome of the story. A high bond unlocks more poignant, reflective, and even reconciliatory endings, where victory or defeat is secondary to the fate of your friendship, while a low bond leads to bitter, confrontational, and lonely conclusions. Ultimately, are you running to win, or are you running to save what’s left of your friend?
+				Not directly, no. The Linus Bond is a stat that tracks the state of your personal relationship with him. You can absolutely win the election while driving your bond with him into the negative — in fact, some of the most ruthless (and effective) strategies require you to do just that! Conversely, you can maintain a high bond and still lose the election, and vice-versa. What it <em>does</em> affect is the narrative, the tone of your interactions, and the ultimate outcome of the story (there are many of them). A high bond unlocks more poignant, reflective, and even reconciliatory endings, where victory or defeat is secondary to the fate of your friendship, while a low bond leads to more bitter and confrontational conclusions. Ultimately, are you running to win, or are you running to save what’s left of your friend?
 			</li>
 			<li>
 				<strong>What does Linus’s “Great Pumpkin of our Potential” speech actually mean?</strong><br>
-				In his metaphor, the “Great Pumpkin” is the school administration and the established system of power. The student body are the children waiting in the pumpkin patch, and “sincerity” is his term for playing by the rules: being a model student, showing deference, and not causing trouble. The “reward” is the administration’s favor: better funding, more privileges, and a seat at the table. That’s it. Linus, always a coach at heart, believes that working within the system is the only way to achieve anything. Charlie’s counter-argument is that this is a lie. He believes the game is rigged, the administration doesn’t care about sincerity, and waiting patiently in the patch is nothing more than a fool’s errand.
+				In his metaphor, the “Great Pumpkin” is the school administration and the established system of power. The student body are the children waiting in the pumpkin patch, and “sincerity” is his term for playing by the rules: being a model student, showing deference, and not causing trouble. The “reward” is the administration’s favor: better funding, more privileges, and a seat at the table. That’s really it. Linus, always a coach at heart, believes that working within the system is the only way to achieve anything. Charlie’s counter-argument is that this is a lie. He believes the game is rigged, the administration doesn’t care about sincerity, and waiting patiently in the patch, whatever this means, is nothing more than a fool’s errand.
 			</li>
 			<li>
 				<strong>The endings are pretty intense. What’s the philosophy behind them?</strong><br>
-				The goal was to create endings where winning or losing the election is only half the story. The real outcome is about who Charlie Brown becomes in the process. Did you win, but at the cost of your soul and your oldest friendship? Did you lose, but maintain your integrity and earn the respect of the people who matter? I like to think that the endings are designed to be character studies that reflect the cumulative weight of your choices. There isn’t a single “golden” path where everyone is happy and you win by a landslide, naturally. Every victory comes with a cost, and every loss offers its own strange, quiet kind of grace.
+				The goal was to create endings where winning or losing the election is only half the story. The real outcome is about who Charlie Brown becomes in the process. Did you win, but at the cost of your soul and your oldest friendship? Did you lose, but maintain your integrity and earn the respect of the people who matter? I like to think that the endings are designed to be character studies that reflect the cumulative weight of your choices. There isn’t a single “golden” path where everyone is happy and you win by a landslide, naturally. Every victory comes with a cost, and every loss offers something worth reflecting, too.
 			</li>
 			<li>
 				<strong>What’s the story with all the bizarre alternate-history ending slides?</strong><br>
@@ -252,7 +253,7 @@ campaignTrail_temp.election_json = [
         "pk": 9,
         "fields": {
             "year": 2000,
-            "summary": "<p><b>A few months remain before</b> the century runs out, and Sparky Memorial High has its own little election to worry about. Outside, America is heading into another presidential contest, with a wooden Vice President and a President’s son vying for the keys to the county, but it’s a strange time to be growing up.</p><p>Linus Van Pelt is running for student council president. <em>Of course</em> he is. Barring some extraordinary intervention from the Almighty, he’s already halfway to the finish line: he’s got the teachers, the reputation, the polished speeches— no, really, why would anyone even bother to show up? If there was someone willing to succeed in life, they’d be a Linus. everyone knows Linus will win. People like him always do.</p><p>Charlie Brown, on the other hand, is having trouble understanding how any of this became his problem. He’d been perfectly content to keep his head down and make it through the school year, and now he’s running against a childhood friend with a campaign of his own, wondering what possessed him to agree to any of it. Why <em>him</em>? Why <em>now</em>? And, perhaps most importantly, why couldn’t he have just said no?</p>",
+            "summary": "<p><b>A few months remain before</b> the century runs out, and Sparky Memorial High has its own little election to worry about. Outside, America is heading into another presidential contest, with a wooden Vice President and a President’s son vying for the keys to the county, but it’s a strange time to be growing up.</p><p>Linus Van Pelt is running for student council president. <em>Of course</em> he is. Barring some extraordinary intervention from the Almighty, he’s already halfway to the finish line: he’s got the teachers, the reputation, the polished speeches— no, really, why would anyone even bother to show up? If there was someone willing to succeed in life, they’d be a Linus. <em>Everyone</em> knows Linus will win. People like him always do.</p><p>Charlie Brown, on the other hand, is having trouble understanding how any of this became his problem. He’d been perfectly content to keep his head down and make it through the school year, and now he’s running against a childhood friend with a campaign of his own, wondering what possessed him to agree to any of it. Why <em>him</em>? Why <em>now</em>? And, perhaps most importantly, why couldn’t he have just said no?</p>",
             "image_url": "https://file.garden/aNtAfG887DiA_7lO/TML_2000/tml_summary.jpg",
             "winning_electoral_vote_number": 270,
             "advisor_url": "https://file.garden/aNtAfG887DiA_7lO/TML_2000/tml_advisors.webp",
@@ -392,7 +393,7 @@ campaignTrail_temp.candidate_json = [
             "party": "Independent",
             "state": "Minnesota",
             "priority": 1,
-            "description": "<p><b>Coasting on his own</b> innocence, the self-described <em>nouveau riche</em> Linus van Pelt is all but assured to be the next student council president. Why wouldn’t he be? He’s kind, thoughtful, well-read, and possesses a rare ability to listen to someone without immediately making the conversation about himself. His teachers bring up when discussing leadership, and his friends’ parents hope their children will grow up to be like him, too. It’s simple: people like him, adults trust him, and even his detractors have trouble finding anything particularly objectionable to say. A model child, he is.</p><p>It’s a rather comfortable position to be in, and Linus has never had much reason to question it. If his success is just a natural consequence of simply being himself, then he’s quite happy to let people believe that. But somewhere beneath all that certainty is a nagging suspicion that his goodness has always been a little too convenient. He’s never really had to choose between doing what’s right and doing what’s easy, and at seventeen, he’s beginning to wonder what happens when those two things finally stop being the same. What is there left for him to know?</p>",
+            "description": "<p><b>Coasting on his own</b> innocence, the self-described <em>nouveau riche</em> Linus van Pelt is all but assured to be the next student council president. Why wouldn’t he be? He’s kind, thoughtful, well-read, and possesses a rare ability to listen to someone without immediately making the conversation about himself. His teachers bring him up when discussing leadership, and his friends’ parents hope their children will grow up to be like him, too. It’s simple: people like him, adults trust him, and even his detractors have trouble finding anything particularly objectionable to say. A model child, he is.</p><p>It’s a rather comfortable position to be in, and Linus has never had much reason to question it. If his success is just a natural consequence of simply being himself, then he’s quite happy to let people believe that. But somewhere beneath all that certainty is a nagging suspicion that his goodness has always been a little too convenient. He’s never really had to choose between doing what’s right and doing what’s easy, and at seventeen, he’s beginning to wonder what happens when those two things finally stop being the same. What is there left for him to know?</p>",
             "color_hex": "#dc0f0f",
             "secondary_color_hex": "#ffabab",
             "is_active": 1,
@@ -3435,31 +3436,33 @@ if (oldPicker) {
 
   function pageOneTextHTML() {
     return `
-      <p>“You ever think about how the light we’re seeing is already dead?” Linus said, leaning back on his palms, his face turned upward with an open, unguarded wonder he’d never quite learned to put away. He had his own bottle beside him on the curb; it was untouched, sweating quietly in the night air, and was placed there an hour ago and not thought about since. “I mean, really think about it. Some of those stars burned out thousands of years ago and we’re just now getting the news.”</p>
+      <p>“Have you ever stopped to think that the light we see today has already died?” said Linus, resting on his palms, his face turned toward the sky, almost in awe of what his eyes were seeing. His bottle lay right there beside him, on the curb, untouched, quietly sweating in the night air. It had been left there an hour earlier and, since then, forgotten. “No seriously, think about it. Some of those stars went out thousands of years ago, but we’re only receiving their light now…”</p>
 
-      <p>Charlie Brown just drank. The bottle tilted and caught the light of those same dead stars, but it gave nothing back.</p>
+      <p>Charlie Brown kept drinking. His bottle tilted and caught the light from those same dead stars, but, just like him, it had nothing to give in return.</p>
 
-      <p>“There’s something almost kind about that, don’t you think?” Linus continued. “You know, that the universe lets you keep seeing something lovely long after it’s already gone.” He glanced sideways. Charlie was looking at the space between his shoes. He’d been looking there for a long time now, too. “Schroeder told me once… twice… many times, honestly, that Beethoven composed some of his greatest work while going deaf. While going <i>deaf</i>, Charlie. Isn’t that something?”</p>
+      <p>“There’s something almost poetic about that, don’t you think?” Linus continued. “You know, the universe letting us go about our business, and us seeing something beautiful long after it’s already gone.” He glanced sideways at his friend. Charlie was staring at the space between his own shoes. In fact, he’d been looking at them for quite a while. “Um… Schroeder told me once… twice… many times, to be honest, you know how he is— that Beethoven composed some of his greatest works while he was going deaf. While he was <i>going deaf</i>, Charlie. Isn’t that kind of impressive?”</p>
     `;
   }
 
   function pageTwoTextHTML() {
     return `
-      <p>Nothing. His bottle tilted again. “I used to think that was tragic,” Linus said, quieter now. “And it was, <i>obviously</i>, but now I think maybe it was the only way he could hear what he actually wanted to say. Without all the, erm, noise, you know?” He pulled his coat a little tighter across his lap. “And well, I think maybe some people need the world to go quiet before they can figure out what’s been playing inside them all along.”</p>
+      <p>Nothing came through, and Charlie’s bottle tilted again.</p>
 
-      <p>He waited for a bit. A car passed somewhere far away, its headlights brushing the rooftops and then vanishing. Linus reached over and, gently and carefully, put his hand on Charlie’s shoulder. Charlie did not not shrug it off, but did not lean into it either. He just sat there beneath it. His jaw was tight, and while his eyes were wet, nothing really fell.</p>
+      <p>“I used to think that was kind of tragic,” said Linus, his voice now lower. “And it is, <i>of course</i>, but today I think maybe that was the only way for him to hear what he really wanted to say. Without all that, heh, noise, you know?” He pulled his coat a little further down over his lap. “And, well, I think maybe some of us need to do that, you know? Let the world be quiet for a bit, I don’t know, so we can understand what’s going on inside us first.”</p>
 
-      <p>“Talk to me,” Linus said. “Please. Y-you don’t have to say anything good, or anything smart, just— say something. Anything. Tell me you hate the stars, tell me to go home. Hell, tell me to shut up.” His hand stayed where it was. “Just let me know you’re still in there.”</p>
+      <p>He waited a moment for a response. A car passed by somewhere in the distance, its headlights sweeping over the rooftops and then disappearing. Still no response. Linus reached out and, gently, placed his hand on Charlie’s shoulder. Charlie didn’t push it away, but he pretended it wasn’t there and simply stared ahead. His jaw was clenched, and though his eyes were wet, no tears fell.</p>
 
-      <p>Again, nothing. Not a single word. All they heard was just the sound of breathing, and also the faint wet click of another swallow from the bottle. Linus felt something tighten in his chest. It was not quite anger, at least not yet, but he was exhausted, as much as he hated to show this part of himself.</p>
+      <p>“Talk to me, man,” said Linus. “Please. Y-you don’t have to say anything nice, or anything smart, but… say something. Seriously, anything. Say you hate the stars, tell me to go home, say something! Damn it, just tell me to shut up.” His hand stayed where it was. “Just show me that the little guy I know is still in there.”</p>
 
-      <p>He let his hand drop. “You know,” he said finally, staring at his feet, “the drinking really did turn you into the same asshole as your father was.”</p>
+      <p>Again, nothing— not a single word. <em>Why was he doing this?</em> All Linus could hear was the sound of their breathing, plus, of course, another sip from the bottle coming from Charlie. And Linus felt something tighten in his chest. It wasn’t exactly anger, of course, at least not yet, but he was tired, even though he hated showing that side of himself. He let his hand drop.</p>
 
-      <p>Charlie turned and looked at him, though not quickly. His eyes found Linus’s face and stayed there, and what was in them was, likewise, not anger, or something like surprise. But it was just a sadness so complete and so worn-in that it barely looked like sadness anymore. No, it looked like his face. He held Linus in that look for a long, terrible moment.</p>
+      <p>“You know,” he said at last, looking down at his own feet, “drinking has really turned you into the same asshole your father was.”</p>
 
-      <p>Then Charlie stood, without saying anything. He walked off into the dark, with his bottle still in hand, and his shoulders round and low. Linus watched him go.</p>
+      <p>Charlie turned and looked at him, very calmly, without any haste. When his eyes met Linus’s face and lingered there, what was in them wasn’t anger either, nor anything like surprise. It was just a sorrow so complete and so worn out from use that, honestly, it barely seemed like sorrow anymore. No, it simply looked like his face. He held Linus in that gaze for an uncomfortably long moment.</p>
 
-      <p>And then sighed.</p>
+      <p>When that moment passed, Charlie stood up without saying a word. He wandered off into the darkness, still holding the bottle, with his shoulders hunched and slumped. Linus could only watch him go.</p>
+
+      <p>Once he was gone, Linus sighed.</p>
     `;
   }
   function createStyleRestorer() {
@@ -4563,7 +4566,7 @@ document.addEventListener('mouseover', function(e) {
 (function () {
     'use strict';
 
-    const SONGS_DATA = [
+    let SONGS_DATA = [
         { title: "One Less Year", artist: "ee", coverLink: "https://f4.bcbits.com/img/a2030340371_10.jpg", videoIds: ["kIEfPmBt6oI", "GU1IvUPO__c", "hAwrX0WEL4w"] },
         { title: "Dream Brother", artist: "Jeff Buckley", coverLink: "https://i.discogs.com/6s2qQ7UQt-BdUoo3uUIiUlSkt4VyG3Sk0v1gA5MTVxo/rs:fit/g:sm/q:90/h:340/w:340/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2NTM1/MjMtMTM5MTc2NDE1/OS02OTY1LmpwZWc.jpeg", videoIds: ["EaUL-_VZXcg", "3CSa78SA9qo", "LBzh-F96C2U"] },
         { title: "Life'll Kill Ya", artist: "Warren Zevon", coverLink: "https://lh3.googleusercontent.com/zZfn7mRKoJCD3_gg9Esxkk0-KhF7-e932aN1mdISUOEXhx4uJ0CUj46MV7PdOvX_HZ0fWJLVPxxx10k=w544-h544-l90-rj", videoIds: ["B78arywzMdk"] },
@@ -4578,7 +4581,8 @@ document.addEventListener('mouseover', function(e) {
         { title: "She Gave Her Angels", artist: "Prince", coverLink: "https://images.genius.com/9c3f355f06e80ccec8f403224317aa4e.1000x1000x1.jpg", videoIds: ["2esy8BaXaOc", "5XqWIXZ5kYM"] },
         { title: "Playing In The Streets", artist: "Pet Shop Boys", coverLink: "https://i.discogs.com/MdGPU8u9N5WaffsyRFbnowqgGADbtzYkRQ2QEI8SSrc/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTExOTQx/MC0xMzc5NDE2NjYy/LTE0MjcuanBlZw.jpeg", videoIds: ["qpBctHSi_6c"] }
     ];
-
+	
+  	let activeMixTitle = "Charlie's Mix";
     let PLAYLISTS_DATA = [];
 
     const PLAYER_ELEMENT_ID              = "nice-music-player";
@@ -4892,12 +4896,12 @@ document.addEventListener('mouseover', function(e) {
     }
 
     function refreshPlaylistsUI() {
-        const favs = getFavorites();
-        PLAYLISTS_DATA = [{ name: "Default Mix", songs: typeof SONGS_DATA !== 'undefined' ? SONGS_DATA : [] }];
+		const favs = getFavorites();
+		PLAYLISTS_DATA = [{ name: activeMixTitle, songs: Array.isArray(SONGS_DATA) ? SONGS_DATA : [] }];
 
-        if (favs.length > 0) {
-            PLAYLISTS_DATA.push({ name: "Charlie's Mix", songs: favs });
-        }
+		if (favs.length > 0) {
+			PLAYLISTS_DATA.push({ name: "Saved Mix", songs: favs });
+		}
 
         const oldVal = playlistSelectorElement ? playlistSelectorElement.value : "0";
         if (playlistSelectorElement) {
@@ -5051,9 +5055,10 @@ document.addEventListener('mouseover', function(e) {
         resetProgressUI();
 
         if (!isPlayerActive() || typeof ytPlayer.loadVideoById !== 'function') {
-            updatePlayPauseButton(true);
-            return;
-        }
+			updatePlayPauseButton(true);
+			updateUI();
+			return;
+		}
         if (!currentSong) {
             ytPlayer.stopVideo();
             updatePlayPauseButton(true);
@@ -5339,6 +5344,32 @@ document.addEventListener('mouseover', function(e) {
         playlist.setCurrentSongIndex(0);
         loadCurrentSong(true);
     };
+	
+	window.swapSoundtrack = (newSongs, mixTitle = "Default Mix", autoplayOverride = null) => {
+		if (!Array.isArray(newSongs) || newSongs.length === 0) return;
+
+		if (!playlistSelectorElement || !queueListElement) {
+			window._pendingSoundtrack = { songs: newSongs, title: mixTitle, autoplay: autoplayOverride };
+			return;
+		}
+
+		SONGS_DATA = newSongs;
+		activeMixTitle = mixTitle;
+		refreshPlaylistsUI();
+
+		if (playlistSelectorElement) {
+			playlistSelectorElement.value = "0";
+		}
+
+		let shouldAutoplay = autoplayOverride;
+		if (shouldAutoplay === null) {
+			shouldAutoplay = isPlayerActive()
+				? ytPlayer.getPlayerState() !== YT.PlayerState.PAUSED
+				: hasUserInitiatedPlayback;
+		}
+
+		loadNewPlaylistByIndex(0, shouldAutoplay);
+	};
 
     function createPlayerElements() {
         const fragment = document.createDocumentFragment();
@@ -5919,6 +5950,12 @@ document.addEventListener('mouseover', function(e) {
     async function initializeMusicPlayer() {
         try {
             const playerFragment = createPlayerElements();
+			
+			if (window._pendingSoundtrack) {
+				SONGS_DATA = window._pendingSoundtrack.songs;
+				activeMixTitle = window._pendingSoundtrack.title || "Default Mix";
+				delete window._pendingSoundtrack;
+			}
 
             refreshPlaylistsUI();
 

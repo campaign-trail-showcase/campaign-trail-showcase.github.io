@@ -609,6 +609,7 @@
     "tags": "DBA_2023 Historical",
     "awards": "DBA for Most Fun Candidate 2023, DBA for Best CYOA Implementation 2023",
     "awardimageurls": "https://raw.githubusercontent.com/JetSimon/jetsimon.github.io/refs/heads/master/public/cts-awards/DBA_mostfuncandidate_32.png, https://raw.githubusercontent.com/JetSimon/jetsimon.github.io/refs/heads/master/public/cts-awards/DBA_bestCYOA_32.png",
+    "aliases": ["PWH"],
     "creators": [
       "Obummer",
       "RouteVenus",
@@ -1223,6 +1224,7 @@
   {
     "value": "1996 - The End of History",
     "text": "The End of History - 1996",
+    "aliases": ["EOH"],
     "mode": "",
     "tags": "Althist",
     "awards": "",
@@ -1716,6 +1718,7 @@
   {
     "value": "2012 Trump",
     "text": "2012: Our President Needs Us",
+    "aliases": ["OPNU"],
     "mode": "",
     "tags": "Althist",
     "awards": "",
@@ -1840,6 +1843,7 @@
   {
     "value": "2020 - American Carnage",
     "text": "American Carnage",
+    "aliases": ["AC", "IC", "Infinite Carnage"],
     "mode": "",
     "tags": "DBA_2024 Historical",
     "awards": "#3 2024 DBA for Best Gameplay, #2 2024 DBA for Mod of the Year, #2 2024 DBA for Best Writing, #3 2024 DBA for Best CYOA Implementation, #1 2024 DBA for Best Endings, #1 2024 DBA for Best Historical Mod, #1 2024 Bache Award for Most Immersive Mod, #1 2024 Gus Hall Award for Best Soundtrack, #1 2024 DBA for Most Fun Candidate to Play",
@@ -1922,6 +1926,7 @@
   {
     "value": "2012 - Obamanation",
     "text": "Obamanation",
+    "aliases": ["OBN", "Obamanation Deluxe", "Obamanation Definitive Edition"],
     "mode": "",
     "tags": "DBA_2024 DBA_2025 Althist",
     "awards": "#1 2024 DBA for Most Challenging Mod, #3 2024 DBA for Best Endings, #2 2025 DBA for Most Improved Mod",
@@ -2510,6 +2515,7 @@
   {
     "value": "2000_BM",
     "text": "𝙱𝚘𝚋'𝚜 𝙼𝚊𝚌𝚊𝚛𝚎𝚗𝚊.",
+    "aliases": ["Bob's Macarena", "BM"],
     "mode": "",
     "tags": "Althist",
     "awards": "",
@@ -2526,6 +2532,7 @@
   {
     "value": "ROC'04 Bian.",
     "text": "ROC'04 Bian.",
+    "aliases": ["2004 Taiwan", "2004 Republic of China"],
     "mode": "",
     "tags": "International",
     "awards": "",
@@ -2595,6 +2602,7 @@
   {
     "value": "2016 - A Lifetime of This",
     "text": "A Lifetime of This",
+    "aliases": ["ALOT"],
     "mode": "",
     "tags": "Historical DBA_2025",
     "awards": "#1 2025 DBA for Coder of the Year (StrawberryMaster), #2 2025 DBA for Modder of the Year (StrawberryMaster), #1 2025 DBA for Best Debut Mod",
@@ -2692,6 +2700,7 @@
   {
     "value": "2024 - Our Revolution",
     "text": "2024 - Our Revolution",
+    "aliases": ["OR"],
     "mode": "",
     "tags": "Althist DBA_2025",
     "awards": "#3 2025 DBA for Best CYOA Implementation, #1 2025 DBA for Most Challenging Mod, #3 2025 DBA for Best Debut Mod",
@@ -2700,6 +2709,7 @@
   {
     "value": "2016ClassWar",
     "text": "Class War: 2016",
+    "aliases": ["CW"],
     "mode": "",
     "tags": "Althist",
     "awards": "",
@@ -2734,6 +2744,7 @@
     "tags": "Historical",
     "awards": "",
     "awardimageurls": "",
+    "aliases": ["MTE"],
     "creators": [
       "CTA",
       "Obummer",
@@ -2752,6 +2763,7 @@
   {
     "value": "1996c",
     "text": "Contract With America",
+    "aliases": ["CWA"],
     "mode": "",
     "tags": "Althist",
     "awards": "",
@@ -3011,6 +3023,7 @@
   {
     "value": "2012 - Little Big Man",
     "text": "Little Big Man",
+    "aliases": ["LBM"],
     "mode": "",
     "tags": "Historical DBA_2025",
     "awards": "#1 2025 DBA for Coder of the Year (StrawberryMaster), #2 2025 DBA for Modder of the Year (StrawberryMaster), #1 2025 DBA for Technical Innovation, #3 2025 DBA for Best Historical Mod",
@@ -3225,6 +3238,7 @@
   {
     "value": "2028 - An Old Cycle",
     "text": "2028: An Old Cycle",
+    "aliases": ["AOC"],
     "mode": "",
     "tags": "Althist",
     "awards": "",
@@ -3281,6 +3295,7 @@
   {
     "value": "2000 - The Major Leagues",
     "text": "The Major Leagues",
+    "aliases": ["TML"],
     "mode": "",
     "tags": "Historical Althist Funny",
     "awards": "",
@@ -3292,6 +3307,7 @@
   {
     "value": "1992 - Ross For Boss",
     "text": "1992: Ross For Boss",
+    "aliases": ["RFB"],
     "mode": "new",
     "tags": "Historical",
     "awards": "",
@@ -3608,6 +3624,7 @@
   {
     "value": "1972 - If Not Now When",
     "text": "1972: If Not Now, When?",
+    "aliases": ["INNW", "1972DNC"],
     "mode": "new",
     "tags": "Historical",
     "awards": "",
@@ -3683,6 +3700,7 @@
   {
     "value": "2004 - What a Wonderful World",
     "text": "2004: What a Wonderful World!",
+    "aliases": ["WAWW"],
     "mode": "",
     "tags": "Althist",
     "awards": "",
@@ -3745,6 +3763,7 @@
   {
     "value": "2073-2076",
     "text": "A Steady Hand",
+    "aliases": ["ASH"],
     "mode": "",
     "tags": "Althist",
     "awards": "",
@@ -3871,6 +3890,48 @@
     "text": "Mudkip 2008",
     "mode": "new",
     "tags": "Funny",
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "762Namek",
+    "text": "Age 762: Namek",
+    "mode": "new",
+    "tags": "Funny Althist",
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "2016 - One Nation Underwood",
+    "text": "One Nation Underwood",
+    "mode": "new",
+    "tags": "Althist",
+    "aliases": ["ONU"],
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "2010TK",
+    "text": "2010 Takafuji",
+    "mode": "new",
+    "tags": "Althist International",
+    "aliases": ["KoiChoco", "Koi to Senkyo to Chocolate", "Love, Election, and Chocolate", "2010 Takafuji"],
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "2022 Malaysia",
+    "text": "2022 Malaysia",
+    "mode": "new",
+    "tags": "Historical International",
+    "awards": "",
+    "awardimageurls": ""
+  },
+  {
+    "value": "Rubio 2024",
+    "text": "The Post-Trump Era: Rubio 2024",
+    "mode": "new",
+    "tags": "Althist",
     "awards": "",
     "awardimageurls": ""
   }
