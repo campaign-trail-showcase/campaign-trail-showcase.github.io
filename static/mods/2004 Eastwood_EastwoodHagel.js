@@ -6795,14 +6795,29 @@ const EASTWOOD_ENDING_LOSS_IMAGE_URL = "https://file.garden/aUjAupxGEFbQH4RI/170
         const originalEndingPicker = endingPicker;
         endingPicker = function(out, totv, aa, quickstats) {
             if (campaignTrail_temp && Number(campaignTrail_temp.candidate_id) === 77) {
+                const targetUrl = out === "win"
+                    ? EASTWOOD_ENDING_WIN_IMAGE_URL
+                    : EASTWOOD_ENDING_LOSS_IMAGE_URL;
+
                 for (const candidate of campaignTrail_temp.candidate_json || []) {
                     if (!candidate || !candidate.fields) continue;
-                    if (candidate.pk === 77 && out === "win") {
-                        candidate.fields.image_url = EASTWOOD_ENDING_WIN_IMAGE_URL;
-                    } else if (candidate.pk !== 77 && out !== "win") {
-                        candidate.fields.image_url = EASTWOOD_ENDING_LOSS_IMAGE_URL;
+                    if (Number(candidate.pk) === 77 && out === "win") {
+                        candidate.fields.image_url = targetUrl;
+                    } else if (Number(candidate.pk) !== 77 && out !== "win") {
+                        candidate.fields.image_url = targetUrl;
                     }
                 }
+
+                let attempts = 0;
+                const timer = setInterval(() => {
+                    const img = document.querySelector("#results_container .person_image");
+                    if (img) {
+                        img.src = targetUrl;
+                        clearInterval(timer);
+                    } else if (++attempts >= 40) {
+                        clearInterval(timer);
+                    }
+                }, 25);
             }
             return originalEndingPicker(out, totv, aa, quickstats);
         };

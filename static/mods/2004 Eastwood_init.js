@@ -488,6 +488,10 @@ $("#game_window")[0].style.backgroundImage = "url(https://i.imgur.com/9KgWvGa.pn
 				border: .5em solid rgba(0, 0, 0, 0.5);
 				padding: 0;
 			}
+
+            #new_game_window {
+                z-index: 1000;
+            }
 `
 const style = document.createElement('style');
 style.innerHTML = `
