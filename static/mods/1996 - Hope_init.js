@@ -4336,11 +4336,6 @@ campaignTrail_temp.achievements = {
     "description" : "Find the cost of clean hands.",
     "cannotBeCheated" : true
   },
-  "China Syndrome" : {
-    "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/Chinagate.png",
-    "description" : "Force the man in the shadows into the spotlight.",
-    "cannotBeCheated" : true
-  },
   "Shir LaShalom" : {
     "image" : "https://iili.io/qSXZxg2.png",
     "description" : "Sing a song for peace.",
