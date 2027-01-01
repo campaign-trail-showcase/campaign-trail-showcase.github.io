@@ -4096,11 +4096,6 @@ RecReading=true
 e.collect_results=true;
 
 campaignTrail_temp.achievements = {
-    "Happy now?" : {
-        "image" : "https://file.garden/aNtjn2887DiA_8HP/PerotEndorsesBilly.png",
-        "description" : "Win over Ross Perot in the Specter–Campbell campaign after balancing the budget and rejecting free trade.",
-        "cannotBeCheated" : true
-    },
     "Where's The Outrage?" : {
         "image" : "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Achievements/Opponents/Dole",
         "description" : "Win reelection against Bob Dole.",
@@ -4209,6 +4204,11 @@ campaignTrail_temp.achievements = {
   "California Dreamin'" : {
         "image" : "https://file.garden/aOp8cCiQ5ho9r5b1/1996%3A%20Hope/Dole_Lungren%20Achievement%20Icon.png",
         "description" : "Face Dole-Lungren for re-election.",
+        "cannotBeCheated" : true
+    },
+  "Happy now?" : {
+        "image" : "https://file.garden/aNtjn2887DiA_8HP/PerotEndorsesBilly.png",
+        "description" : "Win over Ross Perot in the Specter–Campbell campaign after balancing the budget and rejecting free trade.",
         "cannotBeCheated" : true
     },
   "Between the Bushes" : {
