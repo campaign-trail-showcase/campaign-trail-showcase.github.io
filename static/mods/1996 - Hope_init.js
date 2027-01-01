@@ -3780,7 +3780,7 @@ audio.addEventListener("timeupdate", function () {
 
   liveButton.addEventListener("click", () => {
     window.liveSoundtrack = window.liveSoundtrack ? 0 : 1;
-    changePlaylist(window.liveSoundtrack ? secondaryPlaylist : themeData[activeTheme].playlist);
+    changePlaylist(window.liveSoundtrack ? (themeData[activeTheme].livePlaylist || secondaryPlaylist) : themeData[activeTheme].playlist);
   });
 
 liveButton.addEventListener("mousedown", () => {
@@ -4334,11 +4334,6 @@ campaignTrail_temp.achievements = {
   "Pandora's Box" : {
     "image" : "https://file.garden/Zsz7wL96OyyJ2oZe/Hope%20Images/Achievements/Pandora",
     "description" : "Find the cost of clean hands.",
-    "cannotBeCheated" : true
-  },
-  "China Syndrome" : {
-    "image" : "https://file.garden/Z7qfmQZIZjO_xV5N/Chinagate.png",
-    "description" : "Force the man in the shadows into the spotlight.",
     "cannotBeCheated" : true
   },
   "Shir LaShalom" : {
