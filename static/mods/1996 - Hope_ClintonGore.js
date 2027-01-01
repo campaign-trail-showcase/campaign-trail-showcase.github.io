@@ -338142,7 +338142,7 @@ document.head.appendChild(style_overwrite);
 let showClintonTooltip = false;
 const hopeTitle = document.querySelector(".game_header h2");
 if (hopeTitle && hopeTitle.textContent.trim().toLowerCase() === "hope") {
-    hopeTitle.innerHTML = hopeTitle.innerHTML.replace(/hope/i, "Hope 64");
+    hopeTitle.innerHTML = hopeTitle.innerHTML.replace(/hope/i, "HOPE 64");
     window.corrr = hopeTitle.parentElement.innerHTML;
 }
 
