@@ -3780,7 +3780,7 @@ audio.addEventListener("timeupdate", function () {
 
   liveButton.addEventListener("click", () => {
     window.liveSoundtrack = window.liveSoundtrack ? 0 : 1;
-    changePlaylist(window.liveSoundtrack ? secondaryPlaylist : themeData[activeTheme].playlist);
+    changePlaylist(window.liveSoundtrack ? (themeData[activeTheme].livePlaylist || secondaryPlaylist) : themeData[activeTheme].playlist);
   });
 
 liveButton.addEventListener("mousedown", () => {
