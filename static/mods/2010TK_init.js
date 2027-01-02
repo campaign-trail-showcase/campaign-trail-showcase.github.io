@@ -15,7 +15,7 @@ campaignTrail_temp.global_parameter_json = [{
         "issue_stance_6_max"        : 0.71,
         "global_variance"           : 0.01,
         "state_variance"            : 0.005,
-        "question_count"            : 40,
+        "question_count"            : 41,
         "default_map_color_hex"     : "#C9C9C9",
         "no_state_map_color_hex"    : "#999999"
     }
@@ -231,6 +231,182 @@ campaignTrail_temp.candidate_json = [{
         "candidate_score"               : 1,
         "running_mate"                  : true
     }
+}, {
+    "model"     : "campaign_trail.candidate",
+    "pk"        : 2011,
+    "fields"    : {
+        "first_name"                    : "Sumiyoshi",
+        "last_name"                     : "Chisato",
+        "election"                      : 20,
+        "party"                         : "Independent",
+        "state"                         : "CRC",
+        "priority"                      : 1,
+        "description"                   : "",
+        "color_hex"                     : "#d4882a",
+        "secondary_color_hex"           : null,
+        "is_active"                     : 0,
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Chisato.webp",
+        "electoral_victory_message"     : "",
+        "electoral_loss_message"        : "",
+        "no_electoral_majority_message" : "",
+        "description_as_running_mate"   : null,
+        "candidate_score"               : 1,
+        "running_mate"                  : true
+    }
+}, {
+    "model"     : "campaign_trail.candidate",
+    "pk"        : 2012,
+    "fields"    : {
+        "first_name"                    : "Kiba",
+        "last_name"                     : "Mifuyu",
+        "election"                      : 20,
+        "party"                         : "Independent",
+        "state"                         : "CRC",
+        "priority"                      : 1,
+        "description"                   : "",
+        "color_hex"                     : "#d4882a",
+        "secondary_color_hex"           : null,
+        "is_active"                     : 0,
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Mifuyu.webp",
+        "electoral_victory_message"     : "",
+        "electoral_loss_message"        : "",
+        "no_electoral_majority_message" : "",
+        "description_as_running_mate"   : null,
+        "candidate_score"               : 1,
+        "running_mate"                  : true
+    }
+}, {
+    "model"     : "campaign_trail.candidate",
+    "pk"        : 2013,
+    "fields"    : {
+        "first_name"                    : "Edagawa",
+        "last_name"                     : "Nozomi",
+        "election"                      : 20,
+        "party"                         : "Independent",
+        "state"                         : "CRC",
+        "priority"                      : 1,
+        "description"                   : "",
+        "color_hex"                     : "#d4882a",
+        "secondary_color_hex"           : null,
+        "is_active"                     : 0,
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Non-chan.webp",
+        "electoral_victory_message"     : "",
+        "electoral_loss_message"        : "",
+        "no_electoral_majority_message" : "",
+        "description_as_running_mate"   : null,
+        "candidate_score"               : 1,
+        "running_mate"                  : true
+    }
+}, {
+    "model"     : "campaign_trail.candidate",
+    "pk"        : 2014,
+    "fields"    : {
+        "first_name"                    : "Yumeshima",
+        "last_name"                     : "Oboro",
+        "election"                      : 20,
+        "party"                         : "Independent",
+        "state"                         : "CRC",
+        "priority"                      : 1,
+        "description"                   : "",
+        "color_hex"                     : "#d4882a",
+        "secondary_color_hex"           : null,
+        "is_active"                     : 0,
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Oboro.webp",
+        "electoral_victory_message"     : "",
+        "electoral_loss_message"        : "",
+        "no_electoral_majority_message" : "",
+        "description_as_running_mate"   : null,
+        "candidate_score"               : 1,
+        "running_mate"                  : true
+    }
+}, {
+    "model"     : "campaign_trail.candidate",
+    "pk"        : 2021,
+    "fields"    : {
+        "first_name"                    : "Tomoshita",
+        "last_name"                     : "Ami",
+        "election"                      : 20,
+        "party"                         : "Functional Groups",
+        "state"                         : "Treasury",
+        "priority"                      : 1,
+        "description"                   : "",
+        "color_hex"                     : "#326496",
+        "secondary_color_hex"           : null,
+        "is_active"                     : 0,
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png",
+        "electoral_victory_message"     : "",
+        "electoral_loss_message"        : "",
+        "no_electoral_majority_message" : "",
+        "description_as_running_mate"   : null,
+        "candidate_score"               : 1,
+        "running_mate"                  : true
+    }
+}, {
+    "model"     : "campaign_trail.candidate",
+    "pk"        : 2022,
+    "fields"    : {
+        "first_name"                    : "Fujita",
+        "last_name"                     : "Kotone",
+        "election"                      : 20,
+        "party"                         : "Functional Groups",
+        "state"                         : "FinAid",
+        "priority"                      : 1,
+        "description"                   : "",
+        "color_hex"                     : "#326496",
+        "secondary_color_hex"           : null,
+        "is_active"                     : 0,
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Kotone.png",
+        "electoral_victory_message"     : "",
+        "electoral_loss_message"        : "",
+        "no_electoral_majority_message" : "",
+        "description_as_running_mate"   : null,
+        "candidate_score"               : 1,
+        "running_mate"                  : true
+    }
+}, {
+    "model"     : "campaign_trail.candidate",
+    "pk"        : 2023,
+    "fields"    : {
+        "first_name"                    : "Hanami",
+        "last_name"                     : "Saki",
+        "election"                      : 20,
+        "party"                         : "Functional Groups",
+        "state"                         : "Athletic Field",
+        "priority"                      : 1,
+        "description"                   : "",
+        "color_hex"                     : "#326496",
+        "secondary_color_hex"           : null,
+        "is_active"                     : 0,
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Saki.png",
+        "electoral_victory_message"     : "",
+        "electoral_loss_message"        : "",
+        "no_electoral_majority_message" : "",
+        "description_as_running_mate"   : null,
+        "candidate_score"               : 1,
+        "running_mate"                  : true
+    }
+}, {
+    "model"     : "campaign_trail.candidate",
+    "pk"        : 2024,
+    "fields"    : {
+        "first_name"                    : "Tsukimura",
+        "last_name"                     : "Temari",
+        "election"                      : 20,
+        "party"                         : "Functional Groups",
+        "state"                         : "Treasury",
+        "priority"                      : 1,
+        "description"                   : "",
+        "color_hex"                     : "#326496",
+        "secondary_color_hex"           : null,
+        "is_active"                     : 0,
+        "image_url"                     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Temari.png",
+        "electoral_victory_message"     : "",
+        "electoral_loss_message"        : "",
+        "no_electoral_majority_message" : "",
+        "description_as_running_mate"   : null,
+        "candidate_score"               : 1,
+        "running_mate"                  : true
+    }
 }]
 
 campaignTrail_temp.running_mate_json = [{
@@ -377,6 +553,14 @@ campaignTrail_temp.achievements = {
     "Save the Date": {
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp",
         "description": "Get married"
+    },
+    "Six Dozen Dolphins": {
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp",
+        "description": "Have Moheiji win by default"
+    },
+    "Snip-Snap Snip-Snap": {
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp",
+        "description": "Swap your running mate twice in one run"
     },
     "Sponsored by BetterHelp": {
         "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp",
@@ -534,12 +718,12 @@ var TAKAFUJI_QUOTES = {
         "\"I don't hate fun. I hate unitemized receipts.\" - Shinonome Satsuki, holding a red pen",
         "\"No, I was not eyeing the croquembouche.\" - Shinonome Satsuki, walking very quickly",
         "\"I read Dokkei256 for fun.\" - Shinonome Satsuki, folding the broadsheet neatly",
-        "\"Do we really need an altar for this?\" - Shinonome Satsuki, at the budget hearing",
+        "\"Ew, the dropouts are doing something weird again.\" - Tsukimura Temari, walking past the lockers",
         "\"Anyone who questions the Treasury way is welcome in Records.\" - Tomoshita Ami, pushing up her glasses",
         "\"Do not mention foreign pastries or Hazuki before 9AM. That is your entire briefing.\" - Tomoshita Ami, onboarding a first-year aide",
-        "\"Little sis still thinks you can fix a school with a red pen and a frown.\" - Shinonome Hazuki, swirling a glass",
+        "\"VEIL is really good for sleeping.\" - Hanami Saki, teaching her sister",
         "\"She has the discipline of a Fed Chair and the warmth of an Azuki Bar.\" - Mouri Yakumo, scanning early polls",
-        "\"Every time she walks past AHW, receipts automatically sort themselves.\" - Sumiyoshi Chisato, scaring first-year students",
+        "\"I won't forgive you, Fujita Kotone.\" Hataya Misuzu, peeking behind a wall",
         "\"Can we do Times New Roman?\" - A junior staffer, on her knees"
     ],
     "moheiji": [
@@ -1414,7 +1598,12 @@ input[type="checkbox"], input[type="radio"], input[type="range"] {accent-color: 
     text-align      : left;
 }
 
-#takafuji_floating_tooltip .tk-tooltip-quote {text-align: justify}
+#takafuji_floating_tooltip .tk-tooltip-quote {
+    text-align  : justify;
+    white-space : pre-line;
+}
+
+#takafuji_floating_tooltip.is-list .tk-tooltip-quote {text-align: left}
 
 #takafuji_floating_tooltip.has-img .tk-tooltip-text {
     flex        : 0 0 auto;
@@ -4244,8 +4433,8 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             syncTooltipImageHeight(box);
 
             const rect      = target.getBoundingClientRect();
-            const isMobile  = window.innerWidth <= 768;
-            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 300);
+            const isMobile  = window.innerWidth <= 768 && !box.classList.contains("is-list");
+            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 200);
             const bh        = box.offsetHeight || 80;
             let top         = rect.bottom + 8;
 
@@ -4277,6 +4466,7 @@ $(document).off("click.takafujiBackRM").on("click.takafujiBackRM", "#opponent_se
             box.textContent     = "";
 
             box.classList.toggle("has-img", Boolean(imgUrl));
+            box.classList.toggle("is-list", Boolean(target.classList.contains("tk-ib-prec") || (text && text.indexOf("\n") !== -1)));
 
             const bodyEl        = document.createElement("div");
             bodyEl.className    = "tk-tooltip-body";

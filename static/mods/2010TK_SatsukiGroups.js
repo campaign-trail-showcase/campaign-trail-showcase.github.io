@@ -2364,6 +2364,366 @@ campaignTrail_temp.running_mate_issue_score_json = [
             "issue": 505,
             "issue_score": -0.1
         }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 16,
+        "fields": {
+            "candidate": 2011,
+            "issue": 501,
+            "issue_score": -0.95
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 17,
+        "fields": {
+            "candidate": 2011,
+            "issue": 502,
+            "issue_score": -0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 18,
+        "fields": {
+            "candidate": 2011,
+            "issue": 503,
+            "issue_score": -0.75
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 19,
+        "fields": {
+            "candidate": 2011,
+            "issue": 504,
+            "issue_score": -0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 20,
+        "fields": {
+            "candidate": 2011,
+            "issue": 505,
+            "issue_score": -0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 21,
+        "fields": {
+            "candidate": 2012,
+            "issue": 501,
+            "issue_score": -0.65
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 22,
+        "fields": {
+            "candidate": 2012,
+            "issue": 502,
+            "issue_score": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 23,
+        "fields": {
+            "candidate": 2012,
+            "issue": 503,
+            "issue_score": -0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 24,
+        "fields": {
+            "candidate": 2012,
+            "issue": 504,
+            "issue_score": 0.25
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 25,
+        "fields": {
+            "candidate": 2012,
+            "issue": 505,
+            "issue_score": 0.45
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 26,
+        "fields": {
+            "candidate": 2013,
+            "issue": 501,
+            "issue_score": -0.8
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 27,
+        "fields": {
+            "candidate": 2013,
+            "issue": 502,
+            "issue_score": -0.4
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 28,
+        "fields": {
+            "candidate": 2013,
+            "issue": 503,
+            "issue_score": -0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 29,
+        "fields": {
+            "candidate": 2013,
+            "issue": 504,
+            "issue_score": -0.45
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 30,
+        "fields": {
+            "candidate": 2013,
+            "issue": 505,
+            "issue_score": -0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 31,
+        "fields": {
+            "candidate": 2014,
+            "issue": 501,
+            "issue_score": -0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 32,
+        "fields": {
+            "candidate": 2014,
+            "issue": 502,
+            "issue_score": -0.25
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 33,
+        "fields": {
+            "candidate": 2014,
+            "issue": 503,
+            "issue_score": -0.55
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 34,
+        "fields": {
+            "candidate": 2014,
+            "issue": 504,
+            "issue_score": -0.2
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 35,
+        "fields": {
+            "candidate": 2014,
+            "issue": 505,
+            "issue_score": -0.75
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 36,
+        "fields": {
+            "candidate": 2021,
+            "issue": 501,
+            "issue_score": 0.95
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 37,
+        "fields": {
+            "candidate": 2021,
+            "issue": 502,
+            "issue_score": 0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 38,
+        "fields": {
+            "candidate": 2021,
+            "issue": 503,
+            "issue_score": 0.9
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 39,
+        "fields": {
+            "candidate": 2021,
+            "issue": 504,
+            "issue_score": 0.95
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 40,
+        "fields": {
+            "candidate": 2021,
+            "issue": 505,
+            "issue_score": 0.9
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 41,
+        "fields": {
+            "candidate": 2022,
+            "issue": 501,
+            "issue_score": 0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 42,
+        "fields": {
+            "candidate": 2022,
+            "issue": 502,
+            "issue_score": -0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 43,
+        "fields": {
+            "candidate": 2022,
+            "issue": 503,
+            "issue_score": 0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 44,
+        "fields": {
+            "candidate": 2022,
+            "issue": 504,
+            "issue_score": 0.15
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 45,
+        "fields": {
+            "candidate": 2022,
+            "issue": 505,
+            "issue_score": -0.55
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 46,
+        "fields": {
+            "candidate": 2023,
+            "issue": 501,
+            "issue_score": -0.8
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 47,
+        "fields": {
+            "candidate": 2023,
+            "issue": 502,
+            "issue_score": 0.35
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 48,
+        "fields": {
+            "candidate": 2023,
+            "issue": 503,
+            "issue_score": 0.4
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 49,
+        "fields": {
+            "candidate": 2023,
+            "issue": 504,
+            "issue_score": 0.3
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 50,
+        "fields": {
+            "candidate": 2023,
+            "issue": 505,
+            "issue_score": -0.4
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 51,
+        "fields": {
+            "candidate": 2024,
+            "issue": 501,
+            "issue_score": 0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 52,
+        "fields": {
+            "candidate": 2024,
+            "issue": 502,
+            "issue_score": 0.7
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 53,
+        "fields": {
+            "candidate": 2024,
+            "issue": 503,
+            "issue_score": 0.85
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 54,
+        "fields": {
+            "candidate": 2024,
+            "issue": 504,
+            "issue_score": 0.9
+        }
+    },
+    {
+        "model": "campaign_trail.candidate_issue_score",
+        "pk": 55,
+        "fields": {
+            "candidate": 2024,
+            "issue": 505,
+            "issue_score": 0.75
+        }
     }
 ];
 
@@ -2374,7 +2734,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 101,
-            "state_multiplier": 0.51
+            "state_multiplier": 0.109
         }
     },
     {
@@ -2383,7 +2743,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 101,
-            "state_multiplier": 1.064
+            "state_multiplier": 1.638
         }
     },
     {
@@ -2392,7 +2752,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 101,
-            "state_multiplier": 1.431
+            "state_multiplier": 1.181
         }
     },
     {
@@ -2401,7 +2761,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 101,
-            "state_multiplier": 0.057
+            "state_multiplier": 0.2
         }
     },
     {
@@ -2410,7 +2770,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 101,
-            "state_multiplier": 0.194
+            "state_multiplier": 0.203
         }
     },
     {
@@ -2419,7 +2779,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 102,
-            "state_multiplier": 1.02
+            "state_multiplier": 0.217
         }
     },
     {
@@ -2428,7 +2788,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 102,
-            "state_multiplier": 1.854
+            "state_multiplier": 2.855
         }
     },
     {
@@ -2437,7 +2797,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 102,
-            "state_multiplier": 0.742
+            "state_multiplier": 0.612
         }
     },
     {
@@ -2446,7 +2806,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 102,
-            "state_multiplier": 0.062
+            "state_multiplier": 0.216
         }
     },
     {
@@ -2455,7 +2815,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 102,
-            "state_multiplier": 0.105
+            "state_multiplier": 0.109
         }
     },
     {
@@ -2464,7 +2824,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 103,
-            "state_multiplier": 0.578
+            "state_multiplier": 0.123
         }
     },
     {
@@ -2473,7 +2833,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 103,
-            "state_multiplier": 1.932
+            "state_multiplier": 2.875
         }
     },
     {
@@ -2482,7 +2842,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 103,
-            "state_multiplier": 0.869
+            "state_multiplier": 0.717
         }
     },
     {
@@ -2491,7 +2851,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 103,
-            "state_multiplier": 0.077
+            "state_multiplier": 0.27
         }
     },
     {
@@ -2500,7 +2860,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 103,
-            "state_multiplier": 0.11
+            "state_multiplier": 0.115
         }
     },
     {
@@ -2509,7 +2869,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 104,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -2518,7 +2878,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 104,
-            "state_multiplier": 1.68
+            "state_multiplier": 2.5
         }
     },
     {
@@ -2527,7 +2887,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 104,
-            "state_multiplier": 1.06
+            "state_multiplier": 0.875
         }
     },
     {
@@ -2536,7 +2896,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 104,
-            "state_multiplier": 0.067
+            "state_multiplier": 0.235
         }
     },
     {
@@ -2545,7 +2905,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 104,
-            "state_multiplier": 0.134
+            "state_multiplier": 0.14
         }
     },
     {
@@ -2554,7 +2914,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 105,
-            "state_multiplier": 0.8
+            "state_multiplier": 0.18
         }
     },
     {
@@ -2563,7 +2923,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 105,
-            "state_multiplier": 1.52
+            "state_multiplier": 2.34
         }
     },
     {
@@ -2572,7 +2932,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 105,
-            "state_multiplier": 1.06
+            "state_multiplier": 0.875
         }
     },
     {
@@ -2581,7 +2941,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 105,
-            "state_multiplier": 0.067
+            "state_multiplier": 0.235
         }
     },
     {
@@ -2590,7 +2950,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 105,
-            "state_multiplier": 0.134
+            "state_multiplier": 0.14
         }
     },
     {
@@ -2599,7 +2959,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 106,
-            "state_multiplier": 0.87
+            "state_multiplier": 0.186
         }
     },
     {
@@ -2608,7 +2968,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 106,
-            "state_multiplier": 1.307
+            "state_multiplier": 2.012
         }
     },
     {
@@ -2617,7 +2977,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 106,
-            "state_multiplier": 1.102
+            "state_multiplier": 0.91
         }
     },
     {
@@ -2626,7 +2986,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 106,
-            "state_multiplier": 0.064
+            "state_multiplier": 0.223
         }
     },
     {
@@ -2635,7 +2995,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 106,
-            "state_multiplier": 0.145
+            "state_multiplier": 0.151
         }
     },
     {
@@ -2644,7 +3004,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 107,
-            "state_multiplier": 0.578
+            "state_multiplier": 0.123
         }
     },
     {
@@ -2653,7 +3013,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 107,
-            "state_multiplier": 1.915
+            "state_multiplier": 2.948
         }
     },
     {
@@ -2662,7 +3022,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 107,
-            "state_multiplier": 0.89
+            "state_multiplier": 0.735
         }
     },
     {
@@ -2671,7 +3031,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 107,
-            "state_multiplier": 0.082
+            "state_multiplier": 0.287
         }
     },
     {
@@ -2680,7 +3040,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 107,
-            "state_multiplier": 0.105
+            "state_multiplier": 0.109
         }
     },
     {
@@ -2689,7 +3049,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 108,
-            "state_multiplier": 0.782
+            "state_multiplier": 0.167
         }
     },
     {
@@ -2698,7 +3058,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 108,
-            "state_multiplier": 1.155
+            "state_multiplier": 1.778
         }
     },
     {
@@ -2707,7 +3067,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 108,
-            "state_multiplier": 1.336
+            "state_multiplier": 1.103
         }
     },
     {
@@ -2716,7 +3076,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 108,
-            "state_multiplier": 0.055
+            "state_multiplier": 0.193
         }
     },
     {
@@ -2725,7 +3085,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 108,
-            "state_multiplier": 0.158
+            "state_multiplier": 0.165
         }
     },
     {
@@ -2734,7 +3094,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 109,
-            "state_multiplier": 0.598
+            "state_multiplier": 0.128
         }
     },
     {
@@ -2743,7 +3103,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 109,
-            "state_multiplier": 1.581
+            "state_multiplier": 2.434
         }
     },
     {
@@ -2752,7 +3112,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 109,
-            "state_multiplier": 1.208
+            "state_multiplier": 1.012
         }
     },
     {
@@ -2761,7 +3121,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 109,
-            "state_multiplier": 0.059
+            "state_multiplier": 0.207
         }
     },
     {
@@ -2770,7 +3130,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 109,
-            "state_multiplier": 0.126
+            "state_multiplier": 0.132
         }
     },
     {
@@ -2779,7 +3139,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 110,
-            "state_multiplier": 0.598
+            "state_multiplier": 0.128
         }
     },
     {
@@ -2788,7 +3148,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 110,
-            "state_multiplier": 1.034
+            "state_multiplier": 1.591
         }
     },
     {
@@ -2797,7 +3157,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 110,
-            "state_multiplier": 1.675
+            "state_multiplier": 1.383
         }
     },
     {
@@ -2806,7 +3166,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 110,
-            "state_multiplier": 0.057
+            "state_multiplier": 0.2
         }
     },
     {
@@ -2815,7 +3175,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 110,
-            "state_multiplier": 0.123
+            "state_multiplier": 0.129
         }
     },
     {
@@ -2824,7 +3184,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 111,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -2833,7 +3193,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 111,
-            "state_multiplier": 1.68
+            "state_multiplier": 2.5
         }
     },
     {
@@ -2842,7 +3202,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 111,
-            "state_multiplier": 1.06
+            "state_multiplier": 0.875
         }
     },
     {
@@ -2851,7 +3211,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 111,
-            "state_multiplier": 0.067
+            "state_multiplier": 0.235
         }
     },
     {
@@ -2860,7 +3220,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 111,
-            "state_multiplier": 0.134
+            "state_multiplier": 0.14
         }
     },
     {
@@ -2869,7 +3229,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 112,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -2878,7 +3238,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 112,
-            "state_multiplier": 1.52
+            "state_multiplier": 2.34
         }
     },
     {
@@ -2896,7 +3256,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 112,
-            "state_multiplier": 0.067
+            "state_multiplier": 0.235
         }
     },
     {
@@ -2905,7 +3265,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 112,
-            "state_multiplier": 0.134
+            "state_multiplier": 0.14
         }
     },
     {
@@ -2914,7 +3274,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 113,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -2923,7 +3283,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 113,
-            "state_multiplier": 1.52
+            "state_multiplier": 2.34
         }
     },
     {
@@ -2932,7 +3292,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 113,
-            "state_multiplier": 1.06
+            "state_multiplier": 0.875
         }
     },
     {
@@ -2941,7 +3301,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 113,
-            "state_multiplier": 1.4
+            "state_multiplier": 4.1
         }
     },
     {
@@ -2950,7 +3310,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 113,
-            "state_multiplier": 0.134
+            "state_multiplier": 0.14
         }
     },
     {
@@ -2959,7 +3319,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 114,
-            "state_multiplier": 0.802
+            "state_multiplier": 0.171
         }
     },
     {
@@ -2968,7 +3328,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 114,
-            "state_multiplier": 1.672
+            "state_multiplier": 2.574
         }
     },
     {
@@ -2977,7 +3337,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 114,
-            "state_multiplier": 0.689
+            "state_multiplier": 0.569
         }
     },
     {
@@ -2986,7 +3346,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 114,
-            "state_multiplier": 0.113
+            "state_multiplier": 0.395
         }
     },
     {
@@ -2995,7 +3355,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 114,
-            "state_multiplier": 0.168
+            "state_multiplier": 0.175
         }
     },
     {
@@ -3004,7 +3364,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 115,
-            "state_multiplier": 0.8
+            "state_multiplier": 0.18
         }
     },
     {
@@ -3013,7 +3373,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 115,
-            "state_multiplier": 1.52
+            "state_multiplier": 2.34
         }
     },
     {
@@ -3022,7 +3382,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 115,
-            "state_multiplier": 1.06
+            "state_multiplier": 0.875
         }
     },
     {
@@ -3031,7 +3391,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 115,
-            "state_multiplier": 0.067
+            "state_multiplier": 0.235
         }
     },
     {
@@ -3040,7 +3400,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 115,
-            "state_multiplier": 0.134
+            "state_multiplier": 0.14
         }
     },
     {
@@ -3049,7 +3409,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 116,
-            "state_multiplier": 0.626
+            "state_multiplier": 0.133
         }
     },
     {
@@ -3058,7 +3418,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 116,
-            "state_multiplier": 1.672
+            "state_multiplier": 2.574
         }
     },
     {
@@ -3067,7 +3427,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 116,
-            "state_multiplier": 0.89
+            "state_multiplier": 0.735
         }
     },
     {
@@ -3076,7 +3436,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 116,
-            "state_multiplier": 0.074
+            "state_multiplier": 0.259
         }
     },
     {
@@ -3085,7 +3445,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 116,
-            "state_multiplier": 0.121
+            "state_multiplier": 0.126
         }
     },
     {
@@ -3094,7 +3454,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 117,
-            "state_multiplier": 0.585
+            "state_multiplier": 0.125
         }
     },
     {
@@ -3103,7 +3463,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 117,
-            "state_multiplier": 1.702
+            "state_multiplier": 2.621
         }
     },
     {
@@ -3112,7 +3472,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 117,
-            "state_multiplier": 1.018
+            "state_multiplier": 0.84
         }
     },
     {
@@ -3121,7 +3481,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 117,
-            "state_multiplier": 0.079
+            "state_multiplier": 0.277
         }
     },
     {
@@ -3130,7 +3490,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 117,
-            "state_multiplier": 0.123
+            "state_multiplier": 0.129
         }
     },
     {
@@ -3139,7 +3499,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 118,
-            "state_multiplier": 0.68
+            "state_multiplier": 0.145
         }
     },
     {
@@ -3148,7 +3508,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 118,
-            "state_multiplier": 2.07
+            "state_multiplier": 2.89
         }
     },
     {
@@ -3157,7 +3517,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 118,
-            "state_multiplier": 0.98
+            "state_multiplier": 0.795
         }
     },
     {
@@ -3166,7 +3526,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 118,
-            "state_multiplier": 0.067
+            "state_multiplier": 0.235
         }
     },
     {
@@ -3175,7 +3535,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 118,
-            "state_multiplier": 0.134
+            "state_multiplier": 0.14
         }
     },
     {
@@ -3184,7 +3544,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 119,
-            "state_multiplier": 0.76
+            "state_multiplier": 0.165
         }
     },
     {
@@ -3193,7 +3553,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 119,
-            "state_multiplier": 1.22
+            "state_multiplier": 2.04
         }
     },
     {
@@ -3202,7 +3562,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 119,
-            "state_multiplier": 1.12
+            "state_multiplier": 0.935
         }
     },
     {
@@ -3211,7 +3571,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 119,
-            "state_multiplier": 0.067
+            "state_multiplier": 0.235
         }
     },
     {
@@ -3220,7 +3580,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 119,
-            "state_multiplier": 0.134
+            "state_multiplier": 0.14
         }
     }
 ];
@@ -3357,7 +3717,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1015,
         "fields": {
             "priority": 14,
-            "description": "Hidaka steps up to the mic. \"How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?\"",
+            "description": "Hidaka steps up to the mic, turning first to your running mate, Ami. \"Tomoshita-san, critics say Treasury's old guard treats student clubs and FinAid recipients like line items on a spreadsheet. As Shinonome's running mate, will you be a check on austerity, or just its loudest enforcer?\"",
             "likelihood": 1.0
         }
     },
@@ -3366,7 +3726,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1016,
         "fields": {
             "priority": 15,
-            "description": "Ami sent a FinAid worker to claim the prime campaign spot outside the Metro Station before lunch. He skipped class to get there first, a clear violation of Clause 9-A. When Oboro, on a legitimately free period, showed up to find the spot taken, an argument broke out. How do you handle this mess?",
+            "description": "Hidaka turns next to you. \"How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?\"",
             "likelihood": 1.0
         }
     },
@@ -3375,7 +3735,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1017,
         "fields": {
             "priority": 16,
-            "description": "\"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight to come over for a winner-take-all game of shogi: if she loses, she'll drop the cold act and finally tell you why she's cutting ties with your family. If she wins, you'll drop out of the Presidential race immediately. Do you take the deal?",
+            "description": "Ami sent a FinAid worker to claim the prime campaign spot outside the Metro Station before lunch. He skipped class to get there first, a clear violation of Clause 9-A. When Oboro, on a legitimately free period, showed up to find the spot taken, an argument broke out. How do you handle this mess?",
             "likelihood": 1.0
         }
     },
@@ -3384,7 +3744,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1018,
         "fields": {
             "priority": 17,
-            "description": "The Main Hall is buzzing as the moderator turns to you for your opening cross-examination in the Runoff Debate. Who will you target with your first attack?",
+            "description": "\"Satsuki... Satsuki... Com'ere.\" Drunk and tired of the hostility, Hazuki calls you at midnight to come over for a winner-take-all game of shogi: if she loses, she'll drop the cold act and finally tell you why she's cutting ties with your family. If she wins, you'll drop out of the Presidential race immediately. Do you take the deal?",
             "likelihood": 1.0
         }
     },
@@ -3393,7 +3753,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1019,
         "fields": {
             "priority": 18,
-            "description": "You turn your focus to Moheiji. What do you press him with?",
+            "description": "The Main Hall is buzzing as the moderator turns to you for your opening cross-examination in the Runoff Debate. Who will you target with your first attack?",
             "likelihood": 1.0
         }
     },
@@ -3402,7 +3762,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1020,
         "fields": {
             "priority": 19,
-            "description": "The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room. Moheiji's PR people and Yuuki's clubmates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, how do you deploy your surrogates?",
+            "description": "You turn your focus to Moheiji. What do you press him with?",
             "likelihood": 1.0
         }
     },
@@ -3411,7 +3771,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1021,
         "fields": {
             "priority": 20,
-            "description": "You're just getting back from a long day of policy briefs when news breaks that the CRC's clubroom was hit in a late-night attack. A live firework explosive was detonated in the clubroom at around 9:45PM. Luckily no one was hurt since the team was still busy campaigning around campus, but rumors say that there's a half-burned warning note found near the debris that Security refuses to reveal the details of. How does your campaign react?",
+            "description": "The Debate wraps up, and Asougi sets up cameras in the Annex Hall for the spin room. Moheiji's PR people and Yuuki's clubmates are already working the reporters to shape tomorrow's headlines. As the Head Treasurer and front-runner, how do you deploy your surrogates?",
             "likelihood": 1.0
         }
     },
@@ -3420,7 +3780,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1022,
         "fields": {
             "priority": 21,
-            "description": "Asougi catches wind of the vendor fight and runs a new piece implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With students worried about losing their go-to store, everyone is waiting on the Head Treasurer's take on the school's supply contracts.",
+            "description": "You're just getting back from a long day of policy briefs when news breaks that the CRC's clubroom was hit in a late-night attack. A live firework explosive was detonated in the clubroom at around 9:45PM. Luckily no one was hurt since the team was still busy campaigning around campus, but rumors say that there's a half-burned warning note found near the debris that Security refuses to reveal the details of. How does your campaign react?",
             "likelihood": 1.0
         }
     },
@@ -3429,7 +3789,7 @@ campaignTrail_temp.questions_json = [
         "pk": 1023,
         "fields": {
             "priority": 22,
-            "description": "The Main Hall is packed for the Final Presidential Address. Minutes before his opening slot, Yuuki gets a horrifying call: Chisato has been kidnapped. He bolts from the waiting room to save her. With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his absence?",
+            "description": "Asougi catches wind of the vendor fight and runs a new piece implicating Chisato's father, alleging he's using his daughter to push Takos out of business. With students worried about losing their go-to store, everyone is waiting on the Head Treasurer's take on the school's supply contracts.",
             "likelihood": 1.0
         }
     },
@@ -3438,6 +3798,15 @@ campaignTrail_temp.questions_json = [
         "pk": 1024,
         "fields": {
             "priority": 23,
+            "description": "The Main Hall is packed for the Final Presidential Address. Minutes before his opening slot, Yuuki gets a horrifying call: Chisato has been kidnapped. He bolts from the waiting room to save her. With Yuuki MIA, Moheiji ready to speak second, and you holding the third slot, how do you handle his absence?",
+            "likelihood": 1.0
+        }
+    },
+    {
+        "model": "campaign_trail.question",
+        "pk": 1025,
+        "fields": {
+            "priority": 24,
             "description": "The moderator hands you the mic, and the hall falls silent. This is your final chance to peel off undecided voters and put the election to bed. How do you approach your Final Presidential Address?",
             "likelihood": 1.0
         }
@@ -3455,6 +3824,14 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Poise",
+                    "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
                     "change": "+1"
                 }
             ]
@@ -3496,6 +3873,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Mouri",
+                    "change": "-2"
                 }
             ]
         }
@@ -3507,7 +3888,12 @@ campaignTrail_temp.answers_json = [
             "question": 1002,
             "description": "Destabilizing the Student Council weeks from an election helps no one",
             "_takafujiChoiceIndex": 2,
-            "_takafujiVarChanges": []
+            "_takafujiVarChanges": [
+                {
+                    "var": "Mouri",
+                    "change": "+1"
+                }
+            ]
         }
     },
     {
@@ -3527,7 +3913,12 @@ campaignTrail_temp.answers_json = [
             "question": 1003,
             "description": "I believe Tatsumi Moheiji's platform of unfunded promises is not what our campus needs",
             "_takafujiChoiceIndex": 1,
-            "_takafujiVarChanges": []
+            "_takafujiVarChanges": [
+                {
+                    "var": "Moheiji",
+                    "change": "-2"
+                }
+            ]
         }
     },
     {
@@ -3537,7 +3928,16 @@ campaignTrail_temp.answers_json = [
             "question": 1003,
             "description": "I don't think this is the time to elect an Independent",
             "_takafujiChoiceIndex": 2,
-            "_takafujiVarChanges": []
+            "_takafujiVarChanges": [
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-1"
+                }
+            ]
         }
     },
     {
@@ -3555,6 +3955,14 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-1"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "+1"
                 }
             ]
         }
@@ -3569,7 +3977,7 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
-                    "change": "-1"
+                    "change": "+1"
                 },
                 {
                     "var": "Poise",
@@ -3598,7 +4006,7 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
-                    "change": "+3"
+                    "change": "-3"
                 },
                 {
                     "var": "Staff",
@@ -3617,11 +4025,19 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Clubs",
-                    "change": "+4"
+                    "change": "-4"
                 },
                 {
                     "var": "Staff",
                     "change": "+3"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+2"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+2"
                 }
             ]
         }
@@ -3637,6 +4053,14 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Staff",
                     "change": "+2"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+1"
                 }
             ]
         }
@@ -3651,10 +4075,18 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
-                    "change": "+5"
+                    "change": "-5"
                 },
                 {
                     "var": "Staff",
+                    "change": "-1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
                     "change": "-1"
                 }
             ]
@@ -3674,11 +4106,19 @@ campaignTrail_temp.answers_json = [
                 },
                 {
                     "var": "Clubs",
-                    "change": "+1"
+                    "change": "-1"
                 },
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-1"
                 }
             ]
         }
@@ -3694,6 +4134,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Staff",
                     "change": "+3"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+1"
                 }
             ]
         }
@@ -3719,6 +4163,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
                 }
             ]
         }
@@ -3733,7 +4181,11 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Clubs",
-                    "change": "+3"
+                    "change": "-3"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
                 }
             ]
         }
@@ -3779,6 +4231,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
                 }
             ]
         }
@@ -3793,7 +4249,7 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Clubs",
-                    "change": "+1"
+                    "change": "-1"
                 },
                 {
                     "var": "Poise",
@@ -3813,6 +4269,14 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Staff",
                     "change": "+2"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+1"
                 }
             ]
         }
@@ -3828,6 +4292,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Staff",
                     "change": "+5"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+1"
                 }
             ]
         }
@@ -3847,6 +4315,14 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-1"
                 }
             ]
         }
@@ -3862,6 +4338,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Staff",
                     "change": "-5"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-2"
                 }
             ]
         }
@@ -3956,7 +4436,7 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Yuuki",
-                    "change": "+5"
+                    "change": "+2"
                 },
                 {
                     "var": "Hazuki",
@@ -3995,6 +4475,14 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+1"
                 }
             ]
         }
@@ -4009,7 +4497,15 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Clubs",
-                    "change": "+1"
+                    "change": "-1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "-1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-1"
                 }
             ]
         }
@@ -4039,7 +4535,11 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Clubs",
-                    "change": "+3"
+                    "change": "-3"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
                 }
             ]
         }
@@ -4054,7 +4554,7 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Clubs",
-                    "change": "+2"
+                    "change": "-2"
                 }
             ]
         }
@@ -4069,6 +4569,10 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Clubs",
+                    "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
                     "change": "-1"
                 }
             ]
@@ -4100,6 +4604,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+2"
+                },
+                {
+                    "var": "Mouri",
+                    "change": "+1"
                 }
             ]
         }
@@ -4130,6 +4638,10 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Poise",
                     "change": "+1"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-2"
                 }
             ]
         }
@@ -4139,12 +4651,24 @@ campaignTrail_temp.answers_json = [
         "pk": 10045,
         "fields": {
             "question": 1015,
-            "description": "I believe structured loans will instill accountability and keep the program solvent",
+            "description": "A balanced ledger is the only check that keeps Takafuji solvent. We won't apologize for fiscal discipline",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
-                    "var": "FinAid",
-                    "change": "+4"
+                    "var": "Clubs",
+                    "change": "-1"
+                },
+                {
+                    "var": "Staff",
+                    "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+2"
                 }
             ]
         }
@@ -4154,13 +4678,9 @@ campaignTrail_temp.answers_json = [
         "pk": 10046,
         "fields": {
             "question": 1015,
-            "description": "I believe my model will allow twice as many recipients as the current budget allows, improving access for everyone",
+            "description": "Every yen is published and every appeal is documented. Our audit records speak for themselves",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
-                {
-                    "var": "FinAid",
-                    "change": "+1"
-                },
                 {
                     "var": "Poise",
                     "change": "+2"
@@ -4173,16 +4693,28 @@ campaignTrail_temp.answers_json = [
         "pk": 10047,
         "fields": {
             "question": 1015,
-            "description": "I'm open to high-achievement waivers and income-contingent repayment caps",
+            "description": "We hear the concerns from clubs and FinAid students, and our administration will keep an open door for every appeal",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
-                    "var": "FinAid",
-                    "change": "-2"
+                    "var": "Clubs",
+                    "change": "+2"
                 },
                 {
-                    "var": "Staff",
+                    "var": "FinAid",
+                    "change": "+1"
+                },
+                {
+                    "var": "Yuuki",
+                    "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
                     "change": "-1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-2"
                 }
             ]
         }
@@ -4192,15 +4724,15 @@ campaignTrail_temp.answers_json = [
         "pk": 10048,
         "fields": {
             "question": 1016,
-            "description": "Enforce strict compliance and self-report to the Election Committee",
+            "description": "I believe structured loans will instill accountability and keep the program solvent",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
-                    "change": "+3"
+                    "change": "-4"
                 },
                 {
-                    "var": "Poise",
+                    "var": "Conservatives",
                     "change": "+1"
                 }
             ]
@@ -4211,16 +4743,16 @@ campaignTrail_temp.answers_json = [
         "pk": 10049,
         "fields": {
             "question": 1016,
-            "description": "Step in to mediate and offer to share the space",
+            "description": "I believe my model will allow twice as many recipients as the current budget allows, improving access for everyone",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
-                    "change": "-3"
+                    "change": "-1"
                 },
                 {
-                    "var": "Yuuki",
-                    "change": "+1"
+                    "var": "Poise",
+                    "change": "+2"
                 }
             ]
         }
@@ -4230,16 +4762,24 @@ campaignTrail_temp.answers_json = [
         "pk": 10050,
         "fields": {
             "question": 1016,
-            "description": "Order the team to stand down and relocate",
+            "description": "I'm open to high-achievement waivers and income-contingent repayment caps",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
-                    "change": "-1"
+                    "change": "+2"
                 },
                 {
                     "var": "Staff",
-                    "change": "+1"
+                    "change": "-1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "-2"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-2"
                 }
             ]
         }
@@ -4249,6 +4789,79 @@ campaignTrail_temp.answers_json = [
         "pk": 10051,
         "fields": {
             "question": 1017,
+            "description": "Enforce strict compliance and self-report to the Election Committee",
+            "_takafujiChoiceIndex": 1,
+            "_takafujiVarChanges": [
+                {
+                    "var": "FinAid",
+                    "change": "-3"
+                },
+                {
+                    "var": "Poise",
+                    "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10052,
+        "fields": {
+            "question": 1017,
+            "description": "Step in to mediate and offer to share the space",
+            "_takafujiChoiceIndex": 2,
+            "_takafujiVarChanges": [
+                {
+                    "var": "FinAid",
+                    "change": "+3"
+                },
+                {
+                    "var": "Yuuki",
+                    "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "-1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-1"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10053,
+        "fields": {
+            "question": 1017,
+            "description": "Order the team to stand down and relocate",
+            "_takafujiChoiceIndex": 3,
+            "_takafujiVarChanges": [
+                {
+                    "var": "FinAid",
+                    "change": "+1"
+                },
+                {
+                    "var": "Staff",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+1"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10054,
+        "fields": {
+            "question": 1018,
             "description": "Yes, resolving my family's broken past is worth the risk",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -4265,9 +4878,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10052,
+        "pk": 10055,
         "fields": {
-            "question": 1017,
+            "question": 1018,
             "description": "No, I'm not gambling the Treasury's future on a personal vendetta",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -4280,9 +4893,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10053,
+        "pk": 10056,
         "fields": {
-            "question": 1017,
+            "question": 1018,
             "description": "Hear her out, but insist she get professional help for her drinking either way",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -4299,55 +4912,19 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10054,
+        "pk": 10057,
         "fields": {
-            "question": 1018,
+            "question": 1019,
             "description": "Moheiji",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
                     "var": "Staff",
                     "change": "+1"
-                }
-            ]
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 10055,
-        "fields": {
-            "question": 1018,
-            "description": "Yuuki",
-            "_takafujiChoiceIndex": 2,
-            "_takafujiVarChanges": [
+                },
                 {
-                    "var": "Staff",
-                    "change": "-1"
-                }
-            ]
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 10056,
-        "fields": {
-            "question": 1018,
-            "description": "Both",
-            "_takafujiChoiceIndex": 3,
-            "_takafujiVarChanges": []
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 10057,
-        "fields": {
-            "question": 1019,
-            "description": "How exactly do you intend to fund all your promises?",
-            "_takafujiChoiceIndex": 1,
-            "_takafujiVarChanges": [
-                {
-                    "var": "Poise",
-                    "change": "+2"
+                    "var": "Ami",
+                    "change": "+1"
                 }
             ]
         }
@@ -4357,11 +4934,15 @@ campaignTrail_temp.answers_json = [
         "pk": 10058,
         "fields": {
             "question": 1019,
-            "description": "Isn't your plan to expand club budgets subsidized by leaning on unpaid student labor?",
+            "description": "Yuuki",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
-                    "var": "FinAid",
+                    "var": "Staff",
+                    "change": "-1"
+                },
+                {
+                    "var": "Ami",
                     "change": "-1"
                 }
             ]
@@ -4372,14 +4953,9 @@ campaignTrail_temp.answers_json = [
         "pk": 10059,
         "fields": {
             "question": 1019,
-            "description": "Do you care to explain why General Affairs treats election bylaws like suggestions?",
+            "description": "Both",
             "_takafujiChoiceIndex": 3,
-            "_takafujiVarChanges": [
-                {
-                    "var": "Poise",
-                    "change": "-2"
-                }
-            ]
+            "_takafujiVarChanges": []
         }
     },
     {
@@ -4387,12 +4963,16 @@ campaignTrail_temp.answers_json = [
         "pk": 10060,
         "fields": {
             "question": 1020,
-            "description": "Press our fiscal figures and highlight the holes in Moheiji's math",
+            "description": "How exactly do you intend to fund all your promises?",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
-                    "var": "Staff",
+                    "var": "Poise",
                     "change": "+2"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-1"
                 }
             ]
         }
@@ -4402,11 +4982,15 @@ campaignTrail_temp.answers_json = [
         "pk": 10061,
         "fields": {
             "question": 1020,
-            "description": "Walk broadsheet reporters through potential merit-based waiver safeguards",
+            "description": "Isn't your plan to expand club budgets subsidized by leaning on unpaid student labor?",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
+                    "change": "+1"
+                },
+                {
+                    "var": "Moheiji",
                     "change": "-1"
                 }
             ]
@@ -4417,6 +5001,67 @@ campaignTrail_temp.answers_json = [
         "pk": 10062,
         "fields": {
             "question": 1020,
+            "description": "Do you care to explain why General Affairs treats election bylaws like suggestions?",
+            "_takafujiChoiceIndex": 3,
+            "_takafujiVarChanges": [
+                {
+                    "var": "Poise",
+                    "change": "-2"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-2"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10063,
+        "fields": {
+            "question": 1021,
+            "description": "Press our fiscal figures and highlight the holes in Moheiji's math",
+            "_takafujiChoiceIndex": 1,
+            "_takafujiVarChanges": [
+                {
+                    "var": "Staff",
+                    "change": "+2"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+1"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+1"
+                },
+                {
+                    "var": "Moheiji",
+                    "change": "-1"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10064,
+        "fields": {
+            "question": 1021,
+            "description": "Walk broadsheet reporters through potential merit-based waiver safeguards",
+            "_takafujiChoiceIndex": 2,
+            "_takafujiVarChanges": [
+                {
+                    "var": "FinAid",
+                    "change": "+1"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10065,
+        "fields": {
+            "question": 1021,
             "description": "Skip the spin room",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -4427,15 +5072,19 @@ campaignTrail_temp.answers_json = [
                 {
                     "var": "Staff",
                     "change": "-2"
+                },
+                {
+                    "var": "Ami",
+                    "change": "-1"
                 }
             ]
         }
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10063,
+        "pk": 10066,
         "fields": {
-            "question": 1020,
+            "question": 1021,
             "description": "Face the press pool myself",
             "_takafujiChoiceIndex": 4,
             "_takafujiVarChanges": [
@@ -4448,9 +5097,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10064,
+        "pk": 10067,
         "fields": {
-            "question": 1021,
+            "question": 1022,
             "description": "Condemn the attack and ask Security to step up their protection",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -4463,15 +5112,15 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10065,
+        "pk": 10068,
         "fields": {
-            "question": 1021,
+            "question": 1022,
             "description": "Quietly offer the club a spare room",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
                     "var": "Yuuki",
-                    "change": "+3"
+                    "change": "+2"
                 },
                 {
                     "var": "Poise",
@@ -4482,18 +5131,26 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10066,
+        "pk": 10069,
         "fields": {
-            "question": 1021,
+            "question": 1022,
             "description": "Pause the campaign and visit the CRC clubroom",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
                     "var": "Yuuki",
-                    "change": "+5"
+                    "change": "+3"
                 },
                 {
                     "var": "Staff",
+                    "change": "-2"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "-1"
+                },
+                {
+                    "var": "Ami",
                     "change": "-2"
                 }
             ]
@@ -4501,14 +5158,33 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10067,
+        "pk": 10070,
         "fields": {
-            "question": 1022,
+            "question": 1023,
             "description": "Propose a transparent open-bidding model for all future campus supply contracts",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
                     "var": "Yuuki",
+                    "change": "+1"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "-1"
+                }
+            ]
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 10071,
+        "fields": {
+            "question": 1023,
+            "description": "Maintain the status quo and defend existing supplier contracts",
+            "_takafujiChoiceIndex": 2,
+            "_takafujiVarChanges": [
+                {
+                    "var": "Conservatives",
                     "change": "+1"
                 }
             ]
@@ -4516,19 +5192,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10068,
+        "pk": 10072,
         "fields": {
-            "question": 1022,
-            "description": "Maintain the status quo and defend existing supplier contracts",
-            "_takafujiChoiceIndex": 2,
-            "_takafujiVarChanges": []
-        }
-    },
-    {
-        "model": "campaign_trail.answer",
-        "pk": 10069,
-        "fields": {
-            "question": 1022,
+            "question": 1023,
             "description": "Open an immediate audit of Takos' past ledgers",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": []
@@ -4536,9 +5202,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10070,
+        "pk": 10073,
         "fields": {
-            "question": 1023,
+            "question": 1024,
             "description": "Ask the Election Committee to swap turns with Yuuki",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
@@ -4555,9 +5221,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10071,
+        "pk": 10074,
         "fields": {
-            "question": 1023,
+            "question": 1024,
             "description": "Invoke Clause 14-A to request a brief procedural recess",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
@@ -4570,9 +5236,9 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10072,
+        "pk": 10075,
         "fields": {
-            "question": 1023,
+            "question": 1024,
             "description": "Follow the lot order to the letter",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": []
@@ -4580,15 +5246,15 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10073,
+        "pk": 10076,
         "fields": {
-            "question": 1024,
+            "question": 1025,
             "description": "Deliver a balanced pitch",
             "_takafujiChoiceIndex": 1,
             "_takafujiVarChanges": [
                 {
                     "var": "FinAid",
-                    "change": "-1"
+                    "change": "+1"
                 },
                 {
                     "var": "Poise",
@@ -4599,24 +5265,32 @@ campaignTrail_temp.answers_json = [
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10074,
+        "pk": 10077,
         "fields": {
-            "question": 1024,
+            "question": 1025,
             "description": "Double down on austerity",
             "_takafujiChoiceIndex": 2,
             "_takafujiVarChanges": [
                 {
                     "var": "Clubs",
-                    "change": "+3"
+                    "change": "-3"
+                },
+                {
+                    "var": "Conservatives",
+                    "change": "+2"
+                },
+                {
+                    "var": "Ami",
+                    "change": "+1"
                 }
             ]
         }
     },
     {
         "model": "campaign_trail.answer",
-        "pk": 10075,
+        "pk": 10078,
         "fields": {
-            "question": 1024,
+            "question": 1025,
             "description": "Pivot to a personal address",
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
@@ -5036,7 +5710,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10045,
             "candidate": 1002,
-            "answer_feedback": "A low hiss runs through the FinAid section. \"Just try not to look at them for a while,\" Ami says in her debrief."
+            "answer_feedback": "Ami pushes her slipping glasses back up without blinking. The Treasury rows erupt in crisp applause while the AHW balcony groans."
         }
     },
     {
@@ -5045,7 +5719,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10046,
             "candidate": 1002,
-            "answer_feedback": "Hidaka flips two pages back in their notepad, then awkwardly moves on to the next question."
+            "answer_feedback": "Ami ticks points off her clipboard without missing a beat. Hidaka jots down two lines and looks mildly disappointed that she didn't take the bait."
         }
     },
     {
@@ -5054,7 +5728,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10047,
             "candidate": 1002,
-            "answer_feedback": "The middle rows let out a collective breath. Somehow, you can hear Ami's pen snap in half."
+            "answer_feedback": "The middle rows nod appreciatively, though Ami's jaw tightens the second the words leave her mouth. Backstage, she doesn't look at you for five minutes."
         }
     },
     {
@@ -5063,7 +5737,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10048,
             "candidate": 1002,
-            "answer_feedback": "You file the self-report in 5 minutes. Unfortunately, your field captain docks his pay anyway."
+            "answer_feedback": "A low hiss runs through the FinAid section. \"Just try not to look at them for a while,\" Ami says in her debrief."
         }
     },
     {
@@ -5072,7 +5746,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10049,
             "candidate": 1002,
-            "answer_feedback": "You split the plaza down the middle and keep the kid's name off the sheets. Back at HQ, Ami fixes her slipping glasses back up and mutters about you \"getting doughy.\""
+            "answer_feedback": "Hidaka flips two pages back in their notepad, then awkwardly moves on to the next question."
         }
     },
     {
@@ -5081,7 +5755,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10050,
             "candidate": 1002,
-            "answer_feedback": "You hustle your team somewhere else. They forgot to bring the speaker with them."
+            "answer_feedback": "The middle rows let out a collective breath. Somehow, you can hear Ami's pen snap in half."
         }
     },
     {
@@ -5090,7 +5764,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10051,
             "candidate": 1002,
-            "answer_feedback": "\"Checkmaaaate!\" she yells aimlessly as she blunders her Lance. \"Are you sure about this?!\" \"Of course not! Dummmmmyyyyy!\" \"Here,\" you hand her a warm towel. She presses her face against the towel for too long, then starts talking about your mother, her birth, and the Shinonome name through held-back tears."
+            "answer_feedback": "You file the self-report in 5 minutes. Unfortunately, your field captain docks his pay anyway."
         }
     },
     {
@@ -5099,7 +5773,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10052,
             "candidate": 1002,
-            "answer_feedback": "\"Do you really expect me to—\" The line goes dead before you can finish the sentence."
+            "answer_feedback": "You split the plaza down the middle and keep the kid's name off the sheets. Back at HQ, Ami fixes her slipping glasses back up and mutters about you \"getting doughy.\""
         }
     },
     {
@@ -5108,7 +5782,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10053,
             "candidate": 1002,
-            "answer_feedback": "\"...\" \"Hello?\" \"Hello?\" \"...\" \"...Fine,\" she says, voice hoarse. \"Saturday... No beer.\""
+            "answer_feedback": "You hustle your team somewhere else. They forgot to bring the speaker with them."
         }
     },
     {
@@ -5117,7 +5791,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10054,
             "candidate": 1002,
-            "answer_feedback": "\"Good. Let's rip that mask off.\""
+            "answer_feedback": "\"Checkmaaaate!\" she yells aimlessly as she blunders her Lance. \"Are you sure about this?!\" \"Of course not! Dummmmmyyyyy!\" \"Here,\" you hand her a warm towel. She presses her face against the towel for too long, then starts talking about your mother, her birth, and the Shinonome name through held-back tears."
         }
     },
     {
@@ -5126,7 +5800,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10055,
             "candidate": 1002,
-            "answer_feedback": "\"I'd rather not give him relevance, but it's your call.\""
+            "answer_feedback": "\"Do you really expect me to—\" The line goes dead before you can finish the sentence."
         }
     },
     {
@@ -5135,7 +5809,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10056,
             "candidate": 1002,
-            "answer_feedback": "\"Just make sure to keep it tight.\""
+            "answer_feedback": "\"...\" \"Hello?\" \"Hello?\" \"...\" \"...Fine,\" she says, voice hoarse. \"Saturday... No beer.\""
         }
     },
     {
@@ -5144,7 +5818,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10057,
             "candidate": 1002,
-            "answer_feedback": "\"I'd love to get down to the numbers, sweetheart, but-\" Either his mask actually ate him whole, or he just ran out of tokens."
+            "answer_feedback": "\"Good. Let's rip that mask off.\""
         }
     },
     {
@@ -5153,7 +5827,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10058,
             "candidate": 1002,
-            "answer_feedback": "Moheiji grins behind his mask and calls it \"community spirit.\" You can tell even he thinks he whiffed."
+            "answer_feedback": "\"I'd rather not give him relevance, but it's your call.\""
         }
     },
     {
@@ -5162,7 +5836,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10059,
             "candidate": 1002,
-            "answer_feedback": "Moheiji claps back, asking how your Metro Station shift worked out yesterday. The whole auditorium laughs at you."
+            "answer_feedback": "\"Just make sure to keep it tight.\""
         }
     },
     {
@@ -5171,7 +5845,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10060,
             "candidate": 1002,
-            "answer_feedback": "Your senior staff rush the scrum with a bunch of manila folders and spend twenty minutes dismantling General Affairs' talking points. \"Why do we call those Manila again?\" a junior staffer asks."
+            "answer_feedback": "\"I'd love to get down to the numbers, sweetheart, but-\" Either his mask actually ate him whole, or he just ran out of tokens."
         }
     },
     {
@@ -5180,7 +5854,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10061,
             "candidate": 1002,
-            "answer_feedback": "Ami skips the Asougi scrum and hands Asahara a 14-page annex over coffee. Dokkei256 runs a three-column breakdown the next morning that nobody under a 4.1 GPA will finish reading."
+            "answer_feedback": "Moheiji grins behind his mask and calls it \"community spirit.\" You can tell even he thinks he whiffed."
         }
     },
     {
@@ -5189,7 +5863,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10062,
             "candidate": 1002,
-            "answer_feedback": "You usher your staff out the side exit. The morning papers all rake you over the coals for it."
+            "answer_feedback": "Moheiji claps back, asking how your Metro Station shift worked out yesterday. The whole auditorium laughs at you."
         }
     },
     {
@@ -5198,7 +5872,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1002,
-            "answer_feedback": "\"Wait, isn't that Satsuki?! Mein Gott!\" Kirsche yells from a distance. You ignore her and beeline for Hidaka. You take six questions from them and answer them flawlessly."
+            "answer_feedback": "Your senior staff rush the scrum with a bunch of manila folders and spend twenty minutes dismantling General Affairs' talking points. \"Why do we call those Manila again?\" a junior staffer asks."
         }
     },
     {
@@ -5207,7 +5881,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10064,
             "candidate": 1002,
-            "answer_feedback": "Even Asougi has to admit you didn't try to score cheap points off a bombing."
+            "answer_feedback": "Ami skips the Asougi scrum and hands Asahara a 14-page annex over coffee. Dokkei256 runs a three-column breakdown the next morning that nobody under a 4.1 GPA will finish reading."
         }
     },
     {
@@ -5216,7 +5890,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10065,
             "candidate": 1002,
-            "answer_feedback": "No press release; you just slide a spare room key across the desk. Mifuyu bows twice and slips it into her pocket before anyone from Asougi sees."
+            "answer_feedback": "You usher your staff out the side exit. The morning papers all rake you over the coals for it."
         }
     },
     {
@@ -5225,7 +5899,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10066,
             "candidate": 1002,
-            "answer_feedback": "You cancel an afternoon briefing to check on them. You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs."
+            "answer_feedback": "\"Wait, isn't that Satsuki?! Mein Gott!\" Kirsche yells from a distance. You ignore her and beeline for Hidaka. You take six questions from them and answer them flawlessly."
         }
     },
     {
@@ -5234,7 +5908,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10067,
             "candidate": 1002,
-            "answer_feedback": "Asougi: \"Playing with political fire: Satsuki, Yuuki, and Takos\""
+            "answer_feedback": "Even Asougi has to admit you didn't try to score cheap points off a bombing."
         }
     },
     {
@@ -5243,7 +5917,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10068,
             "candidate": 1002,
-            "answer_feedback": "Takos fans can eat their lunch in peace for now, though Asougi's column accuses you of protecting cozy contracts."
+            "answer_feedback": "No press release; you just slide a spare room key across the desk. Mifuyu bows twice and slips it into her pocket before anyone from Asougi sees."
         }
     },
     {
@@ -5252,7 +5926,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10069,
             "candidate": 1002,
-            "answer_feedback": "Auditing Takos the day before polls open goes over like a fire drill during Suneung."
+            "answer_feedback": "You cancel an afternoon briefing to check on them. You bring them a small box of chocolates as a polite gesture, only for Yuuki to awkwardly hide it behind his back before Chisato sees it. Your staff grumble about lost hours, though Asougi prints you favorably in the evening runs."
         }
     },
     {
@@ -5261,7 +5935,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10070,
             "candidate": 1002,
-            "answer_feedback": "Moheiji shrugs, confident his speech carries the hall either way, and agrees."
+            "answer_feedback": "Asougi: \"Playing with political fire: Satsuki, Yuuki, and Takos\""
         }
     },
     {
@@ -5270,7 +5944,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10071,
             "candidate": 1002,
-            "answer_feedback": "Yuuki still doesn't make it back before the moderator calls Clause 14-B. You just hope that they both make it out safely."
+            "answer_feedback": "Takos fans can eat their lunch in peace for now, though Asougi's column accuses you of protecting cozy contracts."
         }
     },
     {
@@ -5279,7 +5953,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10072,
             "candidate": 1002,
-            "answer_feedback": "You don't raise a finger as Clause 14-B closes in on him. As you step up, the whispers in the front rows sound pointed."
+            "answer_feedback": "Auditing Takos the day before polls open goes over like a fire drill during Suneung."
         }
     },
     {
@@ -5288,7 +5962,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10073,
             "candidate": 1002,
-            "answer_feedback": "Budget targets next to waiver caps, like satay and peanut sauce. Halfway through, the middle rows start clapping before your own Treasury section can."
+            "answer_feedback": "Moheiji shrugs, confident his speech carries the hall either way, and agrees."
         }
     },
     {
@@ -5297,7 +5971,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10074,
             "candidate": 1002,
-            "answer_feedback": "You bring back the 33-slide PowerPoint. Faculty advisors nod approvingly as half the freshmen scroll through Twitter."
+            "answer_feedback": "Yuuki still doesn't make it back before the moderator calls Clause 14-B. You just hope that they both make it out safely."
         }
     },
     {
@@ -5305,6 +5979,33 @@ campaignTrail_temp.answer_feedback_json = [
         "pk": 20075,
         "fields": {
             "answer": 10075,
+            "candidate": 1002,
+            "answer_feedback": "You don't raise a finger as Clause 14-B closes in on him. As you step up, the whispers in the front rows sound pointed."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 20076,
+        "fields": {
+            "answer": 10076,
+            "candidate": 1002,
+            "answer_feedback": "Budget targets next to waiver caps, like satay and peanut sauce. Halfway through, the middle rows start clapping before your own Treasury section can."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 20077,
+        "fields": {
+            "answer": 10077,
+            "candidate": 1002,
+            "answer_feedback": "You bring back the 33-slide PowerPoint. Faculty advisors nod approvingly as half the freshmen scroll through Twitter."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 20078,
+        "fields": {
+            "answer": 10078,
             "candidate": 1002,
             "answer_feedback": "You close your binder and talk about the campus your family grew up in. Even the balcony stays quiet until you step back from the mic."
         }
@@ -5319,7 +6020,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10001,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5329,7 +6030,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10003,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5339,7 +6040,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10004,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5349,7 +6050,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10006,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5359,7 +6060,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10007,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5369,7 +6070,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10007,
             "candidate": 1002,
             "affected_candidate": 1003,
-            "global_multiplier": -0.0276
+            "global_multiplier": -0.0343
         }
     },
     {
@@ -5379,7 +6080,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10008,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5389,7 +6090,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10008,
             "candidate": 1002,
             "affected_candidate": 1001,
-            "global_multiplier": -0.0278
+            "global_multiplier": -0.0389
         }
     },
     {
@@ -5399,7 +6100,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10009,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5409,7 +6110,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10012,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5419,7 +6120,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10013,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5429,7 +6130,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10014,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5439,7 +6140,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10015,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": -0.0577
         }
     },
     {
@@ -5449,7 +6150,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10016,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5459,7 +6160,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10017,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5469,7 +6170,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10018,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5479,7 +6180,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10020,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5489,7 +6190,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10021,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5499,7 +6200,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10022,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5509,7 +6210,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10023,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5519,7 +6220,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10024,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5529,7 +6230,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10025,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": -0.0577
         }
     },
     {
@@ -5539,7 +6240,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10026,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5549,7 +6250,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10028,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": -0.0577
         }
     },
     {
@@ -5559,7 +6260,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10030,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5569,7 +6270,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10032,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5579,7 +6280,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10035,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5589,7 +6290,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10037,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": -0.0577
         }
     },
     {
@@ -5599,7 +6300,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10038,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5609,7 +6310,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10039,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5619,7 +6320,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10041,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5629,7 +6330,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10042,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5639,7 +6340,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10043,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5649,7 +6350,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10044,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0043
         }
     },
     {
@@ -5659,7 +6360,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10044,
             "candidate": 1002,
             "affected_candidate": 1003,
-            "global_multiplier": -0.0138
+            "global_multiplier": -0.0171
         }
     },
     {
@@ -5669,7 +6370,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10045,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5679,7 +6380,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10046,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5689,37 +6390,37 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10047,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0085
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30039,
         "fields": {
-            "answer": 10049,
+            "answer": 10048,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": -0.0577
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30040,
         "fields": {
-            "answer": 10050,
+            "answer": 10049,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": 0.0085
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30041,
         "fields": {
-            "answer": 10051,
+            "answer": 10050,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5729,97 +6430,97 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10052,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "global_multiplier": 0.0085
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30043,
         "fields": {
-            "answer": 10057,
+            "answer": 10053,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": -0.0192
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30044,
         "fields": {
-            "answer": 10057,
+            "answer": 10054,
             "candidate": 1002,
-            "affected_candidate": 1003,
-            "global_multiplier": -0.0414
+            "affected_candidate": 1002,
+            "global_multiplier": -0.0192
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30045,
         "fields": {
-            "answer": 10058,
+            "answer": 10055,
             "candidate": 1002,
-            "affected_candidate": 1003,
-            "global_multiplier": -0.0138
+            "affected_candidate": 1002,
+            "global_multiplier": 0.0043
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30046,
         "fields": {
-            "answer": 10059,
+            "answer": 10060,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": 0.0085
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30047,
         "fields": {
-            "answer": 10059,
+            "answer": 10060,
             "candidate": 1002,
             "affected_candidate": 1003,
-            "global_multiplier": 0.0884
+            "global_multiplier": -0.0514
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30048,
         "fields": {
-            "answer": 10060,
+            "answer": 10061,
             "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "affected_candidate": 1003,
+            "global_multiplier": -0.0171
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30049,
         "fields": {
-            "answer": 10060,
+            "answer": 10062,
             "candidate": 1002,
-            "affected_candidate": 1003,
-            "global_multiplier": -0.0276
+            "affected_candidate": 1002,
+            "global_multiplier": -0.0577
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30050,
         "fields": {
-            "answer": 10061,
+            "answer": 10062,
             "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.0056
+            "affected_candidate": 1003,
+            "global_multiplier": 0.1097
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30051,
         "fields": {
-            "answer": 10062,
+            "answer": 10063,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.1
+            "global_multiplier": 0.0085
         }
     },
     {
@@ -5828,8 +6529,8 @@ campaignTrail_temp.answer_score_global_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.0167
+            "affected_candidate": 1003,
+            "global_multiplier": -0.0343
         }
     },
     {
@@ -5839,27 +6540,27 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10064,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0111
+            "global_multiplier": 0.0043
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30054,
         "fields": {
-            "answer": 10066,
+            "answer": 10065,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0167
+            "global_multiplier": -0.0769
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30055,
         "fields": {
-            "answer": 10067,
+            "answer": 10066,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": 0.0128
         }
     },
     {
@@ -5868,28 +6569,28 @@ campaignTrail_temp.answer_score_global_json = [
         "fields": {
             "answer": 10067,
             "candidate": 1002,
-            "affected_candidate": 1001,
-            "global_multiplier": 0.0397
+            "affected_candidate": 1002,
+            "global_multiplier": 0.0085
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30057,
         "fields": {
-            "answer": 10068,
+            "answer": 10069,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.025
+            "global_multiplier": 0.0128
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
         "pk": 30058,
         "fields": {
-            "answer": 10069,
+            "answer": 10070,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5898,8 +6599,8 @@ campaignTrail_temp.answer_score_global_json = [
         "fields": {
             "answer": 10070,
             "candidate": 1002,
-            "affected_candidate": 1002,
-            "global_multiplier": 0.0167
+            "affected_candidate": 1001,
+            "global_multiplier": 0.0556
         }
     },
     {
@@ -5909,7 +6610,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10071,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0167
+            "global_multiplier": -0.0192
         }
     },
     {
@@ -5919,7 +6620,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10072,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": -0.0577
         }
     },
     {
@@ -5929,7 +6630,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10073,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0222
+            "global_multiplier": 0.0128
         }
     },
     {
@@ -5939,7 +6640,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10074,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": -0.075
+            "global_multiplier": 0.0128
         }
     },
     {
@@ -5949,7 +6650,37 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 10075,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "global_multiplier": 0.0167
+            "global_multiplier": -0.0577
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30065,
+        "fields": {
+            "answer": 10076,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "global_multiplier": 0.0171
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30066,
+        "fields": {
+            "answer": 10077,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "global_multiplier": -0.0577
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30067,
+        "fields": {
+            "answer": 10078,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "global_multiplier": 0.0128
         }
     }
 ];
@@ -5962,7 +6693,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10001,
             "issue": 504,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -5972,7 +6703,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10001,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -5982,7 +6713,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10002,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -5992,7 +6723,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10003,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6002,7 +6733,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10003,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6012,7 +6743,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10004,
             "issue": 503,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6022,7 +6753,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10005,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6032,7 +6763,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10005,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6042,7 +6773,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10006,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6052,7 +6783,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10006,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6062,7 +6793,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10007,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6072,7 +6803,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10007,
             "issue": 504,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6082,7 +6813,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10008,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6092,7 +6823,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10008,
             "issue": 505,
             "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_importance": 0.12
         }
     },
     {
@@ -6102,7 +6833,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10009,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6112,7 +6843,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10010,
             "issue": 502,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6122,7 +6853,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10010,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6132,7 +6863,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10011,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6142,7 +6873,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10011,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6152,7 +6883,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10012,
             "issue": 502,
             "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_importance": 0.12
         }
     },
     {
@@ -6162,7 +6893,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10013,
             "issue": 501,
             "issue_score": 1.0,
-            "issue_importance": 2.4
+            "issue_importance": 0.16
         }
     },
     {
@@ -6172,7 +6903,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10013,
             "issue": 504,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6182,7 +6913,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10014,
             "issue": 504,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6192,7 +6923,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10014,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6202,7 +6933,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10014,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6212,7 +6943,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10015,
             "issue": 502,
             "issue_score": 1.0,
-            "issue_importance": 3.0
+            "issue_importance": 0.2
         }
     },
     {
@@ -6222,7 +6953,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10015,
             "issue": 504,
             "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_importance": 0.12
         }
     },
     {
@@ -6232,7 +6963,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10016,
             "issue": 501,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6242,7 +6973,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10017,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6252,7 +6983,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10018,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6262,7 +6993,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10018,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6272,7 +7003,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10019,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6282,7 +7013,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10019,
             "issue": 504,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6292,7 +7023,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10019,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6302,7 +7033,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10020,
             "issue": 501,
             "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_importance": 0.12
         }
     },
     {
@@ -6312,7 +7043,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10021,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6322,7 +7053,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10022,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6332,7 +7063,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10023,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6342,7 +7073,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10023,
             "issue": 503,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6352,7 +7083,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10024,
             "issue": 501,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6362,7 +7093,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10024,
             "issue": 504,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6372,7 +7103,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10025,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6382,7 +7113,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10026,
             "issue": 505,
             "issue_score": -0.75,
-            "issue_importance": 1.8
+            "issue_importance": 0.12
         }
     },
     {
@@ -6392,7 +7123,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10027,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6402,7 +7133,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10028,
             "issue": 505,
             "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_importance": 0.12
         }
     },
     {
@@ -6412,7 +7143,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10030,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6422,7 +7153,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10030,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6432,7 +7163,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10032,
             "issue": 503,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6442,7 +7173,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10033,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6452,7 +7183,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10035,
             "issue": 504,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6462,7 +7193,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10035,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6472,7 +7203,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10036,
             "issue": 501,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6482,7 +7213,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10036,
             "issue": 505,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6492,7 +7223,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10037,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6502,7 +7233,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10037,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6512,7 +7243,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10038,
             "issue": 501,
             "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_importance": 0.12
         }
     },
     {
@@ -6522,7 +7253,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10038,
             "issue": 504,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6532,7 +7263,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10038,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6542,7 +7273,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10039,
             "issue": 501,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6552,7 +7283,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10039,
             "issue": 504,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6562,7 +7293,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10040,
             "issue": 501,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6572,7 +7303,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10040,
             "issue": 504,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6582,7 +7313,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10041,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6592,7 +7323,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10042,
             "issue": 503,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6602,7 +7333,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10042,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6612,7 +7343,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10043,
             "issue": 505,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6622,7 +7353,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 10044,
             "issue": 505,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6630,9 +7361,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40068,
         "fields": {
             "answer": 10045,
-            "issue": 502,
-            "issue_score": 1.0,
-            "issue_importance": 2.4
+            "issue": 504,
+            "issue_score": 0.25,
+            "issue_importance": 0.04
         }
     },
     {
@@ -6640,9 +7371,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40069,
         "fields": {
             "answer": 10045,
-            "issue": 504,
+            "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6650,9 +7381,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40070,
         "fields": {
             "answer": 10045,
-            "issue": 505,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue": 501,
+            "issue_score": 0.25,
+            "issue_importance": 0.04
         }
     },
     {
@@ -6660,9 +7391,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40071,
         "fields": {
             "answer": 10046,
-            "issue": 502,
+            "issue": 504,
             "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
@@ -6670,9 +7401,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40072,
         "fields": {
             "answer": 10046,
-            "issue": 504,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue": 505,
+            "issue_score": 0.25,
+            "issue_importance": 0.04
         }
     },
     {
@@ -6680,9 +7411,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40073,
         "fields": {
             "answer": 10047,
-            "issue": 502,
+            "issue": 501,
             "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
@@ -6690,19 +7421,19 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40074,
         "fields": {
             "answer": 10047,
-            "issue": 505,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue": 502,
+            "issue_score": -0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40075,
         "fields": {
-            "answer": 10048,
-            "issue": 503,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "answer": 10047,
+            "issue": 505,
+            "issue_score": -0.5,
+            "issue_importance": 0.08
         }
     },
     {
@@ -6710,9 +7441,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40076,
         "fields": {
             "answer": 10048,
-            "issue": 505,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue": 502,
+            "issue_score": 1.0,
+            "issue_importance": 0.16
         }
     },
     {
@@ -6720,19 +7451,19 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40077,
         "fields": {
             "answer": 10048,
-            "issue": 502,
-            "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue": 504,
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40078,
         "fields": {
-            "answer": 10049,
-            "issue": 502,
-            "issue_score": -0.75,
-            "issue_importance": 1.8
+            "answer": 10048,
+            "issue": 505,
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
@@ -6740,19 +7471,19 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40079,
         "fields": {
             "answer": 10049,
-            "issue": 505,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue": 502,
+            "issue_score": 0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40080,
         "fields": {
-            "answer": 10050,
-            "issue": 502,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10049,
+            "issue": 504,
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
@@ -6760,289 +7491,289 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40081,
         "fields": {
             "answer": 10050,
-            "issue": 505,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue": 502,
+            "issue_score": -0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40082,
         "fields": {
-            "answer": 10052,
+            "answer": 10050,
             "issue": 505,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_score": -0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40083,
         "fields": {
-            "answer": 10053,
-            "issue": 505,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10051,
+            "issue": 503,
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40084,
         "fields": {
-            "answer": 10057,
-            "issue": 504,
+            "answer": 10051,
+            "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40085,
         "fields": {
-            "answer": 10058,
+            "answer": 10051,
             "issue": 502,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_score": 0.75,
+            "issue_importance": 0.12
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40086,
         "fields": {
-            "answer": 10060,
-            "issue": 504,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "answer": 10052,
+            "issue": 502,
+            "issue_score": -0.75,
+            "issue_importance": 0.12
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40087,
         "fields": {
-            "answer": 10060,
+            "answer": 10052,
             "issue": 505,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_score": -0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40088,
         "fields": {
-            "answer": 10061,
+            "answer": 10053,
             "issue": 502,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40089,
         "fields": {
-            "answer": 10061,
+            "answer": 10053,
             "issue": 505,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "issue_score": -0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40090,
         "fields": {
-            "answer": 10063,
+            "answer": 10055,
             "issue": 505,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40091,
         "fields": {
-            "answer": 10064,
-            "issue": 503,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "answer": 10056,
+            "issue": 505,
+            "issue_score": -0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40092,
         "fields": {
-            "answer": 10064,
-            "issue": 505,
+            "answer": 10060,
+            "issue": 504,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40093,
         "fields": {
-            "answer": 10065,
-            "issue": 505,
+            "answer": 10061,
+            "issue": 502,
             "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40094,
         "fields": {
-            "answer": 10066,
-            "issue": 505,
-            "issue_score": -0.75,
-            "issue_importance": 1.8
+            "answer": 10063,
+            "issue": 504,
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40095,
         "fields": {
-            "answer": 10067,
-            "issue": 504,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "answer": 10063,
+            "issue": 505,
+            "issue_score": 0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40096,
         "fields": {
-            "answer": 10068,
-            "issue": 504,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "answer": 10064,
+            "issue": 502,
+            "issue_score": -0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40097,
         "fields": {
-            "answer": 10068,
-            "issue": 503,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "answer": 10064,
+            "issue": 505,
+            "issue_score": 0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40098,
         "fields": {
-            "answer": 10069,
-            "issue": 504,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "answer": 10066,
+            "issue": 505,
+            "issue_score": -0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40099,
         "fields": {
-            "answer": 10069,
+            "answer": 10067,
             "issue": 503,
-            "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40100,
         "fields": {
-            "answer": 10069,
+            "answer": 10067,
             "issue": 505,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40101,
         "fields": {
-            "answer": 10070,
+            "answer": 10068,
             "issue": 505,
-            "issue_score": -0.5,
-            "issue_importance": 1.2
+            "issue_score": -0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40102,
         "fields": {
-            "answer": 10071,
-            "issue": 503,
-            "issue_score": 0.25,
-            "issue_importance": 0.6
+            "answer": 10069,
+            "issue": 505,
+            "issue_score": -0.75,
+            "issue_importance": 0.12
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40103,
         "fields": {
-            "answer": 10071,
-            "issue": 505,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10070,
+            "issue": 504,
+            "issue_score": -0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40104,
         "fields": {
-            "answer": 10072,
-            "issue": 503,
+            "answer": 10071,
+            "issue": 504,
             "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40105,
         "fields": {
-            "answer": 10072,
-            "issue": 505,
-            "issue_score": 0.75,
-            "issue_importance": 1.8
+            "answer": 10071,
+            "issue": 503,
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40106,
         "fields": {
-            "answer": 10073,
+            "answer": 10072,
             "issue": 504,
-            "issue_score": 0.5,
-            "issue_importance": 1.2
+            "issue_score": 0.25,
+            "issue_importance": 0.04
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40107,
         "fields": {
-            "answer": 10073,
-            "issue": 502,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "answer": 10072,
+            "issue": 503,
+            "issue_score": 0.75,
+            "issue_importance": 0.12
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40108,
         "fields": {
-            "answer": 10073,
+            "answer": 10072,
             "issue": 505,
-            "issue_score": -0.25,
-            "issue_importance": 0.6
+            "issue_score": 0.5,
+            "issue_importance": 0.08
         }
     },
     {
         "model": "campaign_trail.answer_score_issue",
         "pk": 40109,
         "fields": {
-            "answer": 10074,
-            "issue": 501,
-            "issue_score": 0.75,
-            "issue_importance": 1.8
+            "answer": 10073,
+            "issue": 505,
+            "issue_score": -0.5,
+            "issue_importance": 0.08
         }
     },
     {
@@ -7050,9 +7781,9 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40110,
         "fields": {
             "answer": 10074,
-            "issue": 504,
-            "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue": 503,
+            "issue_score": 0.25,
+            "issue_importance": 0.04
         }
     },
     {
@@ -7061,8 +7792,8 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 10074,
             "issue": 505,
-            "issue_score": 0.75,
-            "issue_importance": 1.8
+            "issue_score": -0.25,
+            "issue_importance": 0.04
         }
     },
     {
@@ -7070,9 +7801,89 @@ campaignTrail_temp.answer_score_issue_json = [
         "pk": 40112,
         "fields": {
             "answer": 10075,
+            "issue": 503,
+            "issue_score": 0.5,
+            "issue_importance": 0.08
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40113,
+        "fields": {
+            "answer": 10075,
+            "issue": 505,
+            "issue_score": 0.75,
+            "issue_importance": 0.12
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40114,
+        "fields": {
+            "answer": 10076,
+            "issue": 504,
+            "issue_score": 0.5,
+            "issue_importance": 0.08
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40115,
+        "fields": {
+            "answer": 10076,
+            "issue": 502,
+            "issue_score": -0.25,
+            "issue_importance": 0.04
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40116,
+        "fields": {
+            "answer": 10076,
+            "issue": 505,
+            "issue_score": -0.25,
+            "issue_importance": 0.04
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40117,
+        "fields": {
+            "answer": 10077,
+            "issue": 501,
+            "issue_score": 0.75,
+            "issue_importance": 0.12
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40118,
+        "fields": {
+            "answer": 10077,
+            "issue": 504,
+            "issue_score": 0.75,
+            "issue_importance": 0.12
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40119,
+        "fields": {
+            "answer": 10077,
+            "issue": 505,
+            "issue_score": 0.75,
+            "issue_importance": 0.12
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 40120,
+        "fields": {
+            "answer": 10078,
             "issue": 505,
             "issue_score": -1.0,
-            "issue_importance": 2.4
+            "issue_importance": 0.16
         }
     }
 ];
@@ -7237,21 +8048,21 @@ campaignTrail_temp.answer_score_state_json = [
         "pk": 45015,
         "fields": {
             "answer": 10045,
-            "state": 115,
+            "state": 105,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "state_multiplier": -0.88
+            "state_multiplier": -0.18
         }
     },
     {
         "model": "campaign_trail.answer_score_state",
         "pk": 45016,
         "fields": {
-            "answer": 10046,
-            "state": 115,
+            "answer": 10047,
+            "state": 105,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "state_multiplier": -0.22
+            "state_multiplier": 0.28
         }
     },
     {
@@ -7262,7 +8073,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 115,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "state_multiplier": 0.32
+            "state_multiplier": 0.16
         }
     },
     {
@@ -7273,7 +8084,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 115,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "state_multiplier": -0.66
+            "state_multiplier": -0.88
         }
     },
     {
@@ -7284,7 +8095,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 115,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "state_multiplier": 0.48
+            "state_multiplier": -0.22
         }
     },
     {
@@ -7295,14 +8106,36 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 115,
             "candidate": 1002,
             "affected_candidate": 1002,
-            "state_multiplier": 0.16
+            "state_multiplier": 0.32
         }
     },
     {
         "model": "campaign_trail.answer_score_state",
         "pk": 45021,
         "fields": {
-            "answer": 10058,
+            "answer": 10051,
+            "state": 115,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "state_multiplier": -0.66
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 45022,
+        "fields": {
+            "answer": 10052,
+            "state": 115,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "state_multiplier": 0.48
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 45023,
+        "fields": {
+            "answer": 10053,
             "state": 115,
             "candidate": 1002,
             "affected_candidate": 1002,
@@ -7311,7 +8144,7 @@ campaignTrail_temp.answer_score_state_json = [
     },
     {
         "model": "campaign_trail.answer_score_state",
-        "pk": 45022,
+        "pk": 45024,
         "fields": {
             "answer": 10061,
             "state": 115,
@@ -7322,53 +8155,9 @@ campaignTrail_temp.answer_score_state_json = [
     },
     {
         "model": "campaign_trail.answer_score_state",
-        "pk": 45023,
-        "fields": {
-            "answer": 10067,
-            "state": 116,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "state_multiplier": -0.55
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 45024,
-        "fields": {
-            "answer": 10068,
-            "state": 116,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "state_multiplier": 0.35
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
         "pk": 45025,
         "fields": {
-            "answer": 10069,
-            "state": 116,
-            "candidate": 1002,
-            "affected_candidate": 1002,
-            "state_multiplier": -1.25
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 45026,
-        "fields": {
-            "answer": 10069,
-            "state": 116,
-            "candidate": 1002,
-            "affected_candidate": 1003,
-            "state_multiplier": 0.25
-        }
-    },
-    {
-        "model": "campaign_trail.answer_score_state",
-        "pk": 45027,
-        "fields": {
-            "answer": 10073,
+            "answer": 10064,
             "state": 115,
             "candidate": 1002,
             "affected_candidate": 1002,
@@ -7377,9 +8166,64 @@ campaignTrail_temp.answer_score_state_json = [
     },
     {
         "model": "campaign_trail.answer_score_state",
+        "pk": 45026,
+        "fields": {
+            "answer": 10070,
+            "state": 116,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "state_multiplier": -0.55
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 45027,
+        "fields": {
+            "answer": 10071,
+            "state": 116,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "state_multiplier": 0.35
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
         "pk": 45028,
         "fields": {
-            "answer": 10074,
+            "answer": 10072,
+            "state": 116,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "state_multiplier": -1.25
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 45029,
+        "fields": {
+            "answer": 10072,
+            "state": 116,
+            "candidate": 1002,
+            "affected_candidate": 1003,
+            "state_multiplier": 0.25
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 45030,
+        "fields": {
+            "answer": 10076,
+            "state": 115,
+            "candidate": 1002,
+            "affected_candidate": 1002,
+            "state_multiplier": 0.16
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_state",
+        "pk": 45031,
+        "fields": {
+            "answer": 10077,
             "state": 105,
             "candidate": 1002,
             "affected_candidate": 1002,
@@ -7697,7 +8541,8 @@ tooltipList = [
     },
     {
         "searchString": "Ami",
-        "explanationText": "Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose, she's a fierce defender of \"the Treasury way,\" in the most traditional meaning of the term."
+        "explanationText": "Tomoshita Ami is Satsuki's Chief Advisor. Known for her light blue hair and large, round glasses that never seem to sit right on her nose, she's a fierce defender of \"the Treasury way,\" in the most traditional meaning of the term.",
+        "imageUrl": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png"
     },
     {
         "searchString": "CRC",
@@ -7847,6 +8692,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Your quote spreads like wildfire, especially with Kirsche laundering Asougi's wire into a 26-page exclusive on Koalitionsdisziplin."
@@ -7868,6 +8718,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Gov",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Mouri",
                                 "op": "add",
                                 "val": 1
                             }
@@ -7938,6 +8793,11 @@ const takafujiBank = {
                                 "var": "Econ",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "She practically beams as she writes it down. Expect a clapback from them anytime now."
@@ -7976,6 +8836,11 @@ const takafujiBank = {
                                 "var": "Conservatives",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"You cannot take a risk for the Presidency on character, on inexperience. Theirs do not add up and don't meet the demands of this high office that I'll be honored to hold,\" you elaborate further. Fair point, but don't say it out loud."
@@ -8014,6 +8879,11 @@ const takafujiBank = {
                                 "var": "Ami",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"I see what you're angling for, but you had a clean shot at him and you whiffed,\" Ami mutters, tapping her pen against the desk."
@@ -8934,7 +9804,7 @@ const takafujiBank = {
                             {
                                 "var": "Yuuki",
                                 "op": "add",
-                                "val": 5
+                                "val": 2
                             },
                             {
                                 "var": "Hazuki",
@@ -9056,6 +9926,11 @@ const takafujiBank = {
                                 "var": "Conservatives",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Sometimes people just want to believe that 1 + 1 = 3. People with a brain listen to what you're saying, though."
@@ -9102,6 +9977,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Ami",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
                                 "op": "add",
                                 "val": 1
                             }
@@ -9399,6 +10279,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You sidestep the question and talk about Mouri's record. She rambles German nonsense until the moderator cuts her mic."
@@ -9460,6 +10345,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Moheiji nearly chokes on his mask as Kirsche swings her mic straight onto him."
@@ -9469,8 +10359,144 @@ const takafujiBank = {
         ],
         "prompt": "The mic now passes to Kirsche from KitsuNews, grinning smugly as she stands up: \"ACH, spare us the technocrat spin! Between the Oosawa cover-up and the Big Three's cozy little cartel, real students are rightfully demanding President Mouri's long-form birth certificate. What do you have to say on the matter?\""
     },
-    "Q15": {
-        "id": "Q15",
+    "Q15V": {
+        "id": "Q15V",
+        "tag": "[Town Hall]",
+        "choices": [
+            {
+                "index": 1,
+                "cond": "",
+                "text": "A balanced ledger is the only check that keeps Takafuji solvent. We won't apologize for fiscal discipline",
+                "outcomes": [
+                    {
+                        "cond": "",
+                        "effects": [
+                            {
+                                "var": "Econ",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Optics",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Clubs",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Staff",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": 2
+                            }
+                        ],
+                        "feedback": "Ami pushes her slipping glasses back up without blinking. The Treasury rows erupt in crisp applause while the AHW balcony groans."
+                    }
+                ]
+            },
+            {
+                "index": 2,
+                "cond": "",
+                "text": "Every yen is published and every appeal is documented. Our audit records speak for themselves",
+                "outcomes": [
+                    {
+                        "cond": "",
+                        "effects": [
+                            {
+                                "var": "Econ",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Optics",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": 2
+                            }
+                        ],
+                        "feedback": "Ami ticks points off her clipboard without missing a beat. Hidaka jots down two lines and looks mildly disappointed that she didn't take the bait."
+                    }
+                ]
+            },
+            {
+                "index": 3,
+                "cond": "",
+                "text": "We hear the concerns from clubs and FinAid students, and our administration will keep an open door for every appeal",
+                "outcomes": [
+                    {
+                        "cond": "",
+                        "effects": [
+                            {
+                                "var": "Clubs",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "FinAid",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Optics",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Yuuki",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Conservatives",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Ami",
+                                "op": "add",
+                                "val": -2
+                            }
+                        ],
+                        "feedback": "The middle rows nod appreciatively, though Ami's jaw tightens the second the words leave her mouth. Backstage, she doesn't look at you for five minutes."
+                    }
+                ]
+            }
+        ],
+        "prompt": "Hidaka steps up to the mic, turning first to your running mate, Ami. \"Tomoshita-san, critics say Treasury's old guard treats student clubs and FinAid recipients like line items on a spreadsheet. As Shinonome's running mate, will you be a check on austerity, or just its loudest enforcer?\""
+    },
+    "Q15P": {
+        "id": "Q15P",
         "tag": "[Town Hall]",
         "choices": [
             {
@@ -9588,7 +10614,7 @@ const takafujiBank = {
                 ]
             }
         ],
-        "prompt": "Hidaka steps up to the mic. \"How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?\""
+        "prompt": "Hidaka turns next to you. \"How do you answer critics who say that your Grant Conversion plan would turn a vital safety net into a debt trap?\""
     },
     "Q16": {
         "id": "Q16",
@@ -9940,6 +10966,11 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"I'd love to get down to the numbers, sweetheart, but-\" Either his mask actually ate him whole, or he just ran out of tokens."
@@ -9961,6 +10992,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "MoheijiPoll",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
                                 "op": "add",
                                 "val": -1
                             }
@@ -9991,6 +11027,11 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": 3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Moheiji claps back, asking how your Metro Station shift worked out yesterday. The whole auditorium laughs at you."
@@ -10243,6 +11284,11 @@ const takafujiBank = {
                                 "var": "Ami",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You gesture to the moderator to tell him to stick to policy. Moheiji shrugs and backs off."
@@ -10395,6 +11441,11 @@ const takafujiBank = {
                                 "var": "Ami",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Your senior staff rush the scrum with a bunch of manila folders and spend twenty minutes dismantling General Affairs' talking points. \"Why do we call those Manila again?\" a junior staffer asks."
@@ -10825,7 +11876,7 @@ const takafujiBank = {
                             {
                                 "var": "Yuuki",
                                 "op": "add",
-                                "val": 3
+                                "val": 2
                             },
                             {
                                 "var": "Optics",
@@ -10853,7 +11904,7 @@ const takafujiBank = {
                             {
                                 "var": "Yuuki",
                                 "op": "add",
-                                "val": 5
+                                "val": 3
                             },
                             {
                                 "var": "Optics",
@@ -11009,7 +12060,7 @@ const takafujiBank = {
                 "text": "Ask the Election Committee to swap turns with Yuuki",
                 "outcomes": [
                     {
-                        "cond": "[Poise >= 6, else 50%]",
+                        "cond": "[Moheiji >= 2 or Poise >= 6, else 50%]",
                         "effects": [
                             {
                                 "var": "Yuuki",
@@ -11411,6 +12462,114 @@ const takafujiEndings = {
     }
 };
 
+const TAKAFUJI_PERSONAL_ENDINGS = {
+    "Yuuki/Chisato": {
+        "title": "Half the Bar",
+        "html": "<p>You patiently wait in front of her door. She takes a bit longer than usual to get ready. Not that she needs to, but that the moment demands it.</p><p>You two don't talk much on the way there, her right hand tied to your left, your right hand holding an umbrella. There's no tears: just someone who wishes things could have gone a bit differently. \"Here, Daiki. Come and say hi.\" She splits her chocolate bar in half, lays the first on top of the grave, then splits her half and hands you one. \"They're bittersweet.\"</p>"
+    },
+    "Yuuki/Isara": {
+        "title": "May I Take Your Order?",
+        "html": "<p>Sometimes the people with the most to lose are also the easiest to give. You come by every now and then to her part-time shift at the local fast food joint. She always beams that thousand-watt smile whenever she sees you from the corner of her eyes.</p><p>\"Thanks a lot, Yuuki. I feel a lot safer these days.\" You'll be visiting her house next week. Nii and Chii are little rascals, but they'd love to have you as their family.</p>"
+    },
+    "Yuuki/Michiru": {
+        "title": "Warm Yellow",
+        "html": "<p>You find her sitting on the low walls near the River Lock Gate, sipping a box of strawberry milk. For once, she doesn't keep her distance from you when you sit down next to her. She pulls the worn harmonica from her pocket, smiles, then pockets it back without playing a note.</p><p>\"It's quieter now...\" she says, after a long pause. As the faint rumble of the metro passes by, she stands up and brushes dust from her skirt. She walks beside you all the way to the station, close enough that your sleeves brush every time the wind blows.</p>"
+    },
+    "Yuuki/Mifuyu": {
+        "title": "Zero Balance",
+        "html": "<p>The morning after Election Day, Mifuyu arrives 20 minutes before you do, already busy on her laptop. Around her are more receipts than you can count, lined up neatly in their own colorful binders. \"Oh, sorry, I was so focused on the receipts that I didn't see you coming, Yuuki.\" \"No, it's okay. Can I help?\"</p><p>After a while, every single yen has finally been accounted for. \"Let's close this in 3, 2, 1,\" Mifuyu says, trying suspense as she hits Save. \"I don't think that's really your style, Mifuyu...\" \"You're right.\"</p><p>She closes that laptop, then rests her head on it to take a rest. You lay yours next to her, looking at each other. \"I just hope we can start a new one,\" someone mutters.</p>"
+    },
+    "Yuuki/Satsuki": {
+        "title": "Off the Ledger",
+        "html": "<p>Between her all-too-many hearings and dealings, you still run into her more than you expected. Without Ami hovering over her, she looks a little less like that Ice Queen from the pamphlets, and a lot more like a student who hasn't slept for more than six hours in the last three weeks.</p><p>You buy two cans of Kopiko and hands her one. She studies the label for a second before taking it, then pulls a folded slip of paper from her blazer pocket. \"Your club's Q2 projections are still optimistic, Oojima-kun,\" she says, tapping the rim of the can. \"That said, can you bring the revised sheet to my room by Thursday? And bring those pandan rolls, too.\"</p>"
+    },
+    "Yuuki/Oboro": {
+        "title": "Extra Sticks",
+        "html": "<p>By Friday afternoon, the campaign banners are rolled up in the closet and the whiteboard is back to half-erased snack rankings. Oboro drops two family packs of Yaoi Sticks onto the center table and kicks a folding chair out for you with his foot.</p><p>\"Look at us!\" he says, grinning as he tears the plastic open with his teeth. \"Two weeks ago we were just trying to keep the toaster...\" You try to listen to the rest of that sentence, but he's too busy munching down his anchovy Yaoi Sticks.</p><p>You crack open one yourself, and lean back while he starts pitching an absurdly complex pastry for you to try making. \"Who knows? This could be your next Oojima Roll, buddy!\" Win or lose, the room feels like home again, and neither of you is in any hurry to lock up.</p>"
+    },
+    "Yuuki/None": {
+        "title": "Back to the Menu",
+        "html": "<p>A snack club. No matter how many times you re-tell the story to yourself, it never makes that much sense. Everything you've gone through. Blood, sweat, and tears, for a snack club.</p><p>Nevermind that, though. Next week's menu is already waiting for you. You grab a red marker, then put a giant X on your own campaign flyer with a smile. Then, you jot down your next recipe on the back.</p>"
+    },
+    "Satsuki/Ami": {
+        "title": "Tabbed and Ready",
+        "html": "<p>Monday, October 11th, 2010. 8AM. Ami is already seated at the corner desk with four freshly tabbed binders. She pushes her glasses up the second you walk through the door, then goes straight to the first thing on your agenda without so much as small talk.</p><p>\"Maintenance bids are highlighted in yellow, club charters in blue,\" she says, sliding a red pen across the blotter. \"I blocked off thirty minutes before lunch so you can actually eat this week.\"</p><p>You glance at the neat margins she spent all night formatting and nod once. \"Good work, Ami. Let's start with the first folder.\" For the first time since the Primary, she lets herself smile before turning the page. Just a little bit.</p>"
+    },
+    "Satsuki/Hazuki": {
+        "title": "Warm Thermos",
+        "html": "<p>Tuesday, October 5th, 2010. 11PM. Most of the Women's Dormitory has gone dark. Someone knocks twice on the doorframe and walks in before you can answer. Hazuki sets a dented stainless thermos beside your ledger, unscrews the lid, and pours two paper cups of roasted barley tea.</p><p>\"Still reading in bad light.\" \"Dad asked if you're coming home for dinner on Sunday. Told her I'd drag you myself if you tried to send an email instead.\"</p><p>You pick up the warm cup and stare at the steam for a beat. \"Tell him I'll be there at 7.\" Hazuki grins, leans against the filing cabinet, and stays until both cups are empty.</p>"
+    },
+    "Satsuki/Yuuki": {
+        "title": "Foreign Sweets",
+        "html": "<p>Friday, October 8th, 2010. 8PM. You walk to a park nearby and find Yuuki leaning against a camphor trunk with a crumpled paper bag. Inside are two chocolate-glazed pandan rolls and a pair of Kopiko bottles.</p><p>\"Figured Ami wouldn't approve these for an official meeting,\" he says, holding the bag out with a crooked grin. \"Consider it an off-budget donation.\"</p><p>You take a roll and lean next to him while the wind blows your hair softly. For twenty minutes, neither of you mentions the Club Reform Plan, the deficit, or the next council docket.</p>"
+    },
+    "Satsuki/None": {
+        "title": "Desk Lamp",
+        "html": "<p>Wednesday, October 6th, 2010. 1AM. The receipts keep coming through, even on Election Day, and you never complained a word about it. A couple of misreported line items here, a bunch of Kopiko orders there. You can never go more than two inches from a number of some kind.</p><p>Your phone stays quiet beside the blotter. Outside the window, the last clubs have locked up hours ago. Even the Metro Station stops bustling for the night. You adjust the angle of the desk lamp, then turn to the first line of the next term's budget.</p>"
+    }
+};
+
+const TAKAFUJI_WIKI_ENDING = {
+    "Title": "2010 Takafuji Academy Student Council Presidential Election",
+    "Lead/Runoff": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. All enrolled students were eligible to vote under Takafuji's two-round system, in which an open Primary narrowed more than 100 filed candidacies to those clearing the 10% Runoff threshold.\n\nIn the Runoff, {{winner_full}} ({{winner_affiliation}}) defeated {{runner_up_full}} ({{runner_up_affiliation}}) with {{win_pct}}% of the vote ({{win_votes}} votes to {{runner_up_votes}}), carrying {{win_precincts}} of 19 precincts by a margin of {{margin_votes}} votes. Campaign coverage by Asougi, Dokkei256, and KitsuNews centered on the Satsuki's Club Reform Plan, proposed changes to FinAid scholarships, campus procurement rules, and the administrative balance within the Big Three.",
+    "Lead/PrimaryWin": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. More than 100 candidates registered for the open Primary, which under Election Committee bylaws advances all candidates receiving at least 10% to a second round unless one contender obtains an absolute majority.\n\n{{winner_full}} ({{winner_affiliation}}) exceeded the 50% threshold on the first ballot with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts), winning the presidency outright. It was the first Takafuji Student Council Presidential Election decided in the Primary since 1994.",
+    "Lead/PrimaryAnomaly": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. More than 100 candidates appeared on the Primary ballot, with all enrolled students eligible to participate.\n\nNo candidate reached the 50% majority threshold on Primary Night, while at least one expected Big Three contender failed to clear the 10% Runoff cutoff. Because the resulting bracket departed from standard administrative assumptions, Election Committee clerks conducted extended verification of all 19 precinct sheets before certifying the next stage.",
+    "Lead/YuukiPrimaryFail": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Pre-election coverage focused in part on whether Independent candidate Oojima Yuuki of the Culinary Research Club could reach the 10% Primary cutoff, a threshold no non-Big Three candidate had cleared since 2003.\n\nOojima finished below 10% on Primary Night, ending his candidacy in the first round and leaving the Runoff to {{runoff_primary_fail_lead_field}}. In the second round, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
+    "Lead/YuukiForfeit": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Independent candidate Oojima Yuuki cleared the 10% Primary threshold to enter the Runoff alongside the Big Three nominees.\n\nPrior to voting day, Oojima's candidacy was formally terminated through disqualification under Election Committee bylaws. With the Independent slot vacated, {{winner_full}} ({{winner_affiliation}}) won the presidency with {{win_pct}}% of the vote ({{win_votes}} votes across {{win_precincts}} precincts).",
+    "Lead/SatsukiWithdraw": "The <b>2010 Takafuji Academy Student Council Presidential Election</b> was held across all 19 campus precincts to elect the successor to outgoing President Mouri Yakumo of Security. Head Treasurer Shinonome Satsuki entered the election as the polling frontrunner on a platform of deficit reduction and club budget audits.\n\nFollowing an internal leak controversy during the Runoff period, Satsuki formally suspended her candidacy during an appearance at the Annex Hall. Her withdrawal {{satsuki_withdraw_lead_clause}}",
+    "Background/Oosawa/Base": "The 2010 cycle took place after the collapse of the Oosawa administration, which had ended in resignation and resulted in Security head Mouri Yakumo assuming office as caretaker president. Although Mouri's term restored routine administrative operations, questions regarding departmental oversight and and campus vendor contracts remained active topics in student media.\n\nDissatisfaction with the Big Three was concentrated outside the administrative wings. Representatives from the Arts and Hobbies Wing, the Cultural Annex, and the FinAid Office regularly stated that executive authority circulated among departmental insiders with limited input from smaller clubs and scholarship recipients.",
+    "Background/Oosawa/Dossier": "During the Runoff period, leaked Security records referencing Security member Kana and splinter faction Katagiri linked parts of the previous administration to off-book accounts and informal patronage arrangements. Asougi broadcasts subsequently examined whether elements of the Oosawa-era network remained active during Mouri's caretaker presidency.",
+    "Background/Oosawa/Eighty": "Public debate also concerned 80% Rule in particular; a campus procurement regulation requiring student organizations and facilities to source the majority of supplies from approved vendors centered around Takos. Critics maintained that the rule kept prices artificially high and insulated established suppliers from competitive bidding, whereas defenders argued it guaranteed supply stability and simplified auditing.",
+    "Background/Reform/Heading": "Club Reform Plan and Budget Deficit",
+    "Background/Reform/Hardline": "Prior to the election, the Treasury under Head Treasurer Shinonome Satsuki reported a persistent operating deficit in the Student Council budget. Satsuki's manifesto centered on the Club Reform Plan, a policy framework that proposed auditing all registered student organizations against Q2 activity and output benchmarks and dissolving clubs that fell below the threshold. Under the draft plan, reallocated funds would be directed toward competitive athletics and school reserve accounts.\n\nIn addition to club audits, Treasury proposed a Grant Conversion measure that would convert underperforming FinAid scholarships into interest-bearing loans. The platform drew support from fiscal conservatives in Treasury HQ, the Library, and the 3rd-Year Wing, while generating opposition in the Arts and Hobbies Wing, the Cultural Annex, and the FinAid Office.",
+    "Background/Reform/Moderate": "Prior to the election, the Treasury under Head Treasurer Shinonome Satsuki cited a widening operating deficit as the primary issue facing the incoming Student Council. Treasury's initial Club Reform Plan and FinAid Grant Conversion proposals drew criticism from small hobby clubs and scholarship recipients who anticipated widespread club closures and student debt.\n\nDuring the campaign, Satsuki's platform incorporated probation periods, merit waivers, and formal appeal procedures into the reform framework. These revisions reduced opposition among moderate students in swing precincts while drawing criticism from fiscal hardliners within Treasury's traditional base.",
+    "Background/Field/Heading": "Factional Alignment and the Independent Bid",
+    "Background/Field/Yuuki/A": "Because Security did not field an official nominee following Mouri's caretaker term, Mouri extended logistical and strategic support to second-year Culinary Research Club member Oojima Yuuki. With access to Security briefing binders, borrowed broadcast monitors, printing equipment, and precinct analysis, Oojima's ticket operated with organizational capacity unusual for an Independent campaign.",
+    "Background/Field/Yuuki/B": "Second-year Culinary Research Club member Oojima Yuuki entered the race after Treasury's preliminary dissolution list included his club. Oojima accepted limited tactical assistance from Mouri while campaigning publicly as an Independent focused on preserving small clubs and maintaining existing FinAid grant structures.",
+    "Background/Field/Yuuki/C": "After declining an offer of logistical support from President Mouri, second-year Culinary Research Club member Oojima Yuuki ran an Independent campaign funded by a measly club budget. Operating without departmental resources, the campaign relied on clubroom volunteers, manual flyer distribution, and grassroots outreach to compete against Treasury and General Affairs.",
+    "Background/Field/Yuuki/D": "Second-year Culinary Research Club member Oojima Yuuki initially filed to oppose the dissolution of small clubs, but his campaign shifted focus after obtaining sensitive Security records. The resulting strategy centered on challenging backroom departmental influence alongside Treasury's budget proposals.",
+    "Background/Field/Yuuki/E": "Although Oojima Yuuki entered the race on behalf of the Culinary Research Club, his campaign later entered a tactical arrangement with General Affairs candidate Tatsumi Moheiji. The agreement provided Oojima with wider campus distribution in exchange for political alignment, though it prompted resignations among several original club supporters.",
+    "Background/Field/Satsuki/Active": "General Affairs nominated Tatsumi Moheiji, who campaigned under a populist platform emphasizing expanded club grants, facility spending, and opposition to Treasury's austerity measures. The Runoff field was completed by Independent Oojima Yuuki of the Culinary Research Club, whose entry divided anti-Treasury votes between General Affairs and grassroots club coalitions.",
+    "Background/Field/Satsuki/YuukiOut": "General Affairs nominated Tatsumi Moheiji, who campaigned on expanded club allocations and facility spending in direct opposition to Treasury's deficit-reduction proposals. After Independent challenger Oojima Yuuki exited contention before the Runoff, the contest narrowed to a two-way race between Treasury's austerity platform and General Affairs' spending coalition.",
+    "ElectoralSystem/Base": "The Student Council President of Takafuji Academy is elected by direct popular vote across 19 campus precincts representing all eligible students. Precinct sizes vary by academic and residential population, with the largest voting blocs located in the 1st-Year Wing (463 students), 2nd-Year Wing (447), 3rd-Year Wing (438), and Metro Station (436), with the smallest in the Asougi Office (146), Women's Dormitory (152), and Men's Dormitory (154).\n\nUnder Election Committee bylaws, voting is conducted in two stages. Any candidate who obtains more than 50% of the valid vote in the open Primary is elected immediately. If no candidate reaches an absolute majority, all candidates receiving at least 10% of the Primary vote advance to a campus-wide Runoff. Between 2003 and 2010, no Independent candidate had cleared the 10% cutoff.",
+    "ElectoralSystem/Outcome/Runoff": "In 2010, no candidate secured an absolute majority in the Primary, sending qualifying tickets to a Runoff. Precinct results were reported sequentially on election night by the Asougi Campus Desk, beginning with the Arts and Hobbies Wing and concluding with the Metro Station.",
+    "ElectoralSystem/Outcome/Primary": "In 2010, the election concluded in the first round after one ticket surpassed 50% on Primary Night, canceling the scheduled Runoff stage.",
+    "ElectoralSystem/Outcome/Anomaly": "In 2010, fragmented voting across the Primary ballot prevented any candidate from crossing 50% while knocking at least one major departmental contender below 10%, delaying final certification past midnight.",
+    "Campaign/Primary/Yuuki/Passed": "During the pre-Primary period, Oojima Yuuki campaigned with {{vp_name}} as his designated running mate{{vp_swap_note}}. Operations were based out of the Culinary Research Club room, where volunteers collected filing signatures, distributed flyers between classes, and responded to street interviews conducted by Asougi reporter Hidaka. On Primary Day, the campaign concentrated on festival booths and student traffic around the Arts and Hobbies Wing and the FinAid Office.\n\nWhen Primary tallies closed at 6:00 PM, Oojima exceeded the 10% threshold, becoming the first Independent candidate to qualify for the Runoff since 2003. Post-Primary analysis from Dokkei256 attributed his qualification primarily to strong support among small hobby clubs and scholarship recipients.",
+    "Campaign/Primary/Yuuki/RouteA": "On the Security-backed track, Oojima's Primary position was further affected by an Election Committee decision disqualifying Katagiri-splinter candidate Shirakawa Ayame for procedural violations. Although Asougi reporters questioned the timing of the ruling, the disqualification stood and consolidated a share of Independent votes behind Oojima ahead of the Runoff.",
+    "Campaign/Primary/Yuuki/Failed": "During the pre-Primary period, Oojima Yuuki campaigned alongside {{vp_name}} in an effort to reach the 10% Runoff cutoff. Volunteers worked the academic hallways and Primary Day festival booths, arguing that an Independent presence in the Runoff was necessary to oppose Treasury's Club Reform Plan.\n\nWhen returns closed at 6:00 PM, Oojima finished short of 10%. His elimination ended the Independent campaign on Primary Night and left the Runoff {{runoff_primary_fail_field}}.",
+    "Campaign/Primary/Yuuki/Outright": "Primary Day produced an immediate resolution without a second round. From the earliest precinct reports onward, one candidate maintained a clear lead across both residential and administrative wings, surpassing 50% campus-wide and ending the election on the first ballot.",
+    "Campaign/Primary/Satsuki/Base": "Shinonome Satsuki opened her campaign by publishing Treasury's budget projections alongside the Club Reform Plan and FinAid Grant Conversion papers. Running with {{vp_name}} as her running mate, Treasury HQ organized pamphlet distribution across the Library, Treasury HQ, and the 3rd-Year Wing, focusing on fiscal discipline and administrative continuity. On Primary Night, Satsuki led the initial ballot across Treasury's core precincts.",
+    "Campaign/Primary/Satsuki/YuukiActive": "Alongside Satsuki and Tatsumi Moheiji, Independent Oojima Yuuki cleared the 10% cutoff on Primary Night. His qualification turned the Runoff into a three-way race and required Treasury to address criticism from both General Affairs and small hobby clubs simultaneously.",
+    "Campaign/Primary/Satsuki/YuukiOut": "Following the Primary period, Independent challenger Oojima Yuuki was no longer in contention for the Runoff. Both Satsuki and Moheiji adjusted their messaging immediately to compete for displaced club voters and undecided students in the 1st-Year and 2nd-Year Wings.",
+    "Campaign/Mid/TownHallHigh": "The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives. Asahara of Dokkei256 questioned candidates on multi-year club budget growth, Kirsche of KitsuNews pressed the panel on departmental bureaucracy, and Hidaka of Asougi focused on running-mate qualifications and FinAid policy. {{player_short}} received favorable post-event assessments for maintaining steady delivery and citing specific policy figures during cross-examination.",
+    "Campaign/Mid/TownHallMid": "The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives. Asahara of Dokkei256 questioned candidates on multi-year club budget growth, Kirsche of KitsuNews challenged Big Three governance, and Hidaka of Asougi questioned running-mate roles and FinAid safeguards. Observers characterized the session as evenly matched, with no candidate establishing a decisive polling shift afterward.",
+    "Campaign/Mid/TownHallLow": "The Runoff phase featured a televised Town Hall in the Main Hall moderated by campus press representatives. Questions from Asahara of Dokkei256, Kirsche of KitsuNews, and Hidaka of Asougi placed {{player_short}} on the defensive on several policy details. Excerpts from the broadcast circulated across student message boards, prompting staff to issue clarifying statements the following day.",
+    "Campaign/Mid/Yuuki/ChisatoLeft": "Internally, disagreements over campaign strategy led to a split within the Culinary Research Club. Sumiyoshi Chisato withdrew from active campaign duties midway through the Runoff, leaving remaining volunteers to manage scheduling and canvassing without her.",
+    "Campaign/Mid/Yuuki/ChisatoReconciled": "Midway through the Runoff, internal disagreements briefly led Culinary Research Club president Sumiyoshi Chisato to step away from campaign operations. A subsequent reconciliation brought her back to the clubroom before the final week of voting.",
+    "Campaign/Mid/Yuuki/NonchanLeft": "The campaign also lost senior club member Edagawa Nozomi, who resigned from campaign work in protest over political compromises made during the race. Rival staffers pointed to the departure in flyers questioning the cohesion of Oojima's coalition.",
+    "Campaign/Mid/Yuuki/ReijiJoined": "Field operations expanded when Saga Reiji and Ariake Mieru organized a Supporters' Association on Oojima's behalf. The group supplied additional canvassers for the Main Canteen and Dormitory wings during the second half of the Runoff.",
+    "Campaign/Mid/Yuuki/MouriBurned": "Cooperation with the outgoing President's Office ended completely prior to election week after Mouri terminated backchannel contact with Oojima's camp. Without Security's precinct data, the campaign relied solely on its own volunteers for final-week targeting.",
+    "Campaign/Mid/Yuuki/MoheijiHostile": "During the second half of the Runoff, General Affairs shifted from informal banter to direct opposition against Oojima. Moheiji's staff distributed counter-flyers across academic corridors questioning the CRC's administrative readiness and urging voters to not split the anti-Treasury ticket.",
+    "Campaign/Mid/Satsuki/MetroAndFinAid": "Mid-campaign friction surfaced outside the Metro Station after Treasury aides moved to secure prime canvassing positions ahead of rival crews. The dispute drew renewed attention from FinAid students already critical of Treasury's Grant Conversion proposal.",
+    "Campaign/Mid/Satsuki/HazukiReconciled": "Away from policy briefings, Satsuki's long-standing estrangement from her half-sister Hazuki eased following a late-night phone conversation during the Runoff. The private reconciliation reduced background family friction during the final week of campaigning.",
+    "Campaign/Mid/Satsuki/HazukiIcy": "Throughout the Runoff, Satsuki's estrangement from her half-sister Hazuki remained unresolved, occasionally resurfacing in informal press commentary regarding the Shinonome family.",
+    "Campaign/Mid/Satsuki/ConservativesLow": "Treasury's policy adjustments on club probation and FinAid waivers drew quiet criticism from fiscal hawks inside the 3rd-Year Wing and Treasury HQ. Some traditional supporters questioned whether the concessions diluted the department's deficit-reduction mandate.",
+    "Campaign/Closing/Yuuki/EightyCrisis": "In the final week, the dispute over the 80% Rule intensified after a firework device went off inside the Culinary Research Club room and printed flyers targeting Sumiyoshi Chisato's father appeared across campus. Asougi coverage of the incident and the underlying Takos vendor contracts dominated campus news heading into Election Day.",
+    "Campaign/Closing/Yuuki/MidnightChallenge": "On election eve, General Affairs submitted a midnight eligibility challenge against Oojima's candidacy to the Election Committee. Although the committee rejected the challenge and kept Oojima on the ballot, the procedural review occupied both campaigns through the night before polls opened.",
+    "Campaign/Closing/Yuuki/RouteE": "In the closing days of the General Affairs arrangement, Moheiji reportedly pressed Oojima to withdraw from the race and deliver an endorsement speech from the Main Hall podium. The standoff left the CRC room largely empty and produced a contentious Final Presidential Address before an unruly audience.",
+    "Campaign/Closing/Yuuki/Forfeit": "The closing sequence ended in formal disqualification after Oojima failed to complete the Final Presidential Address protocol under Election Committee bylaws. With Oojima's slot vacated prior to voting, {{forfeit_remaining_cands}} concluded the final broadcast without him.",
+    "Campaign/Closing/Yuuki/ForfeitDorm": "Oojima's Runoff campaign ended early in formal disqualification following a late-night Women's Dormitory incident reported to the Election Committee. With Oojima removed from the ballot, {{forfeit_remaining_cands}} contested the remainder of the Runoff without him.",
+    "Campaign/Closing/Satsuki/DateRevealed": "During the Main Hall cross-examination, Moheiji raised rumors regarding a private outing between Satsuki and Oojima. Satsuki addressed the matter directly on stage rather than issuing a denial, prompting extensive coverage on Asougi and altering voter perceptions of Treasury's candidate during the final days before polls opened.",
+    "Campaign/Closing/Satsuki/AmiDismissed": "Treasury HQ underwent a late staff reorganization after leaked audio of a backstage argument between Satsuki and Chief Advisor Ami reached Asougi. Satsuki dismissed Ami from the campaign, leaving remaining aides to manage final-week scheduling and press responses.",
+    "Campaign/Closing/Satsuki/LeakContained": "Despite heightened press scrutiny during the final week, Treasury staff maintained strict control over internal briefings and prevented backstage disputes from leaking to Asougi.",
+    "Campaign/Closing/Satsuki/TakosFire": "Late in the campaign, reports of a fire at the CRC clubroom and an Asougi article linking the Takos vendor dispute to Sumiyoshi Chisato's father circulated across campus feeds. Treasury staff weighed how prominently to reference the vendor controversy in closing statements.",
+    "Campaign/Closing/Satsuki/Withdraw": "The leak controversy concluded Treasury's campaign at the Annex Hall podium, where Satsuki accepted full responsibility for the internal dispute and formally withdrew from the ballot. Her exit altered late polling projections and {{satsuki_withdraw_closing_clause}}",
+    "Campaign/Closing/Standard": "During the final 48 hours before voting, all remaining campaigns operated continuous canvassing shifts at the Metro Station, Main Canteen, and academic wings. Dokkei256's final pre-election survey projected a competitive finish, setting up election night returns from the Asougi studio.",
+    "Campaign/Precincts/Summary": "On election night, {{winner_short}} recorded {{winner_poss}} highest vote share in {{top_precinct}} at {{top_precinct_pct}}%, while {{runner_up_short}} posted {{runner_up_poss}} strongest showing in {{runner_up_top_precinct}} at {{runner_up_top_pct}}%. The closest margin on campus occurred in {{closest_precinct}}, where the top two candidates were separated by {{closest_margin}} votes.{{upset_note}}",
+    "Campaign/Precincts/Unopposed": "Running unopposed on election night, {{winner_full}} carried all 19 campus precincts with {{win_votes}} votes (100.00%)."
+};
+
 const TAKAFUJI_MODE = "satsuki";
 
 var TAKAFUJI_QUOTES = {
@@ -11440,12 +12599,12 @@ var TAKAFUJI_QUOTES = {
         "\"I don't hate fun. I hate unitemized receipts.\" - Shinonome Satsuki, holding a red pen",
         "\"No, I was not eyeing the croquembouche.\" - Shinonome Satsuki, walking very quickly",
         "\"I read Dokkei256 for fun.\" - Shinonome Satsuki, folding the broadsheet neatly",
-        "\"Do we really need an altar for this?\" - Shinonome Satsuki, at the budget hearing",
+        "\"Ew, the dropouts are doing something weird again.\" - Tsukimura Temari, walking past the lockers",
         "\"Anyone who questions the Treasury way is welcome in Records.\" - Tomoshita Ami, pushing up her glasses",
         "\"Do not mention foreign pastries or Hazuki before 9AM. That is your entire briefing.\" - Tomoshita Ami, onboarding a first-year aide",
-        "\"Little sis still thinks you can fix a school with a red pen and a frown.\" - Shinonome Hazuki, swirling a glass",
+        "\"VEIL is really good for sleeping.\" - Hanami Saki, teaching her sister",
         "\"She has the discipline of a Fed Chair and the warmth of an Azuki Bar.\" - Mouri Yakumo, scanning early polls",
-        "\"Every time she walks past AHW, receipts automatically sort themselves.\" - Sumiyoshi Chisato, scaring first-year students",
+        "\"I won't forgive you, Fujita Kotone.\" Hataya Misuzu, peeking behind a wall",
         "\"Can we do Times New Roman?\" - A junior staffer, on her knees"
     ],
     "moheiji": [
@@ -12898,8 +14057,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     {
         "id": 44,
         "scope": "yuuki",
-        "trigger": "AYQ30",
-        "gate": "YQ30-1",
+        "trigger": "AYQ30P",
+        "gate": "YQ30P-1",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Oojima's Town Hall proposal to expand the HR Department draws backlash over \"speech police\" concerns #Takafuji2010",
@@ -12917,8 +14076,8 @@ const TAKAFUJI_SOCIAL_MEDIA = [
     {
         "id": 45,
         "scope": "satsuki",
-        "trigger": "ASQ15",
-        "gate": "SQ15-3",
+        "trigger": "ASQ15P",
+        "gate": "SQ15P-3",
         "author": "Dokkei256",
         "handle": "@dokkei256",
         "text": "Town Hall note: Shinonome Satsuki signals openness to merit waivers and income-contingent caps on Grant Conversion #Takafuji2010",
@@ -13691,7 +14850,7 @@ const TAKAFUJI_STATS = [
     {
         "key": "Staff",
         "label": "Staff",
-        "col": "right",
+        "col": "left",
         "image": "",
         "tiers": [
             {
@@ -13720,7 +14879,7 @@ const TAKAFUJI_STATS = [
         "key": "Ami",
         "label": "Ami",
         "col": "right",
-        "image": "",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png",
         "tiers": [
             {
                 "cond": "state:dismissed",
@@ -13762,11 +14921,6 @@ const TAKAFUJI_STATS = [
         "tiers": [
             {
                 "cond": "state:reconciled",
-                "word": "Reconciled",
-                "quote": "\"You're gonna wreck your eyes reading in the dark, Satsuki.\" The warm thermos says the rest."
-            },
-            {
-                "cond": ">= 4",
                 "word": "Reconciled",
                 "quote": "\"You're gonna wreck your eyes reading in the dark, Satsuki.\" The warm thermos says the rest."
             },
@@ -13834,6 +14988,151 @@ const TAKAFUJI_STATS = [
                 "quote": "An underprepared snack-club candidate turning your clean budget referendum into a noisy street brawl."
             }
         ]
+    },
+    {
+        "key": "Mouri",
+        "label": "Mouri",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Mouri.webp",
+        "tiers": [
+            {
+                "cond": "state:burned",
+                "word": "Burned",
+                "quote": "\"If Treasury won't play ball, Security remembers.\" The line to the President's Office goes cold."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Aligned",
+                "quote": "Quiet nods in the corridor, shared briefings, and the institutional backing to lock down the Runoff."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Cordial",
+                "quote": "Polite, measured, and willing to trade favors as long as your numbers stay on his side of the ledger."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Neutral",
+                "quote": "Careful distance between you and the President's Office."
+            },
+            {
+                "cond": "< -1",
+                "word": "Frosty",
+                "quote": "Cool glances across the council table, with Mouri quietly keeping his options open elsewhere."
+            }
+        ]
+    },
+    {
+        "key": "Moheiji",
+        "label": "Moheiji",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp",
+        "tiers": [
+            {
+                "cond": "state:hostile",
+                "word": "Hostile",
+                "quote": "General Affairs has taken the gloves off, and the easygoing grin behind that mask is gone."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Friendly",
+                "quote": "\"Come on, Satsuki, we're practically on the same team!\" He leans too close, joking like an old ally."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Cordial",
+                "quote": "Light banter and backchannel feelers, both of you testing how much leverage the other really has."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Wary",
+                "quote": "All smiles in the hallway, while his staff quietly map out how to peel away your moderate wing."
+            },
+            {
+                "cond": "< -1",
+                "word": "Antagonized",
+                "quote": "Sharp digs behind the podium and flyers targeting your budget sheet before the ink even dries."
+            }
+        ]
+    }
+];
+
+const TAKAFUJI_VP_DATA = [
+    {
+        "pk": 2021,
+        "key": "Ami",
+        "first_name": "Tomoshita",
+        "last_name": "Ami",
+        "party": "Functional Groups",
+        "state": "Treasury",
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Ami.png",
+        "has_portrait": true,
+        "description": "Tomoshita Ami is Satsuki's Chief Advisor and the sharpest guardian of traditional Treasury orthodoxy. Known for her light blue hair, perpetually slipping round glasses, and zero patience for budgetary excuses, she keeps HQ running like a Swiss watch. Placing her on the ticket locks down Treasury loyalists, upperclassmen, and fiscal conservatives, though her uncompromising reputation does little to soothe angry clubs or FinAid students.",
+        "state_mults": {
+            "111": 0.03,
+            "104": 0.02,
+            "105": -0.04
+        },
+        "stat_effects": {}
+    },
+    {
+        "pk": 2022,
+        "key": "Kotone",
+        "first_name": "Fujita",
+        "last_name": "Kotone",
+        "party": "Functional Groups",
+        "state": "FinAid",
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Kotone.png",
+        "has_portrait": true,
+        "description": "Fujita Kotone is a sharp-tongued, endlessly resourceful FinAid student who juggles FinAid shifts and singing hustles to help support her big family back home. Loudly proud of her own charm and obsessed with stretching every single yen, she sees a Student Council seat as a practical chance to fix real student finances rather than score ideological points. Bringing her onto the ticket dramatically softens Treasury's cold image among FinAid students and dorm commuters, proving your budget plan has room for people who actually live on the margins.",
+        "state_mults": {
+            "115": 0.14,
+            "119": 0.06,
+            "117": 0.04
+        },
+        "stat_effects": {
+            "FinAid": -2
+        }
+    },
+    {
+        "pk": 2023,
+        "key": "Saki",
+        "first_name": "Hanami",
+        "last_name": "Saki",
+        "party": "Functional Groups",
+        "state": "Athletic Field",
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Saki.png",
+        "has_portrait": true,
+        "description": "Hanami Saki is a hyper-competitive, multi-sport prodigy from the Athletic Field who treats campus politics like just another championship arena to conquer. Tireless, loud, and obsessed with outworking every rival in sight, she commands instant respect across both varsity squads and small hobby clubs alike. Naming her as your running mate helps mend fences with Takafuji's club community, turning the Club Reform Plan from a feared purge into a pitch for merit, energy, and fair competition.",
+        "state_mults": {
+            "105": 0.12,
+            "106": 0.08,
+            "109": 0.08,
+            "110": 0.06
+        },
+        "stat_effects": {
+            "Clubs": -2
+        }
+    },
+    {
+        "pk": 2024,
+        "key": "Temari",
+        "first_name": "Tsukimura",
+        "last_name": "Temari",
+        "party": "Functional Groups",
+        "state": "Treasury",
+        "image_url": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Temari.png",
+        "has_portrait": true,
+        "description": "Tsukimura Temari is a fiercely disciplined, perfectionist upperclassman from Treasury's inner circle with a notorious temper and sky-high standards for herself and everyone around her. While her blunt tongue occasionally makes PR aides wince, nobody questions her relentless work ethic or her loyalty to clean ledgers and institutional order. Choosing her after Ami's exit steadies rattled Treasury conservatives, Library regulars, and third-year traditionalists who feared the campaign was losing its edge.",
+        "state_mults": {
+            "111": 0.1,
+            "104": 0.07,
+            "103": 0.06,
+            "118": 0.04
+        },
+        "stat_effects": {
+            "Conservatives": 2
+        }
     }
 ];
 
@@ -15925,6 +17224,353 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
 #game_window .takafuji-state-controls select, .takafuji-state-controls select {margin: 0 !important}
 
+.takafuji-slide-frame {animation: tkSlideFadeIn 0.25s ease-out both}
+
+@keyframes tkSlideFadeIn {
+    from    {opacity: 0; transform: translateY(3px)}
+    to      {opacity: 1; transform: translateY(0)}
+}
+
+#takafuji_ending_custom_panel {
+    height      : auto !important;
+    padding     : 6px 20px 2px !important;
+    box-sizing  : border-box !important;
+    color       : #ffffff !important;
+    font-size   : 14.5px !important;
+    line-height : 1.56 !important;
+}
+
+#takafuji_ending_custom_panel .mytooltip {
+    color               : inherit       !important;
+    border-bottom-color : currentColor  !important;
+}
+
+.takafuji-wiki-article {
+    background          : var(--tk-window-solid, transparent) !important;
+    color               : #ffffff !important;
+    border              : 1.5px solid rgba(255, 255, 255, 0.26) !important;
+    border-radius       : 6px !important;
+    padding             : 14px 18px 14px !important;
+    margin              : 4px 0 8px !important;
+    max-height          : 440px !important;
+    overflow-y          : auto !important;
+    overflow-x          : hidden !important;
+    text-align          : left !important;
+    text-shadow         : none !important;
+    font-family         : inherit !important;
+    font-size           : 13.8px !important;
+    line-height         : 1.56 !important;
+    box-sizing          : border-box !important;
+    scrollbar-width     : none !important;
+    -ms-overflow-style  : none !important;
+}
+
+.takafuji-wiki-article::-webkit-scrollbar {
+    display : none  !important;
+    width   : 0     !important;
+    height  : 0     !important;
+}
+
+.takafuji-wiki-article * {
+    font-family : inherit   !important;
+    text-shadow : none      !important;
+    box-sizing  : border-box;
+}
+
+.tk-wiki-header {
+    border-bottom   : 1.5px solid rgba(255, 255, 255, 0.28) !important;
+    padding-bottom  : 6px !important;
+    margin-bottom   : 12px !important;
+}
+
+.takafuji-wiki-article .tk-wiki-title {
+    color       : #ffffff !important;
+    font-size   : 1.38em !important;
+    font-weight : 700 !important;
+    text-align  : center !important;
+    margin      : 0 !important;
+    line-height : 1.24 !important;
+}
+
+.tk-wiki-body::after {
+    content : "";
+    display : table;
+    clear   : both;
+}
+
+.takafuji-wiki-article p {
+    color       : #ffffff !important;
+    margin      : 0 0 10px 0 !important;
+    text-align  : justify !important;
+}
+
+.tk-wiki-h2 {
+    color           : #ffffff !important;
+    font-size       : 1.15em !important;
+    font-weight     : 700 !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.28) !important;
+    margin          : 15px 0 7px 0 !important;
+    padding-bottom  : 3px !important;
+    text-align      : left !important;
+}
+
+.tk-wiki-h3 {
+    color       : #ffffff !important;
+    font-size   : 1.0em !important;
+    font-weight : 700 !important;
+    margin      : 11px 0 5px 0 !important;
+    text-align  : left !important;
+}
+
+.tk-wiki-toc {
+    display         : inline-block;
+    background      : rgba(0, 0, 0, 0.18) !important;
+    border          : 1px solid rgba(255, 255, 255, 0.25) !important;
+    border-radius   : 4px !important;
+    padding         : 8px 14px 8px 12px !important;
+    margin          : 4px 0 10px !important;
+    font-size       : 12.5px !important;
+    line-height     : 1.45 !important;
+    color           : #ffffff !important;
+}
+
+.tk-wiki-toc-title {
+    font-weight     : 700 !important;
+    color           : #ffffff !important;
+    text-align      : center !important;
+    margin-bottom   : 4px !important;
+}
+
+.tk-wiki-toc ol {
+    margin  : 0 !important;
+    padding : 0 0 0 18px !important;
+    color   : rgba(255, 255, 255, 0.92) !important;
+}
+
+.tk-wiki-toc ol ol {padding-left: 16px !important}
+
+.tk-wiki-toc-link {
+    color           : #ffffff !important;
+    text-decoration : none !important;
+    cursor          : pointer !important;
+}
+
+.tk-wiki-toc-link:hover {text-decoration : underline !important}
+
+.tk-wiki-infobox {
+    float           : right;
+    width           : 344px;
+    max-width       : 48%;
+    margin          : 0 0 12px 16px;
+    background      : rgba(0, 0, 0, 0.20) !important;
+    border          : 1.5px solid rgba(255, 255, 255, 0.28) !important;
+    border-radius   : 5px !important;
+    overflow        : hidden !important;
+    font-size       : 12px !important;
+    line-height     : 1.32 !important;
+    color           : #ffffff !important;
+}
+
+.tk-ib-title {
+    background      : rgba(0, 0, 0, 0.28) !important;
+    color           : #ffffff !important;
+    font-weight     : 700 !important;
+    font-size       : 12.8px !important;
+    text-align      : center !important;
+    padding         : 7px 8px !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.22) !important;
+}
+
+.tk-ib-table {
+    width           : 100%      !important;
+    border-collapse : collapse  !important;
+    margin          : 0         !important;
+    table-layout    : fixed     !important;
+}
+
+.tk-ib-table th, .tk-ib-table td {
+    border          : none !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.14) !important;
+    padding         : 4px 5px !important;
+    vertical-align  : middle !important;
+    text-align      : center !important;
+    color           : #ffffff !important;
+    word-wrap       : break-word !important;
+}
+
+.tk-ib-table th.tk-ib-label {
+    width           : 78px !important;
+    text-align      : center !important;
+    font-weight     : 700 !important;
+    color           : rgba(255, 255, 255, 0.92) !important;
+    background      : rgba(0, 0, 0, 0.14) !important;
+    padding         : 4px 5px !important;
+    font-size       : 11px !important;
+}
+
+.tk-ib-portrait-cell {padding: 6px 4px 4px !important}
+
+.tk-ib-portrait-wrap {
+    display         : inline-block;
+    border-radius   : 3px;
+    overflow        : hidden;
+    background      : rgba(255, 255, 255, 0.92);
+    line-height     : 0;
+}
+
+.tk-ib-portrait {
+    display                     : block         !important;
+    width                       : 75px          !important;
+    height                      : 75px          !important;
+    object-fit                  : contain       !important;
+    object-position             : center        !important;
+    image-rendering             : auto          !important;
+    -webkit-backface-visibility : hidden        !important;
+    backface-visibility         : hidden        !important;
+    transform                   : translateZ(0) !important;
+}
+
+.tk-ib-initials {
+    display         : flex !important;
+    align-items     : center !important;
+    justify-content : center !important;
+    color           : #ffffff !important;
+    font-weight     : 700 !important;
+    font-size       : 24px !important;
+    letter-spacing  : 0.04em !important;
+    line-height     : 1 !important;
+    user-select     : none !important;
+}
+
+.tk-ib-cand-name {
+    font-weight : 700 !important;
+    color       : #ffffff !important;
+    font-size   : 11.5px !important;
+}
+
+.tk-ib-prec {
+    font-weight : 700   !important;
+    cursor      : help  !important;
+}
+
+#takafuji_floating_tooltip          .tk-tooltip-quote {white-space  : pre-line  !important}
+#takafuji_floating_tooltip.is-list  .tk-tooltip-quote {text-align   : left      !important}
+
+.tk-ib-pres-row {
+    display                 : grid;
+    grid-template-columns   : 1fr 1fr;
+    border-top              : 1px solid rgba(255, 255, 255, 0.22);
+    background              : rgba(0, 0, 0, 0.28);
+}
+
+.tk-ib-pres-col {
+    padding     : 6px 7px;
+    text-align  : center;
+}
+
+.tk-ib-pres-col + .tk-ib-pres-col {border-left: 1px solid rgba(255, 255, 255, 0.22)}
+
+.tk-ib-pres-k {
+    font-size   : 10.5px;
+    font-weight : 700;
+    color       : rgba(255, 255, 255, 0.82);
+}
+
+.tk-ib-pres-v {
+    font-size   : 11.8px;
+    font-weight : 700;
+    color       : #ffffff;
+    margin-top  : 2px;
+}
+
+.tk-ib-pres-f {
+    font-size   : 10.5px;
+    color       : rgba(255, 255, 255, 0.85);
+}
+
+.tk-personal-slide {padding: 2px 4px 6px}
+
+.tk-personal-title {
+    color       : #ffffff !important;
+    font-size   : 1.45em !important;
+    font-weight : 700 !important;
+    line-height : 1.2 !important;
+    text-align  : center !important;
+    margin      : 0 0 14px 0 !important;
+    padding     : 0 !important;
+    text-shadow : none !important;
+}
+
+.tk-personal-body {
+    display     : flex;
+    align-items : flex-start;
+    gap         : 16px;
+}
+
+.tk-personal-photo {
+    flex    : 0 0 auto;
+    width   : 150px;
+}
+
+.tk-personal-portrait {
+    display         : block !important;
+    width           : 100% !important;
+    height          : auto !important;
+    object-fit      : contain !important;
+    object-position : center !important;
+    border          : 2px solid rgba(255, 255, 255, 0.65) !important;
+    border-radius   : 5px !important;
+    background      : rgba(255, 255, 255, 0.10) !important;
+    box-sizing      : border-box !important;
+}
+
+.tk-personal-prose {
+    flex        : 1 1 auto;
+    min-width   : 0;
+    text-align  : justify;
+    color       : #ffffff !important;
+}
+
+.tk-personal-prose p {
+    color       : #ffffff !important;
+    margin      : 0 0 10px 0 !important;
+    text-align  : justify !important;
+}
+
+.tk-personal-prose p:last-child {margin-bottom: 8px !important}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_ending_custom_panel {padding: 6px 12px 2px !important}
+
+    .takafuji-wiki-article {
+        padding     : 12px 12px 10px    !important;
+        max-height  : 380px             !important;
+    }
+
+    .tk-wiki-infobox {
+        float       : none          !important;
+        width       : 100%          !important;
+        max-width   : 100%          !important;
+        margin      : 0 0 12px 0    !important;
+    }
+
+    .tk-wiki-toc {
+        display : block !important;
+        width   : 100%  !important;
+    }
+
+    .tk-personal-body {
+        flex-direction  : column    !important;
+        align-items     : center    !important;
+        gap             : 12px      !important;
+    }
+
+    .tk-personal-photo {
+        width       : 160px !important;
+        max-width   : 100%  !important;
+    }
+}
+
 #takafuji_timeline_panel {
     width       : 100%          !important;
     padding     : 10px 18px 6px !important;
@@ -16099,6 +17745,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
     gap             : 4px       !important;
 }
 
+.tk-tl-tt-sep {
+    margin      : 8px 0 !important;
+    border-top  : 1px solid rgba(255, 255, 255, 0.24) !important;
+}
+
 .tk-tl-tt-row {
     display                 : grid                          !important;
     grid-template-columns   : 11px minmax(90px, 1fr) auto   !important;
@@ -16168,14 +17819,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
     #takafuji_timeline_panel {padding: 8px 8px 4px !important}
     .tk-tl-card              {padding: 8px 8px 8px !important}
 
-    .tk-tl-legend {
+    .tk-tl-legend.is-rolling {
         display     : block     !important;
         width       : 100%      !important;
         max-width   : 100%      !important;
         overflow    : hidden    !important;
     }
 
-    .tk-tl-legend-track {
+    .tk-tl-legend.is-rolling .tk-tl-legend-track {
         display         : inline-flex                       !important;
         justify-content : flex-start                        !important;
         flex-wrap       : nowrap                            !important;
@@ -16184,14 +17835,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
         animation       : tkTickerRoll 6s linear infinite   !important;
     }
 
-    .tk-tl-legend-group {
+    .tk-tl-legend.is-rolling .tk-tl-legend-group {
         flex-wrap       : nowrap    !important;
         gap             : 10px      !important;
         padding-right   : 10px      !important;
     }
 
-    .tk-tl-leg-item     {gap        : 4px           !important}
-    .tk-tl-legend-dup   {display    : inline-flex   !important}
+    .tk-tl-leg-item                           {gap     : 4px         !important}
+    .tk-tl-legend.is-rolling .tk-tl-legend-dup {display : inline-flex !important}
 }
 
 #takafuji_transfer_panel {
@@ -16892,13 +18543,95 @@ table.takafuji-styled-table .takafuji-table-swatch {
     .tk-mp-vol-wrap {width: 64px}
 }
 
+#takafuji_vp_switcher {padding-bottom: 2px !important}
+
+#takafuji_vp_switcher #takafuji_vp_select {
+    width       : auto          !important;
+    min-width   : max-content   !important;
+}
+
+#takafuji_vp_switcher #takafuji_vp_confirm {
+    text-transform  : none      !important;
+    font-weight     : normal    !important;
+}
+
+#takafuji_vp_desc {
+    height          : auto !important;
+    min-height      : 0 !important;
+    display         : flex !important;
+    align-items     : center !important;
+    gap             : 14px !important;
+    padding         : 12px 14px !important;
+    margin          : 0 14px 14px 14px !important;
+    border          : 1px solid var(--tk-border-subtle) !important;
+    border-radius   : 6px !important;
+    background      : #ffffff !important;
+    box-shadow      : none !important;
+    box-sizing      : border-box !important;
+}
+
+#takafuji_vp_image {
+    flex        : 0 0 auto      !important;
+    width       : 100px         !important;
+    height      : auto          !important;
+    margin      : 0             !important;
+    padding     : 0             !important;
+    border      : none          !important;
+    background  : transparent   !important;
+}
+
+#takafuji_vp_image img {
+    display         : block                     !important;
+    width           : 100%                      !important;
+    height          : auto                      !important;
+    object-fit      : contain                   !important;
+    object-position : center                    !important;
+    border          : 2px solid var(--tk-base)  !important;
+    border-radius   : 5px                       !important;
+    box-shadow      : none                      !important;
+    box-sizing      : border-box                !important;
+}
+
+#takafuji_vp_summary {
+    flex        : 1 1 auto !important;
+    height      : auto !important;
+    margin      : 0 !important;
+    padding     : 0 !important;
+    text-align  : justify !important;
+    line-height : 1.48 !important;
+    color       : var(--tk-ink, #142828) !important;
+}
+
+#takafuji_vp_summary p {margin: 0 !important}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_vp_desc {
+        flex-direction  : column            !important;
+        align-items     : stretch           !important;
+        padding         : 10px              !important;
+        margin          : 0 10px 10px 10px  !important;
+        gap             : 10px              !important;
+    }
+
+    #takafuji_vp_image {
+        width       : 100% !important;
+        max-width   : 100% !important;
+    }
+
+    #takafuji_vp_image img {
+        width       : 100%  !important;
+        max-width   : 100%  !important;
+        object-fit  : cover !important;
+    }
+}
+
 @media only screen and (max-width: 768px) {
     #takafuji_music_player {
         order   : -1            !important;
         margin  : 2px 0 6px 0   !important;
     }
 
-    #takafuji_floating_tooltip, #takafuji_floating_tooltip.has-img {
+    #takafuji_floating_tooltip:not(.is-list), #takafuji_floating_tooltip.has-img:not(.is-list) {
         width           : calc(100vw - 24px) !important;
         max-width       : calc(100vw - 24px) !important;
         left            : 12px !important;
@@ -16907,6 +18640,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         border          : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
         border-radius   : 6px !important;
         padding         : 9px 11px !important;
+    }
+
+    #takafuji_floating_tooltip.is-list {
+        width       : auto                  !important;
+        max-width   : calc(100vw - 24px)    !important;
+        right       : auto                  !important;
+        box-sizing  : border-box            !important;
     }
 
     #takafuji_floating_tooltip .tk-tooltip-body {display: block !important}
@@ -17187,8 +18927,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             syncTooltipImageHeight(box);
 
             const rect      = target.getBoundingClientRect();
-            const isMobile  = window.innerWidth <= 768;
-            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 300);
+            const isMobile  = window.innerWidth <= 768 && !box.classList.contains("is-list");
+            const bw        = isMobile ? (window.innerWidth - 24) : (box.offsetWidth || 200);
             const bh        = box.offsetHeight || 80;
             let top         = rect.bottom + 8;
 
@@ -17227,6 +18967,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             box.textContent     = "";
 
             box.classList.toggle("has-img", Boolean(imgUrl));
+            box.classList.toggle("is-list", Boolean(target.classList.contains("tk-ib-prec") || (text && text.indexOf("\n") !== -1)));
 
             const bodyEl        = document.createElement("div");
             bodyEl.className    = "tk-tooltip-body";
@@ -17350,10 +19091,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function decorateTooltips(root) {
         if (!termRegex || !root || typeof document === "undefined" || !document.createTreeWalker) return;
-        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description h3, #final_results_description p") : [];
+        const targets = root.querySelectorAll ? root.querySelectorAll(".inner_window_question h3, #question_form label, .overlay_window_content p, #final_results_description h3, #final_results_description p, #takafuji_ending_custom_panel .tk-personal-slide h3, #takafuji_ending_custom_panel .tk-personal-slide p") : [];
 
         targets.forEach(function (el) {
-            if (el.dataset && el.dataset.takafujiTipped) return;
+            if ((el.dataset && el.dataset.takafujiTipped) || (el.closest && el.closest(".takafuji-wiki-article"))) return;
 
             const walker    = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
             const textNodes = [];
@@ -18053,8 +19794,11 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const playerPk      = Number(campaignTrail_temp.candidate_id                || (campaignTrail_temp.candidate_last_name === "Satsuki" ? 1002 : 1001));
         const diffMult      = Number(campaignTrail_temp.difficulty_level_multiplier || 1);
         const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
-        const cands         = [1001, 1002, 1003, 1004, 1005];
-        const cIssMap       = {};
+
+        if (campaignTrail_temp.running_mate_id && (playerPk === 1001 || playerPk === 1002)) rmMap[playerPk] = Number(campaignTrail_temp.running_mate_id);
+
+        const cands     = [1001, 1002, 1003, 1004, 1005];
+        const cIssMap   = {};
 
         for (const c of cands) {
             cIssMap[c] = {};
@@ -18448,10 +20192,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const playerPk      = Number(ct.candidate_id || (ct.candidate_last_name === "Satsuki" ? 1002 : 1001));
         const diffMult      = Math.max(0.1, Number(ct.difficulty_level_multiplier || 1));
         const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
-        const allCands      = [1001, 1002, 1003, 1004, 1005];
-        const nukedMap      = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
-        const gBoost        = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
-        const sBoost        = {};
+
+        if (ct.running_mate_id && (playerPk === 1001 || playerPk === 1002)) rmMap[playerPk] = Number(ct.running_mate_id);
+
+        const allCands  = [1001, 1002, 1003, 1004, 1005];
+        const nukedMap  = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
+        const gBoost    = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        const sBoost    = {};
 
         for (const sg of ct.answer_score_global_json || []) {
             const f = sg && sg.fields;
@@ -18599,8 +20346,23 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
         }
 
-        takafujiTransferState.elimPks       = elimList.slice();
-        takafujiTransferState.elimWeights   = recordedWeights;
+        const prevElims = Array.isArray(takafujiTransferState.elimPks) ? takafujiTransferState.elimPks.slice() : [];
+        for (const pk of elimList) if (!prevElims.includes(pk)) prevElims.push(pk);
+
+        const prevWeights = (takafujiTransferState.elimWeights && typeof takafujiTransferState.elimWeights === "object") ? takafujiTransferState.elimWeights : {};
+
+        for (const stKey in recordedWeights) {
+            if (!Object.prototype.hasOwnProperty.call(recordedWeights, stKey))  continue;
+            if (!prevWeights[stKey])                                            prevWeights[stKey] = {};
+
+            for (const eKey in recordedWeights[stKey]) {
+                if (!Object.prototype.hasOwnProperty.call(recordedWeights[stKey], eKey)) continue;
+                prevWeights[stKey][eKey] = recordedWeights[stKey][eKey];
+            }
+        }
+
+        takafujiTransferState.elimPks       = prevElims;
+        takafujiTransferState.elimWeights   = prevWeights;
         takafujiTransferState.hasRunoff     = true;
 
         for (const ePk of elimList) {
@@ -18630,6 +20392,131 @@ table.takafuji-styled-table .takafuji-table-swatch {
         window.takafujiFinalizeTransfer         = takafujiFinalizeTransfer;
         window.takafujiGetTransferState         = function () {return takafujiTransferState};
     }
+
+    function takafujiSimulateRestOfElection(opts) {
+        if (!opts || typeof campaignTrail_temp === "undefined") return;
+
+        const ct        = campaignTrail_temp;
+        const mults     = Array.isArray(ct.candidate_state_multiplier_json)     ? ct.candidate_state_multiplier_json    : [];
+        const states    = Array.isArray(ct.states_json)                         ? ct.states_json                        : [];
+        const playerPk  = Number(opts.playerPk) || 0;
+        const st        = opts.state || (typeof takafujiState !== "undefined"   ? takafujiState                         : null);
+        const nuked     = (st && st.nuked)                                      ? st.nuked                              : {};
+        const turns     = Math.max(0, Math.round(Number(opts.remainingTurns) || 0));
+
+        if (turns <= 0 || !mults.length) return;
+
+        const survivors = [1001, 1002, 1003, 1004, 1005].filter(function (pk) {
+            if (pk === playerPk || nuked[pk]) return false;
+            return mults.some(function (m) {return m && m.fields && Number(m.fields.candidate) === pk && Number(m.fields.state_multiplier) > 0.0001});
+        });
+
+        if (survivors.length <= 1) return;
+
+        const statePks = states.map(function (s) {return Number(s.pk)}).filter(function (pk) {return isFinite(pk)});
+        const momentum = {};
+
+        survivors.forEach(function (pk) {
+            let bias = (Math.random() - 0.5) * 0.014;
+
+            if (opts.mode === "satsuki" && st) {
+                const anger = (Number(st.Clubs) || 0) + (Number(st.FinAid) || 0);
+
+                if (pk === 1001) bias += Math.max(-0.006, Math.min(0.008, anger                         * 0.0012));
+                if (pk === 1003) bias += Math.max(-0.006, Math.min(0.008, -(Number(st.Moheiji) || 0)    * 0.001));
+            } else if (opts.mode === "yuuki" && st) {
+                if (pk === 1003 && st.Route === "E")                    bias += 0.004;
+                if (pk === 1002 && (Number(st.Satsuki) || 0) <= -50)    bias += 0.002;
+            }
+
+            momentum[pk] = bias;
+        });
+
+        const startQNum = Math.max(1, Number(opts.startQNum) || 1);
+
+        if (typeof window !== "undefined" && typeof window.takafujiMarkTimelineExit === "function" && opts.exitLabel) window.takafujiMarkTimelineExit(opts.exitLabel);
+
+        for (let step = 1; step <= turns; step++) {
+            survivors.forEach(function (pk) {
+                momentum[pk]        = Math.max(-0.032, Math.min(0.032, momentum[pk] * 0.72 + (Math.random() - 0.5) * 0.022));
+                const globalFactor  = Math.max(0.955, Math.min(1.045, 1 + momentum[pk] + (Math.random() - 0.5) * 0.026));
+                const focusPks      = new Set();
+
+                if (statePks.length) {
+                    const focusCount = Math.min(2, statePks.length);
+                    for (let f = 0; f < focusCount; f++) focusPks.add(statePks[Math.floor(Math.random() * statePks.length)]);
+                }
+
+                for (const m of mults) {
+                    if (!m || !m.fields || Number(m.fields.candidate) !== pk) continue;
+
+                    const cur = Number(m.fields.state_multiplier) || 0;
+                    if (cur <= 0) continue;
+
+                    const localFactor           = focusPks.has(Number(m.fields.state)) ? (1 + (Math.random() - 0.5) * 0.05) : 1;
+                    m.fields.state_multiplier   = Math.max(0.01, +(cur * globalFactor * localFactor).toFixed(4));
+                }
+            });
+
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+
+            if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {window.takafujiRecordTimelineStep({
+                kind            : "simulated",
+                qNum            : startQNum + step,
+                qid             : "SIM_" + step,
+                questionText    : "",
+                answerText      : ""
+            })}
+        }
+
+        if (opts.populateFinal) {
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+            let simStateRes = null;
+
+            try {
+                if      (typeof A                       === "function") simStateRes = A(2);
+                else if (typeof getCachedA2StateResults === "function") simStateRes = getCachedA2StateResults();
+            } catch (e) {}
+
+            if (Array.isArray(simStateRes) && simStateRes.length) {
+                const votesByCand   = {};
+                const evByCand      = {};
+                let totalVotes      = 0;
+
+                for (const stRow of simStateRes) {for (const r of (stRow.result || [])) {
+                    const pk        =   Number(r.candidate);
+                    const v         =   Math.max(0, Math.round(Number(r.votes)  || 0));
+                    const ev        =   Math.max(0, Number(r.electoral_votes)   || 0);
+                    votesByCand[pk] =   (votesByCand[pk]    || 0) + v;
+                    evByCand[pk]    =   (evByCand[pk]       || 0) + ev;
+                    totalVotes      +=  v;
+                }}
+
+                const simOverall = Object.keys(votesByCand).map(function (k) {
+                    const pk    = Number(k);
+                    const v = votesByCand[pk] || 0;
+
+                    return {
+                        candidate               : pk,
+                        electoral_votes         : evByCand[pk] || 0,
+                        popular_votes           : v,
+                        popular_vote_percent    : totalVotes > 0 ? (v / totalVotes) * 100 : 0
+                    };
+                }).sort(function (a, b) {return b.popular_votes - a.popular_votes});
+
+                ct.final_state_results          = simStateRes;
+                ct.final_overall_results        = simOverall;
+                ct.takafujiLastOverallResults   = simOverall;
+
+                if (st) {
+                    st.simulatedFinalState      = simStateRes;
+                    st.simulatedFinalOverall    = simOverall;
+                }
+            }
+        }
+    }
+
+    if (typeof window !== "undefined") window.takafujiSimulateRestOfElection = takafujiSimulateRestOfElection;
 
     const takafujiTimelineState = {
         baselineShares  : null,
@@ -18751,7 +20638,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const afterShares = tlCaptureCurrentShares(false);
 
         takafujiTimelineState.points.push({
-            kind            : "question",
+            kind            : info.kind || "question",
             qNum            : Number(info.qNum) || (takafujiTimelineState.points.length + 1),
             qid             : info.qid || "",
             label           : String(Number(info.qNum) || (takafujiTimelineState.points.length + 1)),
@@ -18762,6 +20649,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
         });
 
         takafujiTimelineState.lastShares = afterShares;
+    }
+
+    function takafujiMarkTimelineExit(label) {
+        const pts = takafujiTimelineState.points;
+        if (!pts.length) return;
+
+        pts[pts.length - 1].exitLabel = String(label || "Withdrew");
     }
 
     function takafujiRecordTimelineTransfer(info) {
@@ -18842,6 +20736,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         if      (pt.kind === "start")       headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Opening</span></div>';
         else if (pt.kind === "transfer")    headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Primary</span></div>';
+
+        else if (pt.kind === "simulated") headerHtml =
+            '<div class="tk-tl-tt-head is-centered">' +
+                '<span class="tk-tl-tt-qnum">Q' + pt.qNum + ' (Simulated)</span>' +
+                (pt.questionText ? '<div class="tk-tl-tt-ans">' + tlEscapeHtml(pt.questionText) + '</div>' : '') +
+            '</div>';
+
         else headerHtml =
             '<div class="tk-tl-tt-head">' +
                 '<div class="tk-tl-tt-q"><span class="tk-tl-tt-qnum">Q' + pt.qNum + ':</span> ' + tlEscapeHtml(pt.questionText) + '</div>' +
@@ -18975,11 +20876,32 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const padT          = 24;
         const padB          = 26;
         const n             = seriesPts.length;
-        const availW        = Math.max(240, (panel.clientWidth || 720) - (isMobile ? 34 : 66) - yAxisW);
-        const plotSvgW      = isMobile ? Math.max(availW, Math.round((n - 1) * 18 + padL + padR)) : Math.max(540, availW);
-        const plotW         = plotSvgW - padL - padR;
+        const xSlots        = [];
+        const slotGroups    = [];
 
-        function xFor(i) {return n <= 1 ? (padL + plotW / 2) : (padL + (i / (n - 1)) * plotW)}
+        for (let i = 0; i < n; i++) {
+            if (i === 0) {
+                xSlots      .push(0);
+                slotGroups  .push([0]);
+            } else if (seriesPts[i].kind === "transfer") {
+                const sameSlot = xSlots[i - 1];
+
+                xSlots                  .push(sameSlot);
+                slotGroups[sameSlot]    .push(i);
+            } else {
+                const nextSlot = xSlots[i - 1] + 1;
+
+                xSlots      .push(nextSlot);
+                slotGroups  .push([i]);
+            }
+        }
+
+        const maxSlot   = slotGroups.length - 1;
+        const availW    = Math.max(240, (panel.clientWidth || 720) - (isMobile ? 34 : 66) - yAxisW);
+        const plotSvgW  = isMobile ? Math.max(availW, Math.round(maxSlot * 18 + padL + padR)) : Math.max(540, availW);
+        const plotW     = plotSvgW - padL - padR;
+
+        function xFor(i) {return maxSlot <= 0 ? (padL + plotW / 2) : (padL + (xSlots[i] / maxSlot) * plotW)}
         let peak = 0;
 
         seriesPts.forEach(function (pt) {presentCands.forEach(function (pk) {
@@ -19009,13 +20931,21 @@ table.takafuji-styled-table .takafuji-table-swatch {
         });
 
         seriesPts.forEach(function (pt, i) {
-            if (pt.kind !== "transfer") return;
-            const x = xFor(i);
+            if (pt.kind === "transfer") {
+                const x = xFor(i);
 
-            plotParts.push(
-                '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
-                '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">Primary</text>'
-            );
+                plotParts.push(
+                    '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
+                    '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">Primary</text>'
+                );
+            } else if (pt.exitLabel) {
+                const x = xFor(i);
+
+                plotParts.push(
+                    '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
+                    '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">' + tlEscapeHtml(pt.exitLabel) + '</text>'
+                );
+            }
         });
 
         const pointCoordsByCand = {};
@@ -19034,8 +20964,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                 dots.push({x: x, y: y, val: val});
 
-                if (val > 0.005) curSeg.push(x.toFixed(1) + "," + y.toFixed(1));
-                else {
+                if (val > 0.005) {
+                    if (pt.kind === "transfer" && curSeg.length) {
+                        segments.push(curSeg);
+                        curSeg = [];
+                    }
+
+                    curSeg.push(x.toFixed(1) + "," + y.toFixed(1));
+                } else {
                     if (((pt.before && pt.before[pk]) || 0) > 0.005 && curSeg.length) {
                         const dropY = pt.kind === "transfer" ? yFor(pt.before[pk]) : y;
                         curSeg.push(x.toFixed(1) + "," + dropY.toFixed(1));
@@ -19063,7 +20999,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let lastQIdx = -1;
         let lastQNum = 0;
 
-        for (let i = n - 1; i >= 0; i--) if (seriesPts[i].kind === "question") {
+        for (let i = n - 1; i >= 0; i--) if (seriesPts[i].kind === "question" || seriesPts[i].kind === "simulated") {
             lastQIdx = i;
             lastQNum = seriesPts[i].qNum;
 
@@ -19074,7 +21010,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         for (let i = 1; i < n; i++) {
             const pt = seriesPts[i];
-            if (pt.kind !== "question") continue;
+            if (pt.kind !== "question" && pt.kind !== "simulated") continue;
 
             const isLast = i === lastQIdx;
             const isFive = pt.qNum % 5 === 0;
@@ -19128,6 +21064,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 '</div>' +
             '</div>';
 
+        const legendEl = panel.querySelector(".tk-tl-legend");
+        const firstGrp = panel.querySelector(".tk-tl-legend-group");
+
+        if (legendEl && firstGrp) {
+            legendEl.classList.remove("is-rolling");
+            if (isMobile && firstGrp.scrollWidth > legendEl.clientWidth + 1) legendEl.classList.add("is-rolling");
+        }
+
         const svgEl     = panel.querySelector("svg.tk-tl-plot-svg");
         const hitEl     = panel.querySelector("#tk_tl_hitarea");
         const crossEl   = panel.querySelector("#tk_tl_crosshair");
@@ -19140,7 +21084,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             const svgX  = ((clientX - rect.left) / rect.width) * plotSvgW;
             const frac  = Math.max(0, Math.min(1, (svgX - padL) / plotW));
-            const idx   = n <= 1 ? 0 : Math.round(frac * (n - 1));
+            const slot  = maxSlot <= 0 ? 0 : Math.round(frac * maxSlot);
+            const idxs  = slotGroups[slot] || [0];
+            const idx   = idxs[idxs.length - 1];
             const pt    = seriesPts[idx];
             const cx    = xFor(idx);
 
@@ -19166,7 +21112,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const tip = tlEnsureTooltipEl();
 
             if (tip) {
-                tip.innerHTML = tlBuildTooltipHtml(pt, candMeta);
+                tip.innerHTML = idxs.map(function (ptIdx) {return tlBuildTooltipHtml(seriesPts[ptIdx], candMeta)}).join('<div class="tk-tl-tt-sep"></div>');
                 tlPositionTooltip(tip, clientX, clientY);
             }
         }
@@ -19246,6 +21192,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
     if (typeof window !== "undefined") {
         window.takafujiEnsureTimelineBaseline   = tlEnsureBaseline;
         window.takafujiRecordTimelineStep       = takafujiRecordTimelineStep;
+        window.takafujiMarkTimelineExit         = takafujiMarkTimelineExit;
         window.takafujiRecordTimelineTransfer   = takafujiRecordTimelineTransfer;
         window.takafujiFinalizeTimeline         = takafujiFinalizeTimeline;
         window.takafujiShowTimelineView         = showTakafujiTimelineView;
@@ -20504,7 +22451,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     const TAKAFUJI_STAT_CAPS_DISPLAY = {
         yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
-        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
+        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6}
     };
 
     function getStatDisplayValue(key, st, mode) {
@@ -20516,6 +22463,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let c = String(rawCond || "").trim().replace(/\s+/g, " ");
         if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
+        if (c === "state:unmet")                                                return {matched: key === "Isara" ? ctx.isaraUnmet : (key === "Michiru" ? ctx.michiruUnmet : false), sentinel: false, hideNum: true};
         if (c === "state:split")                                                return {matched: val <= -50, sentinel: true, hideNum: true};
         if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
         if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
@@ -20566,6 +22514,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit    || chisatoLeft;
         const isaraLeft         = (Number(st.Isara)     || 0) <= -50 || crcSplit;
         const michiruLeft       = (Number(st.Michiru)   || 0) <= -50 || crcSplit;
+        const isaraUnmet        = !Boolean(st.answeredQids && st.answeredQids["Q04"])   && (Number(st.Isara) || 0) === 0;
+        const michiruUnmet      = !Boolean(st.answeredQids && (st.answeredQids["Q10A"]  || st.answeredQids["Q10BC"])) && (Number(st.Michiru) || 0) === 0;
         const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
         const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
         const yuukiPrimaryOut   = Boolean(st.flags      && st.flags["yuukiPrimaryOut"]);
@@ -20581,6 +22531,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             mifuyuLeft          : mifuyuLeft,
             isaraLeft           : isaraLeft,
             michiruLeft         : michiruLeft,
+            isaraUnmet          : isaraUnmet,
+            michiruUnmet        : michiruUnmet,
             amiDismissed        : amiDismissed,
             yuukiWithdrawn      : yuukiWithdrawn,
             yuukiPrimaryOut     : yuukiPrimaryOut,
@@ -21143,6 +23095,581 @@ table.takafuji-styled-table .takafuji-table-swatch {
         };
     }
 
+    const takafujiEndingViewsState = {
+        wikiHtml        : "",
+        relationHtml    : "",
+        code            : null,
+        activeView      : null,
+        hiddenNodes     : []
+    };
+
+    const TAKAFUJI_CAND_FALLBACK = {
+        1001: {full: "Oojima Yuuki",        short: "Yuuki",     party: "None",              affiliation: "CRC",         color: "#d4882a", poss: "his",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Yuuki.webp"},
+        1002: {full: "Shinonome Satsuki",   short: "Satsuki",   party: "Functional Groups", affiliation: "Treasury",    color: "#326496", poss: "her",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp"},
+        1003: {full: "Tatsumi Moheiji",     short: "Moheiji",   party: "Populist",          affiliation: "GA",          color: "#c83232", poss: "his",      img: "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp"},
+        1004: {full: "Shirakawa Ayame",     short: "Ayame",     party: "None",              affiliation: "Katagiri",    color: "#7b4ea3", poss: "her",      img: null},
+        1005: {full: "Other Independents",  short: "Others",    party: "None",              affiliation: "Ind.",        color: "#6b7280", poss: "their",    img: null}
+    };
+
+    const TAKAFUJI_PERSONAL_META = {
+        "Yuuki/Chisato"             : {name: "Sumiyoshi Chisato",   img: "Chisato.webp"},
+        "Yuuki/Isara"               : {name: "Kiba Isara",          img: "Isara.webp"},
+        "Yuuki/Michiru"             : {name: "Morishita Michiru",   img: "Michiru.webp"},
+        "Yuuki/Mifuyu"              : {name: "Kiba Mifuyu",         img: "Mifuyu.webp"},
+        "Yuuki/Satsuki"             : {name: "Shinonome Satsuki",   img: "Satsuki.webp"},
+        "Yuuki/Oboro"               : {name: "Yumejima Oboro",      img: "Oboro.webp"},
+        "Yuuki/None"                : {name: "After the Campaign",  img: null},
+        "Satsuki/Ami"               : {name: "Tomoshita Ami",       img: "Ami.png"},
+        "Satsuki/Hazuki"            : {name: "Shinonome Hazuki",    img: "Hazuki.webp"},
+        "Satsuki/Yuuki"             : {name: "Oojima Yuuki",        img: "Yuuki.webp"},
+        "Satsuki/None"              : {name: "After the Campaign",  img: null}
+    };
+
+    function tkEscHtml(str) {return String(str == null ? "" : str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function tkFmtInt(n)    {return Math.round(Number(n) || 0).toLocaleString("en-US")}
+    function tkFmtPct(val)  {return (Number(val) || 0).toFixed(2)}
+
+    function tkGetCandMeta(pk) {
+        const num   = Number(pk);
+        const fb    = TAKAFUJI_CAND_FALLBACK[num] || {full: "Candidate " + num, short: "Candidate " + num, party: "None", affiliation: "Independent", color: "#5f9696", poss: "their", img: null};
+        const list  = (typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.candidate_json)) ? campaignTrail_temp.candidate_json : [];
+
+        const hit = list.find(function (c) {return c && Number(c.pk) === num && c.fields});
+        if (!hit) return fb;
+
+        const full      = ((hit.fields.first_name || "") + " " + (hit.fields.last_name || "")).trim() || fb.full;
+        const rawImg    = hit.fields.image_url || "";
+        const cleanImg  = (rawImg && !/Election\.png$/i.test(rawImg)) ? rawImg : fb.img;
+
+        return {
+            full        : full,
+            short       : (hit.fields.last_name || "").trim() || fb.short,
+            party       : fb.party,
+            affiliation : fb.affiliation,
+            color       : hit.fields.color_hex  || fb.color,
+            poss        : fb.poss               || "their",
+            img         : cleanImg
+        };
+    }
+
+    function tkComputeWikiStats(overall_results, state_results) {
+        const res       = (Array.isArray(overall_results)   && overall_results.length)  ? overall_results : ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.final_overall_results))   ? campaignTrail_temp.final_overall_results  : []);
+        const stRes     = (Array.isArray(state_results)     && state_results.length)    ? state_results :   ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.final_state_results))     ? campaignTrail_temp.final_state_results    : []);
+        const statesMap = {};
+
+        ((typeof campaignTrail_temp !== "undefined" && campaignTrail_temp && Array.isArray(campaignTrail_temp.states_json)) ? campaignTrail_temp.states_json : []).forEach(function (s) {
+            if (s && s.fields) statesMap[Number(s.pk)] = s.fields.name || s.fields.abbr || ("Precinct " + s.pk);
+        });
+
+        const sorted        = res.slice().sort(function (a, b) {return (Number(b.popular_votes) || 0) - (Number(a.popular_votes) || 0)});
+        const totalV        = sorted.reduce(function (acc, r) {return acc + (Number(r.popular_votes) || 0)}, 0);
+        const precincts     = {};
+        const precinctNames = {};
+        let winnerPk        = sorted[0] ? Number(sorted[0].candidate) : 1002;
+        let runnerUpPk      = sorted[1] ? Number(sorted[1].candidate) : 1003;
+        let topPrecinct     = {name: "Main Hall", pct: 0};
+        let runnerTopPrec   = {name: "Main Hall", pct: 0};
+        let closestPrecinct = {name: "Main Hall", margin: Infinity};
+        let yuukiWonTr      = false;
+        let satsukiWonAh    = false;
+
+        stRes.forEach(function (st) {
+            if (!st || !Array.isArray(st.result) || !st.result.length) return;
+
+            const stSorted  = st.result.slice().sort(function (a, b) {return (Number(b.votes) || 0) - (Number(a.votes) || 0)});
+            const stTotal   = stSorted.reduce(function (acc, r) {return acc + (Number(r.votes) || 0)}, 0);
+            const top       = stSorted[0];
+            const sec       = stSorted[1];
+
+            if (!top || (Number(top.votes) || 0) <= 0) return;
+
+            const topPk     = Number(top.candidate);
+            const stPk      = Number(st.state);
+            const stName    = statesMap[stPk] || ("Precinct " + stPk);
+
+            precincts[topPk] = (precincts[topPk] || 0) + 1;
+            if (!precinctNames[topPk]) precinctNames[topPk] = [];
+            precinctNames[topPk].push(stName);
+
+            if (stPk === 111 && topPk === 1001) yuukiWonTr      = true;
+            if (stPk === 105 && topPk === 1002) satsukiWonAh    = true;
+
+            if (stTotal > 0) {
+                const winEntry = st.result.find(function (r) {return Number(r.candidate) === winnerPk});
+
+                if (winEntry) {
+                    const pct = ((Number(winEntry.votes) || 0) / stTotal) * 100;
+                    if (pct > topPrecinct.pct) topPrecinct = {name: stName, pct: pct};
+                }
+
+                const runEntry = st.result.find(function (r) {return Number(r.candidate) === runnerUpPk});
+
+                if (runEntry) {
+                    const pct = ((Number(runEntry.votes) || 0) / stTotal) * 100;
+                    if (pct > runnerTopPrec.pct) runnerTopPrec = {name: stName, pct: pct};
+                }
+            }
+
+            if (sec) {
+                const margin = Math.abs((Number(top.votes) || 0) - (Number(sec.votes) || 0));
+                if (margin < closestPrecinct.margin) closestPrecinct = {name: stName, margin: margin};
+            }
+        });
+
+        if (!isFinite(closestPrecinct.margin)) closestPrecinct = {name: "Main Hall", margin: 0};
+
+        const rows = sorted.filter(function (r) {return (Number(r.popular_votes) || 0) > 0}).map(function (r) {
+            const pk    = Number(r.candidate);
+            const meta  = tkGetCandMeta(pk);
+            const votes = Math.round(Number(r.popular_votes) || 0);
+            const pct   = totalV > 0 ? (votes / totalV) * 100 : 0;
+
+            return {
+                pk              : pk,
+                full            : meta.full,
+                short           : meta.short,
+                party           : meta.party,
+                affiliation     : meta.affiliation,
+                color           : meta.color,
+                poss            : meta.poss || "their",
+                img             : meta.img,
+                votes           : votes,
+                pct             : pct,
+                precincts       : precincts[pk] || 0,
+                precinctList    : (precinctNames[pk] || []).slice().sort()
+            };
+        });
+
+        return {
+            rows            : rows,
+            totalVotes      : Math.round(totalV),
+            winner          : rows[0] || {pk: 1002, full: "Shinonome Satsuki",  short: "Satsuki", party: "Functional Groups",   affiliation: "Treasury",    color: "#326496", poss: "her", img: TAKAFUJI_CAND_FALLBACK[1002].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
+            runnerUp        : rows[1] || {pk: 1003, full: "Tatsumi Moheiji",    short: "Moheiji", party: "Populist",            affiliation: "GA",          color: "#c83232", poss: "his", img: TAKAFUJI_CAND_FALLBACK[1003].img, votes: 0, pct: 0, precincts: 0, precinctList: []},
+            topPrecinct     : topPrecinct,
+            runnerTopPrec   : runnerTopPrec,
+            closestPrecinct : closestPrecinct,
+            yuukiWonTr      : yuukiWonTr,
+            satsukiWonAh    : satsukiWonAh
+        };
+    }
+
+    function tkRenderWikiTemplate(key, vars) {
+        const bank = (typeof TAKAFUJI_WIKI_ENDING !== "undefined" && TAKAFUJI_WIKI_ENDING) ? TAKAFUJI_WIKI_ENDING : {};
+
+        const raw = bank[key] || "";
+        if (!raw) return "";
+
+        return raw.replace(/\{\{([a-zA-Z0-9_]+)\}\}/g, function (_, name) {return Object.prototype.hasOwnProperty.call(vars, name) ? String(vars[name]) : ""});
+    }
+
+    function tkWikiParagraphsHtml(textList) {return textList.filter(Boolean).map(function (block) {
+        return String(block).split(/\n\n+/).map(function (p) {return p.trim()}).filter(Boolean).map(function (p) {return "<p>" + p + "</p>"}).join("");
+    }).join("");}
+
+    function tkBuildWikiSlide(ctx) {
+        const code              = ctx.code          || "XY";
+        const mode              = ctx.mode          || "yuuki";
+        const state             = ctx.state         || {};
+        const flags             = state.flags       || {};
+        const seenQids          = state.seenQids    || {};
+        const stats             = tkComputeWikiStats(ctx.overall_results, ctx.state_results);
+        const winner            = stats.winner;
+        const runnerUp          = stats.runnerUp;
+        const marginV           = Math.max(0, winner.votes - runnerUp.votes);
+        const vpName            = ctx.vpDisplay || (mode === "yuuki" ? "CRC" : "Ami");
+        const vpSwapped         = mode === "yuuki" && (Number(state.vpSwaps) || 0) > 0;
+        const isPrimaryWin      = ["PY", "PS", "PM", "PK"].includes(code);
+        const isPrimaryAnomaly  = code === "PX";
+        const isYuukiPrimFail   = ["PA", "PB", "PC", "PD"].includes(code);
+        const isYuukiForfeit    = ["Z1", "Z2", "Z3", "Z4"].includes(code);
+        const isSatsukiWithdraw = code === "SX" || (mode === "satsuki" && Boolean(state.nuked && state.nuked[1002]));
+        const hadRunoff         = !(isPrimaryWin || isPrimaryAnomaly || isYuukiPrimFail);
+        let upsetNote           = "";
+
+        if      (stats.yuukiWonTr)      upsetNote = " Notably, Oojima carried Treasury HQ.";
+        else if (stats.satsukiWonAh)    upsetNote = " Notably, Shinonome carried the Arts and Hobbies Wing.";
+
+        const vars = {
+            winner_full             : tkEscHtml(winner.full),
+            winner_short            : tkEscHtml(winner.short),
+            winner_poss             : tkEscHtml(winner.poss || "their"),
+            winner_affiliation      : tkEscHtml(winner.affiliation),
+            win_pct                 : tkFmtPct(winner.pct),
+            win_votes               : tkFmtInt(winner.votes),
+            win_precincts           : String(winner.precincts),
+            runner_up_full          : tkEscHtml(runnerUp.full),
+            runner_up_short         : tkEscHtml(runnerUp.short),
+            runner_up_poss          : tkEscHtml(runnerUp.poss || "their"),
+            runner_up_affiliation   : tkEscHtml(runnerUp.affiliation),
+            runner_up_votes         : tkFmtInt(runnerUp.votes),
+            margin_votes            : tkFmtInt(marginV),
+            vp_name                 : tkEscHtml(vpName),
+            vp_swap_note            : vpSwapped ? " (following a mid-campaign ticket change)" : "",
+            top_precinct            : tkEscHtml(stats.topPrecinct.name),
+            top_precinct_pct        : tkFmtPct(stats.topPrecinct.pct),
+            runner_up_top_precinct  : tkEscHtml(stats.runnerTopPrec.name),
+            runner_up_top_pct       : tkFmtPct(stats.runnerTopPrec.pct),
+            closest_precinct        : tkEscHtml(stats.closestPrecinct.name),
+            closest_margin                  : tkFmtInt(stats.closestPrecinct.margin),
+            upset_note                      : upsetNote,
+            player_short                    : mode === "yuuki" ? "Oojima" : "Shinonome",
+            runoff_primary_fail_lead_field  : state.ayamePassed ? "the Big Three contenders and Shirakawa Ayame" : "the Big Three contenders",
+            runoff_primary_fail_field       : state.ayamePassed ? "to the Big Three contenders and Shirakawa Ayame" : "exclusively to the Big Three contenders",
+            forfeit_remaining_cands         : state.ayamePassed ? "Satsuki, Moheiji, and Ayame" : "Satsuki and Moheiji",
+            satsuki_withdraw_lead_clause    : stats.rows.length <= 1
+                ? ("left " + tkEscHtml(winner.full) + " (" + tkEscHtml(winner.affiliation) + ") unopposed for the presidency, winning with " + tkFmtPct(winner.pct) + "% of the vote (" + tkFmtInt(winner.votes) + " votes across " + String(winner.precincts) + " precincts).")
+                : ("left the remaining Runoff contenders to contest the seat, with " + tkEscHtml(winner.full) + " (" + tkEscHtml(winner.affiliation) + ") winning the presidency with " + tkFmtPct(winner.pct) + "% of the vote (" + tkFmtInt(winner.votes) + " votes across " + String(winner.precincts) + " precincts)."),
+            satsuki_withdraw_closing_clause : stats.rows.length <= 1
+                ? ("left " + tkEscHtml(winner.full) + " unopposed for the presidency.")
+                : "left the remaining Runoff candidates to contest the presidency."
+        };
+
+        const title = tkRenderWikiTemplate("Title", vars) || "2010 Takafuji Academy Student Council Presidential Election";
+        let leadKey = "Lead/Runoff";
+
+        if      (isPrimaryWin)      leadKey = "Lead/PrimaryWin";
+        else if (isPrimaryAnomaly)  leadKey = "Lead/PrimaryAnomaly";
+        else if (isYuukiPrimFail)   leadKey = "Lead/YuukiPrimaryFail";
+        else if (isYuukiForfeit)    leadKey = "Lead/YuukiForfeit";
+        else if (isSatsukiWithdraw) leadKey = "Lead/SatsukiWithdraw";
+
+        const leadHtml      = tkWikiParagraphsHtml([tkRenderWikiTemplate(leadKey, vars)]);
+        const oosawaParts   = [tkRenderWikiTemplate("Background/Oosawa/Base", vars)];
+
+        if (mode === "yuuki" && state.Route === "D")                oosawaParts.push(tkRenderWikiTemplate("Background/Oosawa/Dossier", vars));
+        if (mode === "yuuki" && (Number(state.Eighty) || 0) > 0)    oosawaParts.push(tkRenderWikiTemplate("Background/Oosawa/Eighty", vars));
+
+        const reformModerate    = mode === "satsuki" && ((Number(state.Clubs) || 0) >= 1 || (Number(state.FinAid) || 0) >= 1 || code === "S2" || code === "S3");
+        const reformHeading     = tkRenderWikiTemplate("Background/Reform/Heading", vars) || "Club Reform Plan and Budget Deficit";
+        const reformBody        = tkRenderWikiTemplate(reformModerate ? "Background/Reform/Moderate" : "Background/Reform/Hardline", vars);
+        const fieldHeading      = tkRenderWikiTemplate("Background/Field/Heading", vars) || "Factional Alignment and the Independent Bid";
+        let fieldKey            = "Background/Field/Yuuki/B";
+
+        if (mode === "yuuki") {
+            const r     = ["A", "B", "C", "D", "E"].includes(state.Route) ? state.Route : "B";
+            fieldKey    = "Background/Field/Yuuki/" + r;
+        } else {
+            const yuukiOut  = (Number(state.Yuuki) || 0) <= -50 || Boolean(state.nuked && state.nuked[1001]) || Boolean(flags["yuukiPrimaryOut"]);
+            fieldKey        = yuukiOut ? "Background/Field/Satsuki/YuukiOut" : "Background/Field/Satsuki/Active";
+        }
+
+        const fieldBody         = tkRenderWikiTemplate(fieldKey, vars);
+        const sysOutcomeKey     = isPrimaryWin ? "ElectoralSystem/Outcome/Primary" : (isPrimaryAnomaly ? "ElectoralSystem/Outcome/Anomaly" : "ElectoralSystem/Outcome/Runoff");
+        const sysHtml           = tkWikiParagraphsHtml([tkRenderWikiTemplate("ElectoralSystem/Base", vars), tkRenderWikiTemplate(sysOutcomeKey, vars)]);
+        const campSubchapters   = [];
+        const primParts         = [];
+
+        if (mode === "yuuki") {
+            if      (isPrimaryWin || isPrimaryAnomaly)  primParts.push(tkRenderWikiTemplate("Campaign/Primary/Yuuki/Outright", vars));
+            else if (isYuukiPrimFail)                   primParts.push(tkRenderWikiTemplate("Campaign/Primary/Yuuki/Failed", vars));
+            else {
+                primParts.push(tkRenderWikiTemplate("Campaign/Primary/Yuuki/Passed", vars));
+                if (state.Route === "A" || seenQids["Q19A"]) primParts.push(tkRenderWikiTemplate("Campaign/Primary/Yuuki/RouteA", vars));
+            }
+        } else {
+            primParts.push(tkRenderWikiTemplate("Campaign/Primary/Satsuki/Base", vars));
+            const yuukiOut = (Number(state.Yuuki) || 0) <= -50 || Boolean(state.nuked && state.nuked[1001]) || Boolean(flags["yuukiPrimaryOut"]);
+            primParts.push(tkRenderWikiTemplate(yuukiOut ? "Campaign/Primary/Satsuki/YuukiOut" : "Campaign/Primary/Satsuki/YuukiActive", vars));
+        }
+
+        campSubchapters.push({title: "Primary Race and Qualification", html: tkWikiParagraphsHtml(primParts)});
+
+        if (hadRunoff) {
+            const isDormForfeit = code === "Z4";
+
+            if (!isDormForfeit) {
+                const midParts  = [];
+                const poise     = Number(state.Poise) || 0;
+
+                if      (poise >= 3)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallHigh", vars));
+                else if (poise >= 0)    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallMid",  vars));
+                else                    midParts.push(tkRenderWikiTemplate("Campaign/Mid/TownHallLow",  vars));
+
+                if (mode === "yuuki") {
+                    const chisatoLeft = (Number(state.Chisato) || 0) <= -50 && !flags["chisatoReconciled"];
+
+                    if      (chisatoLeft)                           midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoLeft",        vars));
+                    else if (flags["chisatoReconciled"])            midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ChisatoReconciled",  vars));
+                    if      (flags["nonchanLeft"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/NonchanLeft",        vars));
+                    if      (flags["reijiJoined"])                  midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/ReijiJoined",        vars));
+                    if      ((Number(state.Mouri)   || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MouriBurned",        vars));
+                    if      ((Number(state.Moheiji) || 0) <= -50)   midParts.push(tkRenderWikiTemplate("Campaign/Mid/Yuuki/MoheijiHostile",     vars));
+                } else {
+                    midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/MetroAndFinAid", vars));
+
+                    if      (flags["hazukiReconciled"]      || (Number(state.Hazuki) || 0)  >= 2) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiReconciled",   vars));
+                    else if ((Number(state.Hazuki)          || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/HazukiIcy",          vars));
+                    if      ((Number(state.Conservatives)   || 0)                           <  0) midParts.push(tkRenderWikiTemplate("Campaign/Mid/Satsuki/ConservativesLow",   vars));
+                }
+
+                campSubchapters.push({title: "Town Hall and Mid-Campaign Controversies", html: tkWikiParagraphsHtml(midParts)});
+            }
+
+            const closeParts = [];
+
+            if (mode === "yuuki") {
+                if (seenQids["Q36BCD-Alt"] || (Number(state.Eighty) || 0) > 0)  closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/EightyCrisis",         vars));
+                if (state.Route === "E")                                        closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/RouteE",               vars));
+                else if (seenQids["Q38ABCD"])                                   closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/MidnightChallenge",    vars));
+                if      (isDormForfeit)                                         closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/ForfeitDorm",          vars));
+                else if (isYuukiForfeit)                                        closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Yuuki/Forfeit",              vars));
+                else                                                            closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Standard",                   vars));
+            } else {
+                if      (flags["DateRevealed"])                 closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/DateRevealed",   vars));
+                if      (flags["AmiDismissed"])                 closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/AmiDismissed",   vars));
+                else if (flags["LeakContained"])                closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/LeakContained",  vars));
+                if      (seenQids["Q20"] || seenQids["Q21"])    closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/TakosFire",      vars));
+                if      (isSatsukiWithdraw)                     closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Satsuki/Withdraw",       vars));
+                else                                            closeParts.push(tkRenderWikiTemplate("Campaign/Closing/Standard",               vars));
+            }
+
+            campSubchapters.push({title: "Final Stretch and Closing Crises", html: tkWikiParagraphsHtml(closeParts)});
+        }
+
+        if (stats.totalVotes > 0) campSubchapters.push({title: "Precinct Returns", html: tkWikiParagraphsHtml([tkRenderWikiTemplate(stats.rows.length <= 1 ? "Campaign/Precincts/Unopposed" : "Campaign/Precincts/Summary", vars)])});
+
+        const campHtml = campSubchapters.map(function (sub, idx) {return '<h5 id="tk-wiki-sec-camp-' + idx + '" class="tk-wiki-h3">' + tkEscHtml(sub.title) + '</h5>' + sub.html}).join("");
+        const boxCands = stats.rows.slice(0, 3);
+
+        if (boxCands.length === 0) {
+            for (const fallbackPk of [1002, 1003]) {
+                const m = tkGetCandMeta(fallbackPk);
+                boxCands.push({pk: fallbackPk, full: m.full, short: m.short, party: m.party, affiliation: m.affiliation, color: m.color, img: m.img, votes: 0, pct: 0, precincts: 0, precinctList: []});
+            }
+        }
+
+        function vpForCand(c) {
+            if (c.pk === 1001 && mode === "yuuki")      return vpName;
+            if (c.pk === 1002 && mode === "satsuki")    return vpName;
+            if (c.pk === 1001)                          return "Sumiyoshi Chisato";
+            if (c.pk === 1002)                          return "Tomoshita Ami";
+            if (c.pk === 1003)                          return "Unknown";
+            if (c.pk === 1004)                          return "Unknown";
+
+            return "Unknown";
+        }
+
+        const portraitCells = boxCands.map(function (c) {
+            const initials = (c.full || "").split(/\s+/).map(function (w) {return w[0] || ""}).join("").slice(0, 2).toUpperCase() || "??";
+
+            const mediaHtml = c.img
+                ? '<img src="' + tkEscHtml(c.img) + '" alt="' + tkEscHtml(c.full) + '" class="tk-ib-portrait" />'
+                : '<div class="tk-ib-portrait tk-ib-initials" style="background:' + tkEscHtml(c.color) + ';">' + tkEscHtml(initials) + '</div>';
+
+            return '<td class="tk-ib-portrait-cell">'
+                + '<div class="tk-ib-portrait-wrap" style="border-bottom: 3px solid ' + tkEscHtml(c.color) + ';">'
+                + mediaHtml
+                + '</div>'
+                + '</td>';
+        }).join("");
+
+        const nameCells     = boxCands.map(function (c) {return '<td class="tk-ib-cand-name">'  + tkEscHtml(c.full)         + '</td>'})         .join("");
+        const partyCells    = boxCands.map(function (c) {return '<td>'                          + tkEscHtml(c.party)        + '</td>'})         .join("");
+        const affCells      = boxCands.map(function (c) {return '<td>'                          + tkEscHtml(c.affiliation)  + '</td>'})         .join("");
+        const vpCells       = boxCands.map(function (c) {return '<td>'                          + tkEscHtml(vpForCand(c))   + '</td>'})         .join("");
+        const voteCells     = boxCands.map(function (c) {return '<td><b>'                       + tkFmtInt(c.votes)         + '</b></td>'})     .join("");
+        const pctCells      = boxCands.map(function (c) {return '<td><b>'                       + tkFmtPct(c.pct)           + '%</b></td>'})    .join("");
+
+        const precCells  = boxCands.map(function (c) {
+            const listAttr = (c.precinctList && c.precinctList.length) ? c.precinctList.map(tkEscHtml).join("&#10;") : "None";
+            return '<td><span class="mytooltip tk-end-tip tk-ib-prec" data-tip="' + listAttr + '">' + String(c.precincts) + '</span></td>';
+        }).join("");
+
+        const electedText = isPrimaryAnomaly ? "Runoff Pending"             : tkEscHtml(winner.full);
+        const electedSub  = isPrimaryAnomaly ? "Election Committee Review"  : tkEscHtml(winner.affiliation);
+
+        const infoboxHtml = ''
+            + '<aside class="tk-wiki-infobox" aria-label="Election summary">'
+            +   '<div class="tk-ib-title">2010 Takafuji Student Council Election</div>'
+            +   '<table class="tk-ib-table">'
+            +     '<tbody>'
+            +       '<tr><th class="tk-ib-label">Candidate</th>'    + portraitCells + '</tr>'
+            +       '<tr><th class="tk-ib-label">Nominee</th>'      + nameCells     + '</tr>'
+            +       '<tr><th class="tk-ib-label">Party</th>'        + partyCells    + '</tr>'
+            +       '<tr><th class="tk-ib-label">Affiliation</th>'  + affCells      + '</tr>'
+            +       '<tr><th class="tk-ib-label">Running Mate</th>' + vpCells       + '</tr>'
+            +       '<tr><th class="tk-ib-label">Popular Vote</th>' + voteCells     + '</tr>'
+            +       '<tr><th class="tk-ib-label">Percentage</th>'   + pctCells      + '</tr>'
+            +       '<tr><th class="tk-ib-label">Precincts</th>'    + precCells     + '</tr>'
+            +     '</tbody>'
+            +   '</table>'
+            +   '<div class="tk-ib-pres-row">'
+            +     '<div class="tk-ib-pres-col">'
+            +       '<div class="tk-ib-pres-k">Outgoing President</div>'
+            +       '<div class="tk-ib-pres-v">Mouri Yakumo</div>'
+            +       '<div class="tk-ib-pres-f">Security</div>'
+            +     '</div>'
+            +     '<div class="tk-ib-pres-col">'
+            +       '<div class="tk-ib-pres-k">Elected President</div>'
+            +       '<div class="tk-ib-pres-v">' + electedText  + '</div>'
+            +       '<div class="tk-ib-pres-f">' + electedSub   + '</div>'
+            +     '</div>'
+            +   '</div>'
+            + '</aside>';
+
+        const campTocItems = campSubchapters.map(function (sub, idx) {
+            return '<li><a href="#tk-wiki-sec-camp-' + idx + '" class="tk-wiki-toc-link" data-target="tk-wiki-sec-camp-' + idx + '">' + tkEscHtml(sub.title) + '</a></li>';
+        }).join("");
+
+        const tocHtml = ''
+            + '<div class="tk-wiki-toc">'
+            +   '<div class="tk-wiki-toc-title">Contents</div>'
+            +   '<ol>'
+            +     '<li><a href="#tk-wiki-sec-bg" class="tk-wiki-toc-link" data-target="tk-wiki-sec-bg">Background</a>'
+            +       '<ol>'
+            +         '<li><a href="#tk-wiki-sec-bg-oosawa" class="tk-wiki-toc-link" data-target="tk-wiki-sec-bg-oosawa">Oosawa Scandal</a></li>'
+            +         '<li><a href="#tk-wiki-sec-bg-reform" class="tk-wiki-toc-link" data-target="tk-wiki-sec-bg-reform">'  + tkEscHtml(reformHeading)  + '</a></li>'
+            +         '<li><a href="#tk-wiki-sec-bg-field" class="tk-wiki-toc-link" data-target="tk-wiki-sec-bg-field">'    + tkEscHtml(fieldHeading)   + '</a></li>'
+            +       '</ol>'
+            +     '</li>'
+            +     '<li><a href="#tk-wiki-sec-sys" class="tk-wiki-toc-link" data-target="tk-wiki-sec-sys">Electoral System</a></li>'
+            +     '<li><a href="#tk-wiki-sec-camp" class="tk-wiki-toc-link" data-target="tk-wiki-sec-camp">Campaign</a>'
+            +       '<ol>' + campTocItems + '</ol>'
+            +     '</li>'
+            +   '</ol>'
+            + '</div>';
+
+        return ''
+            + '<article class="takafuji-wiki-article">'
+            +   '<header class="tk-wiki-header">'
+            +     '<h3 class="tk-wiki-title">' + tkEscHtml(title) + '</h3>'
+            +   '</header>'
+            +   '<div class="tk-wiki-body">'
+            +     infoboxHtml
+            +     '<div class="tk-wiki-lead">' + leadHtml + '</div>'
+            +     tocHtml
+            +     '<h4 id="tk-wiki-sec-bg" class="tk-wiki-h2">Background</h4>'
+            +     '<h5 id="tk-wiki-sec-bg-oosawa" class="tk-wiki-h3">Oosawa Scandal</h5>'
+            +     tkWikiParagraphsHtml(oosawaParts)
+            +     '<h5 id="tk-wiki-sec-bg-reform" class="tk-wiki-h3">' + tkEscHtml(reformHeading) + '</h5>'
+            +     tkWikiParagraphsHtml([reformBody])
+            +     '<h5 id="tk-wiki-sec-bg-field" class="tk-wiki-h3">' + tkEscHtml(fieldHeading) + '</h5>'
+            +     tkWikiParagraphsHtml([fieldBody])
+            +     '<h4 id="tk-wiki-sec-sys" class="tk-wiki-h2">Electoral System</h4>'
+            +     sysHtml
+            +     '<h4 id="tk-wiki-sec-camp" class="tk-wiki-h2">Campaign</h4>'
+            +     campHtml
+            +   '</div>'
+            + '</article>';
+    }
+
+    function tkBuildPersonalSlide(personalKey) {
+        const bank  = (typeof TAKAFUJI_PERSONAL_ENDINGS !== "undefined" && TAKAFUJI_PERSONAL_ENDINGS) ? TAKAFUJI_PERSONAL_ENDINGS : {};
+        const entry = bank[personalKey] || bank["Yuuki/None"] || bank["Satsuki/None"] || {title: "Epilogue", html: ""};
+        const meta  = TAKAFUJI_PERSONAL_META[personalKey] || {name: "Personal Epilogue", img: null};
+
+        const imgEl = meta.img
+            ? '<div class="tk-personal-photo"><img class="tk-personal-portrait" src="https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/' + tkEscHtml(meta.img) + '" alt="' + tkEscHtml(meta.name) + '" /></div>'
+            : "";
+
+        return ''
+            + '<section class="tk-personal-slide">'
+            +   '<h3 class="tk-personal-title">' + tkEscHtml(entry.title || meta.name) + '</h3>'
+            +   '<div class="tk-personal-body' + (imgEl ? " has-photo" : "") + '">'
+            +     imgEl
+            +     '<div class="tk-personal-prose">' + (entry.html || "") + '</div>'
+            +   '</div>'
+            + '</section>';
+    }
+
+    function tkSetEndingViews(views, code) {
+        const v = views || {};
+
+        takafujiEndingViewsState.wikiHtml       = v.wikiHtml        || "";
+        takafujiEndingViewsState.relationHtml   = v.relationHtml    || "";
+        takafujiEndingViewsState.code           = code              || null;
+    }
+
+    function tkHideEndingCustomView() {
+        takafujiEndingViewsState.activeView = null;
+
+        const panel = document.getElementById("takafuji_ending_custom_panel");
+        if (panel) panel.remove();
+
+        (takafujiEndingViewsState.hiddenNodes || []).forEach(function (item) {if (item && item.el && item.el.isConnected) item.el.style.display = item.prevDisplay || ""});
+        takafujiEndingViewsState.hiddenNodes = [];
+    }
+
+    function tkShowEndingCustomView(viewKey, navParent) {
+        const gw = document.getElementById("game_window");
+        if (!gw || !navParent) return;
+
+        if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+        if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+
+        const html = viewKey === "wiki" ? takafujiEndingViewsState.wikiHtml : takafujiEndingViewsState.relationHtml;
+
+        if (!html) {
+            tkHideEndingCustomView();
+            return;
+        }
+
+        const wasActive                     = Boolean(takafujiEndingViewsState.activeView);
+        takafujiEndingViewsState.activeView = viewKey;
+        const navAnchor                     = navParent.parentElement === gw ? navParent : (navParent.closest("#game_window > *") || navParent);
+
+        if (!wasActive) {
+            takafujiEndingViewsState.hiddenNodes = [];
+
+            Array.from(gw.children).forEach(function (ch) {
+                if (ch === navAnchor || ch.id === "takafuji_ending_custom_panel" || ch.classList.contains("game_header"))   return;
+                if (ch.style.display === "none")                                                                            return;
+
+                takafujiEndingViewsState.hiddenNodes.push({el: ch, prevDisplay: ch.style.display});
+                ch.style.display = "none";
+            });
+        }
+
+        let panel = document.getElementById("takafuji_ending_custom_panel");
+
+        if (!panel) {
+            panel       = document.createElement("div");
+            panel.id    = "takafuji_ending_custom_panel";
+
+            gw.insertBefore(panel, navAnchor);
+        }
+
+        panel.className     = "takafuji-ending-custom-panel is-" + viewKey;
+        panel.style.display = "";
+        panel.innerHTML     = '<div class="takafuji-slide-frame">' + html + '</div>';
+
+        if (viewKey === "relation" && typeof decorateTooltips === "function") decorateTooltips(panel);
+
+        if (viewKey === "wiki") {
+            const article = panel.querySelector(".takafuji-wiki-article");
+
+            if (article) article.querySelectorAll(".tk-wiki-toc-link").forEach(function (link) {link.addEventListener("click", function (ev) {
+                ev.preventDefault();
+                const id = link.getAttribute("data-target");
+
+                const target = id ? article.querySelector("#" + id) : null;
+                if (!target) return;
+
+                const top = target.getBoundingClientRect().top - article.getBoundingClientRect().top + article.scrollTop - 10;
+                article.scrollTo({top: Math.max(0, top), behavior: "smooth"});
+            })});
+        }
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiBuildWikiSlide       = tkBuildWikiSlide;
+        window.takafujiBuildPersonalSlide   = tkBuildPersonalSlide;
+        window.takafujiSetEndingViews       = tkSetEndingViews;
+        window.takafujiHasWikiView          = function ()           {return Boolean(takafujiEndingViewsState.wikiHtml)};
+        window.takafujiHasRelationView      = function ()           {return Boolean(takafujiEndingViewsState.relationHtml)};
+        window.takafujiShowWikiView         = function (navParent)  {tkShowEndingCustomView("wiki",     navParent)};
+        window.takafujiShowRelationView     = function (navParent)  {tkShowEndingCustomView("relation", navParent)};
+        window.takafujiHideEndingCustomView = tkHideEndingCustomView;
+        window.takafujiIsWikiActive         = function ()           {return takafujiEndingViewsState.activeView === "wiki"};
+        window.takafujiIsRelationActive     = function ()           {return takafujiEndingViewsState.activeView === "relation"};
+    }
+
     function hideStateSummaryEvPv(root) {
         if (!root || !root.querySelectorAll)                                                                return;
         if (isElectionCoverageActive())                                                                     closeTweetWindow();
@@ -21231,8 +23758,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 btn.style.textTransform = "none";
             } else if (/^(Overall Results Details|Details|Further Reading|Reference)$/i.test(t)) {
                 btn.style.display = "none";
-            } else if (/^Play Again!?$/i.test(t) && t !== "Play Again") {
-                btn.textContent         = "Play Again";
+            } else if (/^Play Again!?$/i.test(t) || (btn.id === "play_again_button" && t !== "Replay")) {
+                btn.textContent         = "Replay";
                 btn.style.textTransform = "none";
             }
         });
@@ -21426,7 +23953,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function patchEndGameScreens(root) {
         if (!root || !root.querySelectorAll) return;
-        const endNavLabels = new Set(["Results", "Map", "Breakdown", "Details", "Reference", "Play Again"]);
+        const endNavLabels = new Set(["Results", "Map", "Breakdown", "Details", "Reference", "Play Again", "Replay"]);
 
         root.querySelectorAll("button").forEach(function (btn) {
             if (!endNavLabels.has((btn.textContent || "").trim())) return;
@@ -21453,10 +23980,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     mapBtn.style.display = "none";
                     brkBtn.style.display = "none";
 
-                    const tlActive  = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive();
-                    const trActive  = typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive();
-                    const activeVal = tlActive ? "timeline" : (trActive ? "transfer" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"))));
-                    let sel         = parent.querySelector("#takafuji_end_view_select");
+                    const tlActive      = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive   === "function" && window.takafujiIsTimelineActive   ();
+                    const trActive      = typeof window !== "undefined" && typeof window.takafujiIsTransferActive   === "function" && window.takafujiIsTransferActive   ();
+                    const wikiActive    = typeof window !== "undefined" && typeof window.takafujiIsWikiActive       === "function" && window.takafujiIsWikiActive       ();
+                    const relActive     = typeof window !== "undefined" && typeof window.takafujiIsRelationActive   === "function" && window.takafujiIsRelationActive   ();
+                    const hasWiki       = typeof window !== "undefined" && typeof window.takafujiHasWikiView        === "function" && window.takafujiHasWikiView        ();
+                    const hasRelation   = typeof window !== "undefined" && typeof window.takafujiHasRelationView    === "function" && window.takafujiHasRelationView    ();
+                    const activeVal     = tlActive ? "timeline" : (trActive ? "transfer" : (wikiActive ? "wiki" : (relActive ? "relation" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"))))));
+                    let sel             = parent.querySelector("#takafuji_end_view_select");
 
                     if (!sel) {
                         sel             = document.createElement("select");
@@ -21464,11 +23995,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         sel.className   = "takafuji-end-view-select";
 
                         [
-                            {val: "results",    label: "Results"},
-                            {val: "map",        label: "Map"},
                             {val: "breakdown",  label: "Breakdown"},
+                            {val: "map",        label: "Map"},
+                            {val: "relation",   label: "Relation"},
+                            {val: "results",    label: "Results"},
                             {val: "timeline",   label: "Timeline"},
-                            {val: "transfer",   label: "Transfer"}
+                            {val: "transfer",   label: "Transfer"},
+                            {val: "wiki",       label: "Wiki"}
                         ].forEach(function (opt) {
                             const o         = document.createElement("option");
                             o.value         = opt.val;
@@ -21481,21 +24014,34 @@ table.takafuji-styled-table .takafuji-table-swatch {
                             const v = sel.value;
 
                             if (v === "timeline") {
-                                if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
-                                if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView === "function") window.takafujiShowTimelineView(parent);
+                                if (typeof window !== "undefined" && typeof window.takafujiHideTransferView     === "function") window.takafujiHideTransferView     ();
+                                if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
+                                if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView     === "function") window.takafujiShowTimelineView     (parent);
 
                                 return;
                             }
 
                             if (v === "transfer") {
-                                if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
-                                if (typeof window !== "undefined" && typeof window.takafujiShowTransferView === "function") window.takafujiShowTransferView(parent);
+                                if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView     === "function") window.takafujiHideTimelineView     ();
+                                if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
+                                if (typeof window !== "undefined" && typeof window.takafujiShowTransferView     === "function") window.takafujiShowTransferView     (parent);
 
                                 return;
                             }
 
-                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
-                            if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+                            if (v === "wiki") {
+                                if (typeof window !== "undefined" && typeof window.takafujiShowWikiView === "function") window.takafujiShowWikiView(parent);
+                                return;
+                            }
+
+                            if (v === "relation") {
+                                if (typeof window !== "undefined" && typeof window.takafujiShowRelationView === "function") window.takafujiShowRelationView(parent);
+                                return;
+                            }
+
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView     === "function") window.takafujiHideTimelineView     ();
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTransferView     === "function") window.takafujiHideTransferView     ();
+                            if (typeof window !== "undefined" && typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView ();
 
                             if      (v === "results"    && !resBtn.disabled) resBtn.click();
                             else if (v === "map"        && !mapBtn.disabled) mapBtn.click();
@@ -21508,7 +24054,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         else            parent.insertBefore(sel, parent.firstChild);
                     }
 
-                    if (sel.value !== activeVal) sel.value = activeVal;
+                    const optWiki   = sel.querySelector('option[value="wiki"]');
+                    const optRel    = sel.querySelector('option[value="relation"]');
+
+                    if (optWiki)                    optWiki .hidden = !hasWiki;
+                    if (optRel)                     optRel  .hidden = !hasRelation;
+                    if (sel.value !== activeVal)    sel     .value  = activeVal;
                 }
             }
         });
@@ -21520,6 +24071,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             if (typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive()) {
                 if (typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+            }
+
+            if (typeof window !== "undefined" && ((typeof window.takafujiIsWikiActive === "function" && window.takafujiIsWikiActive()) || (typeof window.takafujiIsRelationActive === "function" && window.takafujiIsRelationActive()))) {
+                if (typeof window.takafujiHideEndingCustomView === "function") window.takafujiHideEndingCustomView();
             }
         }
 
@@ -21535,7 +24090,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             ) if (el.style.display !== "none") el.style.display = "none";
         });
 
-        const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none" && !t.closest("#takafuji_transfer_panel"));
+        const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none" && !t.closest("#takafuji_transfer_panel") && !t.closest(".takafuji-wiki-article"));
         allTables.forEach(function (tbl) {styleResultsTable(tbl, true)});
 
         const sortTab = root.querySelector("#sort_tab");
@@ -21579,7 +24134,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         const stateSelects = Array.from(root.querySelectorAll("select")).filter(function (s) {
-            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.id !== "takafuji_tr_precinct_select" && s.offsetParent !== null;
+            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "takafuji_vp_select" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.id !== "takafuji_tr_precinct_select" && s.offsetParent !== null;
         });
 
         if (stateSelects.length === 2 && !stateSelects[0].closest(".takafuji-state-controls")) {
@@ -21862,6 +24417,12 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const calledPk  = callState && callState.calledWinnerPk;
         const winName   = calledPk ? getTakafujiCandidateName(ct, calledPk) : "your opponent";
         const playerWon = Boolean(calledPk && Number(calledPk) === playerPk);
+        const playerOut = Boolean(typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[playerPk]);
+
+        if (playerOut) {
+            if (playerPk === 1001) return "Asougi has called the election for " + winName + ". With your name off the Runoff ballot, you watch from the sidelines as the remaining returns lock in.";
+            if (playerPk === 1002) return "Asougi has called the election for " + winName + ". With your campaign suspended, you watch from the sidelines as the remaining returns lock in.";
+        }
 
         if (playerPk === 1001) return playerWon
             ? "Asougi has called the race: You are the next Student Council President of Takafuji Academy! Cheers erupt across the room as your underdog campaign officially topples the Big Three."
@@ -22005,8 +24566,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 share   : share,
             };
         }).filter(function (d) {
-            const isNuked = typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[d.pk];
-            return !isNuked && (d.votes > 0 || d.pk === 1001 || d.pk === 1002 || d.pk === 1003 || (isPrimary && (d.pk === 1004 || d.pk === 1005)));
+            const isNuked       = typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[d.pk];
+            const ayameInRunoff = d.pk === 1004 && typeof takafujiState !== "undefined" && takafujiState && Boolean(takafujiState.ayamePassed);
+            return !isNuked && (d.votes > 0 || d.pk === 1001 || d.pk === 1002 || d.pk === 1003 || ayameInRunoff || (isPrimary && (d.pk === 1004 || d.pk === 1005)));
         });
 
         rowsData.sort(function (a, b) {return b.votes - a.votes || a.pk - b.pk});
@@ -22665,6 +25227,213 @@ table.takafuji-styled-table .takafuji-table-swatch {
         };
     })();
 
+    function takafujiGetVpCatalog() {return (typeof TAKAFUJI_VP_DATA !== "undefined" && Array.isArray(TAKAFUJI_VP_DATA)) ? TAKAFUJI_VP_DATA : []}
+
+    function takafujiQueueVpPick(opts) {
+        if (typeof takafujiState === "undefined" || !takafujiState || !opts || !Array.isArray(opts.keys) || !opts.keys.length) return;
+
+        takafujiState.pendingVpPick = {
+            keys        : opts.keys.slice(),
+            heading     : opts.heading  || "Please select your running mate:",
+            subtitle    : opts.subtitle || ""
+        };
+    }
+
+    function takafujiHasPendingVpPick() {return Boolean(typeof takafujiState !== "undefined" && takafujiState && takafujiState.pendingVpPick && Array.isArray(takafujiState.pendingVpPick.keys) && takafujiState.pendingVpPick.keys.length)}
+
+    function takafujiApplyVpPick(vp) {
+        if (!vp || typeof campaignTrail_temp === "undefined") return;
+
+        const ct        = campaignTrail_temp;
+        const playerPk  = Number(ct.candidate_id || (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE === "satsuki" ? 1002 : 1001));
+
+        const swapped               = Boolean(typeof takafujiState !== "undefined" && takafujiState && takafujiState.vpPhotosSwapped);
+        ct.running_mate_id          = vp.pk;
+        ct.running_mate_last_name   = vp.last_name;
+
+        if (swapped)    ct.candidate_image_url      = vp.image_url;
+        else            ct.running_mate_image_url   = vp.image_url;
+
+        const candObj = (ct.candidate_json || []).find(function (c) {return Number(c.pk) === Number(vp.pk)});
+        if (candObj) ct.selected_running_mate = candObj;
+
+        if (typeof takafujiState !== "undefined" && takafujiState) {
+            if (Array.isArray(takafujiState.vpAppliedMults) && takafujiState.vpAppliedMults.length) {
+                for (const prev of takafujiState.vpAppliedMults) {
+                    const row = (ct.candidate_state_multiplier_json || []).find(function (m) {return m && m.fields && Number(m.fields.candidate) === playerPk && Number(m.fields.state) === Number(prev.state)});
+                    if (row) row.fields.state_multiplier = Math.max(0.01, +(Number(row.fields.state_multiplier) - Number(prev.delta)).toFixed(4));
+                }
+            }
+
+            const applied = [];
+            const multMap = vp.state_mults || {};
+
+            for (const stKey in multMap) {
+                if (!Object.prototype.hasOwnProperty.call(multMap, stKey)) continue;
+                const stPk = Number(stKey);
+
+                const delta = Number(multMap[stKey]) || 0;
+                if (!delta) continue;
+
+                const row = (ct.candidate_state_multiplier_json || []).find(function (m) {return m && m.fields && Number(m.fields.candidate) === playerPk && Number(m.fields.state) === stPk});
+
+                if (row) {
+                    row.fields.state_multiplier = Math.max(0.01, +(Number(row.fields.state_multiplier) + delta).toFixed(4));
+                    applied.push({state: stPk, delta: delta});
+                }
+            }
+
+            takafujiState.vpAppliedMults    = applied;
+            const statEffs                  = vp.stat_effects || {};
+
+            for (const statKey in statEffs) {
+                if (!Object.prototype.hasOwnProperty.call(statEffs, statKey)) continue;
+
+                const delta = Number(statEffs[statKey]) || 0;
+                if (!delta) continue;
+
+                let nextVal = (Number(takafujiState[statKey]) || 0) + delta;
+
+                if (statKey === "Clubs" || statKey === "FinAid")    nextVal = Math.max(-4,  nextVal);
+                if (statKey === "Conservatives")                    nextVal = Math.min(6,   nextVal);
+
+                takafujiState[statKey] = nextVal;
+            }
+
+            const prevVp = takafujiState.vp;
+            if (prevVp && prevVp !== vp.key) takafujiState.vpSwaps = (Number(takafujiState.vpSwaps) || 0) + 1;
+
+            takafujiState.vp            = vp.key;
+            takafujiState.vpPk          = vp.pk;
+            takafujiState.pendingVpPick = null;
+        }
+
+        const rmPic = document.getElementById(swapped ? "candidate_pic" : "running_mate_pic");
+        if (rmPic) rmPic.src = vp.image_url;
+
+        const sign = document.getElementById("campaign_sign");
+        if (sign && !sign.querySelector("img.takafuji-banner-img")) sign.innerHTML = "<p>" + (ct.candidate_last_name || "") + "</p><p>" + (vp.last_name || "") + "</p>";
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache  === "function") window.takafujiInvalidatePollCache  ();
+        if (typeof window !== "undefined" && typeof window.takafujiOnVpSelected         === "function") window.takafujiOnVpSelected         (vp);
+    }
+
+    function takafujiShowVpSwitcher(onDone) {
+        if (typeof document === "undefined" || !takafujiHasPendingVpPick()) {
+            if (typeof onDone === "function") onDone();
+            return;
+        }
+
+        const pending = takafujiState.pendingVpPick;
+        const catalog = takafujiGetVpCatalog();
+        const choices = pending.keys.map(function (k) {return catalog.find(function (v) {return v.key === k})}).filter(Boolean);
+
+        if (!choices.length) {
+            takafujiState.pendingVpPick = null;
+
+            if (typeof onDone === "function") onDone();
+            return;
+        }
+
+        const gw = document.getElementById("game_window");
+
+        if (!gw) {
+            takafujiApplyVpPick(choices[0]);
+
+            if (typeof onDone === "function") onDone();
+            return;
+        }
+
+        const existing = document.getElementById("takafuji_vp_switcher");
+        if (existing) existing.remove();
+
+        gw.innerHTML        = '<div class="game_header">' + (window.corrr || "") + '</div>';
+        const vpScreen      = document.createElement("div");
+        vpScreen.className  = "inner_window_w_desc";
+        vpScreen.id         = "takafuji_vp_switcher";
+
+        const optionsHtml = choices.map(function (vp) {
+            const fullName = vp.first_name ? (vp.first_name + " " + vp.last_name) : vp.last_name;
+            return '<option value="' + vp.pk + '">' + fullName + '</option>';
+        }).join("");
+
+        vpScreen.innerHTML =
+            '<h3>' + pending.heading + '</h3>' +
+            '<div class="takafuji-inline-controls">' +
+                '<select id="takafuji_vp_select">' + optionsHtml + '</select>' +
+                '<button type="button" class="person_button" id="takafuji_vp_confirm">Next</button>' +
+            '</div>' +
+            '<div class="person_description_window" id="takafuji_vp_desc"></div>';
+
+        gw.appendChild(vpScreen);
+
+        const selectEl  = vpScreen.querySelector("#takafuji_vp_select");
+        const descEl    = vpScreen.querySelector("#takafuji_vp_desc");
+        const confirmEl = vpScreen.querySelector("#takafuji_vp_confirm");
+
+        function renderVp(vp) {
+            const fullName      = vp.first_name ? (vp.first_name + " " + vp.last_name)                                                                              : vp.last_name;
+            const imgHtml       = vp.image_url  ? '<div class="person_image" id="takafuji_vp_image"><img src="' + vp.image_url + '" alt="' + fullName + '"></div>'  : '';
+            descEl.innerHTML    = imgHtml + '<div class="person_summary" id="takafuji_vp_summary">' + '<p>' + (vp.description || "") + '</p>' + '</div>';
+        }
+
+        renderVp(choices[0]);
+
+        selectEl.addEventListener("change", function () {
+            const chosen = choices.find(function (v) {return Number(v.pk) === Number(selectEl.value)});
+            if (chosen) renderVp(chosen);
+        });
+
+        function onKeyDown(ev) {
+            if (ev.key !== "ArrowRight" && ev.key !== "ArrowUp" && ev.key !== "ArrowDown") return;
+
+            const tgt = ev.target;
+            if (tgt && (tgt.tagName === "INPUT" || tgt.tagName === "TEXTAREA" || (tgt.closest && tgt.closest("#takafuji_music_player")))) return;
+
+            if (!document.getElementById("takafuji_vp_switcher")) {
+                window.removeEventListener("keydown", onKeyDown, true);
+                return;
+            }
+
+            if (ev.key === "ArrowUp" || ev.key === "ArrowDown") {
+                if (choices.length <= 1) return;
+
+                ev.preventDefault           ();
+                ev.stopImmediatePropagation ();
+
+                const delta             = ev.key === "ArrowUp" ? -1 : 1;
+                const nextIdx           = (selectEl.selectedIndex + delta + choices.length) % choices.length;
+                selectEl.selectedIndex  = nextIdx;
+
+                renderVp(choices[nextIdx]);
+                return;
+            }
+
+            ev.preventDefault           ();
+            ev.stopImmediatePropagation ();
+            confirmEl.click             ();
+        }
+
+        window.addEventListener("keydown", onKeyDown, true);
+
+        confirmEl.addEventListener("click", function () {
+            window.removeEventListener("keydown", onKeyDown, true);
+
+            const chosen = choices.find(function (v) {return Number(v.pk) === Number(selectEl.value)}) || choices[0];
+            takafujiApplyVpPick(chosen);
+            vpScreen.remove();
+
+            if (typeof onDone === "function") onDone();
+        });
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiQueueVpPick      = takafujiQueueVpPick;
+        window.takafujiHasPendingVpPick = takafujiHasPendingVpPick;
+        window.takafujiApplyVpPick      = takafujiApplyVpPick;
+        window.takafujiShowVpSwitcher   = takafujiShowVpSwitcher;
+    }
+
     (function initTakafujiVisitTiming() {
         if (typeof window === "undefined") return;
 
@@ -22706,7 +25475,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (Array.isArray(ct.player_answers) && ct.player_answers.length < ct.question_number) while (ct.player_answers.length !== ct.question_number) ct.player_answers.push(null);
 
             if (ct.question_number === qCount) {
-                if (typeof window.A             === "function") ct.final_state_results = window.A(1);
+                if (typeof takafujiState !== "undefined" && takafujiState && takafujiState.simulatedFinalState && takafujiState.simulatedFinalState.length) ct.final_state_results = takafujiState.simulatedFinalState;
+                else if (typeof window.A === "function") ct.final_state_results = window.A(1);
                 if (typeof window.electionNight === "function") window.electionNight();
 
                 if (ct.primary) {
@@ -22718,39 +25488,48 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 const nextQid       = (typeof takafujiState !== "undefined" && takafujiState) ? takafujiState.currentQid : null;
                 const shouldVisit   = Boolean(electionObj.has_visits) && (typeof window.takafujiShouldVisitBefore === "function" ? window.takafujiShouldVisitBefore(nextQid, prevQid) : (ct.question_number % 2 === 0));
 
-                if (shouldVisit && typeof window.rFunc === "function") {
-                    $("#game_window").html(
-                        '<div class="game_header">' + (window.corrr || "") + '</div>' +
-                        '<div id="main_content_area">' +
-                            '<div id="map_container"></div>' +
-                            '<div id="menu_container">' +
-                                '<div id="overall_result_container">' +
-                                    '<div id="overall_result">' +
-                                        '<h3>ESTIMATED SUPPORT</h3>' +
-                                        '<p>Click on a precinct to view more info.</p>' +
+                function proceedAfterVp(pollData) {
+                    if (shouldVisit && typeof window.rFunc === "function") {
+                        $("#game_window").html(
+                            '<div class="game_header">' + (window.corrr || "") + '</div>' +
+                            '<div id="main_content_area">' +
+                                '<div id="map_container"></div>' +
+                                '<div id="menu_container">' +
+                                    '<div id="overall_result_container">' +
+                                        '<div id="overall_result">' +
+                                            '<h3>ESTIMATED SUPPORT</h3>' +
+                                            '<p>Click on a precinct to view more info.</p>' +
+                                        '</div>' +
                                     '</div>' +
-                                '</div>' +
-                                '<div id="state_result_container">' +
-                                    '<div id="state_info">' +
-                                        '<h3>PRECINCT SUMMARY</h3>' +
-                                        '<p>Click/hover on a precinct to view more info.</p>' +
-                                        '<p>Precise results will be available on election night.</p>' +
+                                    '<div id="state_result_container">' +
+                                        '<div id="state_info">' +
+                                            '<h3>PRECINCT SUMMARY</h3>' +
+                                            '<p>Click/hover on a precinct to view more info.</p>' +
+                                            '<p>Precise results will be available on election night.</p>' +
+                                        '</div>' +
                                     '</div>' +
                                 '</div>' +
                             '</div>' +
-                        '</div>' +
-                        '<p class="visit_text">' +
-                            '<font size="2">Use this map to click on the next precinct you wish to visit. Choose wisely and focus your efforts where they will have the most impact.</font>' +
-                        '</p>'
-                    );
+                            '<p class="visit_text">' +
+                                '<font size="2">Use this map to click on the next precinct you wish to visit. Choose wisely and focus your efforts where they will have the most impact.</font>' +
+                            '</p>'
+                        );
 
-                    const visitMap = window.rFunc(t, 1);
-                    if (visitMap && typeof visitMap === "object") visitMap._takafujiVisitMode = true;
-                    $("#map_container").usmap(visitMap);
-                } else {
-                    if (ct.question_number < qCount - 1 && typeof window.mapCache === "function")   setTimeout(function () {window.mapCache(false)}, 0);
-                    if (typeof window.questionHTML === "function")                                  window.questionHTML(t);
+                        const visitMap = window.rFunc(pollData, 1);
+                        if (visitMap && typeof visitMap === "object") visitMap._takafujiVisitMode = true;
+                        $("#map_container").usmap(visitMap);
+                    } else {
+                        if (ct.question_number < qCount - 1 && typeof window.mapCache === "function")   setTimeout(function () {window.mapCache(false)}, 0);
+                        if (typeof window.questionHTML === "function")                                  window.questionHTML(pollData);
+                    }
                 }
+
+                if (typeof window.takafujiHasPendingVpPick === "function" && window.takafujiHasPendingVpPick() && typeof window.takafujiShowVpSwitcher === "function") {
+                    window.takafujiShowVpSwitcher(function () {
+                        const tAfter = typeof window.A === "function" ? window.A(2) : t;
+                        proceedAfterVp(tAfter);
+                    });
+                } else proceedAfterVp(t);
             }
 
             const imp = $("#importfile")[0];
@@ -23095,6 +25874,120 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (typeof startVariableObserver === "function") startVariableObserver();
         }
 
+        let tkRestoringHiddenHints = false;
+
+        function syncHiddenAnswerHints() {
+            if (tkRestoringHiddenHints) return;
+
+            const qForm = document.getElementById("question_form");
+            if (!qForm) return;
+
+            const inputs = Array.from(qForm.querySelectorAll("input[name='game_answers']"));
+            if (!inputs.length || !inputs.some(function (inp) {return isHiddenOutcomeAnswer(inp.value)})) return;
+
+            if (!qForm.dataset.tkHiddenHintObs) {
+                qForm.dataset.tkHiddenHintObs = "1";
+
+                const hintObs = new MutationObserver(function () {syncHiddenAnswerHints()});
+                hintObs.observe(qForm, {childList: true, subtree: true, attributes: true, attributeFilter: ["style", "class"]});
+            }
+
+            const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+            const paSet     = new Set((ct && Array.isArray(ct.player_answers) ? ct.player_answers : []).map(Number));
+            const answered  = inputs.some   (function (inp) {return paSet.has(Number(inp.value))});
+            const labels    = inputs.map    (function (inp) {return qForm.querySelector('label[for="' + CSS.escape(inp.id) + '"]')}).filter(Boolean);
+
+            if (!answered) {
+                qForm._tkHiddenOrder = inputs.map(function (inp) {return String(inp.value)});
+
+                for (const lbl of labels) {
+                    const st = (lbl.getAttribute("style") || "").trim();
+
+                    if (st) {
+                        qForm.dataset.tkHiddenHintStyle = st;
+                        break;
+                    }
+                }
+
+                for (const inp of inputs) {
+                    const st = (inp.getAttribute("style") || "").trim();
+
+                    if (st) {
+                        qForm.dataset.tkHiddenRadioStyle = st;
+                        break;
+                    }
+                }
+
+                return;
+            }
+
+            const savedStyle        = qForm.dataset.tkHiddenHintStyle   || "";
+            const savedRadioStyle   = qForm.dataset.tkHiddenRadioStyle  || "";
+            const savedOrder        = Array.isArray(qForm._tkHiddenOrder) ? qForm._tkHiddenOrder : null;
+
+            tkRestoringHiddenHints = true;
+
+            try {
+                if (savedOrder && savedOrder.length === inputs.length) {
+                    const curOrder = inputs.map     (function (inp)     {return String(inp.value)});
+                    const mismatch = curOrder.some  (function (v, idx)  {return v !== savedOrder[idx]});
+
+                    if (mismatch) {
+                        const form          = inputs[0].parentElement;
+                        const checkedInput  = inputs.find(function (inp) {return inp.checked});
+                        const checkedVal    = checkedInput ? String(checkedInput.value) : null;
+                        const groupByVal    = {};
+                        const managedNodes  = new Set();
+
+                        for (const inp of inputs) {
+                            const lbl   = qForm.querySelector('label[for="' + CSS.escape(inp.id) + '"]');
+                            const br    = (lbl && lbl.nextSibling && lbl.nextSibling.nodeType === 1 && lbl.nextSibling.tagName === "BR") ? lbl.nextSibling : null;
+
+                            groupByVal[String(inp.value)] = {inp: inp, lbl: lbl, br: br};
+                            managedNodes.add(inp);
+
+                            if (lbl)    managedNodes.add(lbl);
+                            if (br)     managedNodes.add(br);
+                        }
+
+                        if (form) {
+                            const anchor = Array.from(form.childNodes).find(function (n) {return n.nodeType === 1 && !managedNodes.has(n)}) || null;
+
+                            for (const val of savedOrder) {
+                                const g = groupByVal[val];
+                                if (!g) continue;
+
+                                form.insertBefore(g.inp, anchor);
+
+                                if (g.lbl)  form.insertBefore(g.lbl,    anchor);
+                                if (g.br)   form.insertBefore(g.br,     anchor);
+                            }
+
+                            if (checkedVal && groupByVal[checkedVal]) groupByVal[checkedVal].inp.checked = true;
+                        }
+                    }
+                }
+
+                for (const lbl of labels) {
+                    const curStyle = (lbl.getAttribute("style") || "").trim();
+                    if (!curStyle) continue;
+
+                    if (savedStyle) {
+                        if (curStyle !== savedStyle) lbl.setAttribute("style", savedStyle);
+                    } else if (lbl.style.backgroundColor && lbl.style.backgroundColor !== "rgba(255, 255, 0, 0.3)") lbl.style.backgroundColor = "rgba(255, 255, 0, 0.3)";
+                }
+
+                for (const inp of inputs) {
+                    const curStyle = (inp.getAttribute("style") || "").trim();
+                    if (!curStyle) continue;
+
+                    if (savedRadioStyle) {
+                        if (curStyle !== savedRadioStyle) inp.setAttribute("style", savedRadioStyle);
+                    } else if (curStyle) inp.removeAttribute("style");
+                }
+            } finally {tkRestoringHiddenHints = false}
+        }
+
         const bcEl = document.getElementById("benefitcontent");
 
         if (bcEl) {
@@ -23102,7 +25995,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
             bcObs.observe(bcEl, {childList: true});
         }
 
-        window.renderVariableChanges = renderTakafujiVariableChanges;
+        window.renderVariableChanges            = renderTakafujiVariableChanges;
+        window.takafujiSyncHiddenAnswerHints    = syncHiddenAnswerHints;
+
+        syncHiddenAnswerHints();
         if (typeof variableChanges !== "undefined" && variableChanges && variableChanges.enabled) renderTakafujiVariableChanges();
     })();
 
@@ -24302,6 +27198,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 syncMusicPlayerMode         ();
                 rewriteVisitConfirmText     (gw);
 
+                if (typeof window !== "undefined" && typeof window.takafujiSyncHiddenAnswerHints === "function") window.takafujiSyncHiddenAnswerHints();
+
                 const frd = document.getElementById("final_results_description");
                 if (frd && typeof window !== "undefined" && typeof window.takafujiRenderEndingIfNeeded === "function") {window.takafujiRenderEndingIfNeeded(frd)}
 
@@ -24321,6 +27219,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     patchEndGameScreens         (gw);
                     syncElectionNightBroadcast  ();
                     syncMusicPlayerMode         ();
+
+                    if (typeof window !== "undefined" && typeof window.takafujiSyncHiddenAnswerHints === "function") window.takafujiSyncHiddenAnswerHints();
                 } finally {if (target && target.nodeType === 1) obs.observe(target, {childList: true, subtree: true})}
             }
 
@@ -24347,7 +27247,7 @@ campaignTrail_temp.multiple_endings                                 = true;
 campaignTrail_temp.primary                                          = false;
 campaignTrail_temp.primary_code                                     = null;
 campaignTrail_temp.primary_states                                   = null;
-campaignTrail_temp.global_parameter_json[0].fields.question_count   = 24;
+campaignTrail_temp.global_parameter_json[0].fields.question_count   = 25;
 
 if (campaignTrail_temp.election_json && campaignTrail_temp.election_json[0] && campaignTrail_temp.election_json[0].fields) {campaignTrail_temp.election_json[0].fields.has_visits = 1}
 
@@ -24356,6 +27256,8 @@ const takafujiState = {
     Ami                 : 2,
     Hazuki              : -1,
     Yuuki               : 0,
+    Mouri               : 0,
+    Moheiji             : 0,
     Staff               : 1,
     Poise               : 1,
     Clubs               : 1,
@@ -24367,7 +27269,13 @@ const takafujiState = {
     answeredChoices     : {},
     lastProcessedLen    : 0,
     currentQid          : "Q01",
+    lastAnsweredQid     : null,
     slot                : 0,
+    vp                  : null,
+    vpPk                : null,
+    vpPhotosSwapped     : false,
+    pendingVpPick       : null,
+    vpAppliedMults      : [],
     forcedEnding        : null,
     nextAnswerPk        : 50000,
     nextFbPk            : 60000,
@@ -24377,9 +27285,9 @@ const takafujiState = {
 };
 
 const ISSUE_KEY_TO_PK               = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
-const SATSUKI_BASE_MULT             = {1002: 1.52, 1003: 1.06, 1001: 0.68};
-const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"]);
-const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8};
+const SATSUKI_BASE_MULT             = {1002: 2.34, 1003: 0.875, 1001: 0.36};
+const SATSUKI_STATE_VARS            = new Set(["Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"]);
+const SATSUKI_STAT_CAPS             = {Conservatives: 6, Ami: 6, Poise: 6, Staff: 8, Hazuki: 6, Yuuki: 8, Mouri: 6, Moheiji: 6};
 const SATSUKI_HIDDEN_OUTCOME_QIDS   = new Set(["Q10", "Q17", "Q22"]);
 
 function pushSatsukiAnswerScores(aPk, qid, choiceIdx, effects) {
@@ -24420,8 +27328,8 @@ function pushSatsukiAnswerScores(aPk, qid, choiceIdx, effects) {
                 fields  : {
                     answer              : aPk,
                     issue               : ISSUE_KEY_TO_PK[eff.var],
-                    issue_score         : Math.max(-1, Math.min(1, +(eff.val * 0.25)    .toFixed(3))),
-                    issue_importance    : Math.min( 3, +(Math.abs(eff.val) * 0.6)       .toFixed(2))
+                    issue_score         : Math.max(-1, Math.min(1, +(eff.val * 0.25).toFixed(3))),
+                    issue_importance    : Math.min(0.25, +(Math.abs(eff.val) * 0.04).toFixed(2))
                 }
             });
         }
@@ -24454,10 +27362,12 @@ function formatVarChanges(effects) {
     for (const eff of effects || []) {
         const {var: v, op, val} = eff;
 
-        if (op === "ending")out.push({var: "Ending", change: "= " + val});
+        if (op === "ending") out.push({var: "Ending", change: "= " + val});
         else if (SATSUKI_STATE_VARS.has(v)) {
-            if      (op === "set") out.push({var: v, change: "= " + val});
-            else if (op === "add") out.push({var: v, change: (val >= 0 ? "+" : "") + val});
+            const dispVal = (v === "Clubs" || v === "FinAid") ? (-val || 0) : val;
+
+            if      (op === "set") out.push({var: v, change: "= "                       + dispVal});
+            else if (op === "add") out.push({var: v, change: (dispVal >= 0 ? "+" : "")  + dispVal});
         }
     }
 
@@ -24477,41 +27387,46 @@ function computeSatsukiAnswerScores(qid, choiceIdx, effects) {
         if (op !== "add") continue;
 
         if (v === "Clubs") {
-            pushState(1002, 105, val > 0 ? (-0.18 * val) : (-0.14 * val));
-            pushState(1002, 106, val > 0 ? (-0.09 * val) : (-0.07 * val));
+            const clubMult = takafujiState.vp === "Saki" ? (val > 0 ? 0.85 : 1.15) : 1;
 
-            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.022) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
+            pushState(1002, 105, (val > 0 ? (-0.18 * val) : (-0.05  * val)) * clubMult);
+            pushState(1002, 106, (val > 0 ? (-0.09 * val) : (-0.025 * val)) * clubMult);
+
+            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.022 * clubMult) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "FinAid") {
-            pushState(1002, 115, val > 0 ? (-0.22 * val) : (-0.16 * val));
-            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
+            const finMult = takafujiState.vp === "Kotone" ? (val > 0 ? 0.85 : 1.15) : 1;
+            pushState(1002, 115, (val > 0 ? (-0.22 * val) : (-0.06 * val)) * finMult);
+            if (val > 0 && !takafujiState.nuked[1001]) globals.push({cand: 1001, mult: +((val * 0.018 * finMult) / SATSUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "Conservatives") {
-            const d = clampStatDelta(val);
+            const d        = clampStatDelta(val);
+            const consMult = takafujiState.vp === "Temari" ? (d > 0 ? 1.20 : 0.85) : 1;
 
-            pushState(1002, 104, d * 0.08);
-            pushState(1002, 103, d * 0.08);
+            pushState(1002, 104, d * 0.03 * consMult);
+            pushState(1002, 103, d * 0.03 * consMult);
         } else if (v === "Ami") {
             const d = clampStatDelta(val);
 
-            pushGlobal  (1002, d * 0.003);
-            pushState   (1002, 119, d * 0.02);
+            pushGlobal  (1002, d * 0.0005);
+            pushState   (1002, 119, d * 0.006);
         } else if (v === "Hazuki") {
             const d = clampStatDelta(val);
-            pushState(1002, 119, d * 0.08);
+            pushState(1002, 119, d * 0.025);
         } else if (v === "Yuuki") {
             const d = clampStatDelta(val);
-            pushState(1002, 118, d * 0.08);
+            pushState(1002, 118, d * 0.025);
         } else if (v === "Poise") {
             const d = clampStatDelta(val);
-            pushGlobal(1002, d * 0.0025);
+            pushGlobal(1002, d * 0.0005);
         } else if (v === "Poll" && val > -50 && !takafujiState.nuked[1002]) {
-            const amiBonus      = (takafujiState.flags && takafujiState.flags["AmiDismissed"]) ? -2 : ((Number(takafujiState.Ami) || 0) >= 4 ? 1 : ((Number(takafujiState.Ami) || 0) <= -2 ? -1 : 0));
+            const hasRepVp      = Boolean(takafujiState.vp && takafujiState.vp !== "Ami");
+            const amiBonus      = (takafujiState.flags && takafujiState.flags["AmiDismissed"]) ? (hasRepVp ? -1 : -2) : ((Number(takafujiState.Ami) || 0) >= 4 ? 1 : ((Number(takafujiState.Ami) || 0) <= -2 ? -1 : 0));
             const staffClamped  = Math.max(-10, Math.min(10, (Number(takafujiState.Staff) || 0) + amiBonus));
-            const staffMult     = val > 0 ? (1 + staffClamped * 0.02) : (1 - staffClamped * 0.02);
-            const delta         = val * (val > 0 ? 0.0065 : 0.050) * staffMult;
+            const staffMult     = val > 0 ? (1 + staffClamped * 0.008) : (1 - staffClamped * 0.015);
+            const delta         = val * (val > 0 ? 0.0014 : 0.045) * staffMult;
 
             globals.push({cand: 1002, mult: +(delta / SATSUKI_BASE_MULT[1002]).toFixed(4)});
         } else if (v === "MoheijiPoll" && val > -50 && !takafujiState.nuked[1003]) {
-            const delta = val * (val > 0 ? 0.035 : 0.026);
+            const delta = val * (val > 0 ? 0.030 : 0.005);
             globals.push({cand: 1003, mult: +(delta / SATSUKI_BASE_MULT[1003]).toFixed(4)});
         } else if (v === "YuukiPoll" && val > -50 && !takafujiState.nuked[1001]) {
             const delta = val * (val > 0 ? 0.055 : 0.015);
@@ -24605,7 +27520,7 @@ function getCandidatePopularShare(candPk) {
         }
     }
 
-    const rmMap     = {1001: 2001, 1002: 2002, 1003: 2003};
+    const rmMap     = {1001: 2001, 1002: Number(campaignTrail_temp.running_mate_id) || 2002, 1003: 2003};
     const cands     = [1001, 1002, 1003, 1004, 1005];
     const cIssMap   = {};
 
@@ -24753,6 +27668,18 @@ function formatSatsukiEndingHtml(code) {
         }
     }
 
+    if (code === "SM" && yuukiOut && takafujiState.nuked && takafujiState.nuked[1002]) {
+        html = html.replace(
+            "The crimson banner locks onto the TV at Treasury HQ. Across the quad, General Affairs is already blasting music loud enough to drown out Asougi's panel.",
+            "With Yuuki already out of the race and your own P45 sitting on the Election Committee's desk, the crimson banner locks onto the TV at 100.0% without a single opponent left on the ballot. Across the quad, General Affairs is already blasting music loud enough to drown out Asougi's stunned panel, with Moheiji taking the Presidency by default without even having to break a sweat."
+        );
+
+        html = html.replace(
+            "From the Treasury window, you watch him wave at students and joke with Hidaka's crew like the deficit doesn't exist. Next to you, Ami pushes her glasses up, already jotting down General Affairs' unfunded promises on a yellow notepad. You pull a red pen out of your pocket. \"Start with the maintenance bids,\" you tell her. \"He'll be nineteen percent over budget by November.\"",
+            "From the empty Treasury window, you watch him wave at students and joke with Hidaka's crew like the deficit doesn't exist or like nobody even ran against him. With Ami gone and your own desk already cleared out, there's nobody left beside you to take notes. You pull a red pen out of your pocket anyway and circle the maintenance bids on the morning sheet. \"Nineteen percent over budget by November,\" you mutter to the empty room."
+        );
+    }
+
     if (takafujiState.flags["AmiDismissed"]) {
         if (code === "S1") html = html.replace(
             "Direct all scheduling and appeal requests through Chief of Staff Ami.",
@@ -24829,13 +27756,14 @@ function computeMoheijiHostility() {
     const F     = takafujiState.flags           || {};
     let score   = 0;
 
-    if (AC["Q03-1"])                    score += 1;
-    if (AC["Q11-1-2"])                  score += 1;
-    if (AC["Q14-4"])                    score += 1;
-    if (AC["Q18-1-1"] || AC["Q18-1-2"]) score += 1;
-    if (F["MoheijiRumors"])             score += 1;
+    if (AC["Q03-1"])                                                            score += 1;
+    if (AC["Q11-1-2"])                                                          score += 1;
+    if (AC["Q14-4"])                                                            score += 1;
+    if (AC["Q18-1-1"] || AC["Q18-1-2"])                                         score += 1;
+    if (F["MoheijiRumors"])                                                     score += 1;
+    if ((Number(takafujiState.Moheiji) || 0) < 0)                               score += Math.abs(Number(takafujiState.Moheiji) || 0);
+    if (getCandidatePopularShare(1003) < getCandidatePopularShare(1002) - 5)    score += 1;
 
-    if (getCandidatePopularShare(1003) < getCandidatePopularShare(1002) - 5) score += 1;
     return score;
 }
 
@@ -24947,11 +27875,13 @@ function applyEffects(effects) {
         const {var: v, op, val} = eff;
 
         if (op === "ending") {
-            takafujiState.forcedEnding = val;
+            const yuukiOut = takafujiState.Yuuki <= -50 || !!(takafujiState.nuked && takafujiState.nuked[1001]);
+            takafujiState.forcedEnding = (val === "SX" && yuukiOut) ? "SM" : val;
+
             continue;
         }
 
-        if (["Conservatives", "Ami", "Hazuki", "Yuuki", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
+        if (["Conservatives", "Ami", "Hazuki", "Yuuki", "Mouri", "Moheiji", "Staff", "Poise", "Clubs", "FinAid"].includes(v)) {
             let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
 
             if (Object.prototype.hasOwnProperty.call(SATSUKI_STAT_CAPS, v)) nextVal = Math.min(SATSUKI_STAT_CAPS[v], nextVal);
@@ -24960,20 +27890,20 @@ function applyEffects(effects) {
             takafujiState[v] = nextVal;
         }
 
-        else if (v === "Poll"           && val <= -50) zeroCandidate(1002);
-        else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate(1003);
-        else if (v === "YuukiPoll"      && val <= -50) zeroCandidate(1001);
+        else if (v === "Poll"           && val <= -50) transferSatsukiEliminated    ([1002]);
+        else if (v === "MoheijiPoll"    && val <= -50) zeroCandidate                (1003);
+        else if (v === "YuukiPoll"      && val <= -50) transferSatsukiEliminated    ([1001]);
     }
 
     if (takafujiState.Ami <= -50 && takafujiState.flags)    takafujiState.flags["AmiDismissed"] = true;
-    if (takafujiState.Yuuki <= -50)                         zeroCandidate(1001);
+    if (takafujiState.Yuuki <= -50)                         transferSatsukiEliminated([1001]);
 
     syncCandidateEndingMessages();
 }
 
 function transferSatsukiEliminated(elimPks) {
     const anger         = Math.max(0, (Number(takafujiState.Clubs) || 0) + (Number(takafujiState.FinAid) || 0));
-    const satsukiBonus  = Math.max(-0.08, Math.min(0.08, (2 - anger) * 0.02));
+    const satsukiBonus  = Math.max(-0.06, Math.min(0.06, (2 - anger) * 0.015));
 
     const transferMap = {
         1005: {
@@ -24989,8 +27919,13 @@ function transferSatsukiEliminated(elimPks) {
         },
 
         1001: {
-            1003: Math.max(0.10, +(0.65 - satsukiBonus)         .toFixed(4)),
-            1002: Math.max(0.10, +(0.35 + satsukiBonus)         .toFixed(4))
+            1003: Math.max(0.10, +(0.75 - satsukiBonus)         .toFixed(4)),
+            1002: Math.max(0.10, +(0.25 + satsukiBonus)         .toFixed(4))
+        },
+
+        1002: {
+            1003: Math.max(0.20, +(0.58 - ((Number(takafujiState.Yuuki) || 0) >= 3 ? 0.14 : 0)).toFixed(4)),
+            1001: Math.max(0.20, +(0.42 + ((Number(takafujiState.Yuuki) || 0) >= 3 ? 0.14 : 0)).toFixed(4))
         }
     };
 
@@ -25012,8 +27947,9 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q11-1") return "Q12";
     if (curQid === "Q12")   return "Q13";
     if (curQid === "Q13")   return "Q14";
-    if (curQid === "Q14")   return "Q15";
-    if (curQid === "Q15")   return "Q16";
+    if (curQid === "Q14")   return "Q15V";
+    if (curQid === "Q15V")  return "Q15P";
+    if (curQid === "Q15P")  return "Q16";
     if (curQid === "Q16")   return "Q17";
 
     const yuukiOut = takafujiState.Yuuki <= -50 || !!takafujiState.nuked[1001];
@@ -25066,7 +28002,7 @@ function nextSatsukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q18-1-A-3-1") {
         if (choiceIdx === 3) {
-            takafujiState.forcedEnding = "SX";
+            takafujiState.forcedEnding = yuukiOut ? "SM" : "SX";
             syncCandidateEndingMessages();
 
             return null;
@@ -25203,7 +28139,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             } else if (AC["Q06-1"]) previewOut.feedback = (previewOut.feedback || "").trim() + " Having had a full week to read your manifesto, the AHW balcony comes armed with loud jeers.";
         }
 
-        if (qid === "Q15" && ch.index === 1 && (Number(takafujiState.FinAid) || 0) >= 4) {
+        if (qid === "Q15P" && ch.index === 1 && (Number(takafujiState.FinAid) || 0) >= 4) {
             previewOut.effects.push({var: "Poll", op: "add", val: -1});
 
             previewOut.feedback = previewOut.feedback.replace(
@@ -25293,7 +28229,7 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
         }
 
-        if (yuukiOut && (qid === "Q16" || qid === "Q20" || qid === "Q21")) previewOut.effects = previewOut.effects.filter(e => e.var !== "Yuuki");
+        if (yuukiOut && (qid === "Q15V" || qid === "Q16" || qid === "Q20" || qid === "Q21")) previewOut.effects = previewOut.effects.filter(e => e.var !== "Yuuki");
         previewOut.effects = mergeEffects(previewOut.effects);
 
         campaignTrail_temp.answers_json.push({
@@ -25338,6 +28274,8 @@ cyoAdventure = function (a) {
 
     if (takafujiState.answeredQids)     takafujiState.answeredQids      [takafujiState.currentQid]                      = true;
     if (takafujiState.answeredChoices)  takafujiState.answeredChoices   [takafujiState.currentQid + "-" + choiceIdx]    = true;
+
+    takafujiState.lastAnsweredQid = takafujiState.currentQid;
 
     if (
         takafujiState.currentQid === "Q20"                              &&
@@ -25389,6 +28327,21 @@ cyoAdventure = function (a) {
     const qDispNum  = takafujiState.slot + 1;
     const wasQ10    = takafujiState.currentQid === "Q10";
 
+    if (!takafujiState.nuked[1001]) {
+        if (typeof window !== "undefined" && typeof window.takafujiEnsureTimelineBaseline === "function") window.takafujiEnsureTimelineBaseline();
+
+        const isPrePrimary  = /^Q0[1-9]$|^Q10$/.test(takafujiState.currentQid);
+        const yuukiFactor   = isPrePrimary ? 1.108 : 1.019;
+
+        for (const m of campaignTrail_temp.candidate_state_multiplier_json || []) {
+            if (m && m.fields && m.fields.candidate === 1001 && m.fields.state_multiplier > 0) {
+                m.fields.state_multiplier = +(m.fields.state_multiplier * yuukiFactor).toFixed(4);
+            }
+        }
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    }
+
     if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
         window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
     }
@@ -25419,6 +28372,15 @@ cyoAdventure = function (a) {
     takafujiState.slot  +=  1;
 
     if (takafujiState.forcedEnding || !nextQid) {
+        if (takafujiState.forcedEnding === "SX" && typeof window !== "undefined" && typeof window.takafujiSimulateRestOfElection === "function") {window.takafujiSimulateRestOfElection({
+            mode            : "satsuki",
+            playerPk        : 1002,
+            remainingTurns  : 4,
+            startQNum       : qDispNum,
+            exitLabel       : "Withdrew",
+            state           : takafujiState
+        })}
+
         syncCandidateEndingMessages();
 
         campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot;
@@ -25427,16 +28389,46 @@ cyoAdventure = function (a) {
         return;
     }
 
+    if (wasQ10 && typeof window !== "undefined" && typeof window.takafujiQueueVpPick === "function") {
+        window.takafujiQueueVpPick({
+            keys     : ["Ami"],
+            heading : "Now that the Primary is complete, please select your running mate:"
+        });
+    } else if (takafujiState.vp === "Ami" && (takafujiState.Ami <= -50 || (takafujiState.flags && takafujiState.flags["AmiDismissed"]))) {
+        if (typeof window !== "undefined" && typeof window.takafujiQueueVpPick === "function") {
+            window.takafujiQueueVpPick({
+                keys     : ["Kotone", "Saki", "Temari"],
+                heading  : "Now that Ami has been dismissed, please select a replacement running mate:"
+            });
+        }
+    }
+
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
 
     takafujiState.currentQid = nextQid;
     if (takafujiState.seenQids) takafujiState.seenQids[nextQid] = true;
 
+    const wantVpSwap = nextQid === "Q15V";
+
+    if (wantVpSwap !== Boolean(takafujiState.vpPhotosSwapped)) {
+        const tmpImg                                = campaignTrail_temp.candidate_image_url;
+        campaignTrail_temp.candidate_image_url      = campaignTrail_temp.running_mate_image_url;
+        campaignTrail_temp.running_mate_image_url   = tmpImg;
+        takafujiState.vpPhotosSwapped               = wantVpSwap;
+    }
+
     injectQuestionIntoSlot(takafujiState.slot, nextQid);
     if (typeof window !== "undefined" && typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
 };
 
-if (typeof window !== "undefined") window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
+if (typeof window !== "undefined") {
+    window.takafujiSyncCYOA = function () {if (Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length > takafujiState.lastProcessedLen) cyoAdventure()};
+
+    window.takafujiOnVpSelected = function () {
+        syncCandidateEndingMessages();
+        if (typeof window.takafujiRefreshTweetWindow === "function") window.takafujiRefreshTweetWindow();
+    };
+}
 
 function resolveSatsukiEndingCode(overall_results) {
     if (takafujiState.forcedEnding && takafujiEndings[takafujiState.forcedEnding]) return takafujiState.forcedEnding;
@@ -25471,6 +28463,14 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
         return;
     }
 
+    if (code === "SM" && takafujiState.nuked && takafujiState.nuked[1002]) {
+        unlock("Cleared Her Desk");
+        unlock("Six Dozen Dolphins");
+
+        if (isVeryEasy) unlock("Participation Ribbon");
+        return;
+    }
+
     if (takafujiState.forcedEnding) return;
     if (code === "S3")              unlock("Public Disclosure");
 
@@ -25502,13 +28502,62 @@ function unlockSatsukiEndingAchievements(code, overall_results) {
     } else if (isVeryEasy)              unlock("Participation Ribbon");
 }
 
+function resolveSatsukiPersonalKey() {
+    const F     = takafujiState.flags           || {};
+    const yVal  = Number(takafujiState.Yuuki)   || 0;
+    const hVal  = Number(takafujiState.Hazuki)  || 0;
+    const aVal  = Number(takafujiState.Ami)     || 0;
+    let yScore  = 0;
+
+    if      (F["DateRevealed"]) yScore = 6;
+    else if (yVal >= 5)         yScore = Math.min(6, yVal);
+
+    let hScore = 0;
+
+    if      (F["hazukiReconciled"]) hScore = 6;
+    else if (hVal >= 2)             hScore = Math.min(6, hVal + 2);
+
+    let aScore = 0;
+
+    if (!F["AmiDismissed"] && aVal >= 4) aScore = Math.min(6, aVal);
+
+    const candidates    = [{name: "Yuuki", score: yScore}, {name: "Hazuki", score: hScore}, {name: "Ami", score: aScore}];
+    let best            = null;
+
+    for (const c of candidates) if (c.score >= 3 && (!best || c.score > best.score)) best = c;
+    if (!best) return "Satsuki/None";
+
+    return "Satsuki/" + best.name;
+}
+
+function buildSatsukiEndingViews(code, overall_results) {
+    const routeHtml = formatSatsukiEndingHtml(code);
+    if (code === "XS") return {routeHtml: routeHtml, wikiHtml: "", relationHtml: ""};
+
+    const vpItem    = (typeof TAKAFUJI_VP_DATA !== "undefined" && Array.isArray(TAKAFUJI_VP_DATA)) ? TAKAFUJI_VP_DATA.find(v => v.key === takafujiState.vp) : null;
+    const vpDisplay = vpItem ? ((vpItem.first_name || "") + " " + (vpItem.last_name || "")).trim() : (takafujiState.vp || "Ami");
+
+    const wikiHtml = (typeof window !== "undefined" && typeof window.takafujiBuildWikiSlide === "function") ? window.takafujiBuildWikiSlide({
+        code            : code,
+        mode            : "satsuki",
+        state           : takafujiState,
+        overall_results : overall_results,
+        state_results   : campaignTrail_temp.final_state_results || [],
+        vpDisplay       : vpDisplay
+    }) : "";
+
+    const relationHtml = (typeof window !== "undefined" && typeof window.takafujiBuildPersonalSlide === "function") ? window.takafujiBuildPersonalSlide(resolveSatsukiPersonalKey()) : "";
+    return {routeHtml: routeHtml, wikiHtml: wikiHtml, relationHtml: relationHtml};
+}
+
 endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.takafujiLastOverallResults = aa;
     if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(aa);
 
     const code      = resolveSatsukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XS"];
-    const html      = formatSatsukiEndingHtml(code);
+    const views     = buildSatsukiEndingViews(code, aa);
+    const html      = views.routeHtml || "";
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
@@ -25519,6 +28568,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.header   = "<h3>" + end.title + "</h3>";
     campaignTrail_temp.pages    = [html];
 
+    if (typeof window !== "undefined" && typeof window.takafujiSetEndingViews === "function") window.takafujiSetEndingViews(views, code);
     return html;
 };
 
@@ -25563,17 +28613,21 @@ if (typeof window !== "undefined") {
     window.takafujiRenderEndingIfNeeded = function (frd) {
         if (!frd || frd.dataset.takafujiEndingDone) return;
 
-        const code = resolveSatsukiEndingCode(campaignTrail_temp.final_overall_results || []);
+        const res   = campaignTrail_temp.final_overall_results || campaignTrail_temp.takafujiLastOverallResults || [];
+        const code  = resolveSatsukiEndingCode(res);
 
         const end = takafujiEndings[code] || takafujiEndings["XS"];
         if (!end) return;
 
         if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
-        unlockSatsukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
+        unlockSatsukiEndingAchievements(code, res);
 
-        if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatSatsukiEndingHtml(code);
-        if (typeof window.takafujiFinalizeTimeline === "function")  window.takafujiFinalizeTimeline(campaignTrail_temp.final_overall_results || []);
-        if (typeof window.takafujiApplyWinnerTheme === "function")  window.takafujiApplyWinnerTheme(campaignTrail_temp.final_overall_results || []);
+        const views = buildSatsukiEndingViews(code, res);
+
+        if (typeof window.takafujiSetEndingViews    === "function") window.takafujiSetEndingViews(views, code);
+        if (frd.textContent.trim().length           <   20)         frd.innerHTML = views.routeHtml || "";
+        if (typeof window.takafujiFinalizeTimeline  === "function") window.takafujiFinalizeTimeline(res);
+        if (typeof window.takafujiApplyWinnerTheme  === "function") window.takafujiApplyWinnerTheme(res);
 
         frd.dataset.takafujiEndingDone = "1";
     };
