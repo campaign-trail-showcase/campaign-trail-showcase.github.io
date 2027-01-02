@@ -2496,6 +2496,9 @@ function addDynamicCSS() {
       background: linear-gradient(90deg,navy,#1084d0); /* Match the background to "cut out" the border */
       font-weight: bold;
         text-indent: 5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
       .mytooltip:hover {
           color: purple;
@@ -2529,7 +2532,7 @@ function addDynamicCSS() {
           font-style: normal !important;
       }
 
-      .mytooltip .mytooltiptext:has(img) {
+      .mytooltip .mytooltiptext {
           width: 238px;
           max-width: calc(100vw - 36px);
           box-sizing: border-box;
