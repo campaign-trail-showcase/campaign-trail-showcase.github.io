@@ -2374,7 +2374,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 101,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.116
         }
     },
     {
@@ -2383,7 +2383,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 101,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.582
         }
     },
     {
@@ -2392,7 +2392,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 101,
-            "state_multiplier": 0.84
+            "state_multiplier": 1.04
         }
     },
     {
@@ -2401,7 +2401,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 101,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.196
         }
     },
     {
@@ -2410,7 +2410,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 101,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.283
         }
     },
     {
@@ -2419,7 +2419,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 102,
-            "state_multiplier": 0.215
+            "state_multiplier": 0.323
         }
     },
     {
@@ -2428,7 +2428,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 102,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.757
         }
     },
     {
@@ -2437,7 +2437,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 102,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.539
         }
     },
     {
@@ -2446,7 +2446,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 102,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.212
         }
     },
     {
@@ -2455,7 +2455,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 102,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.152
         }
     },
     {
@@ -2464,7 +2464,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 103,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.132
         }
     },
     {
@@ -2473,7 +2473,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 103,
-            "state_multiplier": 2.31
+            "state_multiplier": 2.898
         }
     },
     {
@@ -2482,7 +2482,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 103,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.631
         }
     },
     {
@@ -2491,7 +2491,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 103,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.265
         }
     },
     {
@@ -2500,7 +2500,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 103,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.16
         }
     },
     {
@@ -2518,7 +2518,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 104,
-            "state_multiplier": 2.31
+            "state_multiplier": 2.52
         }
     },
     {
@@ -2527,7 +2527,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 104,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.77
         }
     },
     {
@@ -2563,7 +2563,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 105,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.26
         }
     },
     {
@@ -2572,7 +2572,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 105,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.77
         }
     },
     {
@@ -2599,7 +2599,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 106,
-            "state_multiplier": 0.215
+            "state_multiplier": 0.275
         }
     },
     {
@@ -2608,7 +2608,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 106,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.944
         }
     },
     {
@@ -2617,7 +2617,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 106,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.801
         }
     },
     {
@@ -2626,7 +2626,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 106,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.218
         }
     },
     {
@@ -2635,7 +2635,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 106,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.211
         }
     },
     {
@@ -2644,7 +2644,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 107,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.132
         }
     },
     {
@@ -2653,7 +2653,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 107,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.848
         }
     },
     {
@@ -2662,7 +2662,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 107,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.647
         }
     },
     {
@@ -2671,7 +2671,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 107,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.281
         }
     },
     {
@@ -2680,7 +2680,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 107,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.152
         }
     },
     {
@@ -2689,7 +2689,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 108,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.178
         }
     },
     {
@@ -2698,7 +2698,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 108,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.718
         }
     },
     {
@@ -2707,7 +2707,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 108,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.97
         }
     },
     {
@@ -2716,7 +2716,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 108,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.189
         }
     },
     {
@@ -2725,7 +2725,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 108,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.23
         }
     },
     {
@@ -2734,7 +2734,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 109,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.136
         }
     },
     {
@@ -2743,7 +2743,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 109,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.35
         }
     },
     {
@@ -2752,7 +2752,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 109,
-            "state_multiplier": 0.92
+            "state_multiplier": 0.901
         }
     },
     {
@@ -2761,7 +2761,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 109,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.202
         }
     },
     {
@@ -2770,7 +2770,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 109,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.183
         }
     },
     {
@@ -2779,7 +2779,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 110,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.136
         }
     },
     {
@@ -2788,7 +2788,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 110,
-            "state_multiplier": 2.05
+            "state_multiplier": 1.537
         }
     },
     {
@@ -2797,7 +2797,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 110,
-            "state_multiplier": 0.84
+            "state_multiplier": 1.217
         }
     },
     {
@@ -2806,7 +2806,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 110,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.196
         }
     },
     {
@@ -2815,7 +2815,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 110,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.179
         }
     },
     {
@@ -2833,7 +2833,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 111,
-            "state_multiplier": 2.31
+            "state_multiplier": 2.52
         }
     },
     {
@@ -2842,7 +2842,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 111,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.77
         }
     },
     {
@@ -2878,7 +2878,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 112,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.26
         }
     },
     {
@@ -2923,7 +2923,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 113,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.26
         }
     },
     {
@@ -2932,7 +2932,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 113,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.77
         }
     },
     {
@@ -2959,7 +2959,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 114,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.183
         }
     },
     {
@@ -2968,7 +2968,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 114,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.486
         }
     },
     {
@@ -2977,7 +2977,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 114,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.501
         }
     },
     {
@@ -2986,7 +2986,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 114,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.386
         }
     },
     {
@@ -2995,7 +2995,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 114,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.244
         }
     },
     {
@@ -3013,7 +3013,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 115,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.26
         }
     },
     {
@@ -3022,7 +3022,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 115,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.77
         }
     },
     {
@@ -3049,7 +3049,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 116,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.143
         }
     },
     {
@@ -3058,7 +3058,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 116,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.486
         }
     },
     {
@@ -3067,7 +3067,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 116,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.647
         }
     },
     {
@@ -3076,7 +3076,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 116,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.253
         }
     },
     {
@@ -3085,7 +3085,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 116,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.176
         }
     },
     {
@@ -3094,7 +3094,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1001,
             "state": 117,
-            "state_multiplier": 0.155
+            "state_multiplier": 0.133
         }
     },
     {
@@ -3103,7 +3103,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 117,
-            "state_multiplier": 2.05
+            "state_multiplier": 2.531
         }
     },
     {
@@ -3112,7 +3112,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 117,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.739
         }
     },
     {
@@ -3121,7 +3121,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1004,
             "state": 117,
-            "state_multiplier": 0.23
+            "state_multiplier": 0.271
         }
     },
     {
@@ -3130,7 +3130,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1005,
             "state": 117,
-            "state_multiplier": 0.195
+            "state_multiplier": 0.179
         }
     },
     {
@@ -3148,7 +3148,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 118,
-            "state_multiplier": 2.5
+            "state_multiplier": 2.71
         }
     },
     {
@@ -3157,7 +3157,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 118,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.77
         }
     },
     {
@@ -3193,7 +3193,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1002,
             "state": 119,
-            "state_multiplier": 1.8
+            "state_multiplier": 2.01
         }
     },
     {
@@ -3202,7 +3202,7 @@ campaignTrail_temp.candidate_state_multiplier_json = [
         "fields": {
             "candidate": 1003,
             "state": 119,
-            "state_multiplier": 0.84
+            "state_multiplier": 0.77
         }
     },
     {
@@ -4615,7 +4615,7 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Mouri",
-                    "change": "-2"
+                    "change": "-1"
                 }
             ]
         }
@@ -4823,15 +4823,15 @@ campaignTrail_temp.answers_json = [
             "_takafujiVarChanges": [
                 {
                     "var": "Chisato",
-                    "change": "-100"
+                    "change": "-4"
                 },
                 {
                     "var": "CRC",
-                    "change": "-5"
+                    "change": "-3"
                 },
                 {
                     "var": "Poise",
-                    "change": "-3"
+                    "change": "-2"
                 }
             ]
         }
@@ -5167,16 +5167,12 @@ campaignTrail_temp.answers_json = [
             "_takafujiChoiceIndex": 3,
             "_takafujiVarChanges": [
                 {
-                    "var": "Route",
-                    "change": "= C"
-                },
-                {
-                    "var": "Budget",
-                    "change": "= 1"
-                },
-                {
                     "var": "Mouri",
-                    "change": "-100"
+                    "change": "-3"
+                },
+                {
+                    "var": "Poise",
+                    "change": "-1"
                 },
                 {
                     "var": "Eighty",
@@ -6229,7 +6225,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10063,
             "candidate": 1001,
-            "answer_feedback": "Chisato stares at the pavement, unable to tell you that you just painted a target on Isara's back."
+            "answer_feedback": "Chisato stares at the pavement while Isara goes dead pale. The next morning, her volunteer badge sits in an envelope on the CRC table, and she avoids your hallway altogether."
         }
     },
     {
@@ -6238,7 +6234,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10064,
             "candidate": 1001,
-            "answer_feedback": "\"Too small a bloc, Oojima. Don't burn capital this early.\""
+            "answer_feedback": "Mouri taps his pen twice, then nods. \"Fine. I'll tell my patrols to stop hassling off-campus work permits.\" It isn't a full repeal, though Isara's shoulders visibly drop when you tell her."
         }
     },
     {
@@ -6364,7 +6360,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10078,
             "candidate": 1001,
-            "answer_feedback": "\"Fine. Do it yourself then.\" By noon, her desk is already empty."
+            "answer_feedback": "\"Fine. Do it yourself then.\" She slams the door behind her. By noon, Mifuyu manages to talk her out of handing in her badge, though Chisato refuses to sit anywhere near your desk."
         }
     },
     {
@@ -6553,7 +6549,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10099,
             "candidate": 1001,
-            "answer_feedback": "Creative clubs love the idea of open-market shopping. Mouri is the opposite of \"creative clubs,\" though. By evening, he pulls his people out and leaves you running solo."
+            "answer_feedback": "Creative clubs love the idea of open-market shopping. Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team. \"One more stunt like that and you're on your own, Oojima.\""
         }
     },
     {
@@ -6625,7 +6621,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 10107,
             "candidate": 1001,
-            "answer_feedback": "\"How was it?\" Between her delayed replies, she fingers the worn harmonica in her pocket. \"The pasta was good. The rest was... long. I'm hungry...\" You treat her to Joyfull and buy her a cheap necklace. When you ask her about the harmonica, she tells you about Kana, her only friend from the foster home before she vanished, then murmurs that your color is \"warm yellow.\" As you two walk back under the sunset, she finally confesses something to you..."
+            "answer_feedback": "She keeps two paces behind you the whole walk, barely touching her lunch. Before sunset, she slips away down a side corridor without a word and stops showing up to the clubroom altogether."
         }
     },
     {
@@ -7202,7 +7198,7 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30037,
         "fields": {
-            "answer": 10069,
+            "answer": 10064,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.0968
@@ -7212,7 +7208,7 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30038,
         "fields": {
-            "answer": 10070,
+            "answer": 10069,
             "candidate": 1001,
             "affected_candidate": 1001,
             "global_multiplier": 0.0968
@@ -7222,6 +7218,16 @@ campaignTrail_temp.answer_score_global_json = [
         "model": "campaign_trail.answer_score_global",
         "pk": 30039,
         "fields": {
+            "answer": 10070,
+            "candidate": 1001,
+            "affected_candidate": 1001,
+            "global_multiplier": 0.0968
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 30040,
+        "fields": {
             "answer": 10071,
             "candidate": 1001,
             "affected_candidate": 1001,
@@ -7230,7 +7236,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30040,
+        "pk": 30041,
         "fields": {
             "answer": 10072,
             "candidate": 1001,
@@ -7240,17 +7246,17 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30041,
+        "pk": 30042,
         "fields": {
             "answer": 10078,
             "candidate": 1001,
             "affected_candidate": 1001,
-            "global_multiplier": -0.7742
+            "global_multiplier": -0.4645
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30042,
+        "pk": 30043,
         "fields": {
             "answer": 10079,
             "candidate": 1001,
@@ -7260,7 +7266,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30043,
+        "pk": 30044,
         "fields": {
             "answer": 10080,
             "candidate": 1001,
@@ -7270,7 +7276,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30044,
+        "pk": 30045,
         "fields": {
             "answer": 10081,
             "candidate": 1001,
@@ -7280,7 +7286,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30045,
+        "pk": 30046,
         "fields": {
             "answer": 10082,
             "candidate": 1001,
@@ -7290,7 +7296,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30046,
+        "pk": 30047,
         "fields": {
             "answer": 10083,
             "candidate": 1001,
@@ -7300,7 +7306,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30047,
+        "pk": 30048,
         "fields": {
             "answer": 10084,
             "candidate": 1001,
@@ -7310,7 +7316,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30048,
+        "pk": 30049,
         "fields": {
             "answer": 10085,
             "candidate": 1001,
@@ -7320,7 +7326,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30049,
+        "pk": 30050,
         "fields": {
             "answer": 10086,
             "candidate": 1001,
@@ -7330,7 +7336,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30050,
+        "pk": 30051,
         "fields": {
             "answer": 10087,
             "candidate": 1001,
@@ -7340,7 +7346,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30051,
+        "pk": 30052,
         "fields": {
             "answer": 10088,
             "candidate": 1001,
@@ -7350,7 +7356,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30052,
+        "pk": 30053,
         "fields": {
             "answer": 10089,
             "candidate": 1001,
@@ -7360,7 +7366,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30053,
+        "pk": 30054,
         "fields": {
             "answer": 10090,
             "candidate": 1001,
@@ -7370,7 +7376,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30054,
+        "pk": 30055,
         "fields": {
             "answer": 10091,
             "candidate": 1001,
@@ -7380,7 +7386,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30055,
+        "pk": 30056,
         "fields": {
             "answer": 10092,
             "candidate": 1001,
@@ -7390,7 +7396,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30056,
+        "pk": 30057,
         "fields": {
             "answer": 10093,
             "candidate": 1001,
@@ -7400,7 +7406,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30057,
+        "pk": 30058,
         "fields": {
             "answer": 10095,
             "candidate": 1001,
@@ -7410,7 +7416,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30058,
+        "pk": 30059,
         "fields": {
             "answer": 10096,
             "candidate": 1001,
@@ -7420,17 +7426,17 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30059,
+        "pk": 30060,
         "fields": {
             "answer": 10097,
             "candidate": 1001,
             "affected_candidate": 1003,
-            "global_multiplier": -0.0417
+            "global_multiplier": -0.0455
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30060,
+        "pk": 30061,
         "fields": {
             "answer": 10100,
             "candidate": 1001,
@@ -7440,7 +7446,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30061,
+        "pk": 30062,
         "fields": {
             "answer": 10103,
             "candidate": 1001,
@@ -7450,7 +7456,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30062,
+        "pk": 30063,
         "fields": {
             "answer": 10104,
             "candidate": 1001,
@@ -7460,7 +7466,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30063,
+        "pk": 30064,
         "fields": {
             "answer": 10113,
             "candidate": 1001,
@@ -7470,17 +7476,17 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30064,
+        "pk": 30065,
         "fields": {
             "answer": 10113,
             "candidate": 1001,
             "affected_candidate": 1002,
-            "global_multiplier": -0.0244
+            "global_multiplier": -0.0221
         }
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30065,
+        "pk": 30066,
         "fields": {
             "answer": 10115,
             "candidate": 1001,
@@ -7490,7 +7496,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30066,
+        "pk": 30067,
         "fields": {
             "answer": 10116,
             "candidate": 1001,
@@ -7500,7 +7506,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30067,
+        "pk": 30068,
         "fields": {
             "answer": 10117,
             "candidate": 1001,
@@ -7510,7 +7516,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30068,
+        "pk": 30069,
         "fields": {
             "answer": 10118,
             "candidate": 1001,
@@ -7520,7 +7526,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30069,
+        "pk": 30070,
         "fields": {
             "answer": 10119,
             "candidate": 1001,
@@ -7530,7 +7536,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30070,
+        "pk": 30071,
         "fields": {
             "answer": 10120,
             "candidate": 1001,
@@ -7540,7 +7546,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30071,
+        "pk": 30072,
         "fields": {
             "answer": 10121,
             "candidate": 1001,
@@ -7550,7 +7556,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30072,
+        "pk": 30073,
         "fields": {
             "answer": 10122,
             "candidate": 1001,
@@ -7560,7 +7566,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30073,
+        "pk": 30074,
         "fields": {
             "answer": 10125,
             "candidate": 1001,
@@ -7570,7 +7576,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30074,
+        "pk": 30075,
         "fields": {
             "answer": 10128,
             "candidate": 1001,
@@ -7580,7 +7586,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30075,
+        "pk": 30076,
         "fields": {
             "answer": 10129,
             "candidate": 1001,
@@ -7590,7 +7596,7 @@ campaignTrail_temp.answer_score_global_json = [
     },
     {
         "model": "campaign_trail.answer_score_global",
-        "pk": 30076,
+        "pk": 30077,
         "fields": {
             "answer": 10130,
             "candidate": 1001,
@@ -8337,7 +8343,7 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 10064,
             "issue": 502,
-            "issue_score": 0.5,
+            "issue_score": -0.5,
             "issue_importance": 1.2
         }
     },
@@ -8347,7 +8353,7 @@ campaignTrail_temp.answer_score_issue_json = [
         "fields": {
             "answer": 10064,
             "issue": 503,
-            "issue_score": -0.25,
+            "issue_score": 0.25,
             "issue_importance": 0.6
         }
     },
@@ -9778,6 +9784,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"Just out of curiosity, were you born here yesterday?\""
@@ -9864,6 +9875,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "You step in and pull her behind you. They mutter half-hearted threats, then scoff and walk off. Helping her pick up her scattered books, you learn that her name is Aomi Isara. She bows so low, you wonder how she didn't hit her forehead on her knees."
@@ -9885,6 +9901,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Gov",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Isara",
                                 "op": "add",
                                 "val": 1
                             }
@@ -9910,6 +9931,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "\"Not your fight. What you can't see can't hurt you.\" The thud of her bag hitting the floor still stings all the same."
@@ -9945,6 +9971,11 @@ const takafujiBank = {
                                 "var": "Clubs",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"Exactly,\" Chisato says, swallowing her chicken wing. \"They're gonna chew us up!\""
@@ -9968,6 +9999,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"Are you kidding me? That Guy??!\""
@@ -9996,6 +10032,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Everyone freezes for a while, chopsticks in hand. \"Yuuki...\" Mifuyu says gently, \"we're line one on her cut list.\""
@@ -10087,6 +10128,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": 4
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": 2
                             },
                             {
                                 "var": "Optics",
@@ -10226,6 +10272,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You're still thinking about that girl by the lockers. Chisato tries to open her mouth and ask if this is getting off-topic, but a sharp knock cuts her short."
@@ -10647,6 +10698,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "\"...\" \"Uh, Michiru?\" \"...Oh... What do I say?\""
@@ -10698,6 +10754,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "Mifuyu sets up a neat clipboard station with color-coded pens. Nobody is quite sure what they signed, only that her handwriting was too pretty to say no to."
@@ -10804,6 +10865,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Most of the FinAid kids just blink at you when you hand them a flyer, since nobody usually bothers walking down this wing. The Security patrol at the corner doesn't look thrilled about it either."
@@ -10839,6 +10905,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "You treat her to a box of strawberry milk and talk about the Monkeys with her. Michiru blinks at the milk box like you handed her an alien artifact, then takes it anyway. \"I like that one, especially with grated apples,\" she says, pointing at a curry roux."
@@ -10862,6 +10933,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "She tails you around, keeping herself exactly two paces back like a very punctual ghost."
@@ -10880,6 +10956,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"... Do you like Kikkoman?\""
@@ -10905,6 +10986,11 @@ const takafujiBank = {
                                 "var": "Route",
                                 "op": "set",
                                 "val": "D"
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "It's Michiru, one hand wrapped around a worn harmonica in her cardigan pocket. \"Your color isn't dark,\" she says flatly. \"Why are you following me?\" \"I don't know either.\""
@@ -11365,6 +11451,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Reiji and Ariake trade one flat look and walk out. \"Who's gonna staple all these papers then?\" Mifuyu asks."
@@ -11445,6 +11536,11 @@ const takafujiBank = {
                                 "val": 1
                             },
                             {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
                                 "var": "Budget",
                                 "op": "set",
                                 "val": 3
@@ -11476,6 +11572,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": -1
                             },
                             {
                                 "var": "Budget",
@@ -11541,6 +11642,11 @@ const takafujiBank = {
                                 "val": -2
                             },
                             {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
                                 "var": "Budget",
                                 "op": "set",
                                 "val": 2
@@ -11565,6 +11671,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "CRC",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Mifuyu",
                                 "op": "add",
                                 "val": -1
                             },
@@ -11623,6 +11734,11 @@ const takafujiBank = {
                                 "val": 0
                             },
                             {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -4
@@ -11661,6 +11777,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You stall by opening with \"Who am I? Why am I here?\" which only makes the crowd wonder if you're genuinely lost. You hear Mifuyu wince from field goal range."
@@ -11687,6 +11808,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Optics",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Mifuyu",
                                 "op": "add",
                                 "val": -2
                             }
@@ -11722,6 +11848,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "Adrenaline kicks in and you actually land a joke about Treasury's budget tables. Asougi: \"Flash Poll: Yuuki 31%, Satsuki 28%, Moheiji 25%.\""
@@ -12125,6 +12256,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Halfway to dawn, Chisato catches Mifuyu looking pale over the budget sheets and drapes a blanket over her shoulders. Everyone shows up to first period looking like zombies, each carrying 800 flyers."
@@ -12153,6 +12289,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You take the marker out of her hand and cap it. \"Let's just go home.\" \"Yeah, you're right.\""
@@ -12307,7 +12448,7 @@ const takafujiBank = {
                 "text": "Use his slip-up as leverage to demand full control",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Mouri >= 1]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -12326,6 +12467,22 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "Mouri stares at you for a beat, then chuckles under his breath. By lunch, he's signed over full control and unlocked Security's print shop for your team, Mr. B paper included."
+                    },
+                    {
+                        "cond": "[Mouri < 1]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            }
+                        ],
+                        "feedback": "Mouri's eyes go flat. \"You haven't earned that kind of leverage yet, Oojima.\" He keeps the print shop locked and leaves your team on a tighter leash."
                     }
                 ]
             },
@@ -12472,6 +12629,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "\"Hey, her little brother is sick. Drop it.\" Kii and Ai blink at you like the table just spoke, then shut up and sulk in the corner for an hour."
@@ -12500,6 +12662,11 @@ const takafujiBank = {
                                 "var": "FinAid",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"You two done?!\" Chisato doesn't even let them answer before shoving them back toward the stapler table."
@@ -12523,6 +12690,11 @@ const takafujiBank = {
                                 "var": "FinAid",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "You dump a brick of precinct sheets right between them. \"Oh, come on!\" They complain about the papers instead of Isara."
@@ -12542,7 +12714,7 @@ const takafujiBank = {
                 "text": "Drag the Grant Conversion plan into the open and stake the whole campaign on defending them",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Isara <= -1]",
                         "effects": [
                             {
                                 "var": "CRC",
@@ -12563,6 +12735,42 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": -100
+                            }
+                        ],
+                        "feedback": "Chisato stares at the pavement while Isara goes dead pale. The next morning, her volunteer badge sits in an envelope on the CRC table, and she avoids your hallway altogether."
+                    },
+                    {
+                        "cond": "[Isara >= 0]",
+                        "effects": [
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -4
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "FinAid",
+                                "op": "add",
+                                "val": -5
+                            },
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": -3
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": -3
                             }
                         ],
                         "feedback": "Chisato stares at the pavement, unable to tell you that you just painted a target on Isara's back."
@@ -12575,7 +12783,38 @@ const takafujiBank = {
                 "text": "Bring the issue privately to Mouri and ask if Security can step in behind the scenes to protect FinAid students",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Mouri >= 3]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "FinAid",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": 1
+                            }
+                        ],
+                        "feedback": "Mouri taps his pen twice, then nods. \"Fine. I'll tell my patrols to stop hassling off-campus work permits.\" It isn't a full repeal, though Isara's shoulders visibly drop when you tell her."
+                    },
+                    {
+                        "cond": "[Mouri < 3]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -12591,6 +12830,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"Too small a bloc, Oojima. Don't burn capital this early.\""
@@ -12629,6 +12873,11 @@ const takafujiBank = {
                                 "var": "Optics",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "Isara's shoulders drop in relief at not being put on a poster. \"Yeah, let's save that for later,\" Chisato says, a bit hesitant."
@@ -12709,7 +12958,7 @@ const takafujiBank = {
                 "text": "Spill every single detail and hold nothing back",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Satsuki >= 0]",
                         "effects": [
                             {
                                 "var": "Satsuki",
@@ -12718,6 +12967,27 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You tell her everything, including that drunken kiss from way before the election. \"...\" \"I think they're done?\" \"Good. Get out.\""
+                    },
+                    {
+                        "cond": "[Fail]",
+                        "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Ending",
+                                "op": "ending",
+                                "val": "Z4"
+                            }
+                        ],
+                        "feedback": "You tell her everything, including that drunken kiss from way before the election. Her eyes go ice-cold. Before you can finish, she swings the door wide open and steps aside as the dorm monitors rush in."
                     }
                 ]
             },
@@ -12727,7 +12997,7 @@ const takafujiBank = {
                 "text": "Explain the situation honestly, leaving out the most intimate moments",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Satsuki >= 0, else 60%]",
                         "effects": [
                             {
                                 "var": "Satsuki",
@@ -12736,6 +13006,27 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss. She stares at you, unblinking, then lets you stay until the coast clears."
+                    },
+                    {
+                        "cond": "[Fail]",
+                        "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Ending",
+                                "op": "ending",
+                                "val": "Z4"
+                            }
+                        ],
+                        "feedback": "You tell her about Hazuki's drinking and tonight's walk, skipping the old kiss. She doesn't buy a word of it. \"Convenient timing, Oojima-kun.\" She unlocks the door and steps out of the way right as the dorm monitors reach the hall."
                     }
                 ]
             },
@@ -12745,7 +13036,7 @@ const takafujiBank = {
                 "text": "Give her the bare minimum required and keep it strictly business",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Satsuki >= 0, else 45%]",
                         "effects": [
                             {
                                 "var": "Satsuki",
@@ -12754,6 +13045,27 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You give her the short, awkward version and leave it at that. She lets you wait until the footsteps pass, staring at you the whole time like you're about to steal her wallpaper. See also: [Last Week Tonight, S4E9]"
+                    },
+                    {
+                        "cond": "[Fail]",
+                        "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Satsuki",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Ending",
+                                "op": "ending",
+                                "val": "Z4"
+                            }
+                        ],
+                        "feedback": "You give her the short, awkward version and leave it at that. \"That won't do.\" She swings the door open to the search party before you can even grab the handle."
                     }
                 ]
             }
@@ -12978,7 +13290,7 @@ const takafujiBank = {
                 "text": "Thank her for caring, but tell her that she should head home for now and clear her head",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Chisato >= -2]",
                         "effects": [
                             {
                                 "var": "Chisato",
@@ -12992,6 +13304,27 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "She sits up, folds her knees, then sinks her head into them for a while. She packs her bag before sunrise and texts you at seven about Town Hall prep like nothing happened."
+                    },
+                    {
+                        "cond": "[Chisato < -2]",
+                        "effects": [
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            }
+                        ],
+                        "feedback": "She sits up stiffly, wiping her eyes without looking at you. She still shows up for Town Hall prep at seven, though she barely speaks two words all morning."
                     }
                 ]
             },
@@ -13001,10 +13334,46 @@ const takafujiBank = {
                 "text": "Tell her that everything is fine and her crying isn't helping anything",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Chisato >= 0 and Mifuyu >= 2]",
                         "effects": [
                             {
                                 "var": "Chisato",
+                                "op": "add",
+                                "val": -4
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -3
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -3
+                            }
+                        ],
+                        "feedback": "\"Fine. Do it yourself then.\" She slams the door behind her. By noon, Mifuyu manages to talk her out of handing in her badge, though Chisato refuses to sit anywhere near your desk."
+                    },
+                    {
+                        "cond": "[Fail]",
+                        "effects": [
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
+                                "var": "Mifuyu",
                                 "op": "add",
                                 "val": -100
                             },
@@ -13191,6 +13560,11 @@ const takafujiBank = {
                                 "var": "Econ",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "The FinAid kids near the benches cheer themselves hoarse. \"I thought this was the club guy?\" someone carrying a tennis racket mutters."
@@ -13615,6 +13989,11 @@ const takafujiBank = {
                                 "var": "Econ",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "FinAid students cheer as if Haru Urara won a race."
@@ -13701,6 +14080,11 @@ const takafujiBank = {
                                 "var": "Satsuki",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Calling out bullies on stage just makes the hallway teasing nastier by third period."
@@ -13746,6 +14130,11 @@ const takafujiBank = {
                                 "var": "Mouri",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "Asougi: \"GA astroturfers paid ¥10,000 a pop.\" Other outlets wonder how they got the photos so fast, but the heat is squarely on Moheiji's camp now."
@@ -13784,6 +14173,11 @@ const takafujiBank = {
                                 "var": "Mouri",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "You read the exact yen figures off Mouri's notes like a bad infomercial: \"Flip your club and get a shiny new stipend, backrubs included!\" The quad howls and Mouri gives you a quick thumbs up as he passes by."
@@ -13817,6 +14211,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Security officers pay a \"polite visit\" to Moheiji's recruiters. The poaching stops by dinner."
@@ -13850,6 +14249,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "MoheijiPoll",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
                                 "op": "add",
                                 "val": -1
                             }
@@ -13887,7 +14291,38 @@ const takafujiBank = {
                 "text": "Counter his pitch by promising to abolish the 80% Rule so clubs can spend their budgets off-campus freely",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Mouri >= 4]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -3
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Clubs",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Econ",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Eighty",
+                                "op": "add",
+                                "val": 1
+                            }
+                        ],
+                        "feedback": "Creative clubs love the idea of open-market shopping. Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team. \"One more stunt like that and you're on your own, Oojima.\""
+                    },
+                    {
+                        "cond": "[Mouri < 4]",
                         "effects": [
                             {
                                 "var": "Route",
@@ -13981,6 +14416,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 4
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 3
                             }
                         ],
                         "feedback": "Moheiji lays out his deal: double-team Satsuki on stage, and he keeps the CRC alive. Non-chan watches for thirty seconds, zips her bag, and walks out without saying a word."
@@ -14002,6 +14442,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Poll",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
                                 "op": "add",
                                 "val": -1
                             }
@@ -14032,6 +14477,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "\"Can't blame a guy for trying,\" Moheiji laughs, ambling back down the hall. \"Phew, I thought you'd lost it there,\" Non-chan says."
@@ -14077,6 +14527,11 @@ const takafujiBank = {
                                 "var": "Satsuki",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Security officers show up within minutes and march Satsuki's kid off the plaza. Passersby stare at you like you're Alison Ettel."
@@ -14110,6 +14565,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "The Committee kicks Satsuki's kid off the plaza, and you hear later that Treasury docked his shift pay over it. Oboro gets the corner, though nobody feels great about how."
@@ -14136,6 +14596,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Poll",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Isara",
                                 "op": "add",
                                 "val": 1
                             }
@@ -14234,9 +14699,14 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
-                        "feedback": "You drag your assigned minder to Bikkuri Donkey. She stares at the menu for five minutes, then asks \"...where's the donkey?\""
+                        "feedback": "You drag your assigned minder to Bikkuri Donkey. She stares at the menu for five minutes, then asks \"... where's the donkey?\""
                     }
                 ]
             },
@@ -14332,6 +14802,11 @@ const takafujiBank = {
                                 "var": "Poise",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": 3
                             }
                         ],
                         "feedback": "You bring Mifuyu to a corner cafe nearby. Mentioning the mistaken envelope turns her face bright red, then she talks about repeating a year from bad health and how Chisato dragged her into joining the CRC. \"Look out for her, okay?\" she says, stirring her chamomile tea."
@@ -14340,19 +14815,36 @@ const takafujiBank = {
             },
             {
                 "index": 3,
-                "cond": "",
+                "cond": "Still a member",
                 "text": "Michiru",
                 "outcomes": [
                     {
-                        "cond": "",
-                        "effects": [],
+                        "cond": "[Michiru < 0]",
+                        "effects": [
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": -100
+                            }
+                        ],
+                        "feedback": "She keeps two paces behind you the whole walk, barely touching her lunch. Before sunset, she slips away down a side corridor without a word and stops showing up to the clubroom altogether."
+                    },
+                    {
+                        "cond": "[Michiru >= 0]",
+                        "effects": [
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 2
+                            }
+                        ],
                         "feedback": "\"How was it?\" Between her delayed replies, she fingers the worn harmonica in her pocket. \"The pasta was good. The rest was... long. I'm hungry...\" You treat her to Joyfull and buy her a cheap necklace. When you ask her about the harmonica, she tells you about Kana, her only friend from the foster home before she vanished, then murmurs that your color is \"warm yellow.\" As you two walk back under the sunset, she finally confesses something to you..."
                     }
                 ]
             },
             {
                 "index": 4,
-                "cond": "",
+                "cond": "Still a member",
                 "text": "Isara",
                 "outcomes": [
                     {
@@ -14362,6 +14854,11 @@ const takafujiBank = {
                                 "var": "CRC",
                                 "op": "add",
                                 "val": 25
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "You and Isara spend all day knocking on doors and eating crow around town. Half your crew is still grumpy about the HR mess, but by sunset most of them show back up at HQ anyway."
@@ -14378,6 +14875,11 @@ const takafujiBank = {
                                 "var": "FinAid",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 3
                             }
                         ],
                         "feedback": "You two have fun perusing Melonbooks, far away from any campaign poster. Isara lights up swapping 100-yen cooking tricks and stories about her little brothers, Nii and Chii."
@@ -14541,6 +15043,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You press Call on your phone as he lays everything out. His staff notices it and wrestles your phone away, but they're too late and your clubmates get the message anyway. You somehow make it out alive."
@@ -14553,7 +15060,7 @@ const takafujiBank = {
                 "text": "Keep the documents hidden and play along with Mouri to use the intel against Moheiji",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Michiru <= 3]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -14574,6 +15081,42 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": -100
+                            }
+                        ],
+                        "feedback": "\"Sorry for being late! I got stuck in uh... traffic. Yeah.\" You're really, really bad at lying. The next morning, Michiru passes you in the hallway, reads your face in half a second, and stops showing up to the clubroom altogether."
+                    },
+                    {
+                        "cond": "[Michiru > 3]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": 3
+                            },
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "MoheijiPoll",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": -3
                             }
                         ],
                         "feedback": "\"Sorry for being late! I got stuck in uh... traffic. Yeah.\" You're really, really bad at lying."
@@ -14586,7 +15129,7 @@ const takafujiBank = {
                 "text": "Put campaigning on hold and track down Michiru to tell her the whole truth about Kana and Mouri's cover-up",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Michiru >= 4]",
                         "effects": [
                             {
                                 "var": "CRC",
@@ -14597,9 +15140,40 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 4
                             }
                         ],
                         "feedback": "You barely escape the guards as you rush your way out and find Michiru by the River Lock Gate, clutching Kana's harmonica to her chest. \"Michiru! Michiru! I've got... I've got... [hyperventilating] She's here! Kana!\" She rushes you, bawling her eyes out."
+                    },
+                    {
+                        "cond": "[Michiru < 4]",
+                        "effects": [
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Michiru",
+                                "op": "add",
+                                "val": 2
+                            }
+                        ],
+                        "feedback": "You barely escape the guards and track Michiru down by the River Lock Gate. She flinches back at first, staring at you like you're another one of Mouri's handlers, before Kana's name finally breaks through and she sinks to her knees crying."
                     }
                 ]
             }
@@ -14632,6 +15206,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"Com'ere, com'ere. Just close that door for me, and right, don't bother sitting down.\""
@@ -14660,6 +15239,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "Moheiji laughs like you just told a great joke. \"Partners bring voters, kid. What are you bringing? Empty clubroom?\" He slides his talking points across the desk anyway."
@@ -14839,9 +15423,14 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": -2
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
-                        "feedback": "\"Friendly networking, of course...\" \"...\" \"...Please clap.\""
+                        "feedback": "\"Friendly networking, of course...\" \"...\" \"... Please clap.\""
                     }
                 ]
             },
@@ -14867,6 +15456,16 @@ const takafujiBank = {
                                 "var": "MoheijiPoll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Isara",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "\"Well, you know, we—\" Moheiji actually stalls for a second. Even the GA guys in the third row stop grinning."
@@ -15001,6 +15600,11 @@ const takafujiBank = {
                                 "var": "Satsuki",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "\"Please maintain decorum in the chamber, Candidate.\" Oboro winces so hard he snaps the Yaoi Stick in his hand."
@@ -15079,6 +15683,11 @@ const takafujiBank = {
                                 "var": "Satsuki",
                                 "op": "add",
                                 "val": 1
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "Mifuyu skips the TV cameras and corners Asahara with her colorful binder. Next morning, Dokkei256 says your plan \"has merits,\" which from them is practically an endorsement."
@@ -15102,6 +15711,11 @@ const takafujiBank = {
                                 "var": "Poll",
                                 "op": "add",
                                 "val": -4
+                            },
+                            {
+                                "var": "Mifuyu",
+                                "op": "add",
+                                "val": -1
                             }
                         ],
                         "feedback": "\"Are you really, really, really sure about this?\" Mifuyu says, mustering as much power as she can to push you back, failing anyway."
@@ -15433,6 +16047,11 @@ const takafujiBank = {
                                 "var": "Satsuki",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "You read Moheiji's lines on cue. \"Nice mask, Oojima!\" someone yells from five yards out."
@@ -15471,6 +16090,11 @@ const takafujiBank = {
                                 "var": "Satsuki",
                                 "op": "add",
                                 "val": -1
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 1
                             }
                         ],
                         "feedback": "You wrap his lines inside your own. Moheiji chuckles when he hears the recording."
@@ -15504,6 +16128,11 @@ const takafujiBank = {
                                 "var": "Satsuki",
                                 "op": "add",
                                 "val": 2
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -2
                             }
                         ],
                         "feedback": "You deliver Moheiji's knife with a plastic fork. His reply hits before the final bell: \"Wake up, kid. We had a deal~\""
@@ -15772,6 +16401,11 @@ const takafujiBank = {
                                 "var": "Gov",
                                 "op": "add",
                                 "val": 5
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "\"Good head you got there,\" Moheiji beams, patting your shoulder too hard on his way out."
@@ -15798,6 +16432,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "MoheijiPoll",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Moheiji",
                                 "op": "add",
                                 "val": 1
                             }
@@ -15830,6 +16469,11 @@ const takafujiBank = {
                                 "val": -5
                             },
                             {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Budget",
                                 "op": "set",
                                 "val": 0
@@ -15852,7 +16496,7 @@ const takafujiBank = {
                 "text": "Call Mouri and ask Security's legal team to step in",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Mouri >= 1]",
                         "effects": [
                             {
                                 "var": "Mouri",
@@ -15876,6 +16520,32 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "Fifteen minutes after you hang up, Security files a procedural stay and freezes the audit."
+                    },
+                    {
+                        "cond": "[Mouri < 1]",
+                        "effects": [
+                            {
+                                "var": "Mouri",
+                                "op": "add",
+                                "val": -1
+                            },
+                            {
+                                "var": "Gov",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": -2
+                            },
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -2
+                            }
+                        ],
+                        "feedback": "Mouri lets you sweat until 5:30AM before finally filing the procedural stay. You stay on the ballot, though word of the midnight scramble leaks before homeroom."
                     }
                 ]
             },
@@ -15956,6 +16626,11 @@ const takafujiBank = {
                             },
                             {
                                 "var": "Poll",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "Mifuyu",
                                 "op": "add",
                                 "val": 2
                             }
@@ -16108,7 +16783,7 @@ const takafujiBank = {
                 "text": "Reassure her in secret that it's a trap. I'm going to blow up Moheiji's deal live on stage tomorrow",
                 "outcomes": [
                     {
-                        "cond": "",
+                        "cond": "[Chisato >= 0]",
                         "effects": [
                             {
                                 "var": "Chisato",
@@ -16127,6 +16802,27 @@ const takafujiBank = {
                             }
                         ],
                         "feedback": "You lean in and whisper the plan. Chisato half-lifts her head, wipes her eyes on her hand, then grabs your shoulder. \"God, you're such an IDIOT... Gah... Just... don't mess this up, okay?\""
+                    },
+                    {
+                        "cond": "[Chisato < 0]",
+                        "effects": [
+                            {
+                                "var": "Chisato",
+                                "op": "add",
+                                "val": 2
+                            },
+                            {
+                                "var": "CRC",
+                                "op": "add",
+                                "val": 1
+                            },
+                            {
+                                "var": "Poise",
+                                "op": "add",
+                                "val": 1
+                            }
+                        ],
+                        "feedback": "You lean in and whisper the plan. Chisato doesn't reach for your shoulder this time, just stares at the empty table. \"Save the heroics for tomorrow. I'll believe it when I see it.\""
                     }
                 ]
             }
@@ -16258,6 +16954,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z1"
@@ -16297,6 +16998,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z1"
@@ -16335,6 +17041,11 @@ const takafujiBank = {
                     {
                         "cond": "[Fail]",
                         "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
                             {
                                 "var": "Ending",
                                 "op": "ending",
@@ -16382,6 +17093,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z3"
@@ -16421,6 +17137,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z3"
@@ -16459,6 +17180,11 @@ const takafujiBank = {
                     {
                         "cond": "[Fail]",
                         "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
                             {
                                 "var": "Ending",
                                 "op": "ending",
@@ -16511,6 +17237,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z2"
@@ -16555,6 +17286,11 @@ const takafujiBank = {
                         "cond": "[Fail]",
                         "effects": [
                             {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
+                            {
                                 "var": "Ending",
                                 "op": "ending",
                                 "val": "Z2"
@@ -16598,6 +17334,11 @@ const takafujiBank = {
                     {
                         "cond": "[Fail]",
                         "effects": [
+                            {
+                                "var": "Poll",
+                                "op": "add",
+                                "val": -100
+                            },
                             {
                                 "var": "Ending",
                                 "op": "ending",
@@ -16829,6 +17570,11 @@ const takafujiBank = {
                                 "var": "Satsuki",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": 2
                             }
                         ],
                         "feedback": "You read his script word for word. \"BOOOOOOOOOOO!!! TURNCOAT!!! SELLOUT!! GET OUT OF HERE!!!!\""
@@ -16872,6 +17618,11 @@ const takafujiBank = {
                                 "var": "SatsukiPoll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -100
                             }
                         ],
                         "feedback": "You hold Moheiji's script as high as you can, then rip it clean. In the front row, Chisato's jaw drops, then she's on her feet yelling louder than the whole balcony."
@@ -16903,6 +17654,11 @@ const takafujiBank = {
                                 "var": "SatsukiPoll",
                                 "op": "add",
                                 "val": -3
+                            },
+                            {
+                                "var": "Moheiji",
+                                "op": "add",
+                                "val": -100
                             }
                         ],
                         "feedback": "You hold Moheiji's script up and rip it down the middle. Back in the wings, Moheiji stops clapping."
@@ -16980,7 +17736,7 @@ const takafujiEndings = {
     },
     "B3": {
         "title": "Split the Difference",
-        "html": "<h3>B3: Split the Difference</h3><p>Mifuyu walks over and hits the power button on the TV while the Asougi anchors are still waffling about your third-place finish. Mouri's note showed up five minutes ago, shoved under the door: two lines thanking you for your time and ending the arrangement.</p><p>Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table. Chisato sits at her desk with a stack of unused flyers we never got to hand out. \"Budget hearing's on Tuesday,\" Mifuyu says, packing the club receipt book into her bag. \"We should probably start counting.\"</p>"
+        "html": "<h3>B3: Split the Difference</h3><p>Mifuyu walks over and hits the power button on the TV while the Asougi anchors are still waffling about your third-place finish. Mouri's note showed up five minutes ago, shoved under the door: two lines thanking you for your time and ending the arrangement.</p><p>Satsuki takes the Presidency tomorrow, and third place doesn't buy the CRC a seat at her table. Chisato sits at her desk with a stack of unused flyers you never got to hand out. \"Budget hearing's on Tuesday,\" Mifuyu says, packing the club receipt book into her bag. \"We should probably start counting.\"</p>"
     },
     "C1": {
         "title": "Twelve Thousand Yen",
@@ -17097,10 +17853,58 @@ const takafujiEndings = {
     "Z3": {
         "title": "Clause 38-C",
         "html": "<h3>Z3: Clause 38-C</h3><p>Chisato: \"Show me where Clause 38-C is in the handbook.\"<br> General Affairs Marshal: \"I'm just following the lobby check-in sheet, miss. Please wait while I confirm Candidate Oojima's badge number.\"<br> Chisato: \"His name is literally on the Runoff poster behind your head!\"<br> General Affairs Marshal: \"Protocol is protocol. Just one more minute.\"</p><p>PA System (muffled, through the closed doors): \"Having failed to present themselves before the final call, Candidate Oojima is marked as forfeited.\"<br> General Affairs Marshal (stepping aside with a breezy wave): \"All cleared up now, Candidate! Feel free to head on in.\"</p><p>Inside, technicians are already packing away the mics as students file for the exits. Chisato drops her weight into an empty chair in the front row. Across the hall, Moheiji steps out from the wings, waves from behind his mask, and strolls off talking to his staff.</p>"
+    },
+    "Z4": {
+        "title": "2AM Intruder",
+        "html": "<h3>Z4: 2AM Intruder</h3><p>The dorm monitors don't even let you grab your shoes before escorting you down to the lobby. By first period, the disciplinary slip is already on the Election Committee's desk, and Asougi's morning headline doesn't bother with quotation marks around the word \"intruder.\"</p><p>Your disqualification notice arrives before third period. Back in the CRC room, nobody knows where to look. Hazuki won't answer her phone, and across the quad, Satsuki walks past the bulletin board without slowing down for a second.</p>"
     }
 };
 
 const TAKAFUJI_MODE = "yuuki";
+
+var TAKAFUJI_QUOTES = {
+    "yuuki": [
+        "\"It's Oo-JI-ma, not Ooshima!\" - Ooshima Yuuki, whenever people mispronounce his name",
+        "\"Sometimes, you just want to punch them right in their opinion.\" - Ooshima Yuuki, reading Twitter",
+        "\"Why does the vending machine behind the gym only accept 500-yen coins from 1999?\" - Oojima Yuuki, kicking a panel",
+        "\"Look, I just want to go home.\" - Oojima Yuuki, staring at a stack of Primary forms",
+        "\"No, we are not dating. Please stop asking.\" - Oojima Yuuki, to Ariake",
+        "\"Do you eat Oojima Rolls from the front or from the back?\" - Yumeshima Oboro, wondering over his plate",
+        "\"These paper walls are really thin.\" - Sumiyoshi Chisato, hearing rustles from Yuuki's room at midnight",
+        "\"Either you become President or I'm ripping out the stove.\" - Sumiyoshi Chisato, brandishing a whiteboard marker",
+        "\"Anchovy flavor is delicious and no one can tell me otherwise.\" - Yumeshima Oboro, opening another box of Yaoi Sticks",
+        "\"Do fish know they're wet, or do they think we're just really dry?\" - Yumeshima Oboro, at 11PM in the clubroom",
+        "\"We can afford either flyer ink or ramen tonight. Not both.\" - Kiba Mifuyu, closing her binder",
+        "\"Just stand three meters back and smile.\" - Edagawa Nozomi, tightening a car battery clamp",
+        "\"Yakkun's so dramatic. Have a roll and take a nap!\" - Edagawa Nozomi, waving at the Student Council President",
+        "\"... Really though, where is the donkey?\" - Morishita Michiru, staring at the menu again",
+        "\"If you ever tell them I lost to a vending machine, I'm never speaking to you again.\" - Aomi Isara, shaking a can of corn soup",
+        "\"Should I be proud or pouring another drink?\" - Shinonome Hazuki, leaning against the CRC door",
+        "\"Why are WE always stuck hauling the boxes?\" - Monzennaka Kii and Sarue Ai, to Yuuki",
+        "\"I can't walk anymore...\" - Ariake Mieru, at Tokyo Big Sight",
+        "\"The boy is bribing voters with whipped cream. Somehow it's polling.\" - Shinonome Satsuki, pinching the bridge of her nose",
+        "\"We should really check that email from Chihiro.\" - Veritas, on January 2nd"
+    ],
+    "satsuki": [
+        "\"I don't hate fun. I hate unitemized receipts.\" - Shinonome Satsuki, holding a red pen",
+        "\"No, I was not eyeing the croquembouche.\" - Shinonome Satsuki, walking very quickly",
+        "\"I read Dokkei256 for fun.\" - Shinonome Satsuki, folding the broadsheet neatly",
+        "\"Do we really need an altar for this?\" - Shinonome Satsuki, at the budget hearing",
+        "\"Anyone who questions the Treasury way is welcome in Records.\" - Tomoshita Ami, pushing up her glasses",
+        "\"Do not mention foreign pastries or Hazuki before 9AM. That is your entire briefing.\" - Tomoshita Ami, onboarding a first-year aide",
+        "\"Little sis still thinks you can fix a school with a red pen and a frown.\" - Shinonome Hazuki, swirling a glass",
+        "\"She has the discipline of a Fed Chair and the warmth of an Azuki Bar.\" - Mouri Yakumo, scanning early polls",
+        "\"Every time she walks past AHW, receipts automatically sort themselves.\" - Sumiyoshi Chisato, scaring first-year students",
+        "\"Can we do Times New Roman?\" - A junior staffer, on her knees"
+    ],
+    "moheiji": [
+        "\"You know what they say about big hands.\" - Tatsumi Moheiji, talking to himself in the shower",
+        "\"Take off the mask? Half my poll numbers are pure curiosity, pal.\" - Tatsumi Moheiji, dodging a press huddle",
+        "\"Seriously though, when IS that monorail getting done?\" - Tatsumi Moheiji, waiting to cross the street",
+        "\"His expense reports have a dedicated line for 'miscellaneous iced coffee.'\" - Tomoshita Ami, trembling with rage",
+        "\"Surely Takos sells bombs, right?\" - Naoki, staring at an empty cooler"
+    ]
+};
 
 const TAKAFUJI_SOCIAL_MEDIA = [
     {
@@ -18884,7 +19688,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 56,
         "scope": "satsuki",
         "trigger": "ASQ18-1-A-3-1",
-        "gate": "SQ18-1-A-3-1-2",
+        "gate": "SQ18-1-A-3-1-2 && DateRevealed && Yuuki >= 5",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Joint press conference: Satsuki and Oojima debunk blackmail claim as ex-Treasury aide fabrication #Takafuji2010",
@@ -19016,7 +19820,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 60,
         "scope": "satsuki",
         "trigger": "ASQ20",
-        "gate": "SQ20-3 and !YuukiOut",
+        "gate": "SQ20-3 and !YuukiOut and !Q20Blocked",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Shinonome Satsuki cancels afternoon briefing to visit the damaged CRC clubroom #Takafuji2010",
@@ -19042,7 +19846,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "id": 61,
         "scope": "satsuki",
         "trigger": "ASQ20",
-        "gate": "SQ20-3 and YuukiOut",
+        "gate": "SQ20-3 and (yuukiPrimaryOut or Yuuki <= -50)",
         "author": "Asougi Campus Desk",
         "handle": "@asougi_news",
         "text": "Shinonome Satsuki cancels afternoon briefing to visit the damaged CRC clubroom #Takafuji2010",
@@ -19151,7 +19955,7 @@ const TAKAFUJI_SOCIAL_MEDIA = [
         "gate": "SQ21-3",
         "author": "keiko",
         "handle": "@keiko_takos",
-        "text": "treasury really opened a takos audit TWO DAYS before election day??",
+        "text": "treasury really opened a takos audit the day before election day??",
         "avatar": "",
         "replies": [
             {
@@ -19200,6 +20004,399 @@ const TAKAFUJI_SOCIAL_MEDIA = [
                 "author": "shota",
                 "handle": "@shota_2a",
                 "text": "why is asougi awake at 1am anyway"
+            }
+        ]
+    }
+];
+
+const TAKAFUJI_STATS = [
+    {
+        "key": "Poise",
+        "label": "Poise",
+        "col": "left",
+        "image": "",
+        "tiers": [
+            {
+                "cond": ">= 4",
+                "word": "Solid",
+                "quote": "You field tough questions without flinching, sounding like you actually belong there."
+            },
+            {
+                "cond": ">= 2",
+                "word": "Steady",
+                "quote": "The nerves are still there, though you've stopped tripping over your own sentences."
+            },
+            {
+                "cond": ">= 0",
+                "word": "Earnest",
+                "quote": "Rough around the edges, a little awkward, and clearly not reading through a binder."
+            },
+            {
+                "cond": "< 0",
+                "word": "Rattled",
+                "quote": "Your palms are sweating, your arms are heavy, and every camera lens feels two inches away."
+            }
+        ]
+    },
+    {
+        "key": "Budget",
+        "label": "Budget",
+        "col": "left",
+        "image": "",
+        "tiers": [
+            {
+                "cond": ">= 4",
+                "word": "Flush",
+                "quote": "Color flyers, backup batteries, and enough spare toner to drown half the Athletic Field."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Healthy",
+                "quote": "Enough cash to keep the printers humming without raiding anyone's lunch money."
+            },
+            {
+                "cond": ">= 2",
+                "word": "Positive",
+                "quote": "Modest, tidy, and stretching every last yen further than Treasury thinks is legal."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Shoestring",
+                "quote": "Cheap copy paper, borrowed markers, and whatever coins fell between the couch cushions."
+            },
+            {
+                "cond": "< 1",
+                "word": "Depleted",
+                "quote": "The budget tin echoes when you tap it. Hope you like hand-lettering cardboard scraps."
+            }
+        ]
+    },
+    {
+        "key": "CRC",
+        "label": "CRC",
+        "col": "left",
+        "image": "",
+        "tiers": [
+            {
+                "cond": "state:split",
+                "word": "Split",
+                "quote": "Half the chairs around the table sit empty, and nobody wants to look each other in the eye."
+            },
+            {
+                "cond": "pre,>= 5",
+                "word": "United",
+                "quote": "The clubroom is loud, warm, and packed with fresh Oojima Rolls."
+            },
+            {
+                "cond": "pre,>= 3",
+                "word": "Solid",
+                "quote": "Snacks on the table, Oboro cracking jokes, and everyone hanging out like it's any other day."
+            },
+            {
+                "cond": "pre,>= 1",
+                "word": "Supportive",
+                "quote": "Just a cozy snack club trying to enjoy their afternoon before politics barges through the door."
+            },
+            {
+                "cond": "pre,< 1",
+                "word": "Tense",
+                "quote": "The clubroom feels unusually quiet, with everyone glancing sideways over the rumors."
+            },
+            {
+                "cond": "primary,>= 5",
+                "word": "United",
+                "quote": "\"Ten percent? Please! We're dragging this snack club straight to the Runoff!\""
+            },
+            {
+                "cond": "primary,>= 3",
+                "word": "Solid",
+                "quote": "Flyers stacked, snacks stocked, and even the Monkeys are hauling boxes without nagging too much."
+            },
+            {
+                "cond": "primary,>= 1",
+                "word": "Supportive",
+                "quote": "They dragged you into this race, and they're not about to let you miss the 10% cutoff alone."
+            },
+            {
+                "cond": "primary,< 1",
+                "word": "Tense",
+                "quote": "Late nights and empty snack tins have everyone wondering if running was a mistake."
+            },
+            {
+                "cond": "runoff,>= 5",
+                "word": "United",
+                "quote": "\"Whatever happens tomorrow, we're walking into that Main Hall together.\""
+            },
+            {
+                "cond": "runoff,>= 3",
+                "word": "Solid",
+                "quote": "Battle-tested from the Primary, the whole crew is running shifts like a real campaign HQ."
+            },
+            {
+                "cond": "runoff,>= 1",
+                "word": "Supportive",
+                "quote": "Tired, bruised, and outnumbered by the Big Three, yet nobody in the clubroom is backing down."
+            },
+            {
+                "cond": "runoff,< 1",
+                "word": "Tense",
+                "quote": "Short tempers, late nights, and quiet glances wondering if the Runoff is costing the club too much."
+            }
+        ]
+    },
+    {
+        "key": "Mouri",
+        "label": "Mouri",
+        "col": "left",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Mouri.webp",
+        "tiers": [
+            {
+                "cond": "state:burned",
+                "word": "Burned",
+                "quote": "\"I understand. Just close the door on your way out.\" Security's line goes permanently dead."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Aligned",
+                "quote": "\"You've got sharper instincts than I gave you credit for, Oojima. Let's finish the job.\""
+            },
+            {
+                "cond": ">= 1",
+                "word": "Cordial",
+                "quote": "He speaks softly, shares his maps, and keeps his eyes glued to the precinct margins."
+            },
+            {
+                "cond": ">= -1",
+                "word": "Neutral",
+                "quote": "Calm, polite, and impossible to read, he's watching to see whether you're an asset or a headache."
+            },
+            {
+                "cond": ">= -3",
+                "word": "Frosty",
+                "quote": "His replies are shorter, his favors drier, and you can feel him calculating his exit."
+            }
+        ]
+    },
+    {
+        "key": "Moheiji",
+        "label": "Moheiji",
+        "col": "left",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Moheiji.webp",
+        "tiers": [
+            {
+                "cond": "state:hostile",
+                "word": "Hostile",
+                "quote": "The easygoing grin is gone behind that mask. General Affairs isn't playing nice anymore."
+            },
+            {
+                "cond": ">= 4",
+                "word": "Co-opted",
+                "quote": "\"That's my guy! Stick to the playbook, kid, and we'll make sure your club lands soft.\""
+            },
+            {
+                "cond": ">= 2",
+                "word": "Warm",
+                "quote": "\"Hey, look who it is! Always nice running into someone who gets how campus works.\""
+            },
+            {
+                "cond": ">= 0",
+                "word": "Amused",
+                "quote": "He waves from across the quad like an old friend, sizing up whether you're a joke or a tool."
+            },
+            {
+                "cond": ">= -2",
+                "word": "Wary",
+                "quote": "Still cracking jokes, though his staff have stopped leaving flyers anywhere near your hallway."
+            },
+            {
+                "cond": "< -2",
+                "word": "Antagonized",
+                "quote": "\"Careful where you swing that stick, kid. People in glass rooms shouldn't throw stones.\""
+            }
+        ]
+    },
+    {
+        "key": "Chisato",
+        "label": "Chisato",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Chisato.webp",
+        "tiers": [
+            {
+                "cond": "state:out",
+                "word": "Out",
+                "quote": "Her chair by the window sits empty, and her clipboard hasn't moved since noon."
+            },
+            {
+                "cond": "state:reconciled",
+                "word": "Reconciled",
+                "quote": "Still bruised, still stubborn, yet she's back at your side with a marker in hand."
+            },
+            {
+                "cond": ">= 3",
+                "word": "Devoted",
+                "quote": "\"Don't you dare quit on me now, Yuuki. We're seeing this whole crazy thing through.\""
+            },
+            {
+                "cond": ">= 1",
+                "word": "Steadfast",
+                "quote": "Loud, bossy, and running on sheer loyalty. She's the reason half these flyers ever leave the room."
+            },
+            {
+                "cond": ">= 0",
+                "word": "Cautious",
+                "quote": "She's still showing up for shifts, though her jaw tightens whenever politics crowds out the club."
+            },
+            {
+                "cond": "< 0",
+                "word": "Strained",
+                "quote": "Her arms stay crossed, her replies stay clipped, and she's starting to wonder who you're running for."
+            }
+        ]
+    },
+    {
+        "key": "Isara",
+        "label": "Isara",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Isara.webp",
+        "tiers": [
+            {
+                "cond": "state:out",
+                "word": "Out",
+                "quote": "She returns her volunteer badge in an envelope and avoids your hallway altogether."
+            },
+            {
+                "cond": ">= 4",
+                "word": "Trusting",
+                "quote": "\"Thank you for listening, Oojima-senpai. I baked these with pancake mix; please have some!\""
+            },
+            {
+                "cond": ">= 2",
+                "word": "Grateful",
+                "quote": "She relaxes around the CRC table now, quietly hauling boxes and trading budget recipes with you."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Warming",
+                "quote": "Still bows too low and speaks too softly, though she doesn't flinch when you call her name."
+            },
+            {
+                "cond": "== 0",
+                "word": "Distant",
+                "quote": "Polite, guarded, and careful not to draw any extra eyes toward her badge."
+            },
+            {
+                "cond": "< 0",
+                "word": "Wary",
+                "quote": "She keeps her head down and hugs her bag tighter."
+            }
+        ]
+    },
+    {
+        "key": "Michiru",
+        "label": "Michiru",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Michiru.webp",
+        "tiers": [
+            {
+                "cond": "state:out",
+                "word": "Out",
+                "quote": "She stops showing up to the clubroom altogether, fading back into the hallways without a word."
+            },
+            {
+                "cond": ">= 4",
+                "word": "Open",
+                "quote": "\"... Your color is warm yellow.\" She fingers the worn harmonica in her pocket and stays by your side."
+            },
+            {
+                "cond": ">= 2",
+                "word": "Curious",
+                "quote": "She lingers two paces behind you, sipping strawberry milk and offering blunt, odd little observations."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Observant",
+                "quote": "Still quiet as a stray cat, though she watches you with a little less caution than before."
+            },
+            {
+                "cond": ">= 0",
+                "word": "Aloof",
+                "quote": "Blank stare, delayed replies, and an uncanny knack for appearing in hallways you thought were empty."
+            },
+            {
+                "cond": "< 0",
+                "word": "Guarded",
+                "quote": "Strictly two paces back, eyes flat, saying nothing at all unless you ask twice."
+            }
+        ]
+    },
+    {
+        "key": "Mifuyu",
+        "label": "Mifuyu",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Mifuyu.webp",
+        "tiers": [
+            {
+                "cond": "state:out",
+                "word": "Out",
+                "quote": "Her desk is barren grey, leaving only a neatly folded note beside the empty budget tin."
+            },
+            {
+                "cond": ">= 4",
+                "word": "Devoted",
+                "quote": "\"Every receipt is color-coded and cross-checked. Just focus on the crowd, Yuuki.\""
+            },
+            {
+                "cond": ">= 2",
+                "word": "Supportive",
+                "quote": "Calm, organized, and quietly steering the campaign out of trouble before anyone notices the cliff."
+            },
+            {
+                "cond": ">= 1",
+                "word": "Dependable",
+                "quote": "She keeps the ledgers spotless and watches over Chisato from behind her neat stack of binders."
+            },
+            {
+                "cond": "== 0",
+                "word": "Reserved",
+                "quote": "Polite and punctual, though she retreats behind her clipboard whenever things get noisy."
+            },
+            {
+                "cond": "< 0",
+                "word": "Mortified",
+                "quote": "She keeps her glasses angled down at her desk, still wishing the floor would swallow her whole."
+            }
+        ]
+    },
+    {
+        "key": "Satsuki",
+        "label": "Satsuki",
+        "col": "right",
+        "image": "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Satsuki.webp",
+        "tiers": [
+            {
+                "cond": "state:burned",
+                "word": "Burned",
+                "quote": "\"Good. Get out.\" The door shuts and never opens."
+            },
+            {
+                "cond": ">= 4",
+                "word": "Close",
+                "quote": "Beneath the crisp Treasury composure, she actually listens when you speak and lingers a beat too long."
+            },
+            {
+                "cond": ">= 2",
+                "word": "Warming",
+                "quote": "\"Your numbers are still optimistic, Oojima-kun. That said... you're not as careless as I assumed.\""
+            },
+            {
+                "cond": ">= 1",
+                "word": "Cautious",
+                "quote": "She doesn't dismiss you out of hand anymore, watching your rallies with a narrower, sharper focus."
+            },
+            {
+                "cond": "< 1",
+                "word": "Rival",
+                "quote": "To the Head Treasurer, you're line one on the Club Reform Plan and a noisy distraction on the ballot."
             }
         ]
     }
@@ -19696,6 +20893,10 @@ const TAKAFUJI_ELECTION_MUSIC_URL = "https://raw.githubusercontent.com/Frittutis
 
 const TAKAFUJI_ENDING_MUSIC_URL = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/22.mp3";
 
+const TAKAFUJI_CHIME_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/Effect/Chime.mp3";
+
+const TAKAFUJI_STINGER_SFX_URL = "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/Effect/Stinger.mp3";
+
 (function initTakafujiUI() {
     let takafujiActiveThemeKey = null;
 
@@ -19768,17 +20969,97 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://raw.githubusercontent.com/Frittutisna
         return "default";
     }
 
+    function getTakafujiQuoteStore() {
+        if (typeof window !== "undefined") {
+            if (!window.takafujiQuoteState) window.takafujiQuoteState = {initial: null, campaign: null, ending: null, endingKey: null};
+            return window.takafujiQuoteState;
+        }
+
+        return {initial: null, campaign: null, ending: null, endingKey: null};
+    }
+
+    function getTakafujiQuotePool(poolKey) {
+        const bank = (typeof TAKAFUJI_QUOTES !== "undefined" && TAKAFUJI_QUOTES) ? TAKAFUJI_QUOTES : ((typeof window !== "undefined" && window.takafujiQuotes) ? window.takafujiQuotes : null);
+
+        if (!bank)                                                                                  return [];
+        if (poolKey && poolKey !== "all" && Array.isArray(bank[poolKey]) && bank[poolKey].length)   return bank[poolKey];
+
+        return [].concat(bank.yuuki || [], bank.satsuki || [], bank.moheiji || []);
+    }
+
+    function pickTakafujiQuote(poolKey, excludeList) {
+        const pool = getTakafujiQuotePool(poolKey);
+        if (!pool.length) return "";
+
+        const excluded  = Array.isArray(excludeList) ? excludeList.filter(Boolean) : [];
+        const filtered  = pool.filter(function (q) {return excluded.indexOf(q) === -1});
+        const choices   = filtered.length ? filtered : pool;
+
+        return choices[Math.floor(Math.random() * choices.length)];
+    }
+
+    function applyTakafujiWittyQuote(quote) {
+        if (!quote) return;
+
+        const esc   = String(quote).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        const html  = '\n              <h2>Takafuji Campaign Trail</h2><font id="wittyquote" size="4" color="white">' + esc + '</font>\n            ';
+
+        try {corrr = html} catch (e) {}
+        if (typeof window !== "undefined") window.corrr = html;
+
+        if (typeof document !== "undefined") {
+            const wq = document.querySelector("#game_window .game_header #wittyquote");
+            if (wq) wq.textContent = quote;
+        }
+    }
+
+    function applyCampaignWittyQuote() {
+        const mode      = (typeof TAKAFUJI_MODE !== "undefined" && TAKAFUJI_MODE) ? String(TAKAFUJI_MODE).toLowerCase() : "all";
+        const state     = getTakafujiQuoteStore();
+        state.ending    = null;
+        state.endingKey = null;
+
+        const quote = pickTakafujiQuote(mode, [state.initial, state.campaign]);
+        if (!quote) return;
+
+        state.campaign = quote;
+        applyTakafujiWittyQuote(quote);
+    }
+
+    function applyWinnerWittyQuote(winnerKey) {
+        const state = getTakafujiQuoteStore();
+
+        if (state.endingKey === winnerKey && state.ending) {
+            applyTakafujiWittyQuote(state.ending);
+            return;
+        }
+
+        const poolMap = {"1001": "yuuki", "1002": "satsuki", "1003": "moheiji"};
+        const poolKey = poolMap[winnerKey] || "all";
+
+        const quote = pickTakafujiQuote(poolKey, [state.initial, state.campaign]);
+        if (!quote) return;
+
+        state.ending    = quote;
+        state.endingKey = winnerKey;
+
+        applyTakafujiWittyQuote(quote);
+    }
+
     function applyWinnerEndingTheme(overall_results) {
         if (typeof TAKAFUJI_ENDING_THEMES === "undefined" || !TAKAFUJI_ENDING_THEMES) return;
 
         const key   = resolveWinnerThemeKey(overall_results);
         const theme = TAKAFUJI_ENDING_THEMES[key] || TAKAFUJI_ENDING_THEMES["default"];
 
-        applyTakafujiTheme(theme, "ending:" + key);
+        applyTakafujiTheme      (theme, "ending:" + key);
+        applyWinnerWittyQuote   (key);
     }
 
     if (typeof window           !== "undefined")                    window.takafujiApplyWinnerTheme = applyWinnerEndingTheme;
     if (typeof TAKAFUJI_THEME   !== "undefined" && TAKAFUJI_THEME)  applyTakafujiTheme(TAKAFUJI_THEME, "campaign");
+
+    applyCampaignWittyQuote();
 
     if (typeof document !== "undefined" && document.head && !document.getElementById("takafuji_ui_css")) {
         const st    = document.createElement("style");
@@ -19845,6 +21126,15 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://raw.githubusercontent.com/Frittutisna
     min-width   : 0;
     text-align  : justify;
 }
+
+#takafuji_floating_tooltip .tk-tooltip-title {
+    font-weight     : 700;
+    color           : #ffffff;
+    margin-bottom   : 3px;
+    text-align      : left;
+}
+
+#takafuji_floating_tooltip .tk-tooltip-quote {text-align: justify}
 
 #takafuji_floating_tooltip.has-img .tk-tooltip-text {
     flex        : 0 0 auto;
@@ -20017,57 +21307,181 @@ const TAKAFUJI_ENDING_MUSIC_URL = "https://raw.githubusercontent.com/Frittutisna
 
 #takafuji_tweet_close:hover {background: rgba(255, 255, 255, 0.18)}
 
+.tk-feed-tabs {
+    flex            : 0 0 auto;
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    gap             : 20px;
+    padding         : 7px 12px 0 12px;
+    background      : transparent;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.14);
+    box-sizing      : border-box;
+}
+
+.tk-feed-tab {
+    flex            : 0 0 auto;
+    display         : inline-flex;
+    align-items     : center;
+    gap             : 6px;
+    padding         : 4px 2px 7px 2px !important;
+    margin          : 0 0 -1px 0 !important;
+    border          : none !important;
+    border-bottom   : 2px solid transparent !important;
+    border-radius   : 0 !important;
+    background      : transparent !important;
+    box-shadow      : none !important;
+    color           : rgba(255, 255, 255, 0.62) !important;
+    font-family     : var(--tk-font, "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif);
+    font-size       : 13px !important;
+    font-weight     : 500 !important;
+    cursor          : pointer !important;
+    outline         : none;
+    transition      : color 0.15s ease, border-color 0.15s ease;
+}
+
+.tk-feed-tab:hover {
+    background  : transparent !important;
+    color       : rgba(255, 255, 255, 0.9) !important;
+}
+
+.tk-feed-tab.is-active {
+    background      : transparent !important;
+    border-bottom   : 2px solid var(--tk-mp-eq, #8ad8d8) !important;
+    color           : #ffffff !important;
+    font-weight     : 600 !important;
+}
+
+.tk-feed-tab-dot {
+    display         : inline-block;
+    width           : 6px;
+    height          : 6px;
+    flex            : 0 0 6px;
+    border-radius   : 50%;
+    background      : #ffffff;
+    animation       : tkLivePulse 1s ease-in-out infinite;
+}
+
 .tk-tw-body {
     flex            : 1 1 auto;
     min-height      : 0;
     overflow-y      : auto;
     overflow-x      : hidden;
     padding         : 10px 12px 12px;
-    max-height      : 390px;
+    max-height      : 450px;
     box-sizing      : border-box;
     scrollbar-width : thin;
     scrollbar-color : var(--tk-border, #5f9696) var(--tk-glass-track, rgba(0, 34, 34, 0.6));
 }
 
-.tk-tw-stats-grid {
-    flex                    : 0 0 auto;
+.tk-stat-board {
     display                 : grid;
     grid-template-columns   : repeat(2, minmax(0, 1fr));
-    gap                     : 6px;
-    margin                  : 0;
-    padding                 : 8px 12px 9px;
-    background              : var(--tk-container-solid, #002424);
-    border-bottom           : 1px solid rgba(255, 255, 255, 0.14);
+    gap                     : 8px;
+    box-sizing              : border-box;
 }
 
-.tk-tw-stat-card {
-    padding         : 6px 9px;
+.tk-stat-col {
+    display         : flex;
+    flex-direction  : column;
+    gap             : 7px;
+    min-width       : 0;
+}
+
+.tk-stat-card, .tk-stat-card.mytooltip {
+    display         : flex !important;
+    align-items     : center;
+    gap             : 9px;
+    min-height      : 48px;
+    padding         : 7px 10px;
     border-radius   : 6px;
-    background      : rgba(255, 255, 255, 0.08);
-    border          : 1px solid rgba(255, 255, 255, 0.16);
-    font-size       : 12.2px;
-    line-height     : 1.35;
-    color           : var(--tk-tv-text, #f2fafa);
+    background      : rgba(255, 255, 255, 0.07);
+    border          : 1px solid rgba(255, 255, 255, 0.16) !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    font-weight     : 400 !important;
+    cursor          : help;
     box-sizing      : border-box;
+    transition      : background-color 0.14s ease, border-color 0.14s ease;
 }
 
-.tk-tw-stat-card b {
-    color       : #ffffff;
-    font-weight : 700;
+.tk-stat-card:hover {
+    background      : rgba(255, 255, 255, 0.13);
+    border-color    : var(--tk-border, #5f9696) !important;
 }
 
-.tk-tw-stat-card.is-maxed {
-    background      : #006464;
-    border-color    : #339999;
+.tk-stat-card.is-maxed {
+    background      : #146c43;
+    border-color    : #2fa36b !important;
 }
 
-.tk-tw-stat-card.is-sentinel {
+.tk-stat-card.is-maxed:hover {
+    background      : #198754;
+    border-color    : #46c286 !important;
+}
+
+.tk-stat-card.is-maxed .tk-stat-status {color: #ffffff}
+
+.tk-stat-card.is-sentinel {
     background      : #111315;
-    border-color    : rgba(255, 255, 255, 0.12);
-    color           : #9ca3af;
+    border-color    : rgba(255, 255, 255, 0.12) !important;
+    color           : #9ca3af !important;
 }
 
-.tk-tw-stat-card.is-sentinel b {color: #d1d5db}
+.tk-stat-card.is-sentinel .tk-stat-name     {color: #d1d5db}
+.tk-stat-card.is-sentinel .tk-stat-status   {color: #d1d5db}
+
+.tk-stat-avatar {
+    width           : 32px;
+    height          : 32px;
+    flex            : 0 0 32px;
+    border-radius   : 6px;
+    overflow        : hidden;
+    background      : var(--tk-tv-avatar-bg, #0c2628);
+    border          : 1.5px solid var(--tk-border, #5f9696);
+    display         : flex;
+    align-items     : center;
+    justify-content : center;
+    font-size       : 11.5px;
+    font-weight     : 700;
+    color           : #ffffff;
+    box-sizing      : border-box;
+    user-select     : none;
+}
+
+.tk-stat-avatar img {
+    width           : 100%;
+    height          : 100%;
+    object-fit      : cover;
+    object-position : top center;
+    display         : block;
+}
+
+.tk-stat-info {
+    min-width       : 0;
+    flex            : 1 1 auto;
+    display         : flex;
+    flex-direction  : column;
+    gap             : 1px;
+}
+
+.tk-stat-name {
+    font-size       : 12.8px;
+    font-weight     : 700;
+    line-height     : 1.25;
+    color           : #ffffff;
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
+
+.tk-stat-status {
+    font-size       : 11.8px;
+    line-height     : 1.25;
+    color           : var(--tk-tv-sub, #9cc6c6);
+    white-space     : nowrap;
+    overflow        : hidden;
+    text-overflow   : ellipsis;
+}
 
 .tk-tw-unread-dot {
     display         : inline-block;
@@ -20634,7 +22048,7 @@ img#running_mate_pic {
 .tk-tv-row {
     position                : relative;
     display                 : grid;
-    grid-template-columns   : 36px 175px 1fr 96px;
+    grid-template-columns   : 36px 175px 1fr auto;
     align-items             : center;
     gap                     : 10px;
     padding                 : 4px 6px;
@@ -20773,6 +22187,8 @@ img#running_mate_pic {
     display                 : flex;
     flex-direction          : column;
     align-items             : flex-end;
+    min-width               : 68px;
+    white-space             : nowrap;
     font-variant-numeric    : tabular-nums;
     line-height             : 1.18;
 }
@@ -21073,6 +22489,520 @@ table.takafuji-styled-table .takafuji-table-swatch {
 }
 
 #game_window .takafuji-state-controls select, .takafuji-state-controls select {margin: 0 !important}
+
+#takafuji_timeline_panel {
+    width       : 100%          !important;
+    padding     : 10px 18px 6px !important;
+    box-sizing  : border-box    !important;
+}
+
+.tk-tl-card {
+    background      : var(--tk-tv-bg-top, rgba(0, 32, 36, 0.96))  !important;
+    border          : 1.5px solid var(--tk-tv-border, rgba(110, 195, 195, 0.36)) !important;
+    border-radius   : 7px !important;
+    padding         : 10px 14px 10px !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    box-sizing      : border-box !important;
+}
+
+.tk-tl-legend {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    width           : 100%          !important;
+    margin-bottom   : 6px           !important;
+    padding         : 0             !important;
+    background      : transparent   !important;
+    overflow        : hidden        !important;
+    box-sizing      : border-box    !important;
+}
+
+.tk-tl-legend-track {
+    display         : flex          !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+}
+
+.tk-tl-legend-group {
+    display         : inline-flex   !important;
+    justify-content : center        !important;
+    align-items     : center        !important;
+    flex-wrap       : wrap          !important;
+    gap             : 4px 10px      !important;
+}
+
+.tk-tl-legend-dup {display: none !important}
+
+.tk-tl-leg-item {
+    display         : inline-flex !important;
+    align-items     : center !important;
+    gap             : 5px !important;
+    font-size       : 12.5px !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    white-space     : nowrap !important;
+}
+
+.tk-tl-leg-swatch {
+    display         : inline-block !important;
+    width           : 10px !important;
+    height          : 10px !important;
+    border-radius   : 2px !important;
+    border          : 1px solid rgba(255, 255, 255, 0.45) !important;
+    flex-shrink     : 0 !important;
+}
+
+.tk-tl-leg-name {font-weight: 600 !important}
+
+.tk-tl-leg-val {
+    color                   : var(--tk-tv-meta, #cbe8e8) !important;
+    font-variant-numeric    : tabular-nums !important;
+}
+
+.tk-tl-chart-wrap {
+    display     : flex      !important;
+    align-items : stretch   !important;
+    width       : 100%      !important;
+    position    : relative  !important;
+    user-select : none      !important;
+}
+
+.tk-tl-yaxis-svg {
+    display : block     !important;
+    flex    : 0 0 auto  !important;
+}
+
+.tk-tl-plot-scroll {
+    flex                        : 1 1 auto  !important;
+    min-width                   : 0         !important;
+    overflow-x                  : auto      !important;
+    overflow-y                  : hidden    !important;
+    -webkit-overflow-scrolling  : touch     !important;
+    scrollbar-width             : thin      !important;
+}
+
+.tk-tl-plot-svg {display: block !important}
+
+.tk-tl-grid {
+    stroke          : rgba(255, 255, 255, 0.14);
+    stroke-width    : 1;
+}
+
+.tk-tl-axis-lbl {
+    fill        : var(--tk-tv-sub, #9cc6c6);
+    font-size   : 11px;
+    font-weight : 500;
+}
+
+.tk-tl-crosshair {
+    stroke          : rgba(255, 255, 255, 0.85);
+    stroke-width    : 1.4;
+    pointer-events  : none;
+}
+
+.tk-tl-dot {pointer-events: none}
+
+#takafuji_tl_tooltip {
+    position        : fixed !important;
+    z-index         : 99999 !important;
+    pointer-events  : none !important;
+    opacity         : 0 !important;
+    visibility      : hidden !important;
+    transition      : opacity 0.1s ease !important;
+    width           : max-content !important;
+    min-width       : 260px !important;
+    max-width       : min(440px, calc(100vw - 24px)) !important;
+    background      : var(--tk-tooltip-bg, #122828) !important;
+    color           : var(--tk-tooltip-fg, #f4fafa) !important;
+    border          : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
+    border-radius   : 7px !important;
+    padding         : 9px 11px !important;
+    box-shadow      : 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+    font-size       : 12.5px !important;
+    line-height     : 1.38 !important;
+    box-sizing      : border-box !important;
+}
+
+#takafuji_tl_tooltip.is-visible {
+    opacity     : 1         !important;
+    visibility  : visible   !important;
+}
+
+.tk-tl-tt-head {
+    padding-bottom  : 7px !important;
+    margin-bottom   : 7px !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.tk-tl-tt-head.is-centered {text-align: center !important}
+
+.tk-tl-tt-q {
+    color       : #ffffff !important;
+    font-weight : 600 !important;
+    margin      : 0 0 4px 0 !important;
+    text-align  : justify !important;
+    word-break  : break-word !important;
+}
+
+.tk-tl-tt-qnum {
+    color       : var(--tk-map-tooltip-underline, #8ad8d8) !important;
+    font-weight : 700 !important;
+}
+
+.tk-tl-tt-ans {
+    display     : block !important;
+    color       : var(--tk-tv-meta, #cbe8e8) !important;
+    font-style  : normal !important;
+    font-size   : 12px !important;
+    text-align  : justify !important;
+    word-break  : break-word !important;
+}
+
+.tk-tl-tt-rows {
+    display         : flex      !important;
+    flex-direction  : column    !important;
+    gap             : 4px       !important;
+}
+
+.tk-tl-tt-row {
+    display                 : grid                          !important;
+    grid-template-columns   : 11px minmax(90px, 1fr) auto   !important;
+    align-items             : center                        !important;
+    gap                     : 7px                           !important;
+    font-variant-numeric    : tabular-nums                  !important;
+}
+
+.tk-tl-tt-swatch {
+    display         : inline-block !important;
+    width           : 10px !important;
+    height          : 10px !important;
+    border-radius   : 2px !important;
+    border          : 1px solid rgba(255, 255, 255, 0.4) !important;
+}
+
+.tk-tl-tt-name-wrap {
+    display     : inline-flex   !important;
+    align-items : center        !important;
+    gap         : 6px           !important;
+    min-width   : 0             !important;
+}
+
+.tk-tl-tt-name {
+    color           : #ffffff !important;
+    font-weight     : 600 !important;
+    white-space     : nowrap !important;
+    overflow        : hidden !important;
+    text-overflow   : ellipsis !important;
+}
+
+.tk-tl-tt-rank {
+    font-size   : 11.5px    !important;
+    font-weight : 700       !important;
+    white-space : nowrap    !important;
+    flex-shrink : 0         !important;
+}
+
+.tk-tl-tt-rank.is-up    {color: #6ee7a8 !important}
+.tk-tl-tt-rank.is-down  {color: #f87171 !important}
+
+.tk-tl-tt-nums {
+    display         : inline-flex   !important;
+    align-items     : center        !important;
+    justify-content : flex-end      !important;
+    white-space     : nowrap        !important;
+}
+
+.tk-tl-tt-before {
+    text-align  : right !important;
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+}
+
+.tk-tl-tt-arrow {
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+    font-size   : 9.5px !important;
+    margin      : 0 4px !important;
+}
+
+.tk-tl-tt-after, .tk-tl-tt-val {
+    text-align  : right !important;
+    color       : #ffffff !important;
+    font-weight : 700 !important;
+}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_timeline_panel {padding: 8px 8px 4px !important}
+    .tk-tl-card              {padding: 8px 8px 8px !important}
+
+    .tk-tl-legend {
+        display     : block     !important;
+        width       : 100%      !important;
+        max-width   : 100%      !important;
+        overflow    : hidden    !important;
+    }
+
+    .tk-tl-legend-track {
+        display         : inline-flex                       !important;
+        justify-content : flex-start                        !important;
+        flex-wrap       : nowrap                            !important;
+        width           : max-content                       !important;
+        white-space     : nowrap                            !important;
+        animation       : tkTickerRoll 6s linear infinite   !important;
+    }
+
+    .tk-tl-legend-group {
+        flex-wrap       : nowrap    !important;
+        gap             : 10px      !important;
+        padding-right   : 10px      !important;
+    }
+
+    .tk-tl-leg-item     {gap        : 4px           !important}
+    .tk-tl-legend-dup   {display    : inline-flex   !important}
+}
+
+#takafuji_transfer_panel {
+    width       : 100%          !important;
+    padding     : 10px 18px 6px !important;
+    box-sizing  : border-box    !important;
+}
+
+.tk-tr-card {
+    background      : var(--tk-tv-bg-top, rgba(0, 32, 36, 0.96)) !important;
+    border          : 1.5px solid var(--tk-tv-border, rgba(110, 195, 195, 0.36)) !important;
+    border-radius   : 7px !important;
+    padding         : 10px 14px 10px !important;
+    color           : var(--tk-tv-text, #f2fafa) !important;
+    box-sizing      : border-box !important;
+}
+
+.tk-tr-head {
+    display         : flex      !important;
+    justify-content : center    !important;
+    align-items     : center    !important;
+    margin-bottom   : 8px       !important;
+}
+
+#game_window #takafuji_tr_precinct_select.tk-tr-select, #takafuji_tr_precinct_select.tk-tr-select {
+    margin      : 0     !important;
+    max-width   : 260px !important;
+}
+
+.tk-tr-empty {
+    text-align  : center !important;
+    padding     : 28px 12px !important;
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+    font-size   : 13.5px !important;
+}
+
+.tk-tr-chart-scroll {
+    width       : 100%      !important;
+    overflow-x  : hidden    !important;
+    overflow-y  : hidden    !important;
+    user-select : none      !important;
+}
+
+.tk-tr-svg {
+    display     : block     !important;
+    max-width   : 100%      !important;
+    height      : auto      !important;
+    margin      : 0 auto    !important;
+}
+
+.tk-tr-col-head {
+    fill            : var(--tk-tv-meta, #cbe8e8);
+    font-size       : 12px;
+    font-weight     : 700;
+    letter-spacing  : 0.03em;
+}
+
+.tk-tr-ribbon {
+    cursor      : pointer;
+    transition  : opacity 0.14s ease;
+}
+
+.tk-tr-ribbon.is-retain     {opacity: 0.36}
+.tk-tr-ribbon.is-transfer   {opacity: 0.56}
+.tk-tr-ribbon.is-dimmed     {opacity: 0.10}
+.tk-tr-ribbon.is-active     {opacity: 0.88}
+
+.tk-tr-node {
+    cursor          : pointer;
+    stroke          : rgba(255, 255, 255, 0.32);
+    stroke-width    : 1;
+    transition      : opacity 0.14s ease, stroke 0.14s ease;
+}
+
+.tk-tr-node.is-dimmed {opacity: 0.35}
+
+.tk-tr-node.is-active {
+    opacity         : 1;
+    stroke          : #ffffff;
+    stroke-width    : 1.5;
+}
+
+.tk-tr-labels, .tk-tr-mid-pill {pointer-events: none}
+
+.tk-tr-lbl-name {
+    fill        : #ffffff;
+    font-size   : 12px;
+    font-weight : 600;
+}
+
+.tk-tr-lbl-pct {
+    fill        : var(--tk-tv-sub, #9cc6c6);
+    font-size   : 11px;
+    font-weight : 500;
+}
+
+.tk-tr-lbl-mid {
+    fill        : #ffffff;
+    font-size   : 10.5px;
+    font-weight : 600;
+}
+
+.tk-tr-lbl-mid-pct {
+    fill        : var(--tk-tv-sub, #9cc6c6);
+    font-size   : 9.5px;
+    font-weight : 500;
+}
+
+#takafuji_tr_tooltip {
+    position                : fixed !important;
+    z-index                 : 99999 !important;
+    pointer-events          : none !important;
+    opacity                 : 0 !important;
+    visibility              : hidden !important;
+    transition              : opacity 0.1s ease !important;
+    width                   : max-content !important;
+    min-width               : 240px !important;
+    max-width               : min(360px, calc(100vw - 24px)) !important;
+    background              : var(--tk-tooltip-bg, #122828) !important;
+    color                   : var(--tk-tooltip-fg, #f4fafa) !important;
+    border                  : 1.5px solid var(--tk-tooltip-border, #4aa3a3) !important;
+    border-radius           : 7px !important;
+    padding                 : 9px 11px !important;
+    box-shadow              : 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+    font-size               : 12.5px !important;
+    line-height             : 1.38 !important;
+    box-sizing              : border-box !important;
+    font-variant-numeric    : tabular-nums !important;
+}
+
+#takafuji_tr_tooltip.is-visible {
+    opacity     : 1         !important;
+    visibility  : visible   !important;
+}
+
+.tk-tr-tt-head {
+    padding-bottom  : 6px !important;
+    margin-bottom   : 6px !important;
+    border-bottom   : 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.tk-tr-tt-head.is-centered                              {text-align         : center    !important}
+.tk-tr-tt-head.is-centered .tk-tr-tt-stage:last-child   {margin-bottom      : 0         !important}
+.tk-tr-tt-head.is-centered .tk-tr-tt-title              {justify-content    : center    !important}
+
+.tk-tr-tt-stage, .tk-tr-tt-sec-lbl {
+    font-size       : 11.5px !important;
+    font-weight     : 700 !important;
+    color           : var(--tk-map-tooltip-underline, #8ad8d8) !important;
+    margin-bottom   : 3px !important;
+}
+
+.tk-tr-tt-title {
+    display     : flex      !important;
+    align-items : center    !important;
+    gap         : 6px       !important;
+    flex-wrap   : wrap      !important;
+}
+
+.tk-tr-tt-swatch {
+    display         : inline-block !important;
+    width           : 10px !important;
+    height          : 10px !important;
+    border-radius   : 2px !important;
+    border          : 1px solid rgba(255, 255, 255, 0.45) !important;
+    flex-shrink     : 0 !important;
+}
+
+.tk-tr-tt-cand {
+    font-weight : 700 !important;
+    color       : #ffffff !important;
+}
+
+.tk-tr-tt-arrow {
+    font-size   : 9.5px !important;
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+}
+
+.tk-tr-tt-head-val {
+    margin-left : auto !important;
+    font-weight : 700 !important;
+    color       : #ffffff !important;
+    white-space : nowrap !important;
+}
+
+.tk-tr-tt-rows {
+    display         : flex      !important;
+    flex-direction  : column    !important;
+    gap             : 4px       !important;
+}
+
+.tk-tr-tt-stat {
+    display         : flex !important;
+    justify-content : space-between !important;
+    align-items     : center !important;
+    gap             : 14px !important;
+    color           : var(--tk-tv-meta, #cbe8e8) !important;
+}
+
+.tk-tr-tt-sec {margin-top: 0 !important}
+
+.tk-tr-tt-sec + .tk-tr-tt-sec {
+    margin-top  : 6px !important;
+    padding-top : 6px !important;
+    border-top  : 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.tk-tr-tt-row {
+    display                 : grid                          !important;
+    grid-template-columns   : 11px minmax(80px, 1fr) auto   !important;
+    align-items             : center                        !important;
+    gap                     : 7px                           !important;
+    margin                  : 2px 0                         !important;
+}
+
+.tk-tr-tt-name {
+    color       : #ffffff !important;
+    font-weight : 600 !important;
+    white-space : nowrap !important;
+}
+
+.tk-tr-tt-val {
+    text-align  : right !important;
+    color       : #ffffff !important;
+    font-weight : 600 !important;
+    white-space : nowrap !important;
+}
+
+.tk-tr-tt-muted {
+    color       : var(--tk-tv-sub, #9cc6c6) !important;
+    font-weight : 400 !important;
+}
+
+@media only screen and (max-width: 768px) {
+    #takafuji_transfer_panel    {padding: 8px 6px 4px !important}
+    .tk-tr-card                 {padding: 8px 6px 8px !important}
+
+    .tk-tr-chart-scroll {
+        overflow-x                  : auto  !important;
+        -webkit-overflow-scrolling  : touch !important;
+        scrollbar-width             : thin  !important;
+    }
+
+    .tk-tr-svg                                                                                          {max-width: none !important}
+    #game_window #takafuji_tr_precinct_select.tk-tr-select, #takafuji_tr_precinct_select.tk-tr-select   {max-width: 100% !important}
+}
 
 @keyframes tkEqBar1 {
     0%, 100%    {height: 4px}
@@ -21836,11 +23766,24 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function showTooltipFor(target) {
+            if (
+                !target.classList.contains("tk-credits-tip")            &&
+                !target.classList.contains("tk-end-tip")                &&
+                !target.classList.contains("tk-stat-tip")               &&
+                typeof window                           !== "undefined" &&
+                typeof window.takafujiGetSettings       === "function"  &&
+                window.takafujiGetSettings().tooltips   === false
+            ) {
+                hideTooltip();
+                return;
+            }
+
             const text      = target.getAttribute("data-tip");
+            const title     = target.getAttribute("data-tip-title");
             const imgUrl    = target.getAttribute("data-tip-img");
             const box       = getTooltipPortal();
 
-            if (!text || !box) {
+            if ((!text && !title) || !box) {
                 hideTooltip();
                 return;
             }
@@ -21871,9 +23814,24 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 bodyEl.appendChild(img);
             }
 
-            const txtEl         = document.createElement("div");
-            txtEl.className     = "tk-tooltip-text";
-            txtEl.textContent   = text;
+            const txtEl     = document.createElement("div");
+            txtEl.className = "tk-tooltip-text";
+
+            if (title) {
+                const titleEl       = document.createElement("div");
+                titleEl.className   = "tk-tooltip-title";
+                titleEl.textContent = title;
+
+                txtEl.appendChild(titleEl);
+            }
+
+            if (text) {
+                const quoteEl       = document.createElement("div");
+                quoteEl.className   = "tk-tooltip-quote";
+                quoteEl.textContent = text;
+
+                txtEl.appendChild(quoteEl);
+            }
 
             bodyEl  .appendChild(txtEl);
             box     .appendChild(bodyEl);
@@ -22367,7 +24325,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (!scope || !scope.querySelectorAll) return;
 
         scope.querySelectorAll(".overlay_window").forEach(function (ov) {
-            if (ov.id === "visit_window" || ov.dataset.takafujiAutoSkipped) return;
+            if (ov.id === "visit_window" || ov.id === "election_night_window" || ov.id === "new_game_window" || ov.id === "confirm_info" || ov.id === "election_winner_window" || ov.dataset.takafujiAutoSkipped) return;
 
             const btns = Array.from(ov.querySelectorAll("button"));
             if (!btns.length) return;
@@ -22390,14 +24348,6 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             const bodyTxt = (clone.textContent || "").replace(/[\s\u00a0]+/g, "").trim();
             if (!bodyTxt || bodyTxt === "null" || bodyTxt === "undefined") isEmpty = true;
-
-            if (!isEmpty && typeof campaignTrail_temp !== "undefined" && Array.isArray(campaignTrail_temp.player_answers) && campaignTrail_temp.player_answers.length) {
-                const lastAnsPk = Number(campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length - 1]);
-                const fbList    = campaignTrail_temp.answer_feedback_json || [];
-
-                const fbRow = fbList.find(f => f && f.fields && Number(f.fields.answer) === lastAnsPk);
-                if (!fbRow || !(fbRow.fields.answer_feedback || "").trim()) isEmpty = true;
-            }
 
             if (isEmpty) {
                 ov.dataset.takafujiAutoSkipped = "1";
@@ -22874,8 +24824,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
             if (m) qNum = m[1];
         }
 
-        if (!qNum && typeof campaignTrail_temp !== "undefined") qNum = String((Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0) + 1)
-        if (!qNum)                                              return;
+        if (!qNum && typeof campaignTrail_temp !== "undefined")                                                             qNum = String((Array.isArray(campaignTrail_temp.player_answers) ? campaignTrail_temp.player_answers.length : 0) + 1)
+        if (!qNum)                                                                                                          return;
+        if (qNum === "1" && typeof window !== "undefined" && typeof window.takafujiEnsureTimelineBaseline === "function")   window.takafujiEnsureTimelineBaseline();
 
         const prefix    = "Q" + qNum + ": ";
         let tag         = qH3.querySelector("span.takafuji-qnum");
@@ -22890,11 +24841,1796 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (tag.textContent !== prefix) tag.textContent = prefix;
     }
 
+    const takafujiTransferState = {
+        opening         : null,
+        primary         : null,
+        elimPks         : [],
+        elimWeights     : null,
+        runoff          : null,
+        hasRunoff       : false,
+        endedAtPrimary  : false,
+        finalized       : false,
+        active          : false,
+        selectedSt      : "ALL",
+        hiddenNodes     : []
+    };
+
+    function trMakeEmptyCandMap() {return {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0}}
+
+    function trCapturePrecinctSnapshot(useFinalState, overallFallback) {
+        const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        const allCands  = [1001, 1002, 1003, 1004, 1005];
+        const byState   = {};
+        const total     = trMakeEmptyCandMap();
+        let grandTotal  = 0;
+
+        if (!ct) return {byState: byState, total: total, grandTotal: 0};
+        let stateRes = null;
+
+        if (useFinalState && Array.isArray(ct.final_state_results) && ct.final_state_results.length) stateRes = ct.final_state_results;
+        else if (!useFinalState) {
+            const prevFinal = ct.final_overall_results;
+            const prevState = ct.final_state_results;
+
+            ct.final_overall_results    = null;
+            ct.final_state_results      = null;
+
+            try {if (typeof getCachedA2StateResults === "function") stateRes = getCachedA2StateResults()} catch (e) {}
+
+            ct.final_overall_results    = prevFinal;
+            ct.final_state_results      = prevState;
+        }
+
+        if (Array.isArray(stateRes) && stateRes.length) {
+            for (const st of stateRes) {
+                const stPk  = Number(st.state);
+                const map   = trMakeEmptyCandMap();
+                const rows  = st.result || st.results || [];
+
+                for (const r of rows) {
+                    const pk = Number(r.candidate);
+                    if (!allCands.includes(pk)) continue;
+
+                    const v     =   Math.max(0, Number(r.votes || r.popular_votes) || 0);
+                    map[pk]     +=  v;
+                    total[pk]   +=  v;
+                    grandTotal  +=  v;
+                }
+
+                byState[stPk] = map;
+            }
+        }
+
+        if (grandTotal <= 0 && Array.isArray(ct.states_json) && ct.states_json.length && typeof computeExactTctEntries === "function") {
+            const prevFinal = ct.final_overall_results;
+            const prevState = ct.final_state_results;
+
+            if (!useFinalState) {
+                ct.final_overall_results    = null;
+                ct.final_state_results      = null;
+            }
+
+            for (const st of ct.states_json) {
+                const stPk  = Number(st.pk);
+                const pop   = Math.max(1, Number(st.fields && st.fields.popular_votes) || 1);
+                const abbr  = st.fields && st.fields.abbr;
+                const map   = trMakeEmptyCandMap();
+                let entries = [];
+
+                try {entries = computeExactTctEntries(abbr)} catch (e) {}
+
+                let sumPct = 0;
+                for (const e of entries) sumPct += Math.max(0, Number(e.pct) || 0);
+
+                if (sumPct > 0) {
+                    for (const e of entries) {
+                        const pk = Number(e.pk);
+                        if (!allCands.includes(pk)) continue;
+
+                        const v     =   pop * (Math.max(0, Number(e.pct) || 0) / sumPct);
+                        map[pk]     +=  v;
+                        total[pk]   +=  v;
+                        grandTotal  +=  v;
+                    }
+                }
+
+                byState[stPk] = map;
+            }
+
+            if (!useFinalState) {
+                ct.final_overall_results    = prevFinal;
+                ct.final_state_results      = prevState;
+            }
+        }
+
+        if (grandTotal <= 0 && Array.isArray(overallFallback) && overallFallback.length) {
+            for (const r of overallFallback) {
+                const pk = Number(r.candidate);
+                if (!allCands.includes(pk)) continue;
+
+                const v     =   Math.max(0, Number(r.popular_votes) || 0);
+                total[pk]   +=  v;
+                grandTotal  +=  v;
+            }
+        }
+
+        return {byState: byState, total: total, grandTotal: grandTotal};
+    }
+
+    function takafujiRecordTransferOpening() {
+        if (takafujiTransferState.opening) return takafujiTransferState.opening;
+        takafujiTransferState.opening = trCapturePrecinctSnapshot(false, null);
+
+        return takafujiTransferState.opening;
+    }
+
+    function takafujiRecordTransferPrimary(useFinalState, endedAtPrimary) {
+        if (takafujiTransferState.primary) {
+            if (endedAtPrimary) takafujiTransferState.endedAtPrimary = true;
+            return takafujiTransferState.primary;
+        }
+
+        takafujiTransferState.primary = trCapturePrecinctSnapshot(Boolean(useFinalState), null);
+        if (endedAtPrimary) takafujiTransferState.endedAtPrimary = true;
+
+        return takafujiTransferState.primary;
+    }
+
+    function takafujiFinalizeTransfer(overallResults) {
+        if (takafujiTransferState   .finalized) return;
+        if (!takafujiTransferState  .opening)   takafujiTransferState.opening = trCapturePrecinctSnapshot(false, overallResults);
+
+        const finalSnap = trCapturePrecinctSnapshot(true, overallResults);
+
+        if (takafujiTransferState.hasRunoff) takafujiTransferState.runoff = finalSnap;
+        else {
+            if (!takafujiTransferState.primary) takafujiTransferState.primary = finalSnap;
+            takafujiTransferState.runoff = null;
+        }
+
+        takafujiTransferState.finalized = true;
+    }
+
+    function takafujiTransferEliminatedVoters(eliminatedPks, transferMap, precinctOverrides) {
+        if (typeof campaignTrail_temp === "undefined" || !Array.isArray(eliminatedPks) || !eliminatedPks.length) return;
+        const ct = campaignTrail_temp;
+
+        const elimList = eliminatedPks.map(Number).filter(function (pk) {return !(typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked && takafujiState.nuked[pk])});
+        if (!elimList.length) return;
+
+        if (!takafujiTransferState.primary) takafujiRecordTransferPrimary(false, false);
+        const recordedWeights = {};
+
+        const elimSet       = new Set(elimList);
+        const states        = ct.states_json                        || [];
+        const stateIssues   = ct.state_issue_score_json             || [];
+        const candIssues    = ct.candidate_issue_score_json         || [];
+        const rmIssues      = ct.running_mate_issue_score_json      || [];
+        const mults         = ct.candidate_state_multiplier_json    || [];
+        const ansIss        = ct.answer_score_issue_json            || [];
+        const playerAns     = Array.isArray(ct.player_answers) ? ct.player_answers.map(Number) : [];
+        const paSet         = new Set(playerAns);
+        const playerPk      = Number(ct.candidate_id || (ct.candidate_last_name === "Satsuki" ? 1002 : 1001));
+        const diffMult      = Math.max(0.1, Number(ct.difficulty_level_multiplier || 1));
+        const rmMap         = {1001: 2001, 1002: 2002, 1003: 2003};
+        const allCands      = [1001, 1002, 1003, 1004, 1005];
+        const nukedMap      = (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) ? takafujiState.nuked : {};
+        const gBoost        = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        const sBoost        = {};
+
+        for (const sg of ct.answer_score_global_json || []) {
+            const f = sg && sg.fields;
+            if (f && Number(f.candidate) === playerPk && paSet.has(Number(f.answer))) gBoost[f.affected_candidate] = (gBoost[f.affected_candidate] || 0) + (Number(f.global_multiplier) || 0);
+        }
+
+        for (const ss of ct.answer_score_state_json || []) {
+            const f = ss && ss.fields;
+
+            if (f && Number(f.candidate) === playerPk && paSet.has(Number(f.answer))) {
+                const k     = f.state + "|" + f.affected_candidate;
+                sBoost[k]   = (sBoost[k] || 0) + (Number(f.state_multiplier) || 0);
+            }
+        }
+
+        const cIssMap = {};
+
+        for (const c of allCands) {
+            cIssMap[c] = {};
+            const rmPk = rmMap[c];
+
+            for (const row of candIssues) {
+                if (Number(row.fields.candidate) === c) {
+                    const iss   = row.fields.issue;
+                    let num     = 10 * row.fields.issue_score;
+                    let den     = 10;
+
+                    if (rmPk) {
+                        const rmRow = rmIssues.find(function (r) {return Number(r.fields.candidate) === rmPk && r.fields.issue === iss});
+
+                        if (rmRow) {
+                            num += 3 * rmRow.fields.issue_score;
+                            den += 3;
+                        }
+                    }
+
+                    if (c === playerPk && playerAns.length) {
+                        for (const ansPk of playerAns) {
+                            for (const ai of ansIss) {
+                                if (Number(ai.fields.answer) === ansPk && ai.fields.issue === iss) {
+                                    const imp = Number(ai.fields.issue_importance || 0);
+
+                                    num += Number(ai.fields.issue_score || 0) * imp;
+                                    den += imp;
+                                }
+                            }
+                        }
+                    }
+
+                    cIssMap[c][iss] = den > 0 ? num / den : 0;
+                }
+            }
+        }
+
+        const multIndex = new Map();
+        for (const m of mults) if (m && m.fields) multIndex.set(m.fields.state + "|" + m.fields.candidate, m);
+
+        const overrides = precinctOverrides || {};
+
+        for (const st of states) {
+            const stPk  = st.pk;
+            const abbr  = st.fields && st.fields.abbr;
+            const sIss  = stateIssues   .filter(function (r)        {return r.fields.state === stPk});
+            const wSum  = sIss          .reduce(function (acc, r)   {return acc + (r.fields.weight || 1)}, 0) || 1;
+            const align = {};
+            const gMult = {};
+            const dMult = {};
+            const raw   = {};
+
+            for (const c of allCands) {
+                if (nukedMap[c]) {
+                    align[c]    = 1;
+                    gMult[c]    = 1;
+                    dMult[c]    = 1;
+                    raw[c]      = 0;
+                    continue;
+                }
+
+                let dist2 = 0;
+
+                for (const r of sIss) {
+                    const cSc   =   (cIssMap[c] && cIssMap[c][r.fields.issue] != null) ? cIssMap[c][r.fields.issue] : 0;
+                    const d     =   r.fields.state_issue_score - cSc;
+                    dist2       +=  (r.fields.weight || 1) * d * d;
+                }
+
+                const al    = Math.exp(-1.125 * (dist2 / wSum));
+                const gCum  = gBoost[c] || 0;
+                const gm    = Math.max(0.15, (c === playerPk && gCum < -0.4) ? 0.6 : (1 + gCum));
+                const dm    = c === playerPk ? diffMult : 1;
+                const mRow  = multIndex.get(stPk + "|" + c);
+                const baseM = mRow ? Math.max(0, Number(mRow.fields.state_multiplier) || 0) : 0;
+                const mVal  = Math.max(0, (baseM * gm + (sBoost[stPk + "|" + c] || 0)) * dm);
+                align   [c] = Math.max(0.05, al);
+                gMult   [c] = gm;
+                dMult   [c] = dm;
+                raw     [c] = mVal * al;
+            }
+
+            const deltaRaw      = {};
+            const stOverride    = overrides[abbr] || overrides[stPk] || overrides[String(stPk)] || null;
+
+            for (const ePk of elimList) {
+                const eRaw = raw[ePk] || 0;
+                if (eRaw <= 0) continue;
+
+                const rawWeights    = (stOverride && stOverride[ePk]) || (transferMap && transferMap[ePk]) || null;
+                const validPairs    = [];
+                let wTotal          = 0;
+
+                if (rawWeights) {
+                    for (const k in rawWeights) {
+                        const rPk   = Number(k);
+                        const w     = Math.max(0, Number(rawWeights[k]) || 0);
+
+                        if (w > 0 && !elimSet.has(rPk) && !nukedMap[rPk]) {
+                            validPairs.push([rPk, w]);
+                            wTotal += w;
+                        }
+                    }
+                }
+
+                if (wTotal <= 0)                    continue;
+                if (!recordedWeights[stPk])         recordedWeights[stPk]       = {};
+                if (!recordedWeights[stPk][ePk])    recordedWeights[stPk][ePk]  = {};
+
+                for (const pair of validPairs) {
+                    const rPk                       = pair[0];
+                    const share                     = pair[1] / wTotal;
+                    deltaRaw[rPk]                   = (deltaRaw[rPk] || 0) + eRaw * share;
+                    recordedWeights[stPk][ePk][rPk] = share;
+                }
+            }
+
+            for (const k in deltaRaw) {
+                const rPk   = Number(k);
+                const dRaw  = deltaRaw[k];
+                const mRow  = multIndex.get(stPk + "|" + rPk);
+
+                if (!mRow || dRaw <= 0) continue;
+
+                const denom                     = align[rPk] * gMult[rPk] * dMult[rPk];
+                const dBaseMult                 = denom > 0 ? (dRaw / denom) : 0;
+                mRow.fields.state_multiplier    = Math.max(0.00001, +(Number(mRow.fields.state_multiplier || 0) + dBaseMult).toFixed(4));
+            }
+        }
+
+        takafujiTransferState.elimPks       = elimList.slice();
+        takafujiTransferState.elimWeights   = recordedWeights;
+        takafujiTransferState.hasRunoff     = true;
+
+        for (const ePk of elimList) {
+            if (typeof takafujiState !== "undefined" && takafujiState && takafujiState.nuked) takafujiState.nuked[ePk] = true;
+            for (const m of mults) if (m && m.fields && Number(m.fields.candidate) === ePk) m.fields.state_multiplier = 0;
+
+            if (Array.isArray(ct.answer_score_global_json)) {
+                for (const sg of ct.answer_score_global_json) {
+                    if (sg && sg.fields && Number(sg.fields.affected_candidate) === ePk) sg.fields.global_multiplier = 0;
+                }
+            }
+
+            if (Array.isArray(ct.answer_score_state_json)) {
+                for (const ss of ct.answer_score_state_json) {
+                    if (ss && ss.fields && Number(ss.fields.affected_candidate) === ePk) ss.fields.state_multiplier = 0;
+                }
+            }
+        }
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiTransferEliminatedVoters = takafujiTransferEliminatedVoters;
+        window.takafujiRecordTransferOpening    = takafujiRecordTransferOpening;
+        window.takafujiRecordTransferPrimary    = takafujiRecordTransferPrimary;
+        window.takafujiFinalizeTransfer         = takafujiFinalizeTransfer;
+        window.takafujiGetTransferState         = function () {return takafujiTransferState};
+    }
+
+    const takafujiTimelineState = {
+        baselineShares  : null,
+        lastShares      : null,
+        points          : [],
+        active          : false,
+        finalized       : false,
+        hiddenNodes     : []
+    };
+
+    function tlStripHtml(html) {
+        if (!html) return "";
+
+        return String(html)
+            .replace(/<br\s*\/?>/gi, " ")
+            .replace(/<[^>]+>/g, "")
+            .replace(/&nbsp;/gi, " ")
+            .replace(/&amp;/gi, "&")
+            .replace(/&lt;/gi, "<")
+            .replace(/&gt;/gi, ">")
+            .replace(/&quot;/gi, '"')
+            .replace(/&#39;/gi, "'")
+            .replace(/\s+/g, " ")
+            .trim();
+    }
+
+    function tlEscapeHtml(str) {return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function tlNormalizeShares(rawMap) {
+        const out = {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+        let total = 0;
+
+        for (const pk of [1001, 1002, 1003, 1004, 1005]) {
+            const v =   Math.max(0, Number(rawMap && rawMap[pk]) || 0);
+            out[pk] =   v;
+            total   +=  v;
+        }
+
+        if (total > 0) for (const pk of [1001, 1002, 1003, 1004, 1005]) out[pk] = (out[pk] / total) * 100;
+        return out;
+    }
+
+    function tlCaptureCurrentShares(useFinalOverall) {
+        const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        if (!ct) return {1001: 0, 1002: 0, 1003: 0, 1004: 0, 1005: 0};
+
+        if (useFinalOverall && Array.isArray(ct.final_overall_results) && ct.final_overall_results.length) {
+            const raw   = {};
+            let sumV    = 0;
+
+            for (const r of ct.final_overall_results) {
+                const pk    =   Number(r.candidate);
+                const v     =   Math.max(0, Number(r.popular_votes) || 0);
+                raw[pk]     =   (raw[pk] || 0) + v;
+                sumV        +=  v;
+            }
+
+            if (sumV > 0) return tlNormalizeShares(raw);
+        }
+
+        const prevFinal = ct.final_overall_results;
+        const prevState = ct.final_state_results;
+
+        if (!useFinalOverall) {
+            ct.final_overall_results    = null;
+            ct.final_state_results      = null;
+        }
+
+        let entries = [];
+        try {if (typeof computeExactTctEntries === "function") entries = computeExactTctEntries(null)} catch (e) {}
+
+        if (!useFinalOverall) {
+            ct.final_overall_results    = prevFinal;
+            ct.final_state_results      = prevState;
+        }
+
+        const raw = {};
+        for (const e of entries) raw[Number(e.pk)] = Number(e.pct) || 0;
+
+        return tlNormalizeShares(raw);
+    }
+
+    function tlEnsureBaseline() {
+        if (takafujiTimelineState.baselineShares) return takafujiTimelineState.baselineShares;
+
+        const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp        : null;
+        const prevPa    = ct && Array.isArray(ct.player_answers)    ? ct.player_answers.slice() : null;
+
+        if (ct && prevPa && prevPa.length > 0 && takafujiTimelineState.points.length === 0) {
+            ct.player_answers = [];
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+        }
+
+        const shares = tlCaptureCurrentShares(false);
+        if (typeof window !== "undefined" && typeof window.takafujiRecordTransferOpening === "function") window.takafujiRecordTransferOpening();
+
+        if (ct && prevPa && prevPa.length > 0 && takafujiTimelineState.points.length === 0) {
+            ct.player_answers = prevPa;
+            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+        }
+
+        takafujiTimelineState.baselineShares    = shares;
+        takafujiTimelineState.lastShares        = shares;
+
+        return shares;
+    }
+
+    function takafujiRecordTimelineStep(info) {
+        if (!info) return;
+
+        const beforeShares = takafujiTimelineState.lastShares ? Object.assign({}, takafujiTimelineState.lastShares) : Object.assign({}, tlEnsureBaseline());
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+
+        const afterShares = tlCaptureCurrentShares(false);
+
+        takafujiTimelineState.points.push({
+            kind            : "question",
+            qNum            : Number(info.qNum) || (takafujiTimelineState.points.length + 1),
+            qid             : info.qid || "",
+            label           : String(Number(info.qNum) || (takafujiTimelineState.points.length + 1)),
+            questionText    : tlStripHtml(info.questionText || ""),
+            answerText      : tlStripHtml(info.answerText   || ""),
+            before          : beforeShares,
+            after           : afterShares
+        });
+
+        takafujiTimelineState.lastShares = afterShares;
+    }
+
+    function takafujiRecordTimelineTransfer(info) {
+        const beforeShares = (info && info.beforeShares)
+            ? tlNormalizeShares(info.beforeShares)
+            : (takafujiTimelineState.lastShares ? Object.assign({}, takafujiTimelineState.lastShares) : Object.assign({}, tlEnsureBaseline()));
+
+        if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+        const afterShares = tlCaptureCurrentShares(false);
+
+        takafujiTimelineState.points.push({
+            kind            : "transfer",
+            qNum            : null,
+            qid             : "PRIMARY_TRANSFER",
+            label           : "Primary",
+            questionText    : "Primary",
+            answerText      : "",
+            before          : beforeShares,
+            after           : afterShares
+        });
+
+        takafujiTimelineState.lastShares = afterShares;
+    }
+
+    function takafujiFinalizeTimeline(overallResults) {
+        if (takafujiTimelineState.finalized) return;
+
+        const raw   = {};
+        let sumV    = 0;
+
+        if (Array.isArray(overallResults) && overallResults.length) {
+            for (const r of overallResults) {
+                const pk    =   Number(r.candidate);
+                const v     =   Math.max(0, Number(r.popular_votes) || 0);
+                raw[pk]     =   (raw[pk] || 0) + v;
+                sumV        +=  v;
+            }
+        }
+
+        if (sumV > 0 && takafujiTimelineState.points.length > 0) {
+            const finalShares = tlNormalizeShares(raw);
+
+            takafujiTimelineState.points[takafujiTimelineState.points.length - 1].after = finalShares;
+            takafujiTimelineState.lastShares = finalShares;
+        }
+
+        takafujiTimelineState.finalized = true;
+        if (typeof window !== "undefined" && typeof window.takafujiFinalizeTransfer === "function") window.takafujiFinalizeTransfer(overallResults);
+    }
+
+    function tlGetCandidateMeta() {
+        const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        const candJson  = (ct && Array.isArray(ct.candidate_json)) ? ct.candidate_json : [];
+        const map       = {};
+
+        for (const c of candJson) {
+            if (!c || !c.fields || c.fields.running_mate) continue;
+
+            const pk        = Number(c.pk);
+            const rawLast   = (c.fields.last_name || "").trim() || ("Candidate " + pk);
+            const dispName  = (pk === 1005 || /^independents$/i.test(rawLast)) ? "Others" : rawLast;
+
+            map[pk] = {
+                pk          : pk,
+                name        : dispName,
+                fullName    : ((c.fields.first_name || "") + " " + rawLast).trim() || ("Candidate " + pk),
+                color       : c.fields.color_hex    || "#888888"
+            };
+        }
+
+        return map;
+    }
+
+    function tlBuildTooltipHtml(pt, candMeta) {
+        if (!pt) return "";
+
+        let headerHtml = "";
+
+        if      (pt.kind === "start")       headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Opening</span></div>';
+        else if (pt.kind === "transfer")    headerHtml = '<div class="tk-tl-tt-head is-centered"><span class="tk-tl-tt-qnum">Primary</span></div>';
+        else headerHtml =
+            '<div class="tk-tl-tt-head">' +
+                '<div class="tk-tl-tt-q"><span class="tk-tl-tt-qnum">Q' + pt.qNum + ':</span> ' + tlEscapeHtml(pt.questionText) + '</div>' +
+                (pt.answerText ? '<div class="tk-tl-tt-ans">' + tlEscapeHtml(pt.answerText) + '</div>' : '') +
+            '</div>';
+
+        const activePks = [1001, 1002, 1003, 1004, 1005].filter(function (pk) {return ((pt.before && pt.before[pk]) || 0) > 0.005 || ((pt.after && pt.after[pk]) || 0) > 0.005});
+
+        const beforeRankOrder = activePks.slice().sort(function (a, b) {
+            const diff = ((pt.before && pt.before[b]) || 0) - ((pt.before && pt.before[a]) || 0);
+            if (Math.abs(diff) > 1e-6) return diff;
+
+            return a - b;
+        });
+
+        const afterRankOrder = activePks.slice().sort(function (a, b) {
+            const diff = ((pt.after && pt.after[b]) || 0) - ((pt.after && pt.after[a]) || 0);
+            if (Math.abs(diff) > 1e-6) return diff;
+
+            return a - b;
+        });
+
+        const rankBefore = {};
+        const rankAfter  = {};
+
+        beforeRankOrder .forEach(function (pk, idx) {rankBefore [pk] = idx + 1});
+        afterRankOrder  .forEach(function (pk, idx) {rankAfter  [pk] = idx + 1});
+
+        const rowsHtml = afterRankOrder.map(function (pk) {
+            const meta      = candMeta[pk] || {name: String(pk), color: "#888888"};
+            const bVal      = (pt.before && pt.before   [pk]) || 0;
+            const aVal      = (pt.after  && pt.after    [pk]) || 0;
+            const rDelta    = rankBefore[pk] - rankAfter[pk];
+
+            let rankBadge = "";
+
+            if      (rDelta > 0) rankBadge = ' <span class="tk-tl-tt-rank is-up">▲ '    + rDelta            + '</span>';
+            else if (rDelta < 0) rankBadge = ' <span class="tk-tl-tt-rank is-down">▼ '  + Math.abs(rDelta)  + '</span>';
+
+            if (pt.kind === "start") return (
+                '<div class="tk-tl-tt-row is-start">' +
+                    '<span class="tk-tl-tt-swatch" style="background:' + meta.color + '"></span>' +
+                    '<span class="tk-tl-tt-name-wrap"><span class="tk-tl-tt-name">' + tlEscapeHtml(meta.name) + '</span></span>' +
+                    '<span class="tk-tl-tt-val">' + aVal.toFixed(2) + '%</span>' +
+                '</div>'
+            );
+
+            return (
+                '<div class="tk-tl-tt-row">' +
+                    '<span class="tk-tl-tt-swatch" style="background:' + meta.color + '"></span>' +
+                    '<span class="tk-tl-tt-name-wrap"><span class="tk-tl-tt-name">' + tlEscapeHtml(meta.name) + '</span>' + rankBadge + '</span>' +
+                    '<span class="tk-tl-tt-nums">' +
+                        '<span class="tk-tl-tt-before">' + bVal.toFixed(2) + '%</span>' +
+                        '<span class="tk-tl-tt-arrow">▶</span>' +
+                        '<span class="tk-tl-tt-after">' + aVal.toFixed(2) + '%</span>' +
+                    '</span>' +
+                '</div>'
+            );
+        }).join("");
+
+        return headerHtml + '<div class="tk-tl-tt-rows">' + rowsHtml + '</div>';
+    }
+
+    function tlEnsureTooltipEl() {
+        let tip = document.getElementById("takafuji_tl_tooltip");
+
+        if (!tip && document.body) {
+            tip     = document.createElement("div");
+            tip.id  = "takafuji_tl_tooltip";
+
+            document.body.appendChild(tip);
+        }
+
+        return tip;
+    }
+
+    function tlHideTooltip() {
+        const tip = document.getElementById("takafuji_tl_tooltip");
+        if (tip) tip.classList.remove("is-visible");
+    }
+
+    function tlPositionTooltip(tip, clientX, clientY) {
+        if (!tip) return;
+
+        const pad   = 12;
+        const vw    = window.innerWidth || 1024;
+        const vh    = window.innerHeight || 768;
+
+        tip.style.left  = "0px";
+        tip.style.top   = "0px";
+
+        tip.classList.add("is-visible");
+
+        const rect  = tip.getBoundingClientRect();
+        let x       = clientX + 16;
+        let y       = clientY - rect.height / 2;
+
+        if (x + rect.width + pad > vw)  x = clientX - rect.width - 16;
+        if (x < pad)                    x = pad;
+        if (y + rect.height + pad > vh) y = vh - rect.height - pad;
+        if (y < pad)                    y = pad;
+
+        tip.style.left  = Math.round(x) + "px";
+        tip.style.top   = Math.round(y) + "px";
+    }
+
+    function renderTakafujiTimelinePanel(panel) {
+        if (!panel) return;
+
+        const candMeta      = tlGetCandidateMeta();
+        const rawPts        = takafujiTimelineState.points;
+        const baseShares    = takafujiTimelineState.baselineShares || (rawPts[0] && rawPts[0].before) || tlCaptureCurrentShares(true);
+
+        const seriesPts = [{
+            kind            : "start",
+            label           : "Opening",
+            questionText    : "Opening",
+            answerText      : "",
+            before          : baseShares,
+            after           : baseShares
+        }].concat(rawPts);
+
+        const allPks        = [1001, 1002, 1003, 1004, 1005];
+        const presentCands  = allPks.filter(function (pk) {return seriesPts.some(function (pt) {return ((pt.after && pt.after[pk]) || 0) > 0.005})});
+        const lastPt        = seriesPts[seriesPts.length - 1];
+        const finalCands    = presentCands.filter(function (pk) {return ((lastPt.after && lastPt.after[pk]) || 0) > 0.005});
+        const isMobile      = typeof window !== "undefined" && window.innerWidth <= 768;
+        const yAxisW        = 50;
+        const padL          = 8;
+        const padR          = 16;
+        const padT          = 24;
+        const padB          = 26;
+        const n             = seriesPts.length;
+        const availW        = Math.max(240, (panel.clientWidth || 720) - (isMobile ? 34 : 66) - yAxisW);
+        const plotSvgW      = isMobile ? Math.max(availW, Math.round((n - 1) * 18 + padL + padR)) : Math.max(540, availW);
+        const plotW         = plotSvgW - padL - padR;
+
+        function xFor(i) {return n <= 1 ? (padL + plotW / 2) : (padL + (i / (n - 1)) * plotW)}
+        let peak = 0;
+
+        seriesPts.forEach(function (pt) {presentCands.forEach(function (pk) {
+            const v = (pt.after && pt.after[pk]) || 0;
+            if (v > peak) peak = v;
+        })});
+
+        const yMax      = Math.min(100, Math.max(10, Math.ceil(peak / 10) * 10));
+        const pxPerTen  = 60;
+        const plotH     = (yMax / 10) * pxPerTen;
+        const H         = padT + plotH + padB;
+        const yTicks    = [];
+
+        for (let v = 0; v <= yMax; v += 10) yTicks.push(v);
+        function yFor(pct) {return padT + plotH * (1 - Math.max(0, Math.min(yMax, pct)) / yMax)}
+
+        const yAxisParts    = [];
+        const plotParts     = [];
+
+        yTicks.forEach(function (val) {
+            const y         = yFor(val);
+            const isCheck   = val === 10 || val === 50;
+            const lblText   = (isCheck ? "▶ " : "") + val + "%";
+
+            yAxisParts  .push('<text x="'   + (yAxisW - 7)  + '" y="'   + (y + 3.5) .toFixed(1) + '" text-anchor="end" class="tk-tl-axis-lbl">' + lblText + '</text>');
+            plotParts   .push('<line x1="'  + padL          + '" y1="'  + y         .toFixed(1) + '" x2="' + (plotSvgW - padR) + '" y2="' + y.toFixed(1) + '" class="tk-tl-grid"/>');
+        });
+
+        seriesPts.forEach(function (pt, i) {
+            if (pt.kind !== "transfer") return;
+            const x = xFor(i);
+
+            plotParts.push(
+                '<line x1="'    + x.toFixed(1) + '" y1="'   + padT          + '" x2="' + x.toFixed(1) + '" y2="' + (H - padB) + '" class="tk-tl-grid"/>' +
+                '<text x="'     + x.toFixed(1) + '" y="'    + (padT - 7)    + '" text-anchor="middle" class="tk-tl-axis-lbl">Primary</text>'
+            );
+        });
+
+        const pointCoordsByCand = {};
+
+        presentCands.forEach(function (pk) {
+            const meta      = candMeta[pk] || {color: "#888888"};
+            const dots      = [];
+            const segments  = [];
+            let curSeg      = [];
+
+            for (let i = 0; i < n; i++) {
+                const pt    = seriesPts[i];
+                const x     = xFor(i);
+                const val   = (pt.after && pt.after[pk]) || 0;
+                const y     = yFor(val);
+
+                dots.push({x: x, y: y, val: val});
+
+                if (val > 0.005) curSeg.push(x.toFixed(1) + "," + y.toFixed(1));
+                else {
+                    if (((pt.before && pt.before[pk]) || 0) > 0.005 && curSeg.length) {
+                        const dropY = pt.kind === "transfer" ? yFor(pt.before[pk]) : y;
+                        curSeg.push(x.toFixed(1) + "," + dropY.toFixed(1));
+                    }
+
+                    if (curSeg.length) {
+                        segments.push(curSeg);
+                        curSeg = [];
+                    }
+                }
+            }
+
+            if (curSeg.length) segments.push(curSeg);
+            pointCoordsByCand[pk] = dots;
+
+            segments.forEach(function (seg) {
+                if      (seg.length >=  2) plotParts.push('<polyline fill="none" stroke="' + meta.color + '" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="' + seg.join(" ") + '"/>');
+                else if (seg.length === 1) {
+                    const xy = seg[0].split(",");
+                    plotParts.push('<circle cx="' + xy[0] + '" cy="' + xy[1] + '" r="2.5" fill="' + meta.color + '"/>');
+                }
+            });
+        });
+
+        let lastQIdx = -1;
+        let lastQNum = 0;
+
+        for (let i = n - 1; i >= 0; i--) if (seriesPts[i].kind === "question") {
+            lastQIdx = i;
+            lastQNum = seriesPts[i].qNum;
+
+            break;
+        }
+
+        const omitFiveBeforeLast = lastQNum > 0 ? Math.floor((lastQNum - 1) / 5) * 5 : 0;
+
+        for (let i = 1; i < n; i++) {
+            const pt = seriesPts[i];
+            if (pt.kind !== "question") continue;
+
+            const isLast = i === lastQIdx;
+            const isFive = pt.qNum % 5 === 0;
+
+            if (!isLast && (!isFive || (lastQNum % 5 !== 0 && pt.qNum === omitFiveBeforeLast))) continue;
+
+            const x = xFor(i);
+            plotParts.push('<text x="' + x.toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle" class="tk-tl-axis-lbl">' + pt.qNum + '</text>');
+        }
+
+        plotParts.push('<line id="tk_tl_crosshair" x1="0" y1="' + padT + '" x2="0" y2="' + (H - padB) + '" class="tk-tl-crosshair" style="display:none"/>');
+
+        presentCands.forEach(function (pk) {
+            const meta = candMeta[pk] || {color: "#888888"};
+            plotParts.push('<circle class="tk-tl-dot" data-cand-pk="' + pk + '" cx="0" cy="0" r="4.5" fill="' + meta.color + '" stroke="#ffffff" stroke-width="1.6" style="display:none"/>');
+        });
+
+        plotParts.push('<rect id="tk_tl_hitarea" x="' + padL + '" y="' + padT + '" width="' + plotW + '" height="' + plotH + '" fill="transparent" style="cursor:crosshair"/>');
+        const legendOrder = finalCands.slice().sort(function (a, b) {return (((lastPt.after && lastPt.after[b]) || 0) - ((lastPt.after && lastPt.after[a]) || 0)) || (a - b)});
+
+        const legendItemsHtml = legendOrder.map(function (pk) {
+            const meta  = candMeta[pk] || {name: String(pk), color: "#888888"};
+            const final = (lastPt.after && lastPt.after[pk]) || 0;
+
+            return (
+                '<span class="tk-tl-leg-item">' +
+                    '<span class="tk-tl-leg-swatch" style="background:' + meta.color + '"></span>' +
+                    '<span class="tk-tl-leg-name">' + tlEscapeHtml(meta.name) + '</span>' +
+                    '<span class="tk-tl-leg-val">' + final.toFixed(2) + '%</span>' +
+                '</span>'
+            );
+        }).join("");
+
+        panel.innerHTML =
+            '<div class="tk-tl-card">' +
+                '<div class="tk-tl-legend">' +
+                    '<div class="tk-tl-legend-track">' +
+                        '<div class="tk-tl-legend-group">' + legendItemsHtml + '</div>' +
+                        '<div class="tk-tl-legend-group tk-tl-legend-dup" aria-hidden="true">' + legendItemsHtml + '</div>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="tk-tl-chart-wrap">' +
+                    '<svg class="tk-tl-yaxis-svg" width="' + yAxisW + '" height="' + H + '" viewBox="0 0 ' + yAxisW + ' ' + H + '">' +
+                        yAxisParts.join("") +
+                    '</svg>' +
+                    '<div class="tk-tl-plot-scroll">' +
+                        '<svg class="tk-tl-plot-svg" width="' + plotSvgW + '" height="' + H + '" viewBox="0 0 ' + plotSvgW + ' ' + H + '">' +
+                            plotParts.join("") +
+                        '</svg>' +
+                    '</div>' +
+                '</div>' +
+            '</div>';
+
+        const svgEl     = panel.querySelector("svg.tk-tl-plot-svg");
+        const hitEl     = panel.querySelector("#tk_tl_hitarea");
+        const crossEl   = panel.querySelector("#tk_tl_crosshair");
+
+        if (!svgEl || !hitEl || !crossEl) return;
+
+        function updateHoverAtClientPos(clientX, clientY) {
+            const rect = svgEl.getBoundingClientRect();
+            if (!rect || rect.width <= 0) return;
+
+            const svgX  = ((clientX - rect.left) / rect.width) * plotSvgW;
+            const frac  = Math.max(0, Math.min(1, (svgX - padL) / plotW));
+            const idx   = n <= 1 ? 0 : Math.round(frac * (n - 1));
+            const pt    = seriesPts[idx];
+            const cx    = xFor(idx);
+
+            crossEl.setAttribute("x1", cx.toFixed(1));
+            crossEl.setAttribute("x2", cx.toFixed(1));
+
+            crossEl.style.display = "";
+
+            panel.querySelectorAll(".tk-tl-dot").forEach(function (dot) {
+                const pk        = Number(dot.getAttribute("data-cand-pk"));
+                const arr       = pointCoordsByCand[pk];
+                const coord     = arr && arr[idx];
+                const dropped   = pt && pt.kind !== "transfer" && ((pt.before && pt.before[pk]) || 0) > 0.005 && ((pt.after && pt.after[pk]) || 0) <= 0.005;
+
+                if (coord && (coord.val > 0.005 || dropped)) {
+                    dot.setAttribute("cx", coord.x.toFixed(1));
+                    dot.setAttribute("cy", coord.y.toFixed(1));
+
+                    dot.style.display = "";
+                } else dot.style.display = "none";
+            });
+
+            const tip = tlEnsureTooltipEl();
+
+            if (tip) {
+                tip.innerHTML = tlBuildTooltipHtml(pt, candMeta);
+                tlPositionTooltip(tip, clientX, clientY);
+            }
+        }
+
+        function clearHover() {
+            crossEl.style.display = "none";
+            panel.querySelectorAll(".tk-tl-dot").forEach(function (dot) {dot.style.display = "none"});
+            tlHideTooltip();
+        }
+
+        hitEl.addEventListener("mousemove",     function (ev) {updateHoverAtClientPos(ev.clientX, ev.clientY)});
+        hitEl.addEventListener("mouseleave",    clearHover);
+        hitEl.addEventListener("click",         function (ev) {updateHoverAtClientPos(ev.clientX, ev.clientY)});
+
+        const scrollEl = panel.querySelector(".tk-tl-plot-scroll");
+        if (scrollEl) scrollEl.addEventListener("scroll", clearHover, {passive: true});
+    }
+
+    let takafujiTlResizeTimer = null;
+
+    if (typeof window !== "undefined" && !window._takafujiTlResizeBound) {
+        window._takafujiTlResizeBound = true;
+
+        window.addEventListener("resize", function () {
+            if (!takafujiTimelineState.active) return;
+            clearTimeout(takafujiTlResizeTimer);
+
+            takafujiTlResizeTimer = setTimeout(function () {
+                const panel = document.getElementById("takafuji_timeline_panel");
+                if (panel && takafujiTimelineState.active) renderTakafujiTimelinePanel(panel);
+            }, 120);
+        });
+    }
+
+    function showTakafujiTimelineView(navParent) {
+        const gw = document.getElementById("game_window");
+        if (!gw || !navParent) return;
+
+        if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+
+        takafujiTimelineState.active        = true;
+        const navAnchor                     = navParent.parentElement === gw ? navParent : (navParent.closest("#game_window > *") || navParent);
+        takafujiTimelineState.hiddenNodes   = [];
+
+        Array.from(gw.children).forEach(function (ch) {
+            if (ch === navAnchor || ch.id === "takafuji_timeline_panel" || ch.classList.contains("game_header"))    return;
+            if (ch.style.display === "none")                                                                        return;
+
+            takafujiTimelineState.hiddenNodes.push({el: ch, prevDisplay: ch.style.display});
+            ch.style.display = "none";
+        });
+
+        let panel = document.getElementById("takafuji_timeline_panel");
+
+        if (!panel) {
+            panel       = document.createElement("div");
+            panel.id    = "takafuji_timeline_panel";
+
+            gw.insertBefore(panel, navAnchor);
+        }
+
+        panel.style.display = "";
+        renderTakafujiTimelinePanel(panel);
+    }
+
+    function hideTakafujiTimelineView() {
+        takafujiTimelineState.active = false;
+        tlHideTooltip();
+
+        const panel = document.getElementById("takafuji_timeline_panel");
+        if (panel) panel.remove();
+
+        (takafujiTimelineState.hiddenNodes || []).forEach(function (item) {if (item && item.el && item.el.isConnected) item.el.style.display = item.prevDisplay || ""});
+        takafujiTimelineState.hiddenNodes = [];
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiEnsureTimelineBaseline   = tlEnsureBaseline;
+        window.takafujiRecordTimelineStep       = takafujiRecordTimelineStep;
+        window.takafujiRecordTimelineTransfer   = takafujiRecordTimelineTransfer;
+        window.takafujiFinalizeTimeline         = takafujiFinalizeTimeline;
+        window.takafujiShowTimelineView         = showTakafujiTimelineView;
+        window.takafujiHideTimelineView         = hideTakafujiTimelineView;
+        window.takafujiIsTimelineActive         = function () {return Boolean(takafujiTimelineState.active)};
+        window.takafujiGetTimelineState         = function () {return takafujiTimelineState};
+    }
+
+    const TAKAFUJI_TR_CANDS = [1001, 1002, 1003, 1004, 1005];
+
+    function trEscapeHtml(str) {return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function trGetCandidateMeta() {
+        const ct        = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        const candJson  = (ct && Array.isArray(ct.candidate_json)) ? ct.candidate_json : [];
+        const map       = {};
+
+        for (const c of candJson) {
+            if (!c || !c.fields || c.fields.running_mate) continue;
+
+            const pk        = Number(c.pk);
+            const rawLast   = (c.fields.last_name || "").trim() || ("Candidate " + pk);
+            const dispName  = (pk === 1005 || /^independents$/i.test(rawLast)) ? "Others" : rawLast;
+
+            map[pk] = {
+                pk          : pk,
+                name        : dispName,
+                fullName    : ((c.fields.first_name || "") + " " + rawLast).trim() || ("Candidate " + pk),
+                color       : c.fields.color_hex || "#888888"
+            };
+        }
+
+        return map;
+    }
+
+    function trGetPrecinctList() {
+        const ct     = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        const states = (ct && Array.isArray(ct.states_json)) ? ct.states_json : [];
+
+        return states.map(function (st) {return {
+            pk      : Number(st.pk),
+            abbr    : (st.fields && st.fields.abbr) || String(st.pk),
+            name    : (st.fields && st.fields.name) || String(st.pk)
+        }}).sort(function (a, b) {return a.name.localeCompare(b.name, undefined, {sensitivity: "base"})});
+    }
+
+    function trComputeUnitFlow(fromRaw, toRaw, unitElimWeights, elimSet) {
+        const fSum  = TAKAFUJI_TR_CANDS.reduce(function (acc, pk) {return acc + Math.max(0, Number(fromRaw && fromRaw[pk]) || 0)}, 0);
+        const tSum  = TAKAFUJI_TR_CANDS.reduce(function (acc, pk) {return acc + Math.max(0, Number(toRaw   && toRaw  [pk]) || 0)}, 0);
+        const V     = tSum > 0 ? tSum : fSum;
+        const flow  = {};
+        const f     = {};
+        const t     = {};
+
+        TAKAFUJI_TR_CANDS.forEach(function (pk) {
+            flow[pk] = {};
+            TAKAFUJI_TR_CANDS.forEach(function (pk2) {flow[pk][pk2] = 0});
+
+            f[pk] = fSum > 0 ? (Math.max(0, Number(fromRaw  && fromRaw  [pk]) || 0) / fSum) * V : 0;
+            t[pk] = tSum > 0 ? (Math.max(0, Number(toRaw    && toRaw    [pk]) || 0) / tSum) * V : 0;
+        });
+
+        if (V <= 0) return {flow: flow, from: f, to: t, total: 0};
+
+        const mid           = {};
+        const elimOut       = {};
+        const hasElimStep   = elimSet && elimSet.size > 0 && unitElimWeights;
+
+        TAKAFUJI_TR_CANDS.forEach(function (pk) {mid[pk] = 0});
+
+        if (hasElimStep) TAKAFUJI_TR_CANDS.forEach(function (pk) {
+            if (elimSet.has(pk) && unitElimWeights[pk] && f[pk] > 0) {
+                const wMap  = unitElimWeights[pk];
+                let wSum    = 0;
+
+                for (const k in wMap) {
+                    const rPk = Number(k);
+
+                    const w = Math.max(0, Number(wMap[k]) || 0);
+                    if (w > 0 && !elimSet.has(rPk)) wSum += w;
+                }
+
+                if (wSum > 0) {
+                    elimOut[pk] = {};
+
+                    for (const k in wMap) {
+                        const rPk   = Number(k);
+                        const w     = Math.max(0, Number(wMap[k]) || 0);
+
+                        if (w > 0 && !elimSet.has(rPk)) {
+                            const amt           =   f[pk] * (w / wSum);
+                            elimOut[pk][rPk]    =   amt;
+                            mid[rPk]            +=  amt;
+                        }
+                    }
+
+                    return;
+                }
+            }
+
+            mid[pk] += f[pk];
+        });
+
+        else TAKAFUJI_TR_CANDS.forEach(function (pk) {mid[pk] = f[pk]});
+
+        const stay  = {};
+        const loss  = {};
+        const gain  = {};
+        let totLoss = 0;
+
+        TAKAFUJI_TR_CANDS.forEach(function (pk) {
+            stay[pk] = Math.min(mid[pk],    t   [pk]);
+            loss[pk] = Math.max(0,          mid [pk] - t    [pk]);
+            gain[pk] = Math.max(0,          t   [pk] - mid  [pk]);
+
+            totLoss += loss[pk];
+        });
+
+        const stepB = {};
+
+        TAKAFUJI_TR_CANDS.forEach(function (a) {
+            stepB[a] = {};
+
+            TAKAFUJI_TR_CANDS.forEach(function (b) {
+                let v = (a === b) ? stay[a] : 0;
+                if (totLoss > 1e-9 && loss[a] > 0 && gain[b] > 0) v += loss[a] * (gain[b] / totLoss);
+                stepB[a][b] = v;
+            });
+        });
+
+        if (hasElimStep) TAKAFUJI_TR_CANDS.forEach(function (src) {
+            if (elimOut[src]) for (const rKey in elimOut[src]) {
+                const rPk = Number(rKey);
+                const amt = elimOut[src][rPk];
+
+                if (amt > 0 && mid[rPk] > 1e-9) TAKAFUJI_TR_CANDS.forEach(function (dst) {flow[src][dst] += amt * (stepB[rPk][dst] / mid[rPk])});
+            }
+
+            else if (f[src] > 0 && mid[src] > 1e-9) TAKAFUJI_TR_CANDS.forEach(function (dst) {flow[src][dst] += f[src] * (stepB[src][dst] / mid[src])});
+        });
+
+        else TAKAFUJI_TR_CANDS.forEach(function (a) {TAKAFUJI_TR_CANDS.forEach(function (b) {flow[a][b] = stepB[a][b]})})
+        return {flow: flow, from: f, to: t, total: V};
+    }
+
+    function trComputeStageFlow(fromSnap, toSnap, selectedSt, elimWeights, elimPks) {
+        const elimSet = new Set(Array.isArray(elimPks) ? elimPks.map(Number) : []);
+
+        if (selectedSt !== "ALL") {
+            const stPk      = Number(selectedSt);
+            const fMap      = (fromSnap     && fromSnap .byState && fromSnap    .byState[stPk]) || {};
+            const tMap      = (toSnap       && toSnap   .byState && toSnap      .byState[stPk]) || {};
+            const stWeights = (elimWeights  && elimWeights[stPk])                               || null;
+
+            return trComputeUnitFlow(fMap, tMap, stWeights, elimSet);
+        }
+
+        const stateKeys = new Set();
+
+        if (fromSnap    && fromSnap .byState)   Object.keys(fromSnap    .byState).forEach(function (k) {stateKeys.add(Number(k))});
+        if (toSnap      && toSnap   .byState)   Object.keys(toSnap      .byState).forEach(function (k) {stateKeys.add(Number(k))});
+        if (!stateKeys.size)                    return trComputeUnitFlow((fromSnap && fromSnap.total) || {}, (toSnap && toSnap.total) || {}, null, elimSet);
+
+        const aggFlow   = {};
+        const aggFrom   = {};
+        const aggTo     = {};
+        let aggTotal    = 0;
+
+        TAKAFUJI_TR_CANDS.forEach(function (pk) {
+            aggFlow[pk] = {};
+            aggFrom[pk] = 0;
+            aggTo  [pk] = 0;
+
+            TAKAFUJI_TR_CANDS.forEach(function (pk2) {aggFlow[pk][pk2] = 0});
+        });
+
+        stateKeys.forEach(function (stPk) {
+            const fMap      = (fromSnap     && fromSnap .byState && fromSnap    .byState[stPk]) || {};
+            const tMap      = (toSnap       && toSnap   .byState && toSnap      .byState[stPk]) || {};
+            const stWeights = (elimWeights  && elimWeights[stPk])                               || null;
+            const unit      = trComputeUnitFlow(fMap, tMap, stWeights, elimSet);
+
+            aggTotal += unit.total;
+
+            TAKAFUJI_TR_CANDS.forEach(function (a) {
+                aggFrom [a] += unit.from    [a];
+                aggTo   [a] += unit.to      [a];
+
+                TAKAFUJI_TR_CANDS.forEach(function (b) {aggFlow[a][b] += unit.flow[a][b]});
+            });
+        });
+
+        return {flow: aggFlow, from: aggFrom, to: aggTo, total: aggTotal};
+    }
+
+    function trEnsureTooltipEl() {
+        let tip = document.getElementById("takafuji_tr_tooltip");
+
+        if (!tip && document.body) {
+            tip     = document.createElement("div");
+            tip.id  = "takafuji_tr_tooltip";
+
+            document.body.appendChild(tip);
+        }
+
+        return tip;
+    }
+
+    function trHideTooltip() {
+        const tip = document.getElementById("takafuji_tr_tooltip");
+        if (tip) tip.classList.remove("is-visible");
+    }
+
+    function trPositionTooltip(tip, clientX, clientY) {
+        if (!tip) return;
+
+        const pad   = 12;
+        const vw    = window.innerWidth     || 1024;
+        const vh    = window.innerHeight    || 768;
+
+        tip.style.left  = "0px";
+        tip.style.top   = "0px";
+
+        tip.classList.add("is-visible");
+        const rect = tip.getBoundingClientRect();
+
+        let x = clientX + 16;
+        let y = clientY - rect.height / 2;
+
+        if (x + rect.width  + pad > vw) x = clientX - rect.width - 16;
+        if (x < pad)                    x = pad;
+        if (y + rect.height + pad > vh) y = vh - rect.height - pad;
+        if (y < pad)                    y = pad;
+
+        tip.style.left  = Math.round(x) + "px";
+        tip.style.top   = Math.round(y) + "px";
+    }
+
+    function trBuildModel(selectedSt) {
+        const st = typeof takafujiTransferState !== "undefined" ? takafujiTransferState : null;
+        if (!st) return null;
+
+        const ct = typeof campaignTrail_temp !== "undefined" ? campaignTrail_temp : null;
+        if (!st.finalized && typeof window !== "undefined" && typeof window.takafujiFinalizeTransfer === "function") window.takafujiFinalizeTransfer((ct && ct.final_overall_results) || []);
+
+        const opening   = st.opening || {byState: {}, total: trMakeEmptyCandMap(), grandTotal: 0};
+        const primary   = st.primary || opening;
+        const hasRunoff = Boolean(st.hasRunoff && st.runoff && st.runoff.grandTotal > 0);
+        const runoff    = hasRunoff ? st.runoff : null;
+        const flowOP    = trComputeStageFlow(opening, primary, selectedSt, null, null);
+
+        if (hasRunoff) {
+            const flowPR = trComputeStageFlow(primary, runoff, selectedSt, st.elimWeights, st.elimPks);
+
+            return {
+                stages: [
+                    {key: "opening",    label: "Opening",   votes: flowOP.from, total: flowOP.total},
+                    {key: "primary",    label: "Primary",   votes: flowOP.to,   total: flowOP.total},
+                    {key: "runoff",     label: "Runoff",    votes: flowPR.to,   total: flowPR.total}
+                ],
+
+                links: [
+                    {fromIdx: 0, toIdx: 1, fromLabel: "Opening", toLabel: "Primary",    flow: flowOP.flow, total: flowOP.total},
+                    {fromIdx: 1, toIdx: 2, fromLabel: "Primary", toLabel: "Runoff",     flow: flowPR.flow, total: flowPR.total}
+                ],
+
+                elimSet: new Set(Array.isArray(st.elimPks) ? st.elimPks.map(Number) : [])
+            };
+        }
+
+        const secondLabel = st.endedAtPrimary ? "Primary" : "Final";
+
+        return {
+            stages  : [
+                {key: "opening", label: "Opening",      votes: flowOP.from, total: flowOP.total},
+                {key: "primary", label: secondLabel,    votes: flowOP.to,   total: flowOP.total}
+            ],
+
+            links   : [{fromIdx: 0, toIdx: 1, fromLabel: "Opening", toLabel: secondLabel, flow: flowOP.flow, total: flowOP.total}],
+            elimSet : new Set()
+        };
+    }
+
+    function trPossessive(name) {
+        const s = String(name || "").trim();
+        return /s$/i.test(s) ? (s + "'") : (s + "'s");
+    }
+
+    function trBuildRibbonTooltipHtml(rb, model, candMeta) {
+        const srcMeta   = candMeta[rb.srcPk] || {name: String(rb.srcPk), color: "#888888"};
+        const dstMeta   = candMeta[rb.dstPk] || {name: String(rb.dstPk), color: "#888888"};
+        const srcTot    = (model.stages[rb.fromIdx] .votes[rb.srcPk]) || 0;
+        const dstTot    = (model.stages[rb.toIdx]   .votes[rb.dstPk]) || 0;
+        const grandTot  = rb.stageTotal || 1;
+        const pctCampus = (rb.votes / grandTot) * 100;
+        const pctOfSrc  = srcTot > 0 ? (rb.votes / srcTot) * 100 : 0;
+        const pctOfDst  = dstTot > 0 ? (rb.votes / dstTot) * 100 : 0;
+        const isRetain  = rb.srcPk === rb.dstPk;
+
+        const headHtml = isRetain
+            ? '<div class="tk-tr-tt-head is-centered">' +
+                  '<div class="tk-tr-tt-stage">' + trEscapeHtml(rb.fromLabel) + ' ▶ ' + trEscapeHtml(rb.toLabel) + '</div>' +
+              '</div>'
+            : '<div class="tk-tr-tt-head is-centered">' +
+                  '<div class="tk-tr-tt-stage">' + trEscapeHtml(rb.fromLabel) + ' ▶ ' + trEscapeHtml(rb.toLabel) + '</div>' +
+                  '<div class="tk-tr-tt-title">' +
+                      '<span class="tk-tr-tt-swatch" style="background:' + srcMeta.color + '"></span>' +
+                      '<span class="tk-tr-tt-cand">' + trEscapeHtml(srcMeta.name) + '</span>' +
+                      '<span class="tk-tr-tt-arrow">▶</span>' +
+                      '<span class="tk-tr-tt-swatch" style="background:' + dstMeta.color + '"></span>' +
+                      '<span class="tk-tr-tt-cand">' + trEscapeHtml(dstMeta.name) + '</span>' +
+                  '</div>' +
+              '</div>';
+
+        const srcShareLbl = isRetain
+            ? ('Share of ' + trEscapeHtml(rb.fromLabel))
+            : ('Share of ' + trEscapeHtml(trPossessive(srcMeta.name)) + ' ' + trEscapeHtml(rb.fromLabel));
+
+        const dstShareLbl = isRetain
+            ? ('Share of ' + trEscapeHtml(rb.toLabel))
+            : ('Share of ' + trEscapeHtml(trPossessive(dstMeta.name)) + ' ' + trEscapeHtml(rb.toLabel));
+
+        return (headHtml +
+        '<div class="tk-tr-tt-rows">' +
+            '<div class="tk-tr-tt-stat"><span>Voters</span><span class="tk-tr-tt-val">' + Math.round(rb.votes).toLocaleString() + ' <span class="tk-tr-tt-muted">(' + pctCampus.toFixed(2) + '%)</span></span></div>' +
+            '<div class="tk-tr-tt-stat"><span>' + srcShareLbl + '</span><span class="tk-tr-tt-val">' + pctOfSrc.toFixed(2) + '%</span></div>' +
+            '<div class="tk-tr-tt-stat"><span>' + dstShareLbl + '</span><span class="tk-tr-tt-val">' + pctOfDst.toFixed(2) + '%</span></div>' +
+        '</div>');
+    }
+
+    function trBuildNodeTooltipHtml(stageIdx, pk, model, candMeta) {
+        const stage     = model.stages[stageIdx];
+        const meta      = candMeta[pk] || {name: String(pk), color: "#888888"};
+        const votes     = (stage.votes && stage.votes[pk]) || 0;
+        const pct       = stage.total > 0 ? (votes / stage.total) * 100 : 0;
+        const sections  = [];
+        const inLink    = model.links.find(function (l) {return l.toIdx === stageIdx});
+
+        if (inLink && votes > 0) {
+            const items = TAKAFUJI_TR_CANDS.map(function (srcPk) {
+                return {pk: srcPk, votes: (inLink.flow[srcPk] && inLink.flow[srcPk][pk]) || 0};
+            }).filter(function (x) {return x.votes >= 0.5}).sort(function (a, b) {return b.votes - a.votes});
+
+            if (items.length) {
+                const rows = items.map(function (it) {
+                    const m = candMeta[it.pk] || {name: String(it.pk), color: "#888888"};
+                    const p = (it.votes / votes) * 100;
+
+                    return ('<div class="tk-tr-tt-row">' +
+                        '<span class="tk-tr-tt-swatch" style="background:' + m.color + '"></span>' +
+                        '<span class="tk-tr-tt-name">'  + trEscapeHtml(m.name) + '</span>' +
+                        '<span class="tk-tr-tt-val">'   + Math.round(it.votes).toLocaleString() + ' <span class="tk-tr-tt-muted">(' + p.toFixed(2) + '%)</span></span>' +
+                    '</div>');
+                }).join("");
+
+                sections.push('<div class="tk-tr-tt-sec"><div class="tk-tr-tt-sec-lbl">From ' + trEscapeHtml(inLink.fromLabel) + '</div>' + rows + '</div>');
+            }
+        }
+
+        const outLink = model.links.find(function (l) {return l.fromIdx === stageIdx});
+
+        if (outLink && votes > 0) {
+            const items = TAKAFUJI_TR_CANDS.map(function (dstPk) {
+                return {pk: dstPk, votes: (outLink.flow[pk] && outLink.flow[pk][dstPk]) || 0};
+            }).filter(function (x) {return x.votes >= 0.5}).sort(function (a, b) {return b.votes - a.votes});
+
+            if (items.length) {
+                const rows = items.map(function (it) {
+                    const m = candMeta[it.pk] || {name: String(it.pk), color: "#888888"};
+                    const p = (it.votes / votes) * 100;
+
+                    return ('<div class="tk-tr-tt-row">' +
+                        '<span class="tk-tr-tt-swatch" style="background:' + m.color + '"></span>' +
+                        '<span class="tk-tr-tt-name">' + trEscapeHtml(m.name) + '</span>' +
+                        '<span class="tk-tr-tt-val">' + Math.round(it.votes).toLocaleString() + ' <span class="tk-tr-tt-muted">(' + p.toFixed(2) + '%)</span></span>' +
+                    '</div>');
+                }).join("");
+
+                sections.push('<div class="tk-tr-tt-sec"><div class="tk-tr-tt-sec-lbl">To ' + trEscapeHtml(outLink.toLabel) + '</div>' + rows + '</div>');
+            }
+        }
+
+        return ('<div class="tk-tr-tt-head">' +
+            '<div class="tk-tr-tt-stage">' + trEscapeHtml(stage.label) + '</div>' +
+            '<div class="tk-tr-tt-title">' +
+                '<span class="tk-tr-tt-swatch" style="background:' + meta.color + '"></span>' +
+                '<span class="tk-tr-tt-cand">' + trEscapeHtml(meta.name) + '</span>' +
+                '<span class="tk-tr-tt-head-val">' + Math.round(votes).toLocaleString() + ' <span class="tk-tr-tt-muted">(' + pct.toFixed(2) + '%)</span></span>' +
+            '</div>' +
+        '</div>' + sections.join(""));
+    }
+
+    function renderTakafujiTransferPanel(panel) {
+        if (!panel) return;
+
+        const st            = typeof takafujiTransferState !== "undefined" ? takafujiTransferState : {selectedSt: "ALL"};
+        const selectedSt    = st.selectedSt || "ALL";
+        const candMeta      = trGetCandidateMeta();
+        const precincts     = trGetPrecinctList();
+        const model         = trBuildModel(selectedSt);
+
+        if (!model || !model.stages.length) {
+            panel.innerHTML = '<div class="tk-tr-card"><div class="tk-tr-empty">No voter transfer data available.</div></div>';
+            return;
+        }
+
+        const numStages = model.stages.length;
+        const isMobile  = typeof window !== "undefined" && window.innerWidth <= 768;
+        const availW    = Math.max(240, (panel.clientWidth || 720) - (isMobile ? 24 : 70));
+        const svgW      = isMobile ? Math.max(availW, numStages === 3 ? 560 : 380) : Math.max(480, availW);
+        const barW      = 14;
+        const padL      = isMobile ? 64 : 78;
+        const padR      = isMobile ? 64 : 78;
+        const padT      = 30;
+        const padB      = 14;
+        const nodeGap   = 12;
+        const chartH    = 380;
+        const svgH      = padT + chartH + padB;
+        const innerW    = Math.max(120, svgW - padL - padR - barW);
+        const colX      = [];
+
+        for (let s = 0; s < numStages; s++) colX.push(numStages === 1 ? padL : padL + (s / (numStages - 1)) * innerW);
+
+        const stageNodes = model.stages.map(function (stage, sIdx) {
+            const active = TAKAFUJI_TR_CANDS.map(function (pk) {
+                const v = (stage.votes && stage.votes[pk]) || 0;
+                const p = stage.total > 0 ? (v / stage.total) * 100 : 0;
+
+                return {pk: pk, votes: v, pct: p};
+            }).filter(function (c) {return c.pct > 0.01}).sort(function (a, b) {return b.votes - a.votes || a.pk - b.pk});
+
+            const n         = active.length;
+            const usableH   = Math.max(60, chartH - Math.max(0, n - 1) * nodeGap);
+            const minH      = 4;
+            const sumV      = active.reduce(function (acc, c) {return acc + c.votes}, 0) || 1;
+            const rawHs     = active.map(function (c) {return Math.max(minH, (c.votes / sumV) * usableH)});
+            const rawSumH   = rawHs.reduce(function (acc, h) {return acc + h}, 0) || 1;
+            const scaleH    = usableH / rawSumH;
+            let curY        = padT;
+            const byPk      = {};
+            const list      = [];
+
+            active.forEach(function (c, idx) {
+                const h = rawHs[idx] * scaleH;
+
+                const node = {
+                    stageIdx    : sIdx,
+                    pk          : c.pk,
+                    votes       : c.votes,
+                    pct         : c.pct,
+                    x           : colX[sIdx],
+                    y           : curY,
+                    h           : h,
+                    outY        : curY,
+                    inY         : curY
+                };
+
+                byPk[c.pk] = node;
+                list.push(node);
+                curY += h + nodeGap;
+            });
+
+            return {list: list, byPk: byPk};
+        });
+
+        const defsParts     = [];
+        const ribbonParts   = [];
+        const nodeParts     = [];
+        const labelParts    = [];
+        const ribbons       = [];
+
+        model.links.forEach(function (link, lIdx) {
+            const fromNodes = stageNodes[link.fromIdx];
+            const toNodes   = stageNodes[link.toIdx];
+
+            fromNodes   .list.forEach(function (sNode) {sNode.outY  = sNode.y});
+            toNodes     .list.forEach(function (tNode) {tNode.inY   = tNode.y});
+
+            const pairs = [];
+
+            fromNodes.list.forEach(function (sNode, sOrd) {toNodes.list.forEach(function (tNode, tOrd) {
+                const v = (link.flow[sNode.pk] && link.flow[sNode.pk][tNode.pk]) || 0;
+                if (v < 0.5) return;
+
+                pairs.push({
+                    sNode   : sNode,
+                    tNode   : tNode,
+                    sOrd    : sOrd,
+                    tOrd    : tOrd,
+                    votes   : v
+                });
+            })});
+
+            const outOrder  = pairs.slice().sort(function (a, b) {return a.sOrd - b.sOrd || a.tOrd - b.tOrd});
+            const inOrder   = pairs.slice().sort(function (a, b) {return a.tOrd - b.tOrd || a.sOrd - b.sOrd});
+            const outGeom   = new Map();
+            const inGeom    = new Map();
+
+            outOrder.forEach(function (p) {
+                const h = p.sNode.votes > 0 ? (p.votes / p.sNode.votes) * p.sNode.h : 0;
+                outGeom.set(p, {y0: p.sNode.outY, y1: p.sNode.outY + h});
+                p.sNode.outY += h;
+            });
+
+            inOrder.forEach(function (p) {
+                const h = p.tNode.votes > 0 ? (p.votes / p.tNode.votes) * p.tNode.h : 0;
+                inGeom.set(p, {y0: p.tNode.inY, y1: p.tNode.inY + h});
+                p.tNode.inY += h;
+            });
+
+            pairs.sort(function (a, b) {
+                const aRet = a.sNode.pk === a.tNode.pk ? 0 : 1;
+                const bRet = b.sNode.pk === b.tNode.pk ? 0 : 1;
+
+                if (aRet !== bRet) return aRet - bRet;
+                return b.votes - a.votes;
+            });
+
+            pairs.forEach(function (p) {
+                const og = outGeom.get(p);
+                const ig = inGeom .get(p);
+                const x0 = p.sNode.x + barW;
+                const x1 = p.tNode.x;
+                const mx = (x0 + x1) / 2;
+
+                const srcMeta   = candMeta[p.sNode.pk] || {color: "#888888"};
+                const dstMeta   = candMeta[p.tNode.pk] || {color: "#888888"};
+                const isRetain  = p.sNode.pk === p.tNode.pk;
+                const rId       = ribbons.length;
+                let fillAttr    = srcMeta.color;
+
+                if (!isRetain) {
+                    const gId = "tk_tr_grad_" + lIdx + "_" + p.sNode.pk + "_" + p.tNode.pk;
+
+                    defsParts.push('<linearGradient id="'   + gId + '" gradientUnits="userSpaceOnUse" x1="' + x0.toFixed(1) + '" y1="0" x2="' + x1.toFixed(1) + '" y2="0">' +
+                        '<stop offset="0%" stop-color="'    + srcMeta.color + '"/>' +
+                        '<stop offset="100%" stop-color="'  + dstMeta.color + '"/>' +
+                    '</linearGradient>');
+
+                    fillAttr = "url(#" + gId + ")";
+                }
+
+                const dPath =
+                    "M "    + x0.toFixed(1) + "," + og.y0.toFixed(1) +
+                    " C "   + mx.toFixed(1) + "," + og.y0.toFixed(1) + " " + mx.toFixed(1) + "," + ig.y0.toFixed(1) + " " + x1.toFixed(1) + "," + ig.y0.toFixed(1) +
+                    " L "   + x1.toFixed(1) + "," + ig.y1.toFixed(1) +
+                    " C "   + mx.toFixed(1) + "," + ig.y1.toFixed(1) + " " + mx.toFixed(1) + "," + og.y1.toFixed(1) + " " + x0.toFixed(1) + "," + og.y1.toFixed(1) +
+                    " Z";
+
+                ribbons.push({
+                    id          : rId,
+                    fromIdx     : link.fromIdx,
+                    toIdx       : link.toIdx,
+                    fromLabel   : link.fromLabel,
+                    toLabel     : link.toLabel,
+                    srcPk       : p.sNode.pk,
+                    dstPk       : p.tNode.pk,
+                    votes       : p.votes,
+                    stageTotal  : link.total
+                });
+
+                ribbonParts.push('<path class="tk-tr-ribbon ' + (isRetain ? 'is-retain' : 'is-transfer') + '"' +
+                    ' data-rb-id="'     + rId           + '"' +
+                    ' data-from-s="'    + link.fromIdx  + '"' +
+                    ' data-from-pk="'   + p.sNode.pk    + '"' +
+                    ' data-to-s="'      + link.toIdx    + '"' +
+                    ' data-to-pk="'     + p.tNode.pk    + '"' +
+                    ' d="'              + dPath         + '"' +
+                    ' fill="'           + fillAttr      + '"/>'
+                );
+            });
+        });
+
+        model.stages.forEach(function (stage, sIdx) {
+            const cx = colX[sIdx] + barW / 2;
+            labelParts.push('<text x="' + cx.toFixed(1) + '" y="16" text-anchor="middle" class="tk-tr-col-head">' + trEscapeHtml(stage.label) + '</text>');
+
+            stageNodes[sIdx].list.forEach(function (node) {
+                const meta = candMeta[node.pk] || {name: String(node.pk), color: "#888888"};
+                const midY = node.y + node.h / 2;
+
+                nodeParts.push('<rect class="tk-tr-node"'               +
+                    ' data-stage="' + sIdx                              + '"' +
+                    ' data-pk="'    + node.pk                           + '"' +
+                    ' x="'          + node.x.toFixed(1)                 + '"' +
+                    ' y="'          + node.y.toFixed(1)                 + '"' +
+                    ' width="'      + barW                              + '"' +
+                    ' height="'     + Math.max(2, node.h).toFixed(1)    + '"' +
+                    ' rx="2.5"'     +
+                    ' fill="'       + meta.color                        + '"/>'
+                );
+
+                if (node.pct >= 5) {
+                    if (sIdx === 0) {labelParts.push(
+                        '<text x="' + (node.x - 8).toFixed(1) + '" y="' + (midY - 2)    .toFixed(1) + '" text-anchor="end" class="tk-tr-lbl-name">' + trEscapeHtml(meta.name)   + '</text>' +
+                        '<text x="' + (node.x - 8).toFixed(1) + '" y="' + (midY + 11)   .toFixed(1) + '" text-anchor="end" class="tk-tr-lbl-pct">'  + node.pct.toFixed(2)       + '%</text>'
+                    )} else if (sIdx === numStages - 1) {labelParts.push(
+                        '<text x="' + (node.x + barW + 8).toFixed(1) + '" y="' + (midY - 2)     .toFixed(1) + '" text-anchor="start" class="tk-tr-lbl-name">'   + trEscapeHtml(meta.name)   + '</text>' +
+                        '<text x="' + (node.x + barW + 8).toFixed(1) + '" y="' + (midY + 11)    .toFixed(1) + '" text-anchor="start" class="tk-tr-lbl-pct">'    + node.pct.toFixed(2)       + '%</text>'
+                    )} else if (node.h >= 16) {
+                        const pctTxt    = node.pct.toFixed(2) + "%";
+                        const maxChars  = Math.max(meta.name.length, pctTxt.length);
+                        const pillW     = Math.max(40, maxChars * 5.8 + 8);
+                        const pillH     = 26;
+                        const px        = cx - pillW / 2;
+                        const py        = midY - pillH / 2;
+
+                        labelParts.push('<g class="tk-tr-mid-pill">' +
+                            '<rect x="' + px.toFixed(1) + '" y="' + py              .toFixed(1) + '" width="' + pillW.toFixed(1) + '" height="' + pillH + '" rx="4" fill="rgba(4, 20, 24, 0.84)" stroke="' + meta.color + '" stroke-opacity="0.65" stroke-width="1"/>' +
+                            '<text x="' + cx.toFixed(1) + '" y="' + (midY - 2)      .toFixed(1) + '" text-anchor="middle" class="tk-tr-lbl-mid">'       + trEscapeHtml(meta.name)   + '</text>' +
+                            '<text x="' + cx.toFixed(1) + '" y="' + (midY + 9.5)    .toFixed(1) + '" text-anchor="middle" class="tk-tr-lbl-mid-pct">'   + trEscapeHtml(pctTxt)      + '</text>' +
+                        '</g>');
+                    }
+                }
+            });
+        });
+
+        const precinctOptsHtml = '<option value="ALL"' + (selectedSt === "ALL" ? ' selected' : '') + '>Campus-Wide</option>' + precincts.map(function (p) {
+            const selAttr = String(selectedSt) === String(p.pk) ? ' selected' : '';
+            return '<option value="' + p.pk + '"' + selAttr + '>' + trEscapeHtml(p.name) + '</option>';
+        }).join("");
+
+        panel.innerHTML =
+            '<div class="tk-tr-card">' +
+                '<div class="tk-tr-head">' +
+                    '<select id="takafuji_tr_precinct_select" class="tk-tr-select" aria-label="Select Precinct">' + precinctOptsHtml + '</select>' +
+                '</div>' +
+                '<div class="tk-tr-chart-scroll">' +
+                    '<svg class="tk-tr-svg" width="' + svgW + '" height="' + svgH + '" viewBox="0 0 ' + svgW + ' ' + svgH + '">' +
+                        '<defs>' + defsParts.join("") + '</defs>' +
+                        '<g class="tk-tr-ribbons">' + ribbonParts.join("") + '</g>' +
+                        '<g class="tk-tr-nodes">'   + nodeParts.join("")   + '</g>' +
+                        '<g class="tk-tr-labels">'  + labelParts.join("")  + '</g>' +
+                    '</svg>' +
+                '</div>' +
+            '</div>';
+
+        const selEl = panel.querySelector("#takafuji_tr_precinct_select");
+
+        if (selEl) selEl.addEventListener("change", function () {
+            if (typeof takafujiTransferState !== "undefined") takafujiTransferState.selectedSt = selEl.value;
+
+            trHideTooltip               ();
+            renderTakafujiTransferPanel (panel);
+        });
+
+        const svgEl     = panel.querySelector("svg.tk-tr-svg");
+        const ribbonEls = Array.from(panel.querySelectorAll(".tk-tr-ribbon"));
+        const nodeEls   = Array.from(panel.querySelectorAll(".tk-tr-node"));
+
+        function clearHighlight() {
+            ribbonEls   .forEach(function (el) {el.classList.remove("is-dimmed", "is-active")});
+            nodeEls     .forEach(function (el) {el.classList.remove("is-dimmed", "is-active")});
+
+            trHideTooltip();
+        }
+
+        function highlightRibbon(rId, clientX, clientY) {
+            const rb = ribbons[rId];
+            if (!rb) return;
+
+            ribbonEls.forEach(function (el) {
+                const match = Number(el.getAttribute("data-rb-id")) === rId;
+
+                el.classList.toggle("is-active",    match);
+                el.classList.toggle("is-dimmed",    !match);
+            });
+
+            nodeEls.forEach(function (el) {
+                const s     = Number(el.getAttribute("data-stage"));
+                const pk    = Number(el.getAttribute("data-pk"));
+                const match = (s === rb.fromIdx && pk === rb.srcPk) || (s === rb.toIdx && pk === rb.dstPk);
+
+                el.classList.toggle("is-active",    match);
+                el.classList.toggle("is-dimmed",    !match);
+            });
+
+            const tip = trEnsureTooltipEl();
+
+            if (tip) {
+                tip.innerHTML = trBuildRibbonTooltipHtml(rb, model, candMeta);
+                trPositionTooltip(tip, clientX, clientY);
+            }
+        }
+
+        function highlightNode(stageIdx, pk, clientX, clientY) {
+            const linkedNodes = new Set([stageIdx + ":" + pk]);
+
+            ribbonEls.forEach(function (el) {
+                const fs    = Number(el.getAttribute("data-from-s"));
+                const fpk   = Number(el.getAttribute("data-from-pk"));
+                const ts    = Number(el.getAttribute("data-to-s"));
+                const tpk   = Number(el.getAttribute("data-to-pk"));
+                const match = (fs === stageIdx && fpk === pk) || (ts === stageIdx && tpk === pk);
+
+                el.classList.toggle("is-active",    match);
+                el.classList.toggle("is-dimmed",    !match);
+
+                if (match) {
+                    linkedNodes.add(fs + ":" + fpk);
+                    linkedNodes.add(ts + ":" + tpk);
+                }
+            });
+
+            nodeEls.forEach(function (el) {
+                const key   = el.getAttribute("data-stage") + ":" + el.getAttribute("data-pk");
+                const match = linkedNodes.has(key);
+
+                el.classList.toggle("is-active", match);
+                el.classList.toggle("is-dimmed", !match);
+            });
+
+            const tip = trEnsureTooltipEl();
+
+            if (tip) {
+                tip.innerHTML = trBuildNodeTooltipHtml(stageIdx, pk, model, candMeta);
+                trPositionTooltip(tip, clientX, clientY);
+            }
+        }
+
+        ribbonEls.forEach(function (el) {
+            const rId = Number(el.getAttribute("data-rb-id"));
+
+            el.addEventListener("mousemove",    function (ev) {highlightRibbon(rId, ev.clientX, ev.clientY)});
+            el.addEventListener("click",        function (ev) {highlightRibbon(rId, ev.clientX, ev.clientY)});
+            el.addEventListener("mouseleave",   clearHighlight);
+        });
+
+        nodeEls.forEach(function (el) {
+            const sIdx  = Number(el.getAttribute("data-stage"));
+            const pk    = Number(el.getAttribute("data-pk"));
+
+            el.addEventListener("mousemove",    function (ev) {highlightNode(sIdx, pk, ev.clientX, ev.clientY)});
+            el.addEventListener("click",        function (ev) {highlightNode(sIdx, pk, ev.clientX, ev.clientY)});
+            el.addEventListener("mouseleave",   clearHighlight);
+        });
+
+        if (svgEl) svgEl.addEventListener("mouseleave", clearHighlight);
+
+        const scrollEl = panel.querySelector(".tk-tr-chart-scroll");
+        if (scrollEl) scrollEl.addEventListener("scroll", clearHighlight, {passive: true});
+    }
+
+    let takafujiTrResizeTimer = null;
+
+    if (typeof window !== "undefined" && !window._takafujiTrResizeBound) {
+        window._takafujiTrResizeBound = true;
+
+        window.addEventListener("resize", function () {
+            if (typeof takafujiTransferState === "undefined" || !takafujiTransferState.active) return;
+            clearTimeout(takafujiTrResizeTimer);
+
+            takafujiTrResizeTimer = setTimeout(function () {
+                const panel = document.getElementById("takafuji_transfer_panel");
+                if (panel && takafujiTransferState.active) renderTakafujiTransferPanel(panel);
+            }, 120);
+        });
+    }
+
+    function showTakafujiTransferView(navParent) {
+        const gw = document.getElementById("game_window");
+        if (!gw || !navParent) return;
+
+        if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+
+        takafujiTransferState.active        = true;
+        const navAnchor                     = navParent.parentElement === gw ? navParent : (navParent.closest("#game_window > *") || navParent);
+        takafujiTransferState.hiddenNodes   = [];
+
+        Array.from(gw.children).forEach(function (ch) {
+            if (ch === navAnchor || ch.id === "takafuji_transfer_panel" || ch.classList.contains("game_header"))    return;
+            if (ch.style.display === "none")                                                                        return;
+
+            takafujiTransferState.hiddenNodes.push({el: ch, prevDisplay: ch.style.display});
+            ch.style.display = "none";
+        });
+
+        let panel = document.getElementById("takafuji_transfer_panel");
+
+        if (!panel) {
+            panel       = document.createElement("div");
+            panel.id    = "takafuji_transfer_panel";
+
+            gw.insertBefore(panel, navAnchor);
+        }
+
+        panel.style.display = "";
+        renderTakafujiTransferPanel(panel);
+    }
+
+    function hideTakafujiTransferView() {
+        if (typeof takafujiTransferState !== "undefined") takafujiTransferState.active = false;
+        trHideTooltip();
+
+        const panel = document.getElementById("takafuji_transfer_panel");
+        if (panel) panel.remove();
+
+        if (typeof takafujiTransferState !== "undefined") {
+            (takafujiTransferState.hiddenNodes || []).forEach(function (item) {if (item && item.el && item.el.isConnected) item.el.style.display = item.prevDisplay || ""});
+            takafujiTransferState.hiddenNodes = [];
+        }
+    }
+
+    if (typeof window !== "undefined") {
+        window.takafujiShowTransferView = showTakafujiTransferView;
+        window.takafujiHideTransferView = hideTakafujiTransferView;
+        window.takafujiIsTransferActive = function () {return typeof takafujiTransferState !== "undefined" && Boolean(takafujiTransferState.active)};
+    }
+
     let takafujiTweetSavedPos       = null;
     let takafujiTweetSeen           = {};
     let takafujiTweetRead           = {};
     let takafujiTweetLastRendered   = {};
     let takafujiTweetSeq            = 0;
+    let takafujiFeedTab             = "tweet";
 
     const TW_ICON_LIKE      = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 13.8s-5.5-3.3-5.5-7A3.2 3.2 0 0 1 8 4.6a3.2 3.2 0 0 1 5.5 2.2c0 3.7-5.5 7-5.5 7z"/></svg>';
     const TW_ICON_COMMENT   = '<svg viewBox="0 0 16 16" fill="currentColor"><path d="M2.6 3h10.8A1.6 1.6 0 0 1 15 4.6v6a1.6 1.6 0 0 1-1.6 1.6H6.3L3.1 14.5a.45.45 0 0 1-.7-.37V12.2A1.6 1.6 0 0 1 1 10.6v-6A1.6 1.6 0 0 1 2.6 3z"/></svg>';
@@ -23012,7 +26748,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         if (atom === "DateRevealed")    return Boolean(st.flags && st.flags["DateRevealed"]);
         if (atom === "AmiDismissed")    return Boolean(st.flags && st.flags["AmiDismissed"]);
         if (atom === "MoheijiRumors")   return Boolean(st.flags && st.flags["MoheijiRumors"]);
-        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50);
+        if (atom === "YuukiOut")        return Boolean((Number(st.Yuuki) || 0) <= -50 || (st.nuked && st.nuked[1001]));
 
         const routeMatch = atom.match(/^Route\s*(=|==|!=)\s*([A-E](?:\s*,\s*[A-E])*)$/i);
 
@@ -23331,57 +27067,213 @@ table.takafuji-styled-table .takafuji-table-swatch {
         };
     }
 
-    function buildStatLines() {
-        const mode  = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
-        const st    = typeof takafujiState !== "undefined" && takafujiState ? takafujiState : {};
+    const TAKAFUJI_STAT_CAPS_DISPLAY = {
+        yuuki   : {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6},
+        satsuki : {Poise: 6, Staff: 8, Conservatives: 6, Clubs: 4, FinAid: 4, Ami: 6, Hazuki: 6, Yuuki: 8}
+    };
 
-        if (mode === "yuuki") {
-            const poise     = Number(st.Poise)      || 0;
-            const budget    = Number(st.Budget)     || 0;
-            const crc       = Number(st.CRC)        || 0;
-            const chisato   = Number(st.Chisato)    || 0;
-            const mouri     = Number(st.Mouri)      || 0;
-            const satsuki   = Number(st.Satsuki)    || 0;
+    function getStatDisplayValue(key, st, mode) {
+        if (mode === "satsuki" && (key === "Clubs" || key === "FinAid")) return -(Number(st[key]) || 0);
+        return Number(st[key]) || 0;
+    }
 
-            const chisatoReconciled = Boolean(st.flags && st.flags["chisatoReconciled"]);
-            const chisatoLeft       = chisato <= -50 && !chisatoReconciled;
+    function evalStatTierCond(rawCond, val, ctx, key) {
+        let c = String(rawCond || "").trim().replace(/\s+/g, " ");
+        if (!c || c === "else") return {matched: true, sentinel: false, hideNum: false};
 
-            const poiseWord     = poise     >=   4 ? "Solid"    : (poise    >= 2        ? "Steady"      : (poise    >=  0 ? "Earnest"   : "Rattled"));
-            const budgetWord    = budget    >=   4 ? "Flush"    : (budget   >= 3        ? "Healthy"     : (budget   >=  2 ? "Positive"  : (budget   >=  1 ? "Shoestring"    : "Depleted")));
-            const crcText       = crc       <= -50 ? "Split"    : ((crc     >= 5        ? "United"      : (crc      >=  3 ? "Solid"     : (crc      >=  1 ? "Supportive"    : "Tense")))                                    + " (" + crc        + ")");
-            const chisatoText   = chisatoLeft      ? "Out"      : (chisatoReconciled    ? "Reconciled"  : ((chisato >=  3 ? "Devoted"   : (chisato  >=  1 ? "Steadfast"     : (chisato >= 0 ? "Cautious" : "Strained")))    + " (" + chisato    + ")"));
-            const mouriWord     = mouri     >=   3 ? "Aligned"  : (mouri    >= 1        ? "Cordial"     : (mouri    >= -1 ? "Neutral"   : (mouri    >= -3 ? "Frosty"        : "Burned")));
-            const satsukiWord   = satsuki   >=   4 ? "Close"    : (satsuki  >= 2        ? "Warming"     : (satsuki  >=  1 ? "Cautious"  : "Rival"));
+        if (c === "state:split")                                                return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:burned")                                               return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:hostile")                                              return {matched: val <= -50, sentinel: true, hideNum: true};
+        if (c === "state:out"           || c === "sentinel:chisatoLeft")        return {matched: key === "Mifuyu" ? ctx.mifuyuLeft : (key === "Isara" ? ctx.isaraLeft : (key === "Michiru" ? ctx.michiruLeft : ctx.chisatoLeft)), sentinel: true, hideNum: true};
+        if (c === "state:reconciled"    || c === "flag:chisatoReconciled")      return {matched: key === "Hazuki" ? ctx.hazukiReconciled : ctx.chisatoReconciled, sentinel: false,    hideNum: true};
+        if (c === "state:dismissed"     || c === "sentinel:amiDismissed")       return {matched: ctx.amiDismissed,      sentinel: true,     hideNum: true};
+        if (c === "state:withdrawn"     || c === "sentinel:yuukiWithdrawn")     return {matched: ctx.yuukiWithdrawn,    sentinel: true,     hideNum: true};
+        if (c === "state:eliminated"    || c === "sentinel:yuukiPrimaryOut")    return {matched: ctx.yuukiPrimaryOut,   sentinel: true,     hideNum: true};
+        if (c === "state:forfeited"     || c === "sentinel:yuukiForfeited")     return {matched: ctx.yuukiForfeited,    sentinel: true,     hideNum: true};
 
-            return [
-                {label: "Poise",    text: poiseWord     + " (" + poise      + ")", maxed: poise                                         >= 6},
-                {label: "Budget",   text: budgetWord    + " (" + budget     + ")", maxed: budget                                        >= 4},
-                {label: "CRC",      text: crcText,                                 maxed: crc                                           >= 8, sentinel: crc     <= -50},
-                {label: "Chisato",  text: chisatoText,                             maxed: !chisatoLeft && !chisatoReconciled && chisato >= 8, sentinel: chisatoLeft},
-                {label: "Mouri",    text: mouriWord     + " (" + mouri      + ")", maxed: mouri                                         >= 6, sentinel: mouri   <= -50},
-                {label: "Satsuki",  text: satsukiWord   + " (" + satsuki    + ")", maxed: satsuki                                       >= 6, sentinel: satsuki <= -50},
-            ];
+        const pm = c.match(/^(pre|primary|runoff)\s*,\s*(.+)$/i);
+
+        if (pm) {
+            if (pm[1].toLowerCase() !== ctx.crcPhase) return {matched: false, sentinel: false, hideNum: false};
+            c = pm[2].trim();
         }
 
-        const poise     = Number(st.Poise)  || 0;
-        const staff     = Number(st.Staff)  || 0;
-        const hazuki    = Number(st.Hazuki) || 0;
-        const yuuki     = Number(st.Yuuki)  || 0;
+        const m = c.match(/^(>=|<=|!=|==|=|>|<)\s*(-?\d+)$/);
 
-        const yuukiWithdrawn  = yuuki <= -50;
-        const yuukiForfeited  = !yuukiWithdrawn && Boolean(st.nuked && st.nuked[1001]);
+        if (m) {
+            const op    = m[1];
+            const rhs   = parseInt(m[2], 10);
+            let hit     = false;
 
-        const poiseWord     = poise     >= 4 ? "Immaculate" : (poise    >= 2    ? "Composed"    : (poise    >=  0 ? "Controlled"    : "Rattled"));
-        const staffWord     = staff     >= 3 ? "United"     : (staff    >= 1    ? "Disciplined" : (staff    >= -1 ? "Professional"  : "Restless"));
-        const hazukiWord    = hazuki    >= 2 ? "Thawing"    : (hazuki   >= 1    ? "Guarded"     : (hazuki   >=  0 ? "Distant"       : "Icy"));
-        const yuukiText     = yuukiWithdrawn ? "Withdrawn"  : (yuukiForfeited   ? "Forfeited"   : ((yuuki   >=  3 ? "Close"         : (yuuki >= 1 ? "Respectful" : "Adversarial")) + " (" + yuuki + ")"));
+            if      (op === ">=")   hit = val >=  rhs;
+            else if (op === "<=")   hit = val <=  rhs;
+            else if (op === ">")    hit = val >   rhs;
+            else if (op === "<")    hit = val <   rhs;
+            else if (op === "!=")   hit = val !== rhs;
+            else                    hit = val === rhs;
 
-        return [
-            {label: "Poise",    text: poiseWord     + " (" + poise  + ")", maxed: poise                                         >= 6},
-            {label: "Staff",    text: staffWord     + " (" + staff  + ")", maxed: staff                                         >= 8},
-            {label: "Hazuki",   text: hazukiWord    + " (" + hazuki + ")", maxed: hazuki                                        >= 6},
-            {label: "Yuuki",    text: yuukiText,                           maxed: !yuukiWithdrawn && !yuukiForfeited && yuuki   >= 8, sentinel: yuukiWithdrawn || yuukiForfeited},
-        ];
+            const isSent = op === "<=" && rhs <= -50;
+            return {matched: hit, sentinel: isSent, hideNum: isSent};
+        }
+
+        return {matched: false, sentinel: false, hideNum: false};
+    }
+
+    function buildStatItems() {
+        const mode              = typeof TAKAFUJI_MODE      !== "undefined" ?   TAKAFUJI_MODE : "yuuki";
+        const st                = typeof takafujiState      !== "undefined" &&  takafujiState ? takafujiState : {};
+        const defs              = (typeof TAKAFUJI_STATS    !== "undefined" &&  Array.isArray(TAKAFUJI_STATS)) ? TAKAFUJI_STATS : [];
+        const caps              = TAKAFUJI_STAT_CAPS_DISPLAY[mode] || {};
+        const crcSplit          = (Number(st.CRC)       || 0) <= -50;
+        const chisatoReconciled = Boolean(st.flags      && st.flags["chisatoReconciled"]);
+        const hazukiReconciled  = Boolean(st.flags      && st.flags["hazukiReconciled"]);
+        const chisatoLeft       = ((Number(st.Chisato)  || 0) <= -50 || crcSplit)   && !chisatoReconciled;
+        const mifuyuLeft        = (Number(st.Mifuyu)    || 0) <= -50 || crcSplit    || chisatoLeft;
+        const isaraLeft         = (Number(st.Isara)     || 0) <= -50 || crcSplit;
+        const michiruLeft       = (Number(st.Michiru)   || 0) <= -50 || crcSplit;
+        const amiDismissed      = Boolean(st.flags      && st.flags["AmiDismissed"]) || (Number(st.Ami) || 0) <= -50;
+        const yuukiWithdrawn    = (Number(st.Yuuki)     || 0) <= -50;
+        const yuukiPrimaryOut   = Boolean(st.flags      && st.flags["yuukiPrimaryOut"]);
+        const yuukiForfeited    = !yuukiWithdrawn       && !yuukiPrimaryOut && Boolean(st.nuked && st.nuked[1001]);
+        const crcPhase          = st.primaryPassed ? "runoff" : ((st.answeredQids && st.answeredQids["Q06"]) ? "primary" : "pre");
+
+        const ctx = {
+            crcSplit            : crcSplit,
+            crcPhase            : crcPhase,
+            chisatoReconciled   : chisatoReconciled,
+            hazukiReconciled    : hazukiReconciled,
+            chisatoLeft         : chisatoLeft,
+            mifuyuLeft          : mifuyuLeft,
+            isaraLeft           : isaraLeft,
+            michiruLeft         : michiruLeft,
+            amiDismissed        : amiDismissed,
+            yuukiWithdrawn      : yuukiWithdrawn,
+            yuukiPrimaryOut     : yuukiPrimaryOut,
+            yuukiForfeited      : yuukiForfeited
+        };
+
+        return defs.map(function (def) {
+            const val   = getStatDisplayValue(def.key, st, mode);
+            const tiers = Array.isArray(def.tiers) ? def.tiers : [];
+            let chosen  = tiers[tiers.length - 1] || {word: String(val), quote: ""};
+            let isSent  = false;
+            let hideNum = false;
+
+            for (let i = 0; i < tiers.length; i++) {
+                const res = evalStatTierCond(tiers[i].cond, val, ctx, def.key);
+
+                if (res.matched) {
+                    chosen  = tiers[i];
+                    isSent  = res.sentinel;
+                    hideNum = res.hideNum;
+
+                    break;
+                }
+            }
+
+            const cap       = caps[def.key];
+            const isMaxed   = !isSent && !hideNum && typeof cap === "number" && val >= cap;
+            const text      = hideNum ? chosen.word : (chosen.word + " (" + val + ")");
+
+            return {
+                key         : def.key,
+                label       : def.label || def.key,
+                col         : def.col === "right" ? "right" : "left",
+                image       : def.image || "",
+                text        : text,
+                quote       : chosen.quote || "",
+                maxed       : isMaxed,
+                sentinel    : isSent
+            };
+        });
+    }
+
+    function getStatsTabLabel() {
+        const mode = typeof TAKAFUJI_MODE !== "undefined" ? TAKAFUJI_MODE : "yuuki";
+        return mode === "satsuki" ? "Ledger" : "Whiteboard";
+    }
+
+    function syncFeedTabsUI(win) {
+        if (!win) return;
+
+        const tabTweet = win.querySelector('.tk-feed-tab[data-tab="tweet"]');
+        const tabStats = win.querySelector('.tk-feed-tab[data-tab="stats"]');
+
+        if (tabTweet) {
+            tabTweet.classList.toggle("is-active", takafujiFeedTab === "tweet");
+
+            const showDot   = takafujiFeedTab !== "tweet" && hasUnreadTweetItems();
+            let dot         = tabTweet.querySelector(".tk-feed-tab-dot");
+
+            if (showDot && !dot) {
+                dot             = document.createElement("span");
+                dot.className   = "tk-feed-tab-dot";
+
+                tabTweet.appendChild(dot);
+            } else if (!showDot && dot) dot.remove();
+        }
+
+        if (tabStats) {
+            tabStats.textContent = getStatsTabLabel();
+            tabStats.classList.toggle("is-active", takafujiFeedTab === "stats");
+        }
+    }
+
+    function renderStatsBoard(body) {
+        const items         = buildStatItems();
+        const leftItems     = items.filter(function (it) {return it.col === "left"});
+        const rightItems    = items.filter(function (it) {return it.col === "right"});
+        const board         = document.createElement("div");
+        board.className     = "tk-stat-board";
+
+        function buildCol(list) {
+            const col       = document.createElement("div");
+            col.className   = "tk-stat-col";
+
+            list.forEach(function (item) {
+                const card      = document.createElement("div");
+                card.className  = "tk-stat-card mytooltip tk-stat-tip" + (item.image ? " has-img" : "") + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
+
+                card.setAttribute("data-tip", item.quote);
+
+                if (item.image) {
+                    const av        = document.createElement("div");
+                    av.className    = "tk-stat-avatar";
+                    const img       = document.createElement("img");
+                    img.src         = item.image;
+                    img.alt         = item.label;
+                    img.loading     = "lazy";
+
+                    img.onerror = function () {
+                        av.innerHTML    = "";
+                        av.textContent  = getTweetInitials(item.label);
+                    };
+
+                    av      .appendChild(img);
+                    card    .appendChild(av);
+                }
+
+                const info          = document.createElement("div");
+                info.className      = "tk-stat-info";
+                const nameEl        = document.createElement("div");
+                nameEl.className    = "tk-stat-name";
+                nameEl.textContent  = item.label;
+                const valEl         = document.createElement("div");
+                valEl.className     = "tk-stat-status";
+                valEl.textContent   = item.text;
+
+                info    .appendChild(nameEl);
+                info    .appendChild(valEl);
+                card    .appendChild(info);
+                col     .appendChild(card);
+            });
+
+            return col;
+        }
+
+        board   .appendChild(buildCol(leftItems));
+        board   .appendChild(buildCol(rightItems));
+        body    .appendChild(board);
     }
 
     function isElectionCoverageActive() {
@@ -23450,8 +27342,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const win = document.getElementById("takafuji_tweet_window");
 
         if (win && win.classList.contains("is-open")) {
-            markAllTweetsRead       ();
-            win.classList.remove    ("is-open");
+            if (takafujiFeedTab === "tweet") markAllTweetsRead();
+            win.classList.remove("is-open");
         }
 
         syncTweetButtonPressed();
@@ -23461,32 +27353,25 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const win = document.getElementById("takafuji_tweet_window");
         if (!win) return;
 
-        const statsGrid = win.querySelector(".tk-tw-stats-grid");
-
         const body = win.querySelector(".tk-tw-body");
         if (!body) return;
 
-        syncTweetSeen();
-
-        const curSlot   = getCurrentTweetSlot   ();
-        const statLines = buildStatLines        ();
-
-        if (statsGrid) {
-            statsGrid.innerHTML = "";
-
-            statLines.forEach(function (item) {
-                const card      = document.createElement("div");
-                card.className  = "tk-tw-stat-card" + (item.sentinel ? " is-sentinel" : (item.maxed ? " is-maxed" : ""));
-                card.innerHTML  = '<b>' + escapeTweetHtml(item.label) + ':</b> ' + escapeTweetHtml(item.text);
-
-                statsGrid.appendChild(card);
-            });
-        }
-
-        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
-        const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
+        syncTweetSeen   ();
+        syncFeedTabsUI  (win);
 
         body.innerHTML = "";
+        body.classList.toggle("is-stats-tab", takafujiFeedTab === "stats");
+
+        if (takafujiFeedTab === "stats") {
+            renderStatsBoard    (body);
+            syncTweetMoreBelow  ();
+
+            return;
+        }
+
+        const curSlot   = getCurrentTweetSlot();
+        const allPosts  = (typeof TAKAFUJI_SOCIAL_MEDIA !== "undefined" && Array.isArray(TAKAFUJI_SOCIAL_MEDIA)) ? TAKAFUJI_SOCIAL_MEDIA : [];
+        const visible   = allPosts.filter(function (p) {return Boolean(takafujiTweetSeen[p.id])}).sort(function (a, b) {return takafujiTweetSeen[b.id].seq - takafujiTweetSeen[a.id].seq});
 
         if (!visible.length) {
             const empty         = document.createElement("div");
@@ -23628,7 +27513,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const pill = win.querySelector(".tk-tw-more-below");
         if (!body || !pill) return;
 
-        if (!win.classList.contains("is-open")) {
+        if (!win.classList.contains("is-open") || takafujiFeedTab !== "tweet") {
             pill.classList.remove("is-visible");
             return;
         }
@@ -23659,13 +27544,30 @@ table.takafuji-styled-table .takafuji-table-swatch {
         win.innerHTML =
             '<div id="takafuji_tweet_header">' +
                 '<button type="button" id="takafuji_tweet_close" aria-label="Close">✕</button>' +
-                '<span>Tweet</span>' +
+                '<span>Feed</span>' +
             '</div>' +
-            '<div class="tk-tw-stats-grid"></div>' +
+            '<div class="tk-feed-tabs">' +
+                '<button type="button" class="tk-feed-tab is-active" data-tab="tweet">Tweet</button>' +
+                '<button type="button" class="tk-feed-tab" data-tab="stats">' + escapeTweetHtml(getStatsTabLabel()) + '</button>' +
+            '</div>' +
             '<div class="tk-tw-body"></div>' +
             '<button type="button" class="tk-tw-more-below">More Below ↓</button>';
 
         document.body.appendChild(win);
+
+        win.querySelectorAll(".tk-feed-tab").forEach(function (tabBtn) {
+            tabBtn.addEventListener("click", function () {
+                const nextTab = tabBtn.getAttribute("data-tab") || "tweet";
+                if (nextTab === takafujiFeedTab) return;
+
+                if (takafujiFeedTab === "tweet") markRenderedTweetsRead();
+                takafujiFeedTab = nextTab;
+
+                renderTweetWindowContent    ();
+                requestAnimationFrame       (syncTweetMoreBelow);
+                syncTweetButtonPressed      ();
+            });
+        });
 
         const bodyEl    = win.querySelector(".tk-tw-body");
         const morePill  = win.querySelector(".tk-tw-more-below");
@@ -23774,8 +27676,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
                 syncTweetMoreBelow();
             });
         } else {
-            markAllTweetsRead       ();
-            win.classList.remove    ("is-open");
+            if (takafujiFeedTab === "tweet") markAllTweetsRead();
+            win.classList.remove("is-open");
         }
 
         syncTweetButtonPressed();
@@ -23793,7 +27695,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             const win = document.getElementById("takafuji_tweet_window");
 
             const isOpen = Boolean(win && win.classList.contains("is-open"));
-            if (isOpen) markRenderedTweetsRead();
+            if (isOpen && takafujiFeedTab === "tweet") markRenderedTweetsRead();
 
             syncTweetSeen();
 
@@ -23836,7 +27738,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     tweetBtn                = document.createElement("button");
                     tweetBtn.type           = "button";
                     tweetBtn.id             = "takafuji_tweet_btn";
-                    tweetBtn.textContent    = "Tweet";
+                    tweetBtn.textContent    = "Feed";
 
                     tweetBtn.setAttribute("aria-pressed", "false");
 
@@ -24116,7 +28018,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     mapBtn.style.display = "none";
                     brkBtn.style.display = "none";
 
-                    const activeVal = resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"));
+                    const tlActive  = typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive();
+                    const trActive  = typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive();
+                    const activeVal = tlActive ? "timeline" : (trActive ? "transfer" : (resBtn.disabled ? "results" : (mapBtn.disabled ? "map" : (brkBtn.disabled ? "breakdown" : "results"))));
                     let sel         = parent.querySelector("#takafuji_end_view_select");
 
                     if (!sel) {
@@ -24127,7 +28031,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         [
                             {val: "results",    label: "Results"},
                             {val: "map",        label: "Map"},
-                            {val: "breakdown",  label: "Breakdown"}
+                            {val: "breakdown",  label: "Breakdown"},
+                            {val: "timeline",   label: "Timeline"},
+                            {val: "transfer",   label: "Transfer"}
                         ].forEach(function (opt) {
                             const o         = document.createElement("option");
                             o.value         = opt.val;
@@ -24138,6 +28044,23 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
                         sel.addEventListener("change", function () {
                             const v = sel.value;
+
+                            if (v === "timeline") {
+                                if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+                                if (typeof window !== "undefined" && typeof window.takafujiShowTimelineView === "function") window.takafujiShowTimelineView(parent);
+
+                                return;
+                            }
+
+                            if (v === "transfer") {
+                                if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+                                if (typeof window !== "undefined" && typeof window.takafujiShowTransferView === "function") window.takafujiShowTransferView(parent);
+
+                                return;
+                            }
+
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+                            if (typeof window !== "undefined" && typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
 
                             if      (v === "results"    && !resBtn.disabled) resBtn.click();
                             else if (v === "map"        && !mapBtn.disabled) mapBtn.click();
@@ -24155,6 +28078,16 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }
         });
 
+        if (!root.querySelector("#takafuji_end_view_select")) {
+            if (typeof window !== "undefined" && typeof window.takafujiIsTimelineActive === "function" && window.takafujiIsTimelineActive()) {
+                if (typeof window.takafujiHideTimelineView === "function") window.takafujiHideTimelineView();
+            }
+
+            if (typeof window !== "undefined" && typeof window.takafujiIsTransferActive === "function" && window.takafujiIsTransferActive()) {
+                if (typeof window.takafujiHideTransferView === "function") window.takafujiHideTransferView();
+            }
+        }
+
         root.querySelectorAll("h1, h2, h3, h4, p, div, span, u, strong").forEach(function (el) {
             if (el.children.length > 0 && (el.tagName === "DIV" || el.tagName === "P") && !/^Difficulty\s+Multiplier/i.test((el.textContent || "").trim())) return;
             const txt = (el.textContent || "").trim();
@@ -24167,7 +28100,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
             ) if (el.style.display !== "none") el.style.display = "none";
         });
 
-        const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none");
+        const allTables = Array.from(root.querySelectorAll("table")).filter(t => t.style.display !== "none" && !t.closest("#takafuji_transfer_panel"));
         allTables.forEach(function (tbl) {styleResultsTable(tbl, true)});
 
         const sortTab = root.querySelector("#sort_tab");
@@ -24211,7 +28144,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         const stateSelects = Array.from(root.querySelectorAll("select")).filter(function (s) {
-            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.offsetParent !== null;
+            return s.id !== "election_id" && s.id !== "candidate_id" && s.id !== "running_mate_id" && s.id !== "game_type_id" && s.id !== "difficulty_level_id" && s.id !== "takafuji_end_view_select" && s.id !== "takafuji_tr_precinct_select" && s.offsetParent !== null;
         });
 
         if (stateSelects.length === 2 && !stateSelects[0].closest(".takafuji-state-controls")) {
@@ -24465,20 +28398,30 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
     function buildTakafujiOutcomeMessage(ct, isPrimary, callState) {
         const playerPk = Number(ct && ct.candidate_id) || 1001;
+        const crcSplit = playerPk === 1001 && typeof takafujiState !== "undefined" && takafujiState && Number(takafujiState.CRC) <= -50;
 
         if (isPrimary && callState && callState.primaryOutcome) {
             const out = callState.primaryOutcome;
 
             if (out.type === "pass")            return "Asougi projects that you have cleared the 10% threshold and advanced to the Runoff! You've just become the first Independent to survive the Takafuji Primary since 2003!";
-            if (out.type === "win_majority")    return "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and the CRC room is in total disbelief.";
+            if (out.type === "win_majority")    return crcSplit
+                ? "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and you stare at the screen in total disbelief."
+                : "Asougi has called an outright Primary majority in your favor! No Runoff will even be needed, and the CRC room is in total disbelief.";
 
             if (out.type === "lose_majority") {
                 const winName = getTakafujiCandidateName(ct, out.winnerPk);
-                return "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. Inside the CRC room, your team watches in silence as the Runoff is called off.";
+                return crcSplit
+                    ? "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. You watch in silence as the Runoff is called off."
+                    : "Asougi projects that " + winName + " has won an outright majority in the Primary, ending the race on the first ballot. Inside the CRC room, your team watches in silence as the Runoff is called off.";
             }
 
-            if (out.type === "broken") return "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. Nobody in the CRC room quite knows what happens next.";
-            return "Asougi projects that your campaign will fall short of the 10% Primary threshold. Your clubmates sink as the broadcast shifts its focus to the Runoff contenders.";
+            if (out.type === "broken") return crcSplit
+                ? "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. You stare at the screen, unsure what happens next."
+                : "Asougi's decision desk is scrambling in disbelief. With a major ticket projected to miss the 10% cutoff, the Primary math has completely broken down. Nobody in the CRC room quite knows what happens next.";
+            
+            return crcSplit
+                ? "Asougi projects that your campaign will fall short of the 10% Primary threshold. You watch alone as the broadcast shifts its focus to the Runoff contenders."
+                : "Asougi projects that your campaign will fall short of the 10% Primary threshold. Your clubmates sink as the broadcast shifts its focus to the Runoff contenders.";
         }
 
         const calledPk  = callState && callState.calledWinnerPk;
@@ -24487,7 +28430,9 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         if (playerPk === 1001) return playerWon
             ? "Asougi has called the race: You are the next Student Council President of Takafuji Academy! Cheers erupt across the room as your underdog campaign officially topples the Big Three."
-            : "Asougi has called the election for " + winName + ". The CRC room goes silent as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight.";
+            : (crcSplit
+                ? "Asougi has called the election for " + winName + ". You watch in silence as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight."
+                : "Asougi has called the election for " + winName + ". The CRC room goes silent as the remaining precincts slip out of reach. You gave Takafuji's entrenched machines a real fight, even if the Presidency wasn't in the cards tonight.");
 
         if (playerPk === 1002) return playerWon
             ? "Asougi has called the election: You are the next Student Council President of Takafuji Academy. Your aides exhale as the returns confirm what they projected all along."
@@ -25222,7 +29167,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
             });
 
             const step              = 5;
-            const tickMs            = 2000;
+            const speedMode         = (typeof window.takafujiGetSettings === "function" && window.takafujiGetSettings().electionSpeed) || "normal";
+            const tickMs            = speedMode === "fast" ? 1000 : (speedMode === "slow" ? 3000 : 2000);
             let outcomeShown        = false;
             ct._takafujiClockMins   = 0;
 
@@ -25255,6 +29201,14 @@ table.takafuji-styled-table .takafuji-table-swatch {
                         if (shouldShowOutcome && typeof window.showOutcomePopup === "function") {
                             outcomeShown    = true;
                             const msg       = buildTakafujiOutcomeMessage(ct, !isGeneral, callState);
+
+                            const playCallStinger = isGeneral ? Boolean(callState.winnerCalled) : Boolean(callState.primaryOutcome && (
+                                callState.primaryOutcome.type === "pass"            ||
+                                callState.primaryOutcome.type === "win_majority"    ||
+                                callState.primaryOutcome.type === "lose_majority"
+                            ));
+
+                            if (playCallStinger && typeof window.takafujiPlayStinger === "function") window.takafujiPlayStinger();
 
                             window.showOutcomePopup(ct.election_id, overallRes, msg);
 
@@ -25727,6 +29681,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         const STORAGE_KEY       = "takafuji_music_state_v2";
         const ELECTION_BG_URL   = (typeof TAKAFUJI_ELECTION_MUSIC_URL   !== "undefined" && TAKAFUJI_ELECTION_MUSIC_URL) ? TAKAFUJI_ELECTION_MUSIC_URL   : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/21.mp3";
         const ENDING_BG_URL     = (typeof TAKAFUJI_ENDING_MUSIC_URL     !== "undefined" && TAKAFUJI_ENDING_MUSIC_URL)   ? TAKAFUJI_ENDING_MUSIC_URL     : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/22.mp3";
+        const CHIME_URL         = (typeof TAKAFUJI_CHIME_SFX_URL        !== "undefined" && TAKAFUJI_CHIME_SFX_URL)      ? TAKAFUJI_CHIME_SFX_URL        : "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Music/Effect/Chime.mp3";
         const MUSIC_BASE_DIR    = ENDING_BG_URL.replace(/\/[^/]+$/, "");
 
         const SVG = {
@@ -25796,7 +29751,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let isShuffle           = Boolean(saved.shuffle);
         let repeatMode          = ["all", "one", "none"].includes(saved.repeatMode) ? saved.repeatMode : "all";
         let volume              = (typeof saved.volume === "number" && saved.volume >= 0 && saved.volume <= 1) ? saved.volume : 0.1;
-        let isMuted             = Boolean(saved.muted);
+        const initSettings      = (typeof window.takafujiGetSettings === "function") ? window.takafujiGetSettings() : null;
+        let isMuted             = (initSettings && typeof initSettings.music === "boolean") ? !initSettings.music : Boolean(saved.muted);
         let lastNonZeroVol      = volume > 0 ? volume : 0.1;
         let likedIds            = new Set(Array.isArray(saved.favorites) ? saved.favorites : []);
         let order               = isShuffle ? shuffleCopy(baseTracks) : baseTracks.slice();
@@ -25819,12 +29775,19 @@ table.takafuji-styled-table .takafuji-table-swatch {
         bgAudio.loop            = true;
         const preloadAudio      = new Audio();
         preloadAudio.preload    = "auto";
+        const chimeAudio        = new Audio();
+        chimeAudio.preload      = "auto";
         const blobCache         = new Map();
         const inFlightDownloads = new Map();
         let isDestroyed         = false;
         let loadSeq             = 0;
         let isLoadingTrack      = false;
         let pendingAutoPlay     = false;
+        let pendingEaseIn       = false;
+        let chimeIntroActive    = false;
+        let chimeHandedOff      = false;
+        let mainFadeFactor      = 1;
+        let fadeRafId           = 0;
         let downloadPct         = 0;
         let bgLoadSeq           = 0;
         let activeBgTargetUrl   = "";
@@ -25832,7 +29795,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         let rafId               = 0;
         let barWidth            = 0;
         let currentMode         = "normal";
-        let userPaused          = false;
+        let userPaused          = Boolean(isMuted);
         let resumeAfterBg       = false;
         let pendingBgRetry      = false;
         let pendingMainRetry    = false;
@@ -25933,7 +29896,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
         function applyVolume() {
             const effVol                = isMuted ? 0 : volume;
             const pct                   = Math.round(effVol * 100);
-            mainAudio.volume            = effVol;
+            mainAudio.volume            = Math.max(0, Math.min(1, effVol * mainFadeFactor));
             mainAudio.muted             = isMuted;
             bgAudio.volume              = effVol;
             bgAudio.muted               = isMuted;
@@ -25945,6 +29908,66 @@ table.takafuji-styled-table .takafuji-table-swatch {
             muteBtn.title               = (isMuted || effVol === 0) ? "Unmute" : "Mute";
 
             muteBtn.setAttribute("aria-label", muteBtn.title);
+        }
+
+        function stopMainFade() {
+            if (fadeRafId) {
+                cancelAnimationFrame(fadeRafId);
+                fadeRafId = 0;
+            }
+
+            mainFadeFactor = 1;
+        }
+
+        function easeInMainAudio(durationMs) {
+            stopMainFade();
+            if (isDestroyed || userPaused || currentMode !== "normal") return;
+
+            const dur       = durationMs || 1800;
+            mainFadeFactor  = 0;
+
+            applyVolume();
+
+            const startTs   = performance.now();
+            const p         = mainAudio.play();
+
+            if (p && typeof p.catch === "function") p.catch(function () {
+                stopMainFade    ();
+                applyVolume     ();
+                syncPlayStateUI ();
+            });
+
+            function step(now) {
+                if (isDestroyed || mainAudio.paused || currentMode !== "normal") {
+                    fadeRafId       = 0;
+                    mainFadeFactor  = 1;
+
+                    applyVolume();
+                    return;
+                }
+
+                const t         = Math.min(1, Math.max(0, (now - startTs) / dur));
+                mainFadeFactor  = t * t * (3 - 2 * t);
+
+                applyVolume();
+
+                if (t < 1)  fadeRafId = requestAnimationFrame(step);
+                else        fadeRafId = 0;
+            }
+
+            fadeRafId = requestAnimationFrame(step);
+        }
+
+        function cancelChimeIntro() {
+            if (!chimeIntroActive && !pendingEaseIn) return;
+
+            chimeIntroActive    = false;
+            chimeHandedOff      = true;
+            pendingEaseIn       = false;
+
+            stopMainFade();
+            try {chimeAudio.pause(); chimeAudio.currentTime = 0} catch (e) {}
+            applyVolume();
         }
 
         function updateProgressUI(pct, bufPct) {
@@ -26225,8 +30248,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     preloadNextTrack();
 
                     if (pendingAutoPlay && !userPaused && currentMode === "normal") {
-                        const p = mainAudio.play();
-                        if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                        if (pendingEaseIn) {
+                            pendingEaseIn = false;
+                            easeInMainAudio(1800);
+                        } else {
+                            const p = mainAudio.play();
+                            if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                        }
                     }
 
                     syncPlayStateUI();
@@ -26248,8 +30276,13 @@ table.takafuji-styled-table .takafuji-table-swatch {
                     preloadNextTrack();
 
                     if (pendingAutoPlay && !userPaused && currentMode === "normal") {
-                        const p = mainAudio.play();
-                        if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                        if (pendingEaseIn) {
+                            pendingEaseIn = false;
+                            easeInMainAudio(1800);
+                        } else {
+                            const p = mainAudio.play();
+                            if (p && typeof p.catch === "function") p.catch(function () {syncPlayStateUI()});
+                        }
                     }
 
                     syncPlayStateUI();
@@ -26275,6 +30308,7 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
         function togglePlay() {
             if (currentMode !== "normal") return;
+            cancelChimeIntro();
 
             if (isLoadingTrack) {
                 if (pendingAutoPlay && !userPaused) {
@@ -26301,11 +30335,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function playNext(forcePlay) {
+            cancelChimeIntro();
+
             const shouldPlay = typeof forcePlay === "boolean" ? forcePlay : isWantingPlay();
             loadTrack(currentIndex + 1, shouldPlay);
         }
 
         function playPrev() {
+            cancelChimeIntro();
+
             if (!isLoadingTrack && mainAudio.currentTime > 3) {
                 mainAudio.currentTime   = 0;
                 curEl.textContent       = "0:00";
@@ -26318,6 +30356,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
         }
 
         function selectPlaylist(id, autoPlay) {
+            cancelChimeIntro();
+
             const nextPl = findPlaylist(id);
             if (!nextPl || nextPl.id === activePlaylist.id) return;
 
@@ -26384,6 +30424,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             applyVolume ();
             saveState   ({volume: volume, muted: isMuted});
+
+            if (typeof window.takafujiSetSetting === "function") window.takafujiSetSetting("music", !isMuted);
         });
 
         volSlider.addEventListener("input", function () {
@@ -26397,6 +30439,8 @@ table.takafuji-styled-table .takafuji-table-swatch {
 
             applyVolume ();
             saveState   ({volume: volume, muted: isMuted});
+
+            if (typeof window.takafujiSetSetting === "function") window.takafujiSetSetting("music", !isMuted);
         });
 
         seeker.addEventListener("pointerdown", function () {isSeeking = true});
@@ -26713,12 +30757,15 @@ table.takafuji-styled-table .takafuji-table-swatch {
             loadSeq     ++;
             bgLoadSeq   ++;
 
-            stopRaf();
+            stopRaf         ();
+            stopMainFade    ();
+
             if (ro) {try {ro.disconnect()} catch (e) {} ro = null;}
 
             try {mainAudio      .pause(); mainAudio     .src = ""} catch (e) {}
             try {bgAudio        .pause(); bgAudio       .src = ""} catch (e) {}
             try {preloadAudio   .pause(); preloadAudio  .src = ""} catch (e) {}
+            try {chimeAudio     .pause(); chimeAudio    .src = ""} catch (e) {}
 
             blobCache.forEach(function (objUrl) {try {URL.revokeObjectURL(objUrl)} catch (e) {}});
 
@@ -26731,12 +30778,76 @@ table.takafuji-styled-table .takafuji-table-swatch {
         window._takafujiMusicCleanup = cleanupMusicPlayer;
         window.addEventListener("beforeunload", cleanupMusicPlayer);
 
+        function startCampaignAudio() {
+            const cfg       = (typeof window.takafujiGetSettings === "function") ? window.takafujiGetSettings() : {sfx: true, music: true};
+            const wantMusic = Boolean(cfg.music) && !isMuted && !userPaused;
+            const wantChime = Boolean(cfg.sfx) && currentMode === "normal";
+
+            if (!wantChime) {
+                loadTrack(currentIndex, wantMusic);
+                return;
+            }
+
+            chimeIntroActive    = true;
+            chimeHandedOff      = false;
+
+            loadTrack(currentIndex, false);
+
+            function handoffToFirstTrack() {
+                if (chimeHandedOff || isDestroyed) return;
+
+                chimeHandedOff      = true;
+                chimeIntroActive    = false;
+
+                if (userPaused || isMuted || !wantMusic || currentMode !== "normal") return;
+
+                if (isLoadingTrack) {
+                    pendingAutoPlay = true;
+                    pendingEaseIn   = true;
+
+                    syncPlayStateUI();
+                } else easeInMainAudio(1800);
+            }
+
+            chimeAudio.addEventListener("timeupdate", function () {
+                if (!chimeIntroActive || chimeHandedOff) return;
+                if (isFinite(chimeAudio.duration) && chimeAudio.duration > 1.5 && chimeAudio.currentTime >= chimeAudio.duration - 1.1) handoffToFirstTrack();
+            });
+
+            chimeAudio.addEventListener("ended", handoffToFirstTrack);
+            chimeAudio.addEventListener("error", handoffToFirstTrack);
+
+            downloadTrack(CHIME_URL, null).then(function (res) {
+                if (isDestroyed || !chimeIntroActive) return;
+
+                chimeAudio.src      = (res && !res.fallback && res.objectUrl) ? res.objectUrl : CHIME_URL;
+                chimeAudio.volume   = Math.min(1, Math.max(0.22, volume * 1.5));
+
+                chimeAudio.load();
+                const p = chimeAudio.play();
+
+                if (p && typeof p.catch === "function") p.catch(function () {
+                    const retryChime = function () {
+                        if (!chimeIntroActive || isDestroyed) return;
+
+                        const r = chimeAudio.play();
+                        if (r && typeof r.catch === "function") r.catch(handoffToFirstTrack);
+                    };
+
+                    document.addEventListener("pointerdown",    retryChime, {once: true});
+                    document.addEventListener("keydown",        retryChime, {once: true});
+                });
+            });
+        }
+
         applyVolume         ();
-        loadTrack           (currentIndex, true);
         syncMusicPlayerMode ();
+        startCampaignAudio  ();
     })();
 
     if (typeof MutationObserver !== "undefined" && typeof document !== "undefined") {
+        if (typeof window !== "undefined" && window._takafujiObserver) try {window._takafujiObserver.disconnect()} catch (e) {}
+
         let ticking     = false;
         const target    = document.getElementById("game_window") || document.body;
 
@@ -26789,7 +30900,10 @@ table.takafuji-styled-table .takafuji-table-swatch {
             }, 30);
         });
 
-        if (target && target.nodeType === 1) {obs.observe(target, {childList: true, subtree: true})}
+        if (target && target.nodeType === 1) {
+            obs.observe(target, {childList: true, subtree: true});
+            if (typeof window !== "undefined") window._takafujiObserver = obs;
+        }
     }
 })();
 
@@ -26805,8 +30919,12 @@ const takafujiState = {
     Route               : "B",
     Eighty              : 0,
     Mouri               : 0,
-    CRC                 : 0,
-    Chisato             : 0,
+    Moheiji             : 0,
+    CRC                 : 1,
+    Chisato             : 1,
+    Isara               : 0,
+    Michiru             : 0,
+    Mifuyu              : 1,
     Budget              : 1,
     Poise               : 0,
     Satsuki             : 0,
@@ -26831,10 +30949,10 @@ const takafujiState = {
 };
 
 const ISSUE_KEY_TO_PK           = {Clubs: 501, FinAid: 502, Gov: 503, Econ: 504, Optics: 505};
-const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.05, 1003: 0.84};
-const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"]);
-const YUUKI_STAT_CAPS           = {Poise: 6, CRC: 8, Mouri: 6, Chisato: 8, Satsuki: 6};
-const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
+const YUUKI_BASE_MULT           = {1001: 0.155, 1002: 2.26, 1003: 0.77};
+const YUUKI_STATE_VARS          = new Set(["Route", "Eighty", "Mouri", "Moheiji", "CRC", "Chisato", "Isara", "Michiru", "Mifuyu", "Budget", "Poise", "Satsuki"]);
+const YUUKI_STAT_CAPS           = {Poise: 6, Budget: 4, CRC: 8, Mouri: 6, Moheiji: 6, Chisato: 8, Isara: 6, Michiru: 6, Mifuyu: 6, Satsuki: 6};
+const YUUKI_HIDDEN_OUTCOME_QIDS = new Set(["Q22-3", "Q33-1BCD", "Q39AD", "Q39(BC/E-Alt)", "Q39BC-Alt"]);
 
 function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
     const scores = computeYuukiAnswerScores(qid, choiceIdx, effects);
@@ -26882,6 +31000,26 @@ function pushYuukiAnswerScores(aPk, qid, choiceIdx, effects) {
     }
 }
 
+function mergeEffects(effects) {
+    const out = [];
+    const idx = new Map();
+
+    for (const raw of effects || []) {
+        if (!raw) continue;
+
+        if (raw.op === "add" && raw.val > -50 && idx.has(raw.var)) {
+            const slot  =   out[idx.get(raw.var)];
+            slot.val    +=  raw.val;
+        } else {
+            const copy = {...raw};
+            if (copy.op === "add" && copy.val > -50) idx.set(copy.var, out.length);
+            out.push(copy);
+        }
+    }
+
+    return out.filter(e => !(e.op === "add" && e.val === 0));
+}
+
 function formatVarChanges(effects) {
     const out = [];
 
@@ -26910,13 +31048,64 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
     const prevEighty        = simEighty;
     const hadMouriBefore    = simRoute === "A" || simRoute === "B" || (simRoute === "D" && !F["mouriRejected"]);
 
+    function clampStatDelta (v)                     {return v <= -50 ? -4 : Math.max(-5, Math.min(5, v))}
+    function pushGlobal     (cand, rawDelta)        {if (!takafujiState.nuked[cand] && rawDelta)    globals .push({cand: cand, mult: +(rawDelta / YUUKI_BASE_MULT[cand])    .toFixed(4)})}
+    function pushState      (cand, state, delta)    {if (!takafujiState.nuked[cand] && delta)       states  .push({cand: cand, state: state, delta: +delta                  .toFixed(4)})}
+
     for (const eff of effects || []) {
         const {var: v, op, val} = eff;
 
-        if      (v === "Route")     simRoute    = val;
-        else if (v === "Mouri")     simMouri    = Math.min(YUUKI_STAT_CAPS.Mouri, op === "set" ? val : (simMouri  || 0) + val);
-        else if (v === "Budget")    simBudget   = op === "set" ? val : (simBudget || 0) + val;
-        else if (v === "Eighty")    simEighty   = op === "set" ? val : (simEighty || 0) + val;
+        if      (v === "Route") simRoute = val;
+        else if (v === "Mouri") {
+            simMouri = Math.min(YUUKI_STAT_CAPS.Mouri, op === "set" ? val : (simMouri || 0) + val);
+
+            if (op === "add") {
+                const d = clampStatDelta(val);
+
+                pushState(1001, 113, d * 0.09);
+                pushState(1001, 118, d * 0.015);
+            }
+        } else if (v === "Moheiji" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushState(1001, 112, d * 0.09);
+            pushState(1001, 118, d * 0.015);
+        } else if (v === "Chisato" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushGlobal  (1001, d * 0.0035);
+            pushState   (1001, 119, d * 0.02);
+        } else if (v === "Isara" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushState(1001, 115, d * 0.10);
+            pushState(1001, 119, d * 0.02);
+        } else if (v === "Michiru" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushState(1001, 113, d * 0.045);
+            pushState(1001, 101, d * 0.06);
+            pushState(1001, 119, d * 0.02);
+        } else if (v === "Mifuyu" && op === "add") {
+            const d = clampStatDelta(val);
+            pushGlobal(1001, d * 0.002);
+
+            pushState(1001, 114, d * 0.09);
+            pushState(1001, 104, d * 0.09);
+            pushState(1001, 119, d * 0.02);
+        } else if (v === "Satsuki" && op === "add") {
+            const d = clampStatDelta(val);
+
+            pushState(1001, 111, d * 0.09);
+            pushState(1001, 119, d * 0.02);
+        } else if (v === "Poise" && op === "add") {
+            const d = clampStatDelta(val);
+            pushGlobal(1001, d * 0.0025);
+        } else if (v === "CRC" && op === "add") {
+            const d = clampStatDelta(val);
+            pushState(1001, 105, d * 0.03);
+        } else if   (v === "Budget") simBudget = op === "set" ? val : (simBudget || 0) + val;
+        else if     (v === "Eighty") simEighty = op === "set" ? val : (simEighty || 0) + val;
 
         else if (v === "Poll" && val > -50 && !takafujiState.nuked[1001]) {
             const R = simRoute;
@@ -26937,9 +31126,11 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
                 } else step         = val * 0.038;
             }
 
-            const b             = Math.max(0, Math.min(4, Number(simBudget) || 0));
-            const budgetMult    = val > 0 ? (1 + (b - 1) * 0.12) : (1 - (b - 1) * 0.06);
-            const delta         = step * budgetMult;
+            const b             = Math.max(0,   Math.min(4, Number(simBudget)           || 0));
+            const budgetMult    = val > 0 ? (1 + (b - 1)    * 0.12)     : (1 - (b - 1)      * 0.06);
+            const crcClamped    = Math.max(-8,  Math.min(8, Number(takafujiState.CRC)   || 0));
+            const crcMult       = val > 0 ? (1 + crcClamped * 0.015)    : (1 - crcClamped   * 0.015);
+            const delta         = step * budgetMult * crcMult;
 
             globals.push({cand: 1001, mult: +(delta / YUUKI_BASE_MULT[1001]).toFixed(4)});
         } else if (v === "MoheijiPoll" && val > -50 && !takafujiState.nuked[1003]) {
@@ -26964,19 +31155,35 @@ function computeYuukiAnswerScores(qid, choiceIdx, effects) {
         else if (choiceIdx === 3) states.push({cand: 1001, state: 113, delta: -0.25});
     }
 
-    if      (qid        === "Q14BCD"    && choiceIdx    === 4   && simRoute === "A")                    states.push({cand: 1001, state: 113, delta:  0.30});
-    if      (qid        === "Q19BD"     && choiceIdx    === 2)                                          states.push({cand: 1001, state: 113, delta:  0.25});
-    if      (hadMouriBefore             && (simRoute    === "C" || mouriDropped))                       states.push({cand: 1001, state: 113, delta: -0.60});
-    if      (qid        === "Q33-3BCD"  && choiceIdx    === 3)                                          states.push({cand: 1001, state: 113, delta: -0.35});
-    if      (prevRoute  !== "E"         && simRoute     === "E")                                        states.push({cand: 1001, state: 112, delta:  1.25});
-    if      (qid        === "Q30-1"     && choiceIdx    === 3)                                          states.push({cand: 1001, state: 112, delta: -0.15});
-    if      ((qid       === "Q37E"      && choiceIdx    === 3)  || (qid === "Q40E" && choiceIdx === 2)) states.push({cand: 1001, state: 112, delta: -1.50});
-    if      (simEighty  >   prevEighty)                                                                 states.push({cand: 1001, state: 116, delta: prevEighty === 0 ? -0.65 : -0.30});
-    else if (prevEighty > 0 && simEighty === 0)                                                         states.push({cand: 1001, state: 116, delta:  0.25});
+    if      (qid        === "Q14BCD"    && choiceIdx    === 4   && simRoute === "A")                                                states.push({cand: 1001, state: 113, delta:  0.30});
+    if      (qid        === "Q19BD"     && choiceIdx    === 2   && (effects || []).some(e => e.var === "Budget" && e.val === 4))    states.push({cand: 1001, state: 113, delta: 0.25});
+    if      (hadMouriBefore             && (simRoute    === "C" || mouriDropped))                                                   states.push({cand: 1001, state: 113, delta: -0.60});
+    if      (qid        === "Q33-3BCD"  && choiceIdx    === 3)                                                                      states.push({cand: 1001, state: 113, delta: -0.35});
+    if      (prevRoute  !== "E"         && simRoute     === "E")                                                                    states.push({cand: 1001, state: 112, delta:  1.25});
+    if      (qid        === "Q30-1"     && choiceIdx    === 3)                                                                      states.push({cand: 1001, state: 112, delta: -0.15});
+    if      ((qid       === "Q37E"      && choiceIdx    === 3)  || (qid === "Q40E" && choiceIdx === 2))                             states.push({cand: 1001, state: 112, delta: -1.50});
+    if      (simEighty  >   prevEighty)                                                                                             states.push({cand: 1001, state: 116, delta: prevEighty === 0 ? -0.65 : -0.30});
+    else if (prevEighty > 0 && simEighty === 0)                                                                                     states.push({cand: 1001, state: 116, delta:  0.25});
+
+    const mergedGlobals = new Map();
+
+    for (const g of globals) {
+        if (!g.mult || takafujiState.nuked[g.cand]) continue;
+        mergedGlobals.set(g.cand, +((mergedGlobals.get(g.cand) || 0) + g.mult).toFixed(4));
+    }
+
+    const mergedStates = new Map();
+
+    for (const s of states) {
+        if (!s.delta || takafujiState.nuked[s.cand]) continue;
+
+        const k = s.cand + "|" + s.state;
+        mergedStates.set(k, {cand: s.cand, state: s.state, delta: +(((mergedStates.get(k) && mergedStates.get(k).delta) || 0) + s.delta).toFixed(4)});
+    }
 
     return {
-        globals : globals.filter(g => g.mult    !== 0 && !takafujiState.nuked[g.cand]),
-        states  : states .filter(s => s.delta   !== 0 && !takafujiState.nuked[s.cand])
+        globals : Array.from(mergedGlobals.entries()).map(([cand, mult]) => ({cand, mult})) .filter(g => g.mult     !== 0),
+        states  : Array.from(mergedStates.values())                                         .filter(s => s.delta    !== 0)
     };
 }
 
@@ -27322,29 +31529,38 @@ function formatYuukiEndingHtml(code, overall_results) {
 
     if (chisatoLeft) {
         const swaps = {
-            A1: [["You look over at Chisato and the rest of the club. Chisato leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\"", "You look over at the rest of the club, and the empty chair where Chisato used to sit. Mifuyu leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\""]],
-            A2: [["Chisato flops onto the radiator and kicks her shoes off. \"Well,\" she sighs,", "Mifuyu flops onto the radiator, wiping her glasses on her sleeve. \"Well,\" she sighs,"]],
-            A3: [["Chisato sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" she asks.", "Mifuyu sits on a half-taped box, checking an inventory sheet. \"Wait, was that extension cord ours?\" she asks."]],
+            A1: [["You look over at Chisato and the rest of the club. Chisato leans in, squinting at the first page. \"Wait a second,\" she says. \"Who the hell is Tanaka?\"", "You look over at the rest of the club, and the empty chairs where Chisato and Mifuyu used to sit. Oboro leans in, squinting at the first page. \"Wait a second,\" he says. \"Who the hell is Tanaka?\""]],
+            A2: [["Chisato flops onto the radiator and kicks her shoes off. \"Well,\" she sighs,", "Oboro flops onto the radiator and kicks his shoes off. \"Well,\" he sighs,"]],
+            A3: [["Chisato sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" she asks.", "Oboro sits on a half-taped box, staring at the bare power strip. \"Wait, was that extension cord ours?\" he asks."]],
             B1: [
-                ["Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.", "Mifuyu, Non-chan, and Hazuki pile around the table, though Chisato's empty chair sits right next to the whiteboard."],
-                ["Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"", "Once the door shuts, Mifuyu squints back at the hallway. \"Hey... Did he forget to give us the keys?\""]
+                ["Chisato grabs you in a headlock, laughing so hard she almost chokes, while Mifuyu, Non-chan, and Hazuki pile around the table.", "Oboro, Non-chan, and Hazuki pile around the table, though Chisato and Mifuyu's empty chairs sit right next to the whiteboard."],
+                ["Once the door shuts, Chisato snaps a chocolate bar in half and shoves the bigger piece into your hand, squinting back at the hallway. \"Hey... Did he forget to give us the keys?\"", "Once the door shuts, Oboro squints back at the hallway. \"Hey... Did he forget to give us the keys?\""]
             ],
-            B2: [["Chisato starts dumping leftover flyers into the recycling bin. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\"", "Mifuyu starts dumping leftover flyers into the recycling bin, glancing once at Chisato's empty desk. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\""]],
-            B3: [["Chisato sits at her desk with a stack of unused flyers we never got to hand out.", "You sit next to Chisato's empty desk with a stack of unused flyers you never got to hand out."]],
+            B2: [["Chisato starts dumping leftover flyers into the recycling bin. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\"", "Oboro starts dumping leftover flyers into the recycling bin, glancing once at Chisato and Mifuyu's empty desks. \"Somebody grab the Oojima Rolls before Non-chan finishes the whole tray.\""]],
+            B3: [
+                ["Mifuyu walks over and hits the power button on the TV", "Oboro walks over and hits the power button on the TV"],
+                ["Chisato sits at her desk with a stack of unused flyers you never got to hand out.", "You sit next to Chisato and Mifuyu's empty desks with a stack of unused flyers you never got to hand out."],
+                ["\"Budget hearing's on Tuesday,\" Mifuyu says, packing the club receipt book into her bag.", "\"Budget hearing's on Tuesday,\" Non-chan says, packing the club receipt book into her bag."]
+            ],
             C1: [
-                ["Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.", "The rest of the club cheer themselves hoarse, though Chisato's empty chair sits right by the door."],
-                ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Mifuyu hands you the presidential seal and checks her watch. \"Okay,\" she says. \"Now what?\""]
+                ["Chisato bursts into tears and grabs you by the collar as the rest of the club cheer themselves hoarse.", "The rest of the club cheer themselves hoarse, though Chisato and Mifuyu's empty chairs sit right by the door."],
+                ["Chisato hands you the presidential seal and tears open a chocolate bar with her teeth. \"Okay,\" she says around a mouthful. \"Now what?\"", "Oboro hands you the presidential seal and grins. \"Okay,\" he says. \"Now what?\""]
             ],
             C2: [
+                ["[21:42] Mifuyu: Ninety-seven, actually.", "[21:42] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": Ninety-seven, actually."],
+                ["[21:42] Mifuyu: Two of ", "[21:42] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": Two of "],
+                ["[21:42] Mifuyu: No dissolutions for now,", "[21:42] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": No dissolutions for now,"],
                 ["[21:43] Chisato: Barely.<br> [21:43] Chisato: My eyes are swollen shut and my throat feels like gravel.<br> ", ""],
-                ["[21:45] Chisato: Yuuki's paying. He's the one who made us hand out flyers in the rain.", "[21:45] Non-chan: Yuuki's paying. He's the one who made us hand out flyers in the rain."]
+                ["[21:44] Mifuyu: No.", "[21:44] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": No."],
+                ["[21:45] Mifuyu: Also no.", "[21:45] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": Also no."],
+                ["[21:45] Chisato: Yuuki's paying. He's the one who made us hand out flyers in the rain.", "[21:45] " + (F["nonchanLeft"] ? "Hazuki" : "Non-chan") + ": Yuuki's paying. He's the one who made us hand out flyers in the rain."]
             ],
             D1: [
-                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Are we actually going to open that?\""],
-                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Michiru just sent a photo from Kana's hospital room.\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Mifuyu.\"<br> \"Michiru just sent a photo from Kana's hospital room.\""]
+                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Are we actually going to open that?\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Oboro.\"<br> \"Are we actually going to open that?\""],
+                ["\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Chisato.\"<br> \"Michiru just sent a photo from Kana's hospital room.\"", "\"He's gone, Yuuki.\"<br> \"Yeah, I heard the door, Oboro.\"<br> \"Michiru just sent a photo from Kana's hospital room.\""]
             ],
-            D2: [["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato's empty desk in the corner."], ["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato's empty desk. At least Michiru finally got to see Kana."]],
-            D3: [["while Chisato folds up leftover banners.", "while Mifuyu folds up leftover banners."]],
+            D2: [["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"I'm going to go wash my face,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato and Mifuyu's empty desks in the corner."], ["Once the door clicks shut, Chisato pulls out a chair and sits down hard. \"At least Michiru finally got to see Kana,\" she says, and heads straight back out.", "Once the door clicks shut, you look across at Chisato and Mifuyu's empty desks. At least Michiru finally got to see Kana."]],
+            D3: [["while Chisato folds up leftover banners.", "while Oboro folds up leftover banners."]],
             E1: [["and Chisato sits near the window with her coat already on. \"Congrats,\" she says, without getting up.", "and Chisato's chair sits empty by the window."]],
             E3: [
                 ["Chisato is sitting at her desk with the draft withdrawal speech she found in your folder.", "Chisato's empty desk sits near the window."],
@@ -27369,9 +31585,11 @@ function formatYuukiEndingHtml(code, overall_results) {
     if (F["nonchanLeft"]) {
         if (code === "B1") {
             html = html.replace("while Mifuyu, Non-chan, and Hazuki pile around the table.", "while Mifuyu and Hazuki pile around the table. Non-chan's seat stays empty.");
-            html = html.replace("Mifuyu, Non-chan, and Hazuki pile around the table,", "Mifuyu and Hazuki pile around the table,");
+            html = html.replace("Oboro, Non-chan, and Hazuki pile around the table,", "Oboro and Hazuki pile around the table,");
         } else if (code === "B2") {
-            html = html.replace("before Non-chan finishes the whole tray.", "before Oboro finishes the whole tray.");
+            html = html.replace("before Non-chan finishes the whole tray.", "before the Monkeys finish the whole tray.");
+        } else if (code === "B3") {
+            html = html.replace("\"Budget hearing's on Tuesday,\" Non-chan says, packing the club receipt book into her bag.", "\"Budget hearing's on Tuesday,\" Oboro says, packing the club receipt book into his bag.");
         } else if (code === "C1") {
             html = html.replace(
                 "as the rest of the club cheer themselves hoarse.",
@@ -27379,18 +31597,39 @@ function formatYuukiEndingHtml(code, overall_results) {
             );
 
             html = html.replace(
-                "though Chisato's empty chair sits right by the door.",
-                "though Chisato's empty chair sits right by the door, and Non-chan never came back after your talk with Moheiji."
+                "though Chisato and Mifuyu's empty chairs sit right by the door.",
+                "though Chisato and Mifuyu's empty chairs sit right by the door, and Non-chan never came back after your talk with Moheiji."
             );
         } else if (code === "C2") {
             html = html.replace("[21:43] Non-chan:", "[21:43] Oboro:");
-            html = html.replace("[21:45] Non-chan:", "[21:45] Mifuyu:");
+            html = html.replace("[21:45] Non-chan:", "[21:45] Oboro:");
         } else if (code === "C3") {
             html = html.replace(
                 "In the corner, Non-chan is already wiping off the left side of the board to write next week's menu.",
                 "In the corner, Oboro is already wiping off the left side of the board to write next week's menu."
             );
         }
+    }
+
+    if (takafujiState.Isara <= -50 && code === "C1") html = html.replace(
+        "Out on the balcony, club members and FinAid students are yelling up from the courtyard, Isara grinning near the front.",
+        "Out on the balcony, club members and FinAid students are yelling up from the courtyard."
+    );
+
+    if (takafujiState.Michiru <= -50 && code === "D3") {
+        html = html.replace(
+            "In the CRC room, Michiru stands by the corner with her hands jammed in her pockets while Chisato folds up leftover banners.",
+            "In the CRC room, Chisato folds up leftover banners in dead silence."
+        );
+
+        html = html.replace(
+            "In the CRC room, Michiru stands by the corner with her hands jammed in her pockets while Oboro folds up leftover banners.",
+            "In the CRC room, Oboro folds up leftover banners in dead silence."
+        );
+
+        html = html.replace("Mouri never shows up himself; Michiru's phone just buzzes once to tell her the whole thing is wrapped up.",        "Mouri never shows up himself.");
+        html = html.replace("Mouri never shows up himself; Michiru's phone just buzzes once to tell her the monitoring detail is wrapped up.",  "Mouri never shows up himself.");
+        html = html.replace("Walking to the station, Michiru stays three paces behind you the whole way.",                                      "You walk back to the station alone.");
     }
 
     if (takafujiState.Satsuki >= 4) {
@@ -27458,7 +31697,11 @@ function choiceAllowed(cond, choiceText) {
         if (takafujiState.CRC   <=  -50 && !(takafujiState.currentQid === "Q39(BC/E-Alt)" && F["Q37E-3"])) return false;
 
         const txt = choiceText || "";
+
         if (txt.includes("Chisato") && takafujiState.Chisato <= -50 && !F["chisatoReconciled"]) return false;
+        if (txt.includes("Mifuyu")  && takafujiState.Mifuyu  <= -50)                            return false;
+        if (txt.includes("Isara")   && takafujiState.Isara   <= -50)                            return false;
+        if (txt.includes("Michiru") && takafujiState.Michiru <= -50)                            return false;
 
         return true;
     }
@@ -27470,7 +31713,53 @@ function choiceAllowed(cond, choiceText) {
     return true;
 }
 
-function resolveOutcome(choice) {
+function evalYuukiStatClause(clause) {
+    const mRange = clause.match(/^([A-Za-z]+)\s+(-?\d+)\.\.(-?\d+)$/);
+
+    if (mRange) {
+        const v = Number(takafujiState[mRange[1]]) || 0;
+        return v >= parseInt(mRange[2], 10) && v <= parseInt(mRange[3], 10);
+    }
+
+    const mCmp = clause.match(/^([A-Za-z]+)\s*(>=|<=|>|<|==)\s*(-?\d+)$/);
+    if (!mCmp) return null;
+
+    const v     = Number(takafujiState[mCmp[1]]) || 0;
+    const op    = mCmp[2];
+    const rhs   = parseInt(mCmp[3], 10);
+
+    if (op === ">=")    return v >=  rhs;
+    if (op === "<=")    return v <=  rhs;
+    if (op === ">")     return v >   rhs;
+    if (op === "<")     return v <   rhs;
+    if (op === "==")    return v === rhs;
+
+    return null;
+}
+
+function evalYuukiStatExpr(expr) {
+    const orParts   = expr.split(/\s+or\s+/i);
+    let sawAny      = false;
+
+    for (const orPart of orParts) {
+        const andParts  = orPart.split(/\s+and\s+/i);
+        let andOk       = true;
+
+        for (const raw of andParts) {
+            const res = evalYuukiStatClause(raw.trim());
+            if (res === null) return null;
+
+            sawAny = true;
+            if (!res) andOk = false;
+        }
+
+        if (andOk) return true;
+    }
+
+    return sawAny ? false : null;
+}
+
+function resolveOutcome(choice, qid) {
     const outs = choice.outcomes || [];
     if (outs.length <= 1) return outs[0] || {feedback: "", effects: []};
 
@@ -27490,39 +31779,67 @@ function resolveOutcome(choice) {
         const c = (o.cond || "").trim();
         if (!c) return o;
 
-        if (c === "(Route = B)"     && takafujiState.Route === "B")                             return o;
-        if (c === "(Route = C)"     && takafujiState.Route === "C")                             return o;
-        if (c === "(Route = D)"     && takafujiState.Route === "D")                             return o;
-        if (c === "(Q30-1)"         && takafujiState.flags["Q30-1"])                            return o;
-        if (c === "Q14BCD-3"        && takafujiState.flags["Q14BCD-3"])                         return o;
-        if (c === "Q14A-3"          && takafujiState.flags["Q14A-3"])                           return o;
-        if (c === "Q38E-1"          && takafujiState.flags["Q38E-1"])                           return o;
-        if (c === "Q38E-2"          && takafujiState.flags["Q38E-2"])                           return o;
-        if (c === "[Mouri >= 1]"    && takafujiState.Mouri >= 1)                                return o;
-        if (c === "[Mouri < 1]"     && takafujiState.Mouri <  1)                                return o;
-        if (c === "[Poise >= 3]"    && takafujiState.Poise >= 3)                                return o;
-        if (c === "[Poise 0..2]"    && takafujiState.Poise >= 0 && takafujiState.Poise <= 2)    return o;
-        if (c === "[Poise < 0]"     && takafujiState.Poise <  0)                                return o;
-        if (c === "[Poise < 3]"     && takafujiState.Poise <  3)                                return o;
+        if (c === "(Route = B)"     && takafujiState.Route === "B")     return o;
+        if (c === "(Route = C)"     && takafujiState.Route === "C")     return o;
+        if (c === "(Route = D)"     && takafujiState.Route === "D")     return o;
+        if (c === "(Q30-1)"         && takafujiState.flags["Q30-1"])    return o;
+        if (c === "Q14BCD-3"        && takafujiState.flags["Q14BCD-3"]) return o;
+        if (c === "Q14A-3"          && takafujiState.flags["Q14A-3"])   return o;
+        if (c === "Q38E-1"          && takafujiState.flags["Q38E-1"])   return o;
+        if (c === "Q38E-2"          && takafujiState.flags["Q38E-2"])   return o;
 
         const mGate = c.match(/^\[(.+),\s*else\s*(\d+)%\]$/);
 
         if (mGate) {
             const expr      = mGate[1];
+            const basePct   = parseInt(mGate[2], 10);
             let bestGap     = Infinity;
             const termRe    = /([A-Za-z]+)\s*>=\s*(-?\d+)/g;
             let tm;
 
             while ((tm = termRe.exec(expr)) !== null) {
-                const statVal   = Number(takafujiState[tm[1]]) || 0;
+                let statVal     = Number(takafujiState[tm[1]]) || 0;
+
+                if (tm[1] === "Chisato") {
+                    if (statVal <= -50 && takafujiState.flags && takafujiState.flags["chisatoReconciled"]) statVal = 4;
+                    const mifuyu = Number(takafujiState.Mifuyu) || 0;
+
+                    if      (mifuyu >=  4) statVal += 1;
+                    else if (mifuyu <= -2) statVal -= 1;
+                }
+
+                if (qid === "Q39AD" && (tm[1] === "Poise" || tm[1] === "CRC") && (Number(takafujiState.Michiru) || 0) >= 4) statVal += 1;
+
+                if (qid === "Q39(BC/E-Alt)" && (tm[1] === "Poise" || tm[1] === "Chisato")) {
+                    const moh = Number(takafujiState.Moheiji) || 0;
+
+                    if      (moh >=   2) statVal += 2;
+                    else if (moh <= -50) statVal -= 2;
+                    else if (moh <=  -2) statVal -= 1;
+                }
+
                 const reqVal    = parseInt(tm[2], 10);
                 const gap       = Math.max(0, reqVal - statVal);
 
                 if (gap < bestGap) bestGap = gap;
             }
 
-            const prob = bestGap <= 0 ? 100 : (isFinite(bestGap) ? Math.max(35, 100 - bestGap * 10) : parseInt(mGate[2], 10));
+            let prob;
+
+            if (qid === "Q22-3")    prob = bestGap <= 0 ? 100 : (bestGap === 1      ? basePct : Math.max(10, basePct - 35));
+            else                    prob = bestGap <= 0 ? 100 : (isFinite(bestGap)  ? Math.max(35, 100 - bestGap * 10) : basePct);
+
             if (Math.random() * 100 < prob) return o;
+            continue;
+        }
+
+        const mBracket = c.match(/^\[(.+)\]$/);
+
+        if (mBracket && c !== "[Fail]") {
+            const evalRes = evalYuukiStatExpr(mBracket[1].trim());
+
+            if (evalRes === true)   return o;
+            if (evalRes === false)  continue;
         }
 
         const mPct = c.match(/^(\d+)%$/);
@@ -27535,18 +31852,34 @@ function resolveOutcome(choice) {
 }
 
 function applyEffects(effects) {
-    for (const eff of effects || []) {
+    const effList           = effects || [];
+    const hasChisatoEff     = effList.some(e => e.var === "Chisato");
+    const chisatoWasActive  = (Number(takafujiState.Chisato) || 0) > -50;
+    let mifuyuDelta         = 0;
+    let chisatoDelta        = 0;
+
+    for (const eff of effList) {
         const {var: v, op, val} = eff;
 
         if (op === "ending") {
-            if (["Z1", "Z2", "Z3"].includes(val)) takafujiState.forcedEnding = val;
+            if (["Z1", "Z2", "Z3", "Z4"].includes(val)) {
+                takafujiState.forcedEnding = val;
+                zeroCandidate(1001);
+            }
+
             continue;
         }
 
         if (v === "Route") takafujiState.Route = val;
 
-        else if (["Eighty", "Mouri", "CRC", "Chisato", "Budget", "Poise", "Satsuki"].includes(v)) {
-            let nextVal = op === "set" ? val : (takafujiState[v] || 0) + val;
+        else if (["Eighty", "Mouri", "Moheiji", "CRC", "Chisato", "Isara", "Michiru", "Mifuyu", "Budget", "Poise", "Satsuki"].includes(v)) {
+            let effVal = val;
+
+            if (v === "Chisato" && op === "add" && effVal <= -2 && effVal > -50 && chisatoWasActive && (Number(takafujiState.Mifuyu) || 0) >= 3)    effVal          += 1;
+            if (v === "Mifuyu"  && op === "add")                                                                                                    mifuyuDelta     += effVal;
+            if (v === "Chisato" && op === "add" && effVal > -50)                                                                                    chisatoDelta    += effVal;
+
+            let nextVal = op === "set" ? effVal : (takafujiState[v] || 0) + effVal;
             if (Object.prototype.hasOwnProperty.call(YUUKI_STAT_CAPS, v)) nextVal = Math.min(YUUKI_STAT_CAPS[v], nextVal);
             takafujiState[v] = nextVal;
         }
@@ -27556,14 +31889,26 @@ function applyEffects(effects) {
         else if (v === "SatsukiPoll"    && val <= -50) zeroCandidate(1002);
     }
 
+    if (chisatoWasActive && (Number(takafujiState.Chisato) || 0) <= -50) takafujiState.Mifuyu = -100;
+    else {
+        if      (chisatoDelta >=  2) takafujiState.Mifuyu = Math.min(YUUKI_STAT_CAPS.Mifuyu, (takafujiState.Mifuyu || 0) + 1);
+        else if (chisatoDelta <= -2) takafujiState.Mifuyu = (takafujiState.Mifuyu || 0) - 1;
+
+        if (!hasChisatoEff && chisatoWasActive && mifuyuDelta <= -2) takafujiState.Chisato = (takafujiState.Chisato || 0) - 1;
+    }
+
     let mouriDropped = false;
 
-    if ((takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]))) && takafujiState.Mouri <= -4) {
-        takafujiState.Route     = "C";
-        takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
-        mouriDropped            = true;
+    if (takafujiState.Mouri <= -4) {
+        if (takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !(takafujiState.flags && takafujiState.flags["mouriRejected"]))) {
+            takafujiState.Route     = "C";
+            takafujiState.Budget    = Math.min(takafujiState.Budget, 1);
+            mouriDropped            = true;
 
-        if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Off the Leash");
+            if (typeof window !== "undefined" && typeof window.takafujiUnlockAchievement === "function") window.takafujiUnlockAchievement("Off the Leash");
+        }
+
+        takafujiState.Mouri = -100;
     }
 
     syncCandidateEndingMessages();
@@ -27615,12 +31960,8 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
     if (curQid === "Q17")                               return null;
 
     function disqualifyAyameInRunoff() {
-        if (takafujiState.ayamePassed && !takafujiState.nuked[1004]) {
-            zeroCandidate   (1004);
-            adjustGlobal    (1001, 0.025);
-
-            if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
-        } else zeroCandidate(1004);
+        if (takafujiState.ayamePassed && !takafujiState.nuked[1004])    transferYuukiEliminated([1004]);
+        else                                                            zeroCandidate(1004);
     }
 
     function rollRouteCAyameDisqualification() {
@@ -27693,7 +32034,7 @@ function nextYuukiQuestionId(curQid, choiceIdx) {
 
     if (curQid === "Q33BCD") {
         if (choiceIdx === 1 && choiceAllowed("Still a member", "Chisato"))  return "Q33-1BCD";
-        if (choiceIdx === 3 && R === "D")                                   return "Q33-3BCD";
+        if (choiceIdx === 3 && R === "D" && takafujiState.Michiru > -50)    return "Q33-3BCD";
 
         return "Q34ABCD";
     }
@@ -27771,11 +32112,22 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     if (qid === "Q19C"  && F["ayameDisqualifiedC"])                                                                 promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
     if (qid === "Q20"   && F["ayameDisqualifiedC"] && !(takafujiState.seenQids && takafujiState.seenQids["Q19C"]))  promptText = "Overnight, word spreads that Security disqualified Ayame over procedural violations, leaving a clean three-way race. " + promptText;
-    if (qid === "Q23"   && takafujiState.Route === "D")                                                             promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
+
+    if (qid === "Q21" && (Number(takafujiState.Isara) || 0) < 0) promptText = promptText.replace(
+        "Before you can even say sorry, however, she hands you two a small paper bag of surprisingly good homemade cookies she made at home using pancake mix and cheap margarine from the 100-yen store as thanks for letting her leave early.",
+        "Before you can even say sorry, however, she keeps two paces back and hugs her bag tighter, either to warm herself up on a cold night, or to shield herself from you."
+    );
+
+    if (qid === "Q23" && takafujiState.Route === "D") promptText = "Earlier that afternoon, you catch Michiru sitting alone by the dorm wall playing the same short melody on her worn harmonica. She flinches when a passing senior shouts, then goes right back to her usual blank stare. Back in HQ, " + promptText.charAt(0).toLowerCase() + promptText.slice(1);
 
     if (qid === "Q26" && takafujiState.Budget >= 3) promptText = promptText.replace(
         "Your team wheels out Non-chan's soapbox (now upgraded with a wider wooden deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to catch spillover traffic from Satsuki and Moheiji's rallies.",
         "Your team wheels out Non-chan's soapbox (now upgraded with a proper rented stage deck, salvaged floodlights, and dual battery packs) to the park near the Metro Station to go toe-to-toe with Satsuki and Moheiji's rallies."
+    );
+
+    if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -1) promptText = promptText.replace(
+        "\"Sometimes it just doesn't work out, huh? I've been there before, fella. Say, care for a little chat inside?\"",
+        "\"Didn't think I'd be bailing out my favorite critic, you know? Care for a little chat inside, or do you want to keep digging?\""
     );
 
     if (qid === "Q32" && takafujiState.Route === "E") promptText = promptText.replace(
@@ -27813,10 +32165,27 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         );
     }
 
-    if (qid === "Q39AD" && takafujiState.Chisato <= -50) promptText = promptText.replace(
-        "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
-        "Right before your Final Presidential Address, your phone rings with the worst possible news:"
+    if (qid === "Q33-1BCD" && (Number(takafujiState.Chisato) || 0) < 0) promptText = promptText.replace(
+        "\"FIVE MINUTES!\" she says, rushing to change her clothes. As you two have a fun day out in Ginji-cho,",
+        "She's still stiff from the other night, walking a half-step ahead without saying much. As you two head through Ginji-cho,"
     );
+
+    if (qid === "Q39AD" && (Number(takafujiState.Michiru) || 0) >= 4) promptText = promptText.replace(
+        "on the other end of the line.",
+        "on the other end of the line. Right as you pick up, your phone buzzes with a one-line text from Michiru off Security's radio: \"Oosawa's car is parked by the River Lock Gate. Don't let her stall you.\""
+    );
+
+    if (qid === "Q39AD" && takafujiState.Chisato <= -50) {
+        promptText = promptText.replace(
+            "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
+            "Right before your Final Presidential Address, your phone rings with the worst possible news:"
+        );
+
+        promptText = promptText.replace(
+            "Oosawa called to let you know that she has been kidnapped.",
+            "Oosawa called to let you know that Chisato has been kidnapped."
+        );
+    }
 
     if (qid === "Q39BC-Alt" && takafujiState.Chisato <= -50) promptText = promptText.replace(
         "Chisato is surprisingly late for your Final Presidential Address, that is until you hear the worst possible news:",
@@ -27858,8 +32227,8 @@ function injectQuestionIntoSlot(slotIdx, qid) {
 
     for (const ch of validChoices) {
         const aPk           = takafujiState.nextAnswerPk++;
-        const rawOut        = resolveOutcome(ch);
-        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: rawOut.effects || []};
+        const rawOut        = resolveOutcome(ch, qid);
+        const previewOut    = {cond: rawOut.cond, feedback: rawOut.feedback || "", effects: (rawOut.effects || []).map(e => ({...e}))};
         let chText          = ch.text;
 
         if (qid === "Q18A" && !takafujiState.ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Ayame's name is off the board", "Security disciplines the rogue Katagiri officers");
@@ -27871,24 +32240,32 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q19BD") {
-            if (!takafujiState  .ayamePassed && ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame.", "Within hours, Security disciplines the Katagiri officers.");
-            if (takafujiState   .ayamePassed && ch.index === 2) previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
+            const q19DropMouri = ch.index === 2 && previewOut.cond === "[Mouri < 1]" && !F["mouriRejected"] && ((Number(takafujiState.Mouri) || 0) - 2 <= -4);
+
+            if (!takafujiState  .ayamePassed && ch.index === 1)                     previewOut.feedback = previewOut.feedback.replace("Within hours, Security moves to sideline Ayame.", "Within hours, Security disciplines the Katagiri officers.");
+            if (takafujiState   .ayamePassed && ch.index === 2 && !q19DropMouri)    previewOut.feedback = (previewOut.feedback || "").trim() + " Overnight, Security disqualifies Ayame on procedural grounds anyway, leaving a clean three-way Runoff.";
+            if (q19DropMouri)                                                       previewOut.feedback = previewOut.feedback.replace("leaves your team on a tighter leash.", "calls it off on the spot.");
 
             if (takafujiState.Route === "D" && F["mouriRejected"]) {
                 if (ch.index === 2) {
                     chText              = chText                .replace("demand full control",                     "demand access to Security's resources without strings");
                     previewOut.feedback = previewOut.feedback   .replace("signed over full control and unlocked",   "unlocked");
+                    previewOut.feedback = previewOut.feedback   .replace("leaves your team on a tighter leash.",    "shows you the door.");
                 }
 
                 if (ch.index === 3) {
                     chText              = "Make it clear that we want nothing to do with him";
+                    previewOut.effects  = previewOut.effects.filter(e => e.var !== "Budget");
                     previewOut.feedback = previewOut.feedback.replace("Losing Security's backing leaves your team", "Turning him away again keeps your team");
+
+                    if ((Number(takafujiState.Budget) || 0) >= 2) previewOut.feedback = previewOut.feedback.replace("grinding out the Runoff on chump change.", "grinding out the Runoff on your own.");
                 }
             }
         }
 
-        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                 "Mifuyu says.");
+        if (qid === "Q26" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Chisato says.",                                                                                 "Oboro says.");
         if (qid === "Q28" && takafujiState.Chisato <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(" and Chisato shifts uneasily, remembering her father's bitter falling out with Takos' founder", "");
+        if (qid === "Q30" && takafujiState.Mifuyu  <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Mifuyu asks:",                                                                                  "Oboro asks:");
 
         if (qid === "Q31BCD") {
             if (!F["reijiJoined"] && ch.index === 2) chText = chText.replace("Meet with Reiji, Ariake, and the other volunteer leaders privately", "Meet with your remaining allies privately");
@@ -27903,14 +32280,21 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             }
 
             if ((takafujiState.Route === "C" || (takafujiState.Route === "D" && F["mouriRejected"])) && ch.index === 3) {
+                const noMouriLine = F["mouriRejected"]
+                    ? "Without Security's backing to hold over you, Mouri can't do a thing about it."
+                    : "With Security already out of the picture, Mouri can't do a thing about it.";
+
                 previewOut.feedback = previewOut.feedback.replace(
                     'Mouri is the opposite of "creative clubs," though. By evening, he pulls his people out and leaves you running solo.',
-                    F["mouriRejected"]
-                        ? "Without Security's backing to hold over you, Mouri can't do a thing about it."
-                        : "With Security already out of the picture, Mouri can't do a thing about it."
+                    noMouriLine
                 );
 
-                previewOut.effects = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri");
+                previewOut.feedback = previewOut.feedback.replace(
+                    'Mouri calls you into his office looking ready to snap a pen in half, though he stops short of pulling his team. "One more stunt like that and you\'re on your own, Oojima."',
+                    noMouriLine
+                );
+
+                previewOut.effects = previewOut.effects.filter(e => e.var !== "Route" && e.var !== "Budget" && e.var !== "Mouri" && e.var !== "Poise");
             }
         }
 
@@ -27921,29 +32305,35 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             if (ch.index === 4) previewOut.feedback = "You pack up and haul the table down the walkway yourself. [Sometime later] \"Ami, is this our speaker?\"";
         }
 
-        if (qid === "Q33BCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
-            "\"Look out for her, okay?\" she says, stirring her chamomile tea.",
-            "\"Make things right with her when this is over, okay?\" she says, stirring her chamomile tea."
-        );
-
         if (qid === "Q33BCD" && takafujiState.answeredChoices && takafujiState.answeredChoices["Q30-1-3"] && ch.index === 4) {
             previewOut.feedback = "You and Isara spend all day knocking on doors and eating crow across campus. Half your crew is still grumpy about the HR mess, but by sunset the whole team is back at HQ.";
         }
 
-        if (qid === "Q33BCD" && takafujiState.Route !== "D" && ch.index === 3) {
+        if (qid === "Q33BCD" && takafujiState.Route !== "D" && ch.index === 3 && previewOut.cond !== "[Michiru < 0]") {
             previewOut.feedback = previewOut.feedback.replace(
                 "As you two walk back under the sunset, she finally confesses something to you...",
                 "As you two walk back under the sunset, she gives you a quick wave and heads off before you can ask what's on her mind."
             );
 
-            previewOut.effects = [{var: "CRC", op: "add", val: 1}, {var: "Poise", op: "add", val: 1}];
+            previewOut.effects = [{var: "CRC", op: "add", val: 1}, {var: "Poise", op: "add", val: 1}, {var: "Michiru", op: "add", val: 2}];
         }
 
         if (qid === "Q33-3BCD" && F["mouriRejected"] && ch.index === 1) previewOut.effects = previewOut.effects.filter(e => e.var !== "Budget");
 
+        if (qid === "Q34ABCD" && takafujiState.Mifuyu <= -50) {
+            if (ch.index === 1) previewOut.feedback = previewOut.feedback.replace("Mifuyu says,",                                           "Oboro says,");
+            if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("Mifuyu warns, sliding over her General Affairs folder.", "Oboro warns, sliding over his General Affairs folder.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Mifuyu stresses,",                                       "Oboro stresses,");
+        }
+
         if (qid === "Q34-2ABCD" && !(takafujiState.seenQids && (takafujiState.seenQids["Q31A"] || takafujiState.seenQids["Q31BCD"])) && ch.index === 1) chText = chText.replace(
             "dangles inflated budgets to poach club volunteers behind closed doors?",
             "dangles inflated budgets to buy club support behind closed doors?"
+        );
+
+        if (qid === "Q35" && takafujiState.Route !== "E" && takafujiState.Mifuyu <= -50 && ch.index === 3) previewOut.feedback = previewOut.feedback.replace(
+            "Mifuyu says, mustering as much power as she can",
+            "Oboro says, mustering as much power as he can"
         );
 
         if (qid === "Q35" && takafujiState.Route === "E") {
@@ -27956,16 +32346,11 @@ function injectQuestionIntoSlot(slotIdx, qid) {
         }
 
         if (qid === "Q36ABCD"       && F["nonchanLeft"]             && ch.index === 3)                                  previewOut.feedback = "A line of students vents about the Council through your borrowed megaphone until the bell rings.";
-        if (qid === "Q36BCD-Alt"    && takafujiState.Chisato <= -50 && takafujiState.Route === "C" && ch.index === 2)   previewOut.feedback = previewOut.feedback.replace("Chisato whispers.", "Mifuyu whispers.");
+        if (qid === "Q36BCD-Alt"    && takafujiState.Chisato <= -50 && takafujiState.Route === "C" && ch.index === 2)   previewOut.feedback = previewOut.feedback.replace("Chisato whispers.", "Oboro whispers.");
 
         if (qid === "Q37BCD-Alt" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
             "Chisato squeezes your arm when you hand out the fact sheets.",
             "From across the quad, Chisato spots the fact sheets and gives you one small nod."
-        );
-
-        if (qid === "Q38ABCD" && takafujiState.Chisato <= -50 && ch.index === 2) previewOut.feedback = previewOut.feedback.replace(
-            "Chisato hovers anxiously by the doorway in case the midnight stress gets to her fragile health.",
-            "She looks half-asleep on her feet, but she doesn't miss a single receipt."
         );
 
         if (qid === "Q38E" && F["Q37E-2"] && ch.index === 1) chText = "Keep her in the dark and play the sellout: tell her principles don't save club budgets, leverage does";
@@ -27975,12 +32360,84 @@ function injectQuestionIntoSlot(slotIdx, qid) {
             "how General Affairs' marshals just tried to lock you out of the hall."
         );
 
-        if (qid === "Q40E" && F["Q37E-3"] && ch.index === 3) chText = "Step up to the mic and say my piece before the polls open";
+        if (qid === "Q40E"  && F["Q37E-3"]                                  && ch.index === 3) chText = "Step up to the mic and say my piece before the polls open";
+        if (qid === "Q30-1" && (Number(takafujiState.Moheiji) || 0) <= -1   && ch.index === 1) previewOut.effects.push({var: "Poise", op: "add", val: -1});
+
+        if (qid === "Q32" && takafujiState.Satsuki <= -50 && (ch.index === 3 || ch.index === 4)) {
+            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Satsuki");
+            if (ch.index === 3) previewOut.feedback = (previewOut.feedback || "").trim() + " Across the plaza, Satsuki's aides don't even bother nodding back.";
+        }
+
+        if (qid === "Q33BCD" && F["Q30-1"] && (Number(takafujiState.Isara) || 0) >= 3 && ch.index === 4) previewOut.effects.push({var: "Poll", op: "add", val: 1});
+
+        if (qid === "Q34(-1ABCD/E)") {
+            if (takafujiState.Satsuki <= -50 && (ch.index === 2 || ch.index === 3)) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " Her tone is noticeably icier than usual, drawing sharp murmurs from the front rows.";
+            } else if ((Number(takafujiState.Satsuki) || 0) >= 3 && ch.index === 1) {
+                previewOut.effects.push({var: "Poll", op: "add", val: 1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " For half a second, Satsuki hesitates before answering, and the hall notices.";
+            }
+        }
+
+        if (qid === "Q33-1BCD" && (Number(takafujiState.Chisato) || 0) < 0 && ch.index === 1) {
+            previewOut.feedback = previewOut.feedback.replace("\"YAAAAY! Of course, Aunt. Let's go!\"", "\"...Fine. For Aunt Nonomi, okay?\"");
+            previewOut.feedback = previewOut.feedback.replace("Chisato frames a copy anyway.",          "Chisato folds a copy into her bag without saying a word.");
+        }
+
+        if (qid === "Q37E") {
+            const moh = Number(takafujiState.Moheiji) || 0;
+
+            if (moh >= 3) {
+                if (ch.index === 1) {
+                    previewOut.effects.push({var: "CRC", op: "add", val: 2});
+                    previewOut.feedback = (previewOut.feedback || "").trim() + " He even promises a quiet liaison seat to keep the CRC's charter safe.";
+                } else if (ch.index === 2) previewOut.effects.push({var: "Poise", op: "add", val: 1});
+            } else if (moh < 0 && ch.index === 1) {
+                previewOut.effects.push({var: "CRC", op: "add", val: -2});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " His mask stays dead-level. You can tell he's only keeping the CRC off the chopping block on a short leash.";
+            }
+        }
+
+        if (qid === "Q38ABCD" && (ch.index === 3 || ch.index === 4)) {
+            const moh = Number(takafujiState.Moheiji) || 0;
+
+            if (moh >= 2) {
+                previewOut.effects.push({var: "Poise", op: "add", val: 1});
+                previewOut.feedback = (previewOut.feedback || "").trim() + " General Affairs' own clerks seemed oddly slow to press the paperwork, giving you extra breathing room.";
+            } else if (moh <= -2) {
+                previewOut.effects.push({var: "Poll", op: "add", val: -1});
+
+                previewOut.feedback = (previewOut.feedback || "").trim() + (ch.index === 3
+                    ? " General Affairs still leaks a cropped clip of the filing to Asougi before homeroom to muddy the waters."
+                    : " General Affairs stacked the docket with extra nuisance filings to bleed your morning dry.");
+            }
+        }
+
+        if (qid === "Q40ABCD" && ch.index === 3 && takafujiState.Satsuki <= -50) {
+            previewOut.effects  = previewOut.effects.filter(e => e.var !== "Satsuki");
+            previewOut.feedback = previewOut.feedback.replace("Satsuki gives you one small nod from the front row.", "Satsuki keeps her eyes locked straight ahead from the front row.");
+        }
 
         if (qid === "Q38E-Alt" && takafujiState.Chisato <= -50) {
             if (ch.index === 2) previewOut.feedback = previewOut.feedback.replace("\"No, just... don't. Let's just... save it for tomorrow, okay?\"",   "\"Save it for tomorrow,\" Chisato says flatly from the doorway.");
-            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway watching.");
+            if (ch.index === 3) previewOut.feedback = previewOut.feedback.replace("Chisato sits beside you, sharing warmth on a cold, cold day.",       "Chisato just stands by the doorway, life deserted from her eyes.");
         }
+
+        const allowChisatoReconcile = qid === "Q38E" || qid === "Q38E-Alt" || qid === "Q40E";
+
+        previewOut.effects = previewOut.effects.filter(e => {
+            if (e.op !== "add")                                                                                             return true;
+            if (e.var === "Satsuki" && takafujiState.Satsuki <= -50)                                                        return false;
+            if (e.var === "Isara"   && takafujiState.Isara   <= -50)                                                        return false;
+            if (e.var === "Michiru" && takafujiState.Michiru <= -50)                                                        return false;
+            if (e.var === "Mifuyu"  && takafujiState.Mifuyu  <= -50)                                                        return false;
+            if (e.var === "Chisato" && takafujiState.Chisato <= -50 && !F["chisatoReconciled"] && !allowChisatoReconcile)   return false;
+
+            return true;
+        });
+
+        previewOut.effects = mergeEffects(previewOut.effects);
 
         campaignTrail_temp.answers_json.push({
             model   : "campaign_trail.answer",
@@ -28031,6 +32488,19 @@ function computePrimaryVoteTotals() {
     return {votesByCand, totalVotes, shareByCand};
 }
 
+function transferYuukiEliminated(elimPks) {
+    const R = takafujiState.Route;
+    const F = takafujiState.flags || {};
+
+    const hasMouri          = R === "A" || R === "B" || (R === "D" && !F["mouriRejected"]);
+    const indSplit          = R === "A" ? {1001: 0.44, 1003: 0.28, 1002: 0.12, 1004: 0.16} : (R === "C" ? {1001: 0.54, 1003: 0.20, 1002: 0.08, 1004: 0.18} : {1001: 0.48, 1003: 0.22, 1002: 0.10, 1004: 0.20});
+    const ayameSplit        = R === "A" ? {1001: 0.55, 1002: 0.30, 1003: 0.15} : (R === "E" ? {1001: 0.25, 1002: 0.45, 1003: 0.30} : (hasMouri ? {1001: 0.45, 1002: 0.35, 1003: 0.20} : {1001: 0.34, 1002: 0.44, 1003: 0.22}));
+    const precinctOverrides = {SC: {1004: hasMouri ? {1001: 0.65, 1002: 0.25, 1003: 0.10} : {1001: 0.25, 1002: 0.55, 1003: 0.20}}};
+
+    if (typeof window !== "undefined" && typeof window.takafujiTransferEliminatedVoters === "function") window.takafujiTransferEliminatedVoters(elimPks, {1005: indSplit, 1004: ayameSplit}, precinctOverrides);
+    else                                                                                                for (const pk of elimPks) zeroCandidate(pk);
+}
+
 function finalizeTakafujiPrimary() {
     if (!takafujiState.primaryActive || takafujiState.primaryResolved) return;
 
@@ -28053,6 +32523,9 @@ function finalizeTakafujiPrimary() {
     const moheijiPassed = (shareByCand[1003] || 0) >= 10;
     const yuukiPassed   = (shareByCand[1001] || 0) >= 10;
     const ayamePassed   = (shareByCand[1004] || 0) >= 10;
+    const endsAtPrimary = Boolean(majorityEnding || !satsukiPassed || !moheijiPassed || !yuukiPassed);
+
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTransferPrimary === "function") window.takafujiRecordTransferPrimary(true, endsAtPrimary);
 
     if (majorityEnding) {
         takafujiState.forcedEnding = majorityEnding;
@@ -28093,11 +32566,20 @@ function finalizeTakafujiPrimary() {
 
     if (typeof window !== "undefined") window.primary_breaks = null;
 
-    zeroCandidate(1005);
-    if (!takafujiState.ayamePassed) zeroCandidate(1004);
+    const elimPks = takafujiState.ayamePassed ? [1005] : [1004, 1005];
+    transferYuukiEliminated(elimPks);
 
-    adjustGlobal(1001, takafujiState.ayamePassed ? 0.055 : 0.08);
-    if (typeof window !== "undefined" && typeof window.takafujiInvalidatePollCache === "function") window.takafujiInvalidatePollCache();
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineTransfer === "function") {
+        const transferDetail = takafujiState.ayamePassed
+            ? "Other Independents eliminated; voters transfer to the 4-way Runoff field"
+            : "Ayame and Other Independents eliminated; voters transfer to the 3-way Runoff field";
+
+        window.takafujiRecordTimelineTransfer({
+            label           : "Primary → Runoff",
+            detail          : transferDetail,
+            beforeShares    : shareByCand
+        });
+    }
 
     const nextQid = R === "A" ? "Q18A" : (R === "C" ? "Q18C" : "Q18BD");
     if (takafujiState.slot >= campaignTrail_temp.global_parameter_json[0].fields.question_count) campaignTrail_temp.global_parameter_json[0].fields.question_count = takafujiState.slot + 1;
@@ -28157,18 +32639,19 @@ cyoAdventure = function (a) {
 
     const hadMouriBefore = takafujiState.Route === "A" || takafujiState.Route === "B" || (takafujiState.Route === "D" && !takafujiState.flags["mouriRejected"]);
 
-    if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2) takafujiState.flags["mouriRejected"]        = false;
-    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2) takafujiState.flags["nonchanLeft"]          = true;
-    if (takafujiState.currentQid === "Q33BCD"       && choiceIdx === 4) takafujiState.flags["nonchanLeft"]          = false;
-    if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3) takafujiState.flags["Q33-3BCD-3"]           = true;
-    if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4) takafujiState.flags["Q37BCD-Alt-4"]         = true;
-    if (takafujiState.currentQid === "Q37E")                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
-    if (takafujiState.currentQid === "Q38E")                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
+    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch, takafujiState.currentQid);
 
-    if (takafujiState.Chisato <= -50 && (
-        (takafujiState.currentQid === "Q38E"        && choiceIdx === 2) ||
+    if (takafujiState.currentQid === "Q19BD"        && choiceIdx === 2 && outcome && outcome.cond === "[Mouri >= 1]")   takafujiState.flags["mouriRejected"]        = false;
+    if (takafujiState.currentQid === "Q30-1"        && choiceIdx === 2)                                                 takafujiState.flags["nonchanLeft"]          = true;
+    if (takafujiState.currentQid === "Q33-3BCD"     && choiceIdx === 3)                                                 takafujiState.flags["Q33-3BCD-3"]           = true;
+    if (takafujiState.currentQid === "Q37BCD-Alt"   && choiceIdx === 4)                                                 takafujiState.flags["Q37BCD-Alt-4"]         = true;
+    if (takafujiState.currentQid === "Q37E")                                                                            takafujiState.flags["Q37E-" + choiceIdx]    = true;
+    if (takafujiState.currentQid === "Q38E")                                                                            takafujiState.flags["Q38E-" + choiceIdx]    = true;
+
+    if ((takafujiState.Chisato <= -50 || takafujiState.CRC <= -50) && (
+        (takafujiState.currentQid === "Q38E"        && choiceIdx === 2 && outcome && outcome.cond === "[Chisato >= 0]") ||
         (takafujiState.currentQid === "Q38E-Alt"    && choiceIdx === 1) ||
-        (takafujiState.currentQid === "Q40E"        && choiceIdx === 2 && takafujiState.flags["Q38E-1"])
+        (takafujiState.currentQid === "Q40E"        && choiceIdx === 2)
     )) takafujiState.flags["chisatoReconciled"] = true;
 
     const prevRoute = takafujiState.Route;
@@ -28181,8 +32664,6 @@ cyoAdventure = function (a) {
         if (takafujiState.currentQid    === "Q29"       && choiceIdx === 2)                                                                                     unlockAch("Long-Form Audit");
         if (takafujiState.currentQid    === "Q33-1BCD"  && choiceIdx === 1)                                                                                     unlockAch("Save the Date");
     }
-
-    const outcome = ansObj.fields._takafujiResolvedOutcome || resolveOutcome(ch);
 
     if (ansObj.fields._takafujiHiddenOutcome) {
         pushYuukiAnswerScores(ansPk, takafujiState.currentQid, choiceIdx, outcome.effects);
@@ -28213,7 +32694,16 @@ cyoAdventure = function (a) {
         });
     } else if (fbRow) campaignTrail_temp.answer_feedback_json = campaignTrail_temp.answer_feedback_json.filter(f => Number(f.fields.answer) !== ansPk);
 
+    const curQObj   = campaignTrail_temp.questions_json && campaignTrail_temp.questions_json[takafujiState.slot];
+    const qPrompt   = (curQObj && curQObj.fields && curQObj.fields.description) || q.prompt || "";
+    const aText     = (ansObj && ansObj.fields && ansObj.fields.description) || "";
+    const qDispNum  = takafujiState.slot + 1;
+
     if (takafujiState.currentQid === "Q17") {
+        if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
+            window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
+        }
+
         const q17Slot               = takafujiState.slot;
         takafujiState.primaryActive = true;
 
@@ -28228,6 +32718,11 @@ cyoAdventure = function (a) {
     }
 
     const nextQid       =   nextYuukiQuestionId(takafujiState.currentQid, choiceIdx);
+
+    if (typeof window !== "undefined" && typeof window.takafujiRecordTimelineStep === "function") {
+        window.takafujiRecordTimelineStep({qNum: qDispNum, qid: takafujiState.currentQid, questionText: qPrompt, answerText: aText});
+    }
+
     takafujiState.slot  +=  1;
 
     if (takafujiState.forcedEnding || !nextQid) {
@@ -28322,7 +32817,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
     if (code === "Z2") unlock("Kenkou Hoken");
 
     if (takafujiState.forcedEnding) {
-        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3"].includes(code) && isVeryEasy) unlock("Participation Ribbon");
+        if (["PA", "PB", "PC", "PD", "Z1", "Z2", "Z3", "Z4"].includes(code) && isVeryEasy) unlock("Participation Ribbon");
         return;
     }
 
@@ -28359,6 +32854,7 @@ function unlockYuukiEndingAchievements(code, overall_results) {
 
 endingPicker = function (out, totv, aa, quickstats) {
     campaignTrail_temp.takafujiLastOverallResults = aa;
+    if (typeof window !== "undefined" && typeof window.takafujiFinalizeTimeline === "function") window.takafujiFinalizeTimeline(aa);
 
     const code      = resolveYuukiEndingCode(aa);
     const end       = takafujiEndings[code] || takafujiEndings["XY"];
@@ -28366,6 +32862,7 @@ endingPicker = function (out, totv, aa, quickstats) {
     const sorted    = (aa || []).slice().sort((a, b) => (b.popular_votes || 0) - (a.popular_votes || 0));
     const winCand   = sorted[0] ? (campaignTrail_temp.candidate_json || []).find(c => c.pk === sorted[0].candidate) : null;
 
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
     unlockYuukiEndingAchievements(code, aa);
 
     campaignTrail_temp.image    = (winCand && winCand.fields && winCand.fields.image_url) || campaignTrail_temp.candidate_image_url || "https://raw.githubusercontent.com/Frittutisna/Takafuji/main/Image/Election.png";
@@ -28387,10 +32884,13 @@ if (typeof window !== "undefined") {
     const code  = resolveYuukiEndingCode(campaignTrail_temp.final_overall_results || []);
     const end   = takafujiEndings[code] || takafujiEndings["XY"];
 
-    if (!end) return;
+    if (!end)                                                                               return;
+    if (typeof window !== "undefined" && typeof window.takafujiUnlockEnding === "function") window.takafujiUnlockEnding(code);
+
     unlockYuukiEndingAchievements(code, campaignTrail_temp.final_overall_results || []);
 
     if (frd.textContent.trim().length < 20)                     frd.innerHTML = formatYuukiEndingHtml   (code, campaignTrail_temp   .final_overall_results || []);
+    if (typeof window.takafujiFinalizeTimeline === "function")  window.takafujiFinalizeTimeline         (campaignTrail_temp         .final_overall_results || []);
     if (typeof window.takafujiApplyWinnerTheme === "function")  window.takafujiApplyWinnerTheme         (campaignTrail_temp         .final_overall_results || []);
 
     frd.dataset.takafujiEndingDone = "1";
